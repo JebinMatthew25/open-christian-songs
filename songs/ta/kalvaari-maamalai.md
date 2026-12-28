@@ -1,8 +1,8 @@
 ---
 spec: 1
 id: OCS-01388
-title: கல்வாரி மாமலை
-title_rom: Kalvaari Maamalai
+title: கல்வாரி மாமலையோரம்
+title_rom: Kalvaari Maamalaiyoaram
 authors:
   - Premji Ebenezar
 sources:

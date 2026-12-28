@@ -7,7 +7,6 @@ authors:
   - Sarah Navaroji
 sources:
   - mcruncher:2437
-  - Https://Www.Youtube.Com/Watch?V=PsmHo-0UJw0
 ---
 
 ### c1
