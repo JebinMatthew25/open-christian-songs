@@ -1,0 +1,65 @@
+# Open Christian Songs
+
+An open collection of Christian song lyrics, Tamil and English to start (any language
+welcome), as plain-text files anyone can read, correct and add to.
+
+With thanks to **[mcruncher](https://github.com/mcruncher/worshipsongs-db-dev)** and
+the [Worship Songs](https://github.com/mcruncher/worshipsongs-android) app team, whose
+diligent work over many years is the source of the starting data.
+
+## Features
+
+- **1,500+ songs** in `songs/<language>/`, one file per song: lyrics, romanized lines
+  (Tamil in English letters), songbook numbers, authors and recordings
+- **Search that forgives spelling**: `yesuvin naamam`, `yaesuvin namam` and
+  `இயேசுவின் நாமமே` find the same song (rules in `search-rules/`)
+- **One JSON file for apps**: every release publishes `songs.zip` (see below)
+
+## Disclaimer
+
+- **The lyrics belong to their authors and copyright holders.** This project claims no
+  ownership of them. Each song credits its authors, songbooks and recordings where known.
+- **For worship and personal use.** The collection is free and non-commercial: it exists
+  so that people can find, read and sing these songs. Nothing here is sold.
+- **Not affiliated with or endorsed by** any author, ministry, publisher or app named here.
+- **Please support the original works**: buy the songbooks, use the official apps, and
+  listen to the official recordings linked in each song.
+- **Rights holders are welcome.** If a song of yours is here and you want it credited
+  differently, linked to your official source, or removed, see [TAKEDOWN.md](TAKEDOWN.md).
+  We act promptly and gladly.
+- **Accuracy**: the lyrics were typed by volunteers and may contain mistakes.
+  Corrections are welcome.
+
+Details: [NOTICE.md](NOTICE.md).
+
+## Add or fix a song
+
+Open an issue with the **Add or fix a song** form, or edit a file and open a pull request.
+See [CONTRIBUTING.md](CONTRIBUTING.md) and the format in [SPEC.md](SPEC.md).
+
+## Use the songs in an app
+
+Download the latest release:
+`https://github.com/JebinMatthew25/open-christian-songs/releases/latest/download/songs.zip`
+It holds `songs.json`: every song with its sections and lines, plus ready-made search
+keys and the search rules to apply to a user's query. The fields are described at the top
+of `tools/export.py`.
+
+Apps using it: Songbook for KOReader (e-readers), coming soon.
+
+## Repository
+
+```
+songs/          the songs, one file per song, by language
+SPEC.md         the song file format
+search-rules/   how spellings are matched in search, per language
+rights/         sourced evidence behind each song's rights field
+withdrawn.txt   songs removed after a takedown request
+tools/
+  validate.py   python -m tools.validate songs
+  export.py     python -m tools.export dist/songs.zip
+  search_keys.py
+  importers/    one-time imports (the starting data came from mcruncher/worshipsongs-db-dev)
+```
+
+The tools need Python 3 with PyYAML. Tool code is MIT licensed (`LICENSE`).

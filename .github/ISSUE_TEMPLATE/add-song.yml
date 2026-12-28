@@ -1,0 +1,41 @@
+name: Add or fix a song
+description: Paste a song's lyrics; a maintainer adds it.
+title: "Song: "
+labels: [song]
+body:
+  - type: input
+    id: title
+    attributes: { label: Title (as written in the song's language) }
+    validations: { required: true }
+  - type: input
+    id: title_rom
+    attributes: { label: Title in English letters (optional) }
+  - type: dropdown
+    id: lang
+    attributes: { label: Language, options: [Tamil, English, Tamil and English, Malayalam, Telugu, Hindi, Other] }
+    validations: { required: true }
+  - type: textarea
+    id: lyrics
+    attributes:
+      label: Lyrics
+      description: |
+        Start each part with ### v1 (verse), ### c1 (chorus)… An empty "### c1" means sing it again.
+        Optional lines: "~ text" = how to say the line above in English letters, "= text" = its meaning.
+      render: text
+    validations: { required: true }
+  - type: input
+    id: book
+    attributes: { label: Songbook and number (optional), placeholder: "Jebathoatta Jeyageethanggal / 176" }
+  - type: input
+    id: authors
+    attributes: { label: Written by (optional) }
+  - type: input
+    id: youtube
+    attributes: { label: Recording link (optional) }
+  - type: input
+    id: source
+    attributes: { label: Where are these lyrics from? (book, website, recording) }
+    validations: { required: true }
+  - type: input
+    id: existing
+    attributes: { label: If this fixes an existing song, its id (e.g. OCS-00176) }

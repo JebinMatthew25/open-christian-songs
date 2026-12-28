@@ -1,0 +1,74 @@
+---
+spec: 1
+id: OCS-02476
+title: பக்தருடன் பாடுவேன் பரம சபை
+title_rom: Paktharudan Paaduvaen Parama Sabai
+authors:
+  - Yesudasan Savarirayan
+books:
+  - Geethangalum Keerthanaigalum / 355
+tags:
+  - keerthanaigal
+youtube:
+  - https://www.youtube.com/watch?v=voEl06AubkU
+sources:
+  - mcruncher:2476
+---
+
+### c1
+பக்தருடன் பாடுவேன்-பரம சபை
+~ Paktharudan Paaduvaen-Parama Sapai
+முக்தர் குழாம் கூடுவேன்.
+~ Mukthar Kuzhaam Kooduvaen.
+
+### c2
+அன்பால் அணைக்கும் அருள்நாதன் மார்பினில்
+~ Anpaal Anaikkum Arulnaathan Maarpinil
+இன்பம் நுகர்ந்திளைப்பாறுவோர் கூட நான். - பக்த
+~ Inpam Nugarnthilaippaaruvoar Kooda Naan. - Paktha
+
+### v1
+அன்பு அழியாதல்லோ அவ்வண்ணமே
+~ Anbu Azhiyaathalloa Avvannamae
+அன்பர் என் இன்பர்களும்,?
+~ Anpar En Inpargalum,?
+
+### o1
+பொன்னடிப் பூமானின் புத்துயிர் பெற்றதால்
+~ Ponnadip Poomaanin Puthuyir Perrathaal
+என்னுடன் தங்குவார் எண்ணூழி காலமாய். - பக்த
+~ Ennudan Thanguvaar Ennoozhi Kaalamaay. - Paktha
+
+### c1
+
+### v2
+இகமும் பரமும் ஒன்றே இவ்வடியார்க்-கு
+~ Igamum Paramum Onrae Ivvadiyaark-Ku
+அகமும் ஆண்டவன் அடியே,
+~ Agamum Aandavan Adiyae,
+
+### o2
+சுகமும் நற்செல்வமும் சுற்றமும் உற்றமும்,
+~ Sugamum Narselvamum Surramum Urramum,
+இகலில்லா ரட்சகன் இன்பப் பொற்பாதமே - பக்த
+~ Igalillaa Ratsagan Inpap Porpaathamae - Paktha
+
+### c1
+
+### v3
+தாயின் தயவுடையதாய்த் தமியன்[1] நின்
+~ Thaayin Thayavudaiyathaayth Thamiyan[1] Nin
+சேயன் கண் மூடுகையில்,
+~ Saeyan Kan Moodukaiyil,
+
+### o3
+பாயொளிப் பசும் பொன்னே, பக்தர் சிந்தாமணி,
+~ Paayolip Pasum Ponnae, Pakthar Sinthaamani,
+தூயா, திருப்பாதத் தரிசனம் தந்தருள். - பக்த
+~ Thooyaa, Thiruppaathath Tharisanam Thantharul. - Paktha
+
+### c1
+
+### c2
+
+### c1

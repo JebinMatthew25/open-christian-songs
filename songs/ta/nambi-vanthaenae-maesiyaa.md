@@ -1,0 +1,58 @@
+---
+spec: 1
+id: OCS-01535
+title: நம்பி வந்தேனே மேசியா
+title_rom: Nambi Vanthaenae Maesiyaa
+books:
+  - Geethangalum Keerthanaigalum / 495
+tags:
+  - keerthanaigal
+sources:
+  - mcruncher:1535
+---
+
+### c1
+நம்பி வந்தேன் மேசியா நான் நம்பி வந்தேனே - திவ்ய
+~ Nambi vanthaen maesiyaa naan nambi vanthaenae - thivya
+சரணம்! சரணம்! சரணம் ஐயா, நான் நம்பி வந்தேனே
+~ Saranam! Saranam! Saranam ayyaa naan nambi vanthaenae
+
+### v1
+தம்பிரான் ஒருவனே, தஞ்சமே தருவனே - வரு
+~ Thambiraan oruvanae thanjamae tharuvanae - varu
+தாவீது குமார குரு பரமனுவேலே - நம்பி வந்தேனே
+~ Thaveethu kumaara kuru paramanuvaelae - nambi vanthaenae
+
+### c1
+
+### v2
+நின்பாத தரிசனம் அன்பான கரிசனம் - நித
+~ Nin paatha tharisanam anbaana karisanam - nitha
+நிதசரி தொழுவ திதம் எனவும் உறுதியில் - நம்பி வந்தேனே
+~ Nithasari thozhuva thitham enavum uruthiyil - nambi vanthaenae
+
+### c1
+
+### v3
+நாதனே கிருபை கூர் வேதனே சிறுமை தீர் - அதி
+~ Naathanae kirubai koor vaethanae sirumai theer - athi
+நலம் மிகும் உனதிரு திருவடி அருளே - நம்பி வந்தேனே
+~ Nalam migum unathiru thiruvadi arulae - nambi vanthaenae
+
+### c1
+
+### v4
+பாவியில் பாவியே கோவியில் கோவியே கண
+~ Paaviyil paaviae koaviyil koaviyae kana
+பரிவுடன் அருள் புரி அகல விடாதே - நம்பி வந்தேனே
+~ Parivudan arul puri agala vidaathae - nambi vanthaenae
+
+### c1
+
+### v5
+ஆதி ஓலோலமே பாதுகாலமே உன்
+~ Aathi oaloalamae paathukaalamae un
+தடிமைகள் படு துயர் மெத்த நம்பி வந்தேனே
+~ Thadimaikal padu thuyar meththa - nambi vanthaenae
+
+### c1

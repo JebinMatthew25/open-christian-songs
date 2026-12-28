@@ -1,0 +1,94 @@
+# Search rules for Tamil: Tamil script, and Tamil or English typed in English letters.
+#
+# Songs and search queries are both turned into a rough "search key" with these rules,
+# so different spellings meet: "yesuvin naamam" and "இயேசுவின் நாமமே" give the same key.
+#
+# Steps (the same in the build and in the plugin):
+#   1. Tamil letters become Latin letters using script_to_latin: a consonant followed by
+#      the virama has no vowel; followed by a vowel sign it takes that vowel; otherwise "a".
+#   2. Lower-case; everything except a-z becomes a space.
+#   3. Each replacement below is applied in order, replacing every occurrence.
+#   4. Repeated letters collapse (aa -> a, nn -> n).
+#   5. A word starting "iye" or "ie" starts "ye" instead; a word starting "esu" gets a "y".
+#
+# Tamil script does not mark voicing, so k/g, t/d, p/b and s/ch/j are merged.
+# Changing these rules changes search for every song: run the plugin tests afterwards.
+
+script_to_latin:
+  virama: "்"
+  vowels:
+    அ: "a"
+    ஆ: "a"
+    இ: "i"
+    ஈ: "i"
+    உ: "u"
+    ஊ: "u"
+    எ: "e"
+    ஏ: "e"
+    ஐ: "ai"
+    ஒ: "o"
+    ஓ: "o"
+    ஔ: "au"
+  signs:
+    ா: "a"
+    ி: "i"
+    ீ: "i"
+    ு: "u"
+    ூ: "u"
+    ெ: "e"
+    ே: "e"
+    ை: "ai"
+    ொ: "o"
+    ோ: "o"
+    ௌ: "au"
+  consonants:
+    க: "k"
+    ங: "n"
+    ச: "s"
+    ஞ: "n"
+    ட: "t"
+    ண: "n"
+    த: "t"
+    ந: "n"
+    ப: "p"
+    ம: "m"
+    ய: "y"
+    ர: "r"
+    ல: "l"
+    வ: "v"
+    ழ: "l"
+    ள: "l"
+    ற: "r"
+    ன: "n"
+    ஜ: "s"
+    ஷ: "s"
+    ஸ: "s"
+    ஹ: ""
+    ஶ: "s"
+replacements:
+  - ["zh", "l"]
+  - ["sh", "s"]
+  - ["ch", "s"]
+  - ["th", "t"]
+  - ["dh", "t"]
+  - ["ng", "n"]
+  - ["nj", "n"]
+  - ["ae", "e"]
+  - ["oa", "o"]
+  - ["j", "s"]
+  - ["w", "v"]
+  - ["g", "k"]
+  - ["d", "t"]
+  - ["b", "p"]
+  - ["f", "p"]
+  - ["q", "k"]
+  - ["x", "ks"]
+  - ["z", "s"]
+  - ["h", ""]
+  - ["c", "s"]
+  - ["ee", "i"]
+  - ["oo", "u"]
+  - ["ai", "e"]
+  - ["ay", "e"]
+  - ["ey", "e"]
+  - ["nk", "n"]

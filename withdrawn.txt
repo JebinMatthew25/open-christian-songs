@@ -1,0 +1,3 @@
+# Songs removed after a takedown request. They cannot be added again.
+# One per line:  <id> | <song title> | <artist> | <date removed>
+# Example:       OCS-00000 | Example Song Title | Example Artist | 2027-01-15

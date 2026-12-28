@@ -1,0 +1,17 @@
+---
+spec: 1
+id: OCS-01311
+title: Where Will I Go
+sources:
+  - mcruncher:1311
+---
+
+### v1
+Where you go I will go,
+Where you lodge I will lodge,
+Do not ask me to turn away,
+For I will follow you.
+We’ll serve the Lord together
+And praise Him day to day,
+For He brought us together
+To love Him and serve Him always.

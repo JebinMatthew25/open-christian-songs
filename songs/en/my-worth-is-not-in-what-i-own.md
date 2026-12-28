@@ -1,0 +1,55 @@
+---
+spec: 1
+id: OCS-02559
+title: My Worth Is Not In What I Own
+authors:
+  - Graham Kendrick
+  - Keith Getty
+  - Kristyn Getty
+tags:
+  - praise
+youtube:
+  - https://youtu.be/05jKxv8ApuI?si=xvPE1Rp0PJDYCva6
+sources:
+  - mcruncher:2559
+---
+
+### v1
+My worth is not in what I own
+Not in the strength of flesh and bone
+But in the costly wounds of love
+At the cross
+
+### v2
+My worth is not in skill or name
+In win or lose, in pride or shame
+But in the blood of Christ that flowed
+At the cross
+
+### c1
+I rejoice in my Redeemer
+Greatest treasure, wellspring of my soul
+I will trust in Him, no other
+My soul is satisfied in Him alone
+
+### v3
+As summer flowers, we fade and die
+Fame, youth, and beauty hurry by
+But life eternal calls to us
+At the cross
+
+### v4
+I will not boast in wealth or might
+Or human wisdom's fleeting light
+But I will boast in knowing Christ
+At the cross
+
+### c1
+
+### v5
+Two wonders here that I confess
+My worth and my unworthiness
+My value fixed, my ransom paid
+At the cross
+
+### c1

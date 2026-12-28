@@ -1,0 +1,68 @@
+---
+spec: 1
+id: OCS-02465
+title: என்ன பாக்கியம் எவர்க்குண்டு
+title_rom: Enna Paakiyam Evarkkundu
+authors:
+  - Gabriel Ubathesiyaar
+books:
+  - Geethangalum Keerthanaigalum / 111
+tags:
+  - keerthanaigal
+youtube:
+  - https://www.youtube.com/watch?v=U2apAMgha3E
+sources:
+  - mcruncher:2465
+---
+
+### c1
+என்ன பாக்கியம், எவர்க்குண்டு
+~ Enna Paakkiyam, Evarkkundu
+இந்தச் சிலாக்கியம்?
+~ Inthas Silaakkiyam?
+
+### c2
+விண்ணவரும், புவிமேவும் முனிவர்களும்,
+~ Vinnavarum, Puvimaevum Munivargalum,
+மன்னவருங் காணா மகிபனை யான் கண்டேன்; - என்ன
+~ Mannavarung Kaanaa Makipanai Yaan Kandaen; - Enna
+
+### v1
+வானகந் தானோ,-அல்லதிது-வையகந் தானோ?
+~ Vaanagan Thaanoa,-Allathithu-Vaiyagan Thaanoa?
+ஆனகம் சென்று எழுந்த அரும்பொருள்
+~ Aanagam Senru Ezhuntha Arumporul
+கானகந் தன்னில் என் கையில் அமர்ந்தது; - என்ன
+~ Kaanagan Thannil En Kaiyil Amarnthathu; - Enna
+
+### c1
+
+### v2
+போதும் இவ்வாழ்வு;-பரகதி-போவேன் இப்போது;
+~ Poathum Ivvaazhvu;-Paragathi-Poavaen Ippoathu;
+ஏதேன் என்ற பரதீசும் வந்திட்டது;
+~ Aethaen Enra Paratheesum Vanthitdathu;
+எண்ணில்லாத செல்வம் என் கையில் கிட்டுது; - என்ன
+~ Ennillaatha Selvam En Kaiyil Kittuthu; - Enna
+
+### c1
+
+### v3
+சாமியைக் கண்டேன்,-மகானந்தம் சாலவுங்கொண்டேன்,
+~ Saamiyaik Kandaen,-Magaanantham Saalavungkondaen,
+காமரு தேங்கனி வாய்கள் துடிப்பதும்,
+~ Kaamaru Thaenggani Vaaygal Thudippathum,
+கண்ணும் மனமும் களிக்க விழிப்பதும்; - என்ன
+~ Kannum Manamum Kalikka Vizhippathum; - Enna
+
+### c1
+
+### v4
+அன்னமும் நீயே கிடைத்தற்கருஞ்-சொன்னமும் நீயே;
+~ Annamum Neeyae;-Kidaiththargarunj-Sonnamum Neeyae;
+மின்னறு மேகத் திருக்கை துறந்தையோ?
+~ Minnaru Maegath Thirukkai Thuranthaiyoa?
+மேதினி தன்னை ரட்சிக்கப் பிறந்தையோ? - என்ன
+~ Maethini Thannai Ratchikkap Piranthaiyoa? - Enna
+
+### c1

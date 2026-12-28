@@ -1,0 +1,17 @@
+name: Publish songs.zip
+on:
+  push: { branches: [main], paths: ['songs/**', 'search-rules/**', 'tools/**'] }
+  workflow_dispatch:
+permissions: { contents: write }
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pyyaml
+      - run: python -m tools.validate songs && python -m tools.export dist/songs.zip
+      - name: Publish as the latest release
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          tag="songs-$(date -u +%Y%m%d-%H%M%S)"
+          gh release create "$tag" dist/songs.zip --title "Songs $tag" --notes "Built from ${GITHUB_SHA}" --latest

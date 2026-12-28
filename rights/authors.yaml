@@ -1,0 +1,45 @@
+# Rights evidence per author, used by tools/import_mcruncher.py for songs that
+# belong to a songbook. Only facts with a source are listed. Anyone not listed
+# stays "unknown". India: public domain 60 years after the author's death
+# (died 1965 or earlier -> public domain in 2026).
+#
+# confidence: stated  = the source states the death year for this person
+#             likely  = stated, but the name in our data matches with small doubt
+#             inferred = identity inferred from the name; please verify
+
+public_domain:
+  Vedhanayagam Sasthiriyar:
+    died: 1864
+    confidence: stated
+    source: https://en.wikipedia.org/wiki/Tamil_Christian_keerthanai
+  N. Samuel Iyer:
+    died: 1927
+    confidence: likely
+    source: https://tamil.wiki/wiki/ஞா._சாமுவேல்
+  Gnanamani Iyer:
+    died: 1922
+    confidence: likely
+    source: https://tamil.wiki/wiki/சி.பி._ஞானமணி
+  Y. Palmer:
+    died: 1883
+    confidence: inferred
+    source: https://tamil.wiki/wiki/ஜான்_பால்மர்
+  Devavaram Munshi:
+    died: 1874
+    confidence: stated
+    source: https://milestonesofkanyakumari.blogspot.com/2013/11/great-christian-poets-of-mylaudy.html
+  W. Spencer Walton:
+    died: 1906
+    confidence: stated
+    source: https://hymnary.org/person/Walton_WS
+
+copyrighted:
+  Fr. S. J. Berchmans:
+    note: Jebathotta Jeyageethangal states all rights reserved by Jebathottam.
+    source: https://jebathottam.org/jebathotta-jeyageethangal
+  FMPB:
+    note: Friends Missionary Prayer Band (founded 1967); recordings carry "Copyright FMPB".
+    source: https://www.youtube.com/watch?v=GJhj9CUl2Fc
+  D.G.S Dinakaran:
+    note: Author died in 2008.
+    source: https://en.wikipedia.org/wiki/D._G._S._Dhinakaran

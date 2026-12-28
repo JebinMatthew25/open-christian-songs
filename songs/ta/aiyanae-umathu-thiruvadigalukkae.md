@@ -1,0 +1,103 @@
+---
+spec: 1
+id: OCS-02451
+title: ஐயனே உமது திருவடிகளுக்கே
+title_rom: Aiyanae Umathu Thiruvadigalukkae
+authors:
+  - N. Samuel Iyer
+books:
+  - Geethangalum Keerthanaigalum / 44
+tags:
+  - keerthanaigal
+youtube:
+  - https://www.youtube.com/watch?v=FnG79eNzlHg
+rights: public_domain
+notes:
+  - "Public domain: N. Samuel Iyer died 1927 (death year likely; author matched by name, please verify). Source: https://tamil.wiki/wiki/ஞா._சாமுவேல்"
+sources:
+  - mcruncher:2451
+---
+
+### v1
+ஐயனே! உமது திருவடி களுக்கே
+~ Aiyanae! Umathu Thiruvadi Kalukkae
+ஆயிரந்தரந் தோத்திரம்!
+~ Aayirantharan Thoaththiram!
+
+### o1
+மெய்யனே! உமது தயைகளை அடியேன்
+~ Meyyanae! Umathu Thayaigalai Adiyaen
+விவரிக்க எம்மாத்திரம்?
+~ Vivarikka Emmaaththiram?
+
+### v2
+சென்றதாம் இரவில் தேவரீரென்னைச்
+~ Senrathaam Iravil Thaevareerennais
+சேர்ந்தர வணைத்தீரே:
+~ Saernthara Vanaiththeerae:
+
+### o2
+அந்தடைவாயிப் பகலிலுங் கிருபை
+~ Anthadaivaayip Pagalilung Kirupai
+யாகவா தரிப்பீரே .
+~ Yaagavaa Tharippeerae .
+
+### v3
+இருதயந் தனை நீர் புதியதே யாக்கும்
+~ Iruthayan Thanai Neer Puthiyathae Yaakkum
+ஏழையைக் குணமாக்கும்
+~ Aezhaiyaik Kunamaakkum
+
+### o3
+கருணையாய் என்னை உமதகமாக்கிக்
+~ Karunaiyaay Ennai Umathagamaakkik
+கன்மமெல்லாம் போக்கும்.
+~ Kanmamellaam Poakkum.
+
+### v4
+நாவிழி செவியை நாதனே, இந்த
+~ Naavizhi Seviyai Naathanae, Intha
+நாளெல்லாம் நீர் காரும்.
+~ Naalellaam Neer Kaarum.
+
+### o4
+தீவினை விலகி நான் திருமுகம் நோக்க
+~ Theevinai Vilaki Naan Thirumugam Noakka
+தெய்வமே, அருள் கூரும் .
+~ Theyvamae, Arul Koorum .
+
+### v5
+கைகாலால் நான் பவம் புரியாமல்
+~ Kaigaalaal Naan Pavam Puriyaamal
+சுத்தனே துணை நில்லும்
+~ Suththanae Thunai Nillum
+
+### o5
+துய்யனே, உம்மால் தான் எனதிதயம்
+~ Thuyyanae, Ummaal Thaan Enathithayam
+தூய் வழியே செல்லும்.
+~ Thooy Vazhiyae Sellum.
+
+### v6
+ஊழியந் தனை நான் உண்மையாய்ச் செய்ய
+~ Oozhiyan Thanai Naan Unmaiyaays Seyya
+உதவி நீர் செய்வீரே .
+~ Uthavi Neer Seyveerae
+
+### o6
+ஏழை நான் உமக்கே இசையானால் ஆவி
+~ Aezhai Naan Umakkae Isaiyaanaal Aavi
+இன்பமாய்ப் பெய்வீரே.
+~ Inpamaayp Peyveerae.
+
+### v7
+அத்தனே! உமது மகிமையை நோக்க
+~ Aththanae! Umathu Makimaiyai Noakka
+அயலான் நலம் பார்க்கச்
+~ Ayalaan Nalam Paarkkas
+
+### o7
+சித்தமாய் அருளும், மெய் விசுவாசம்
+~ Siththamaay Arulum, Mey Visuvaasam
+தேவனே உமக் கேற்க.
+~ Thaevanae Umak Kaerga.

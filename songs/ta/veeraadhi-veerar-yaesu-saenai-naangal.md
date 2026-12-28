@@ -1,0 +1,56 @@
+---
+spec: 1
+id: OCS-02505
+title: வீராதி வீரர் யேசு சேனை நாங்கள்
+title_rom: Veeraadhi Veerar Yaesu Saenai Naangal
+authors:
+  - S. Seemon
+books:
+  - Geethangalum Keerthanaigalum / 272
+tags:
+  - keerthanaigal
+sources:
+  - mcruncher:2505
+---
+
+### v1
+வீராதி வீரர் யேசு சேனை நாங்கள்
+~ Veeraadhi veerar Yaesu saenai naangal
+சேனை நாங்கள் யேசுவின் சேனை நாங்கள்
+~ Saenai naangal Yaesuvin saenai naangal
+
+### v2
+திரு வசனத்தை யெங்கும் திரிந்து சொல்வோம்
+~ Thiru vasanathai yenggum thirinthu solvoam
+திரிந்து சொல்வோம் அதை அறிந்து சொல்வோம்
+~ Thirinthu solvoam adhai arinthu solvoam
+
+### v3
+அறிவீன மென்னும் காட்டை அதமாக்குவோம்
+~ Ariveena mennum kaattai adhamaakkuvoam
+அதமாக்கு வோம் ஞானமதால் தாக்குவோம்
+~ Adhamaaku voam gnanamathaal thaakuvoam
+
+### v4
+சிலுவைக் கொடியைச் சேரத் தேடிப்பிடிப்போம்
+~ Siluvai kodiyai saeara thaedi pidippoam
+தேடிப்பிடிப்போம் அன்பு கூர்ந்து பிடிப்போம்
+~ Thaedi pidippoam anbu koornthu pidippoam
+
+### v5
+இரட்சண்ய சீராவுடன் நீதிக்கவசம்
+~ Ratchanya seeraavudam needhikavasam
+நீதிக்கவசம் கையாடுவோம் வசம்
+~ Needhikavasam kaiyaaduvoam vasam
+
+### v6
+விசுவாசக் கேடகத்தை மேலுயர்த்துவோம்
+~ Visuvaasa kaedagathai maeluyarthuvoam
+மேலுயர்த்துவோம் அதை மேலுயர்த்துவோம்
+~ Maeluyarthuvoam adhai maeluyarthuvoam
+
+### v7
+பாவச் சோதனைத் தடைகள் பாசம் நீக்குவோம்
+~ Paava soathanai thadaigal paasam neekuvoam
+பாசம் நீக்குவோம் ஆசாபாசம் போக்குவோம்
+~ Paasam neekuvoam aasaapaasam poakkuvoam

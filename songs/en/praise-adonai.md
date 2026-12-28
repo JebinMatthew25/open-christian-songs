@@ -1,0 +1,22 @@
+---
+spec: 1
+id: OCS-00015
+title: Praise Adonai
+sources:
+  - mcruncher:15
+---
+
+### v1
+Who is like him
+The Lion and the Lamb
+Seated on the throne
+Mountains bow down
+Every ocean roars
+To the Lord of host
+Praise Adonai
+From the rising of the sun
+Till the end of every day
+Praise Adonai
+All the nations of the earth
+All the angels and the saints
+Sing Praise

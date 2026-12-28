@@ -1,0 +1,76 @@
+---
+spec: 1
+id: OCS-02447
+title: சீர்மிகு வான் புவி தேவா தோத்ரம்
+title_rom: Seermigu Vaan Puvi
+authors:
+  - V. Masilamani Iyer
+books:
+  - Geethangalum Keerthanaigalum / 14
+tags:
+  - keerthanaigal
+youtube:
+  - https://www.youtube.com/watch?v=gVPrHVqVs24
+sources:
+  - mcruncher:2447
+---
+
+### v1
+சீர்மிகு வான்புவி தேவா தோத்ரம்
+~ Seermiku Vaanbuvi Thaevaa Thoathram
+சிருஷ்டிப்பு யாவையும் படைத்தாய், தோத்ரம்
+~ Sirushdippu Yaavaiyum Padaiththaay, Thoathram
+
+### o1
+ஏர்குணனே தோத்ரம் அடியர்க்கு
+~ Aerkunanae Thoathram Adiyarkku
+இரங்கிடுவாய் தோத்ரம் மா நேசா
+~ Rangkiduvaay Thoathram Maa Naesaa
+
+### v2
+நேர்மிகு அருள் திரு அம்பா தோத்ரம்
+~ Naermiku Arul Thiru Ampaa Thoathram
+நித்தமு முமக் கடியார்களின் தோத்ரம்
+~ Niththamu Mumak Kadiyaargalin Thoathram
+
+### o2
+ஆர் மணனே தோத்ரம் உனது
+~ Aar Mananae Thoathram Unathu
+அன்பினுக்கே தோத்ரம் மா நேசா
+~ Anpinukkae Thoathram Maa Naesaa
+
+### v3
+ஜீவன் சுகம் பெலன் யாவுக்கும் தோத்ரம்
+~ Jeevan Sugam Pelan Yaavukkum Thoathram
+தினம் தினம் அருள் நன்மைக்காவும் தோத்ரம்
+~ Thinam Thinam Arul Nanmaikkaavum Thoathram
+
+### o3
+ஆவலுடன் தோத்ரம் உனது
+~ Aavaludan Thoathram Unathu
+அன்பினுக்கே தோத்ரம் மா நேசா
+~ Anpinukkae Thoathram Maa Naesaa
+
+### v4
+ஆத்தும நன்மைகட்காகவும் தோதரம்
+~ Aathuma Nanmaigatkaagavum Thoatharam
+அதிசய நடத்துதற்காகவும் தோத்ரம்
+~ Athisaya Nadathuthargaagavum Thoathram
+
+### o4
+சாற்றுகிறோம் தோத்ரம் உனது
+~ Saatrrukiroam Thoathram Unathu
+தகுமன்புக்கே தோத்ரம் மா நேசா
+~ Thakumanbukkae Thoathram Maa Naesaa
+
+### v5
+மாறாப் பூரண நேசா தோத்ரம்
+~ Maaraap Poorana Naesaa Thoathram
+மகிழொடு ஜெபமொழி மாலையின் தோதரம்
+~ Makizhodu Jepamozhi Maalaiyin Thoatharam
+
+### o5
+தாராய்துணை தோத்ரம் இந்த
+~ Thaaraaythunai Thoathram Intha
+தருணமே கொடு தோத்ரம் மா நேசா
+~ Tharunamae Kodu Thoathram Maa Naesaa

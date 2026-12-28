@@ -1,0 +1,47 @@
+---
+spec: 1
+id: OCS-01117
+title: Lord Enthroned in Heavenly Splendour
+sources:
+  - mcruncher:1117
+---
+
+### v1
+Lord, enthroned in heavenly splendour,
+First-begotten from the dead,
+Thou alone, our strong Defender,
+Liftest up Thy people’s head.
+Alleluia! Alleluia!
+Jesus, true and living Bread.
+
+### v2
+Here our humblest homage pay we,
+Here in loving reverence bow;
+Here for faith’s discernment pray we,
+Lest we fail to know Thee now.
+Alleluia! Alleluia!
+Thou art here, we ask not how.
+
+### v3
+Though the lowliest form doth veil Thee
+As of old in Bethlehem,
+Here as there Thine angels hail Thee
+Branch and Flower of Jesse’s stem.
+Alleluia! Alleluia!
+We in worship join with them.
+
+### v4
+Paschal Lamb, Thine offering, finished
+Once for all when Thou wast slain,
+In its fulness undiminished
+Shall forever more remain,
+Alleluia! Alleluia!
+Cleansing souls from every stain.
+
+### v5
+Life-imparting, heavenly Manna,
+Stricken Rock with streaming side,
+Heaven and earth with loud hosanna
+Worship Thee, the Lamb who died,
+Alleluia! Alleluia!
+Risen, ascended, glorified!
