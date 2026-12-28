@@ -1,7 +1,8 @@
 ---
 spec: 1
 id: OCS-02526
-title: Yaesu Raasaa Enai Aalum Naesaa
+title: இயேசு ராசா எனை ஆளும் நேசா
+title_rom: Yaesu Raasaa Enai Aalum Naesaa
 authors:
   - Vedhanayagam Sasthiriyar
 books:

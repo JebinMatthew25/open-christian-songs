@@ -1,7 +1,8 @@
 ---
 spec: 1
 id: OCS-02063
-title: Aayiram Aayiram Nanmaigal
+title: ஆயிரம் ஆயிரம் நன்மைகள்
+title_rom: Aayiram Aayiram Nanmaigal
 authors:
   - Johnsam Joyson
 tags:

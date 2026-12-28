@@ -1,7 +1,8 @@
 ---
 spec: 1
 id: OCS-02062
-title: Aaraathanai Thaevanae Aaraathanai Yaesuvae
+title: ஆராதனை தேவனே ஆராதனை இயேசுவே
+title_rom: Aaraathanai Thaevanae Aaraathanai Yaesuvae
 authors:
   - Paul Thangiah
 tags:

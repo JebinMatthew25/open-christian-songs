@@ -145,6 +145,8 @@ def check(s, folder, ids):
     lyr = [l['text'] for x in s.sections for l in x['lines']]
     if main == 'ta' and len(langs) == 1 and lyr and sum(bool(TAMIL.search(t)) for t in lyr) / len(lyr) < 0.5:
         s.warn('few Tamil lines in a ta song: legacy font encoding? (lang: ta-Latn for romanized lyrics)')
+    if main == 'ta' and h.get('title') and not TAMIL.search(h['title']) and TAMIL.search(' '.join(lyr)):
+        s.warn('title is in English letters: write it in Tamil script, and the romanized form as title_rom')
     if main.endswith('-Latn') and any('rom' in l for x in s.sections for l in x['lines']):
         s.err('"~" lines are not used when the lyrics are already in English letters')
 
