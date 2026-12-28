@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01797
 title: சேனைகளின் தேவன் நம்மோடு இருக்கின்றார்
 title_rom: Saenaigalin Thaevan Nammoadu Irukkindraar
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 44
 youtube:
@@ -14,6 +12,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1797
+artists:
+  - FMPB
 ---
 
 ### c1

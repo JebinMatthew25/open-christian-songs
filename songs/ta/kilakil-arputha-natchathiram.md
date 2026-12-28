@@ -4,7 +4,7 @@ id: OCS-02392
 title: கிழக்கில் அற்புத நட்சத்திரம்
 title_rom: Kilakil Arputha Natchathiram
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=SJsiJ-aym_Y
 sources:

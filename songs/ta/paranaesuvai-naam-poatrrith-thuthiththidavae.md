@@ -4,7 +4,7 @@ id: OCS-02429
 title: பரனேசுவை நாம் போற்றித் துதித்திடவே
 title_rom: Paranaesuvai Naam Poatrrith Thuthiththidavae
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 sources:
   - mcruncher:2429
   - Https://Www.Youtube.Com/Watch?V=82z4euhdykm

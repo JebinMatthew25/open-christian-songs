@@ -4,7 +4,7 @@ id: OCS-00912
 title: உம் பாதம் பணிந்தேன்
 title_rom: Um Paatham Paninthaen
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 books:
   - Seyalveerar Geethanggal / 6
   - TAC Song Book / 258

@@ -2,12 +2,12 @@
 spec: 1
 id: OCS-02169
 title: Hosanna, Hosanna
-authors:
-  - Hillsong Worship
 youtube:
   - https://www.youtube.com/watch?v=NoM0AT8fBvs
 sources:
   - mcruncher:2169
+artists:
+  - Hillsong Worship
 ---
 
 ### v1

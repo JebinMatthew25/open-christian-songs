@@ -4,7 +4,7 @@ id: OCS-02371
 title: அழைக்கிறார் அன்பின் தெய்வம்
 title_rom: Azhaikkiraar Anbin Deivam
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=DDAJEoQwU4E
 sources:

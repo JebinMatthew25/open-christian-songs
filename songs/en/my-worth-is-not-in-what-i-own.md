@@ -2,6 +2,8 @@
 spec: 1
 id: OCS-02559
 title: My Worth Is Not In What I Own
+aka:
+  - my worth is not in what i own at the cross
 authors:
   - Graham Kendrick
   - Keith Getty

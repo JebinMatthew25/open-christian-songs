@@ -5,6 +5,7 @@ title: வெற்றிக் கொடி பிடித்திடுவ�
 title_rom: Vetrri Kodi Pidithiduvoam
 authors:
   - Fr. S. J. Berchmans
+artists:
   - FMPB
 books:
   - Jebathoatta Jeyageethanggal / 51

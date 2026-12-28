@@ -24,20 +24,24 @@ sources:
 ### c2
 பாவிக்காய் ஜீவனை விட்ட கிறிஸ்தே,
 ~ Paavikkaay Jeevanai Vitda Kiristhae,
-பரிந்து நீர் பேசியே இறங்கிடச் செய்யும். - ஆவியை
-~ Parinthu Neer Paesiyae Irangkidas Seyyum. - Aaviyai
+பரிந்து நீர் பேசியே இறங்கிடச் செய்யும்
+~ Parinthu Neer Paesiyae Irangkidas Seyyum.
+
+### c1
 
 ### v1
-அன்பினால் ஜீவனை விட்டீர்,-ஆவி
-~ Anpinaal Jeevanai Vitdeer,-Aavi
+அன்பினால் ஜீவனை விட்டீர்
+~ Anpinaal Jeevanai Vitdeer,
 அருள் மாரி பொழியவே பரலோகஞ் சென்றீர்;
 ~ Arul Maari Pozhiyavae Paraloaganj Senreer;
+
+### c1
 
 ### o1
 இன்பப் பெருக்கிலே பொங்கி மகிழ
 ~ Inpap Perukkilae Pongki Makizha
-ஏராளமான ஜனங்களைச் சேரும். - ஆவியை
-~ Aeraalamaana Jananggalais Saerum. - Aaviyai
+ஏராளமான ஜனங்களைச் சேரும்
+~ Aeraalamaana Jananggalais Saerum.
 
 ### c1
 
@@ -50,8 +54,8 @@ sources:
 ### o2
 பதறாதே நான்தான் உன் நல்மேய்ப்பன் யேசு
 ~ Patharaathae Naanthaan Un Nalmaeyppan Yaesu
-பாக்கியரென்னும் நல் வாக்கையருளும். - ஆவியை
-~ Paakkiyarennum Nal Vaakkaiyarulum. - Aaviyai
+பாக்கியரென்னும் நல் வாக்கையருளும்
+~ Paakkiyarennum Nal Vaakkaiyarulum.
 
 ### c1
 
@@ -64,8 +68,8 @@ sources:
 ### o3
 தோத்திரக் கீதங்கள் பாடிப் புகழ்ந்து
 ~ Thoaththirak Keethanggal Paadip Pugazhnthu
-சுத்தலோகம் வரத் தூயாவி ஊற்றும். - ஆவியை
-~ Suththaloagam Varath Thooyaavi Ootrrum. - Aaviyai
+சுத்தலோகம் வரத் தூயாவி ஊற்றும்
+~ Suththaloagam Varath Thooyaavi Ootrrum.
 
 ### c1
 
@@ -78,8 +82,8 @@ sources:
 ### o4
 பாத்திரராக அநேகரெழும்பப்
 ~ Paaththiraraaga Anaegarezhumpap
-பரிசுத்த ஆவியின் அருள்மாரி ஊற்றும். - ஆவியை
-~ Parisuththa Aaviyin Arulmaari Ootrrum. - Aaviyai
+பரிசுத்த ஆவியின் அருள்மாரி ஊற்றும்
+~ Parisuththa Aaviyin Arulmaari Ootrrum.
 
 ### c1
 

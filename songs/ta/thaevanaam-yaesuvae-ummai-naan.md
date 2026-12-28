@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01814
 title: தேவனாம் இயேசுவே உம்மை நான்
 title_rom: Thaevanaam Yaesuvae Ummai Naan
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 58
 rights: copyrighted
@@ -12,6 +10,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1814
+artists:
+  - FMPB
 ---
 
 ### c1

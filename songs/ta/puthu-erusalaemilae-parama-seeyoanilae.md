@@ -4,7 +4,7 @@ id: OCS-02431
 title: புது எருசலேமிலே பரம சீயோனிலே
 title_rom: Puthu Erusalaemilae Parama Seeyoanilae
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=rg4srYFSxOU
 sources:

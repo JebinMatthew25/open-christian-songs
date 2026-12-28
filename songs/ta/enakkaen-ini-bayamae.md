@@ -4,7 +4,7 @@ id: OCS-02402
 title: எனக்கேன் இனி பயமே
 title_rom: Enakkaen Ini Bayamae
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=zGUFe-0qvR4
 sources:

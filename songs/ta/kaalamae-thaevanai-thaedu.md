@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01737
 title: காலமே தேவனைத் தேடு
 title_rom: Kaalamae Thaevanai Thaedu
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 9
 youtube:
@@ -14,6 +12,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1737
+artists:
+  - FMPB
 ---
 
 ### c1

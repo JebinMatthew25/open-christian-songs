@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01779
 title: மானிடரே போற்றுங்களே
 title_rom: Maanidarae Poattrunggalae
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 36
 rights: copyrighted
@@ -12,6 +10,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1779
+artists:
+  - FMPB
 ---
 
 ### c1

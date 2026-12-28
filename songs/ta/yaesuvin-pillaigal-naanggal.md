@@ -58,8 +58,8 @@ sources:
 ~ Indru kaanum egipthiyarai
 இனிமேலும் காணமாட்டோம்
 ~ Inimaelum kaanamaattoam
-நமக்காய் யுத்தம் செய்வார் – இயேசு
-~ Namakkaai yudham seivaar – yaesu
+நமக்காய் யுத்தம் செய்வார்
+~ Namakkaai yudham seivaar
 
 ### c1
 

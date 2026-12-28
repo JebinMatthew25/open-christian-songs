@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01878
 title: இயேசு நாதா எந்தன் நேசா
 title_rom: Yaesu Naathaa Enthan Naesaa
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 93
 rights: copyrighted
@@ -12,6 +10,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1878
+artists:
+  - FMPB
 ---
 
 ### v1

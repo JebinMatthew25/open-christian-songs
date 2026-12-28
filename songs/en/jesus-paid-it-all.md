@@ -2,6 +2,8 @@
 spec: 1
 id: OCS-02533
 title: Jesus Paid it All
+aka:
+  - I hear the Saviour say
 authors:
   - Elvina M. Hall
 tags:

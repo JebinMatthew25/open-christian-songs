@@ -4,7 +4,7 @@ id: OCS-01732
 title: காலை நேரம் இன்ப ஜெப
 title_rom: Kaalai Naeram Inba Jeba Thiyaanamae
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 books:
   - Seyalveerar Geethanggal / 3
 tags:

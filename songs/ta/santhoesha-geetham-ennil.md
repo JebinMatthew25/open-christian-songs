@@ -4,7 +4,7 @@ id: OCS-02370
 title: சந்தோஷ கீதம் என்னில் பொங்குதே
 title_rom: Santhoesha Geetham Ennil
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 books:
   - Kristhava Aikkiya Geethanggal / 12
 youtube:

@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01762
 title: தொழுகிறோம் எங்கள் பிதாவே
 title_rom: Thozhugiroam Enggal Pithaavae
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 24
   - TAC Song Book / 256
@@ -15,6 +13,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1762
+artists:
+  - FMPB
 ---
 
 ### c1

@@ -3,8 +3,6 @@ spec: 1
 id: OCS-02196
 title: லோக மாயையில் சிக்காதே
 title_rom: Loaga Maayaiyil Sikaathu
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 227
 rights: copyrighted
@@ -12,6 +10,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:2196
+artists:
+  - FMPB
 ---
 
 ### v1

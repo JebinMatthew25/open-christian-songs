@@ -4,7 +4,7 @@ id: OCS-02237
 title: அழைத்தீரே இயேசுவே
 title_rom: Azhaitheerae Yaesuvae
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 books:
   - Seyalveerar Geethanggal / 244
 youtube:

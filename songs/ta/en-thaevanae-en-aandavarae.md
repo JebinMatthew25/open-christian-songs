@@ -4,7 +4,7 @@ id: OCS-02397
 title: என் தேவனே என் ஆண்டவரே
 title_rom: En Thaevanae En Aandavarae
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=rIexHIpHw1g
 sources:

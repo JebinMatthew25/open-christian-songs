@@ -1,10 +1,12 @@
 ---
 spec: 1
 id: OCS-01000
-title: As The Deer Panteth - Bilingual
+title: As The Deer Panteth
+aka:
+  - Maangal neeroadai vaanjithu
 lang:
-  - ta
   - en
+  - ta
 sources:
   - mcruncher:1000
 ---

@@ -3,8 +3,6 @@ spec: 1
 id: OCS-02218
 title: நான் அல்ல இனி இயேசுவே
 title_rom: Naan Alla Ini Yaesuvae
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 237
 rights: copyrighted
@@ -12,6 +10,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:2218
+artists:
+  - FMPB
 ---
 
 ### c1

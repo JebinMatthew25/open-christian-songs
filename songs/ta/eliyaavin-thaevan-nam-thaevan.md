@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01915
 title: எலியாவின் தேவன் நம் தேவன்
 title_rom: Eliyaavin Thaevan Nam Thaevan
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 112
 tags:
@@ -14,6 +12,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1915
+artists:
+  - FMPB
 ---
 
 ### i1

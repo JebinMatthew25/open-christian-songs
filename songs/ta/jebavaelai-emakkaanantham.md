@@ -4,7 +4,7 @@ id: OCS-02420
 title: ஜெபவேளை எமக்கானந்தம்
 title_rom: Jebavaelai Emakkaanantham
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=1DQlosyJGgM
 sources:

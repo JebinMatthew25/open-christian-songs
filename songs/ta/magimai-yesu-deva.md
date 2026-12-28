@@ -4,7 +4,7 @@ id: OCS-02367
 title: மகிமை இயேசு தேவா
 title_rom: Magimai Yesu Deva
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 tags:
   - fellowship
 youtube:

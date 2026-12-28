@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01985
 title: ஜீவனுள்ள தேவனே வாரும்
 title_rom: Jeevanulla Thaevanae Vaarum
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 170
 tags:
@@ -17,6 +15,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1985
+artists:
+  - FMPB
 ---
 
 ### i1

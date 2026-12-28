@@ -4,7 +4,7 @@ id: OCS-02406
 title: அந்த நாள் வந்திடும்
 title_rom: Antha Naal Vanthidum
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=HjE-KmABFzI
 sources:

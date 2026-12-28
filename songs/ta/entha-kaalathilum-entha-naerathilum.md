@@ -3,8 +3,6 @@ spec: 1
 id: OCS-00286
 title: எந்தக் காலத்திலும் எந்த நேரத்திலும்
 title_rom: Entha Kaalathilum Entha Naerathilum
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 50
   - TAC Song Book / 268
@@ -16,6 +14,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:286
+artists:
+  - FMPB
 ---
 
 ### c1

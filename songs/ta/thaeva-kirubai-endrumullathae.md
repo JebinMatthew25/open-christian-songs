@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01545
 title: தேவ கிருபை என்றுமுள்ளதே
 title_rom: Thaeva Kirubai Endrumullathae
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 54
   - TAC Song Book / 269
@@ -16,6 +14,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1545
+artists:
+  - FMPB
 ---
 
 ### c1

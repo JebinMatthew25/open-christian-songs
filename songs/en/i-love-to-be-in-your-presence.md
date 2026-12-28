@@ -8,7 +8,7 @@ sources:
 
 ### v1
 I love To Be In Your Presence
-Chorus:
+### c1
 I love to be in Your presence
 with Your people singing praises
 I love to stand and rejoice
@@ -18,7 +18,7 @@ You fill my heart with song
 You give me reason to rejoice
 Rejoice
 (Repeat Chorus)
-Chorus:
+### c2
 I love to be in Your presence
 with Your people singing praises
 I love to stand and rejoice
@@ -32,7 +32,7 @@ You fill my heart with song
 You give me reason to rejoice
 Rejoice
 (Repeat Chorus)
-Chorus:
+### c3
 I love to be in Your presence
 with Your people singing praises
 I love to stand and rejoice

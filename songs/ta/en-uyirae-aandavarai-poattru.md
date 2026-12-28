@@ -30,8 +30,8 @@ sources:
 ~ Avar seidha sagala ubagarangalai nee
 ஒரு நாளும் மறவாரே - ஒரு
 ~ Orunaalum maravaadhae –oru
-போதும் மறவாதே - என்
-~ Podhum maravaadhae –yen
+போதும் மறவாதே
+~ Podhum maravaadhae
 
 ### c1
 

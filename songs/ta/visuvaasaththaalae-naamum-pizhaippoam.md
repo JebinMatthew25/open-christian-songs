@@ -4,7 +4,7 @@ id: OCS-02405
 title: விசுவாசத்தாலே நாமும் பிழைப்போம்
 title_rom: Visuvaasaththaalae Naamum Pizhaippoam
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=giblR9KSTqM
 sources:

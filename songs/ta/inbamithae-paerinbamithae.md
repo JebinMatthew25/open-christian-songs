@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01940
 title: இன்பமிதே பேரின்பமிதே
 title_rom: Inbamithae Paerinbamithae
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 129
 rights: copyrighted
@@ -12,6 +10,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1940
+artists:
+  - FMPB
 ---
 
 ### c1

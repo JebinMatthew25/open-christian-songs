@@ -4,7 +4,7 @@ id: OCS-02378
 title: உலகின் ஒளியே உள்ளமதின் விளக்கே
 title_rom: Ulagin Oliye Ullmathin Vilake
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=QcfqVjQd0SA
 sources:

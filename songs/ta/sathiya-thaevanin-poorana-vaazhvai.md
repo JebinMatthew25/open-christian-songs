@@ -3,8 +3,6 @@ spec: 1
 id: OCS-02226
 title: சத்திய தேவனின் பூரண வாழ்வை
 title_rom: Sathiya Thaevanin Poorana Vaazhvai
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 241
 tags:
@@ -16,6 +14,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:2226
+artists:
+  - FMPB
 ---
 
 ### c1

@@ -24,16 +24,18 @@ sources:
 ### c2
 விண்ணவரும், புவிமேவும் முனிவர்களும்,
 ~ Vinnavarum, Puvimaevum Munivargalum,
-மன்னவருங் காணா மகிபனை யான் கண்டேன்; - என்ன
-~ Mannavarung Kaanaa Makipanai Yaan Kandaen; - Enna
+மன்னவருங் காணா மகிபனை யான் கண்டேன்;
+~ Mannavarung Kaanaa Makipanai Yaan Kandaen;
+
+### c1
 
 ### v1
 வானகந் தானோ,-அல்லதிது-வையகந் தானோ?
 ~ Vaanagan Thaanoa,-Allathithu-Vaiyagan Thaanoa?
 ஆனகம் சென்று எழுந்த அரும்பொருள்
 ~ Aanagam Senru Ezhuntha Arumporul
-கானகந் தன்னில் என் கையில் அமர்ந்தது; - என்ன
-~ Kaanagan Thannil En Kaiyil Amarnthathu; - Enna
+கானகந் தன்னில் என் கையில் அமர்ந்தது;
+~ Kaanagan Thannil En Kaiyil Amarnthathu;
 
 ### c1
 
@@ -42,8 +44,8 @@ sources:
 ~ Poathum Ivvaazhvu;-Paragathi-Poavaen Ippoathu;
 ஏதேன் என்ற பரதீசும் வந்திட்டது;
 ~ Aethaen Enra Paratheesum Vanthitdathu;
-எண்ணில்லாத செல்வம் என் கையில் கிட்டுது; - என்ன
-~ Ennillaatha Selvam En Kaiyil Kittuthu; - Enna
+எண்ணில்லாத செல்வம் என் கையில் கிட்டுது;
+~ Ennillaatha Selvam En Kaiyil Kittuthu;
 
 ### c1
 
@@ -52,8 +54,8 @@ sources:
 ~ Saamiyaik Kandaen,-Magaanantham Saalavungkondaen,
 காமரு தேங்கனி வாய்கள் துடிப்பதும்,
 ~ Kaamaru Thaenggani Vaaygal Thudippathum,
-கண்ணும் மனமும் களிக்க விழிப்பதும்; - என்ன
-~ Kannum Manamum Kalikka Vizhippathum; - Enna
+கண்ணும் மனமும் களிக்க விழிப்பதும்;
+~ Kannum Manamum Kalikka Vizhippathum;
 
 ### c1
 
@@ -62,7 +64,7 @@ sources:
 ~ Annamum Neeyae;-Kidaiththargarunj-Sonnamum Neeyae;
 மின்னறு மேகத் திருக்கை துறந்தையோ?
 ~ Minnaru Maegath Thirukkai Thuranthaiyoa?
-மேதினி தன்னை ரட்சிக்கப் பிறந்தையோ? - என்ன
-~ Maethini Thannai Ratchikkap Piranthaiyoa? - Enna
+மேதினி தன்னை ரட்சிக்கப் பிறந்தையோ?
+~ Maethini Thannai Ratchikkap Piranthaiyoa?
 
 ### c1

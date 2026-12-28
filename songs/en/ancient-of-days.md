@@ -3,14 +3,14 @@ spec: 1
 id: OCS-02104
 title: Ancient of Days
 lang:
-  - ta
   - en
-authors:
-  - Ron Kenoly
+  - ta
 youtube:
   - https://www.youtube.com/watch?v=5m04UJ6BCrI
 sources:
   - mcruncher:2104
+artists:
+  - Ron Kenoly
 ---
 
 ### v1

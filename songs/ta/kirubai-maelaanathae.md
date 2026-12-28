@@ -26,8 +26,8 @@ sources:
 ~ Kirubai maelaanathae
 இவ் வாழ்க்கையைப் பார்க்கிலும்
 ~ Iv vaazhkaiyai paarkkilum
-உம் கிருபை மேலானதே - கிருபை
-~ Um Kirubai maelaanathae - Kirubai
+உம் கிருபை மேலானதே
+~ Um Kirubai maelaanathae
 
 ### c1
 
@@ -38,8 +38,8 @@ sources:
 ~ Kaaththathu Kirubaiyae - en
 கால்கள் இடறாமல் என்னை
 ~ Kaalkal itaraamal ennai
-காத்தது கிருபையே - கிருபை
-~ Kaaththathu Kirubaiyae - Kirubai
+காத்தது கிருபையே
+~ Kaaththathu Kirubaiyae
 
 ### c1
 
@@ -50,8 +50,8 @@ sources:
 ~ Kirubai en pelanaanathae
 சோர்வுற்ற வேளைகளில் - உம்
 ~ Soarvutrra vaelaikalil - um
-கிருபை என்னை தாங்கிற்றே - கிருபை
-~ Kirubai ennai thaangkittrae - Kirubai
+கிருபை என்னை தாங்கிற்றே
+~ Kirubai ennai thaangkittrae
 
 ### c1
 
@@ -62,7 +62,7 @@ sources:
 ~ Kirubai ennai kaaththathae
 கண்ணீரின் மத்தியிலும் - உம்
 ~ Kanneerin maththiyilum - um
-கிருபை என்னை தேற்றுதே - கிருபை
-~ Kirubai ennai thaetrruthae - Kirubai
+கிருபை என்னை தேற்றுதே
+~ Kirubai ennai thaetrruthae
 
 ### c1

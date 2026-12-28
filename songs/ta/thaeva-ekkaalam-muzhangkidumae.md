@@ -4,7 +4,7 @@ id: OCS-02432
 title: தேவ எக்காளம் முழங்கிடுமே
 title_rom: Thaeva Ekkaalam Muzhangkidumae
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=ZwI1F1IxItk
 sources:

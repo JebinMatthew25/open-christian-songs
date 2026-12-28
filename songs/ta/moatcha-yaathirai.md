@@ -4,7 +4,7 @@ id: OCS-02348
 title: மோட்ச யாத்திரை
 title_rom: Moatcha Yaathirai
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 tags:
   - promise
 youtube:

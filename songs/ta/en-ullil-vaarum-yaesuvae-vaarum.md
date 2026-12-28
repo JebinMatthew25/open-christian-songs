@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01920
 title: என் உள்ளில் வாரும் இயேசுவே வாரும்
 title_rom: En Ullil Vaarum Yaesuvae Vaarum
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 119
 rights: copyrighted
@@ -12,6 +10,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1920
+artists:
+  - FMPB
 ---
 
 ### v1

@@ -18,8 +18,8 @@ sources:
 ~ Kalikoornthiduvoam, agamagizhnthiduvoam
 துதி சாற்றிடுவோம், புகழ் பாடிடுவோம்
 ~ Thuthi saatriduvoam, pugazh paadiduvoam
-அவர் நாமம் போற்றுவோம் - நம்
-~ Avar naamam poatruvoam - Nam
+அவர் நாமம் போற்றுவோம்
+~ Avar naamam poatruvoam
 
 ### c1
 

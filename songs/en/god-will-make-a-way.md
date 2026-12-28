@@ -2,10 +2,10 @@
 spec: 1
 id: OCS-02289
 title: God Will Make a way
-authors:
-  - Don Moen
 sources:
   - mcruncher:2289
+artists:
+  - Don Moen
 ---
 
 ### c1

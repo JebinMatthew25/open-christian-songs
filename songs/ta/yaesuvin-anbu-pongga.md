@@ -4,7 +4,7 @@ id: OCS-02410
 title: இயேசுவின் அன்பு பொங்க
 title_rom: Yaesuvin Anbu Pongga
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=Don9De4ll2M
 sources:

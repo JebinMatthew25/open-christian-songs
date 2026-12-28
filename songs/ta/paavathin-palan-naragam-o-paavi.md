@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01551
 title: பாவத்தின் பலன் நரகம் ஓ பாவி
 title_rom: Paavathin Palan Naragam O Paavi
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 133
   - TAC Song Book / 288
@@ -17,6 +15,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1551
+artists:
+  - FMPB
 ---
 
 ### v1

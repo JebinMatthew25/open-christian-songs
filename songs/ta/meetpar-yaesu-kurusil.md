@@ -4,7 +4,7 @@ id: OCS-02350
 title: மீட்பர் இயேசு குருசில்
 title_rom: Meetpar Yaesu Kurusil
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://youtu.be/oGH-HmFGpVE
 sources:
@@ -26,8 +26,8 @@ sources:
 ### o1
 சொந்தமான இரத்தம் சிந்தி மீட்டு
 ~ Sonthamaana iraththam sinthi meettu
-இந்தளவாய் அன்பு கூர்ந்தவர் எம்மில் — மீட்பர்
-~ Inthalavaai anbu koornthavar emmil — meetpar
+இந்தளவாய் அன்பு கூர்ந்தவர் எம்மில்
+~ Inthalavaai anbu koornthavar emmil
 
 ### c1
 
@@ -40,8 +40,8 @@ sources:
 ### o2
 ஏழையான் என் பாவ பாரங்களை
 ~ Yelaiyaan en paava paarangalai
-எங்கு சென்று தீர்த்துக் கொள்ளுவேன் பூவில் — மீட்பர்
-~ Engu senru theerththuk kolluvaen poovil — meetpar
+எங்கு சென்று தீர்த்துக் கொள்ளுவேன் பூவில்
+~ Engu senru theerththuk kolluvaen poovil
 
 ### c1
 
@@ -54,8 +54,8 @@ sources:
 ### o3
 பாவத்தால் பிதாவின் முகத்தையும்
 ~ Paavaththaal pithaavin mugaththaiyum
-பார்க்கவும் முடியவில்லையே – அவர் — மீட்பர்
-~ Paarkkavum mutiyavillaiyae – avar — meetpar
+பார்க்கவும் முடியவில்லையே – அவர்
+~ Paarkkavum mutiyavillaiyae – avar
 
 ### c1
 
@@ -68,8 +68,8 @@ sources:
 ### o4
 ஆச்சரிய தேவ அன்பைப்பாட
 ~ Aachchariya thaeva anbaippaada
-ஆயிரம் நாவுகள் போதுமோ பதினாயிரம் — மீட்பர்
-~ Aayiram naavugal pothumo pathinaayiram — meetpar
+ஆயிரம் நாவுகள் போதுமோ பதினாயிரம்
+~ Aayiram naavugal pothumo pathinaayiram
 
 ### c1
 
@@ -82,8 +82,8 @@ sources:
 ### o5
 தேடி, நாடி ஓடி வந்தால் உன்னைத்
 ~ Thedi, naadi odi vanthaal unnaith
-தேற்றி, ஆற்றித் தாங்குவார் அவர் – இப்போ — மீட்பர்
-~ Thetri, aariith thaanguvaar avar – ippo — meetpar
+தேற்றி, ஆற்றித் தாங்குவார் அவர் – இப்போ
+~ Thetri, aariith thaanguvaar avar – ippo
 
 ### c1
 
@@ -96,7 +96,7 @@ sources:
 ### o6
 மாயலோக ஆசை வஞ்சிக்குமே
 ~ Maayaloka aasai vanjikkumae
-மாறிடாத இயேசு போதுமே – என்றும் — மீட்பர்
-~ Maaridaatha yesu pothumae – entum — meetpar
+மாறிடாத இயேசு போதுமே – என்றும்
+~ Maaridaatha yesu pothumae – entum
 
 ### c1

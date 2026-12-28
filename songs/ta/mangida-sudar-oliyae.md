@@ -4,7 +4,7 @@ id: OCS-02374
 title: மங்கிடா சுடர் ஒளியே
 title_rom: Mangida Sudar Oliyae
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=3S4pJP-wrk0
 sources:

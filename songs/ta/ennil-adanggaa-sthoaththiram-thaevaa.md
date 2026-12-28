@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01509
 title: எண்ணிலடங்கா ஸ்தோத்திரம்
 title_rom: Ennil Adanggaa Sthoaththiram Thaevaa
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 45
   - Kristhava Aikkiya Geethanggal / 1
@@ -15,6 +13,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1509
+artists:
+  - FMPB
 ---
 
 ### c1

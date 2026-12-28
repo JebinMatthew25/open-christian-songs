@@ -4,7 +4,7 @@ id: OCS-02368
 title: நீதியின் கரம் உன்னை தாங்கும்
 title_rom: Neethiyin Karam Unnai Thaangum
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=Y_jv3ZWN1rs
 sources:

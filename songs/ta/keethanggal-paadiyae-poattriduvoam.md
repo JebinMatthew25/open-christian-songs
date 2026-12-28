@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01824
 title: கீதங்கள் பாடியே போற்றிடுவோம்
 title_rom: Keethanggal Paadiyae Poattriduvoam
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 70
 rights: copyrighted
@@ -12,6 +10,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1824
+artists:
+  - FMPB
 ---
 
 ### v1

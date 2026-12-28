@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01857
 title: ஆண்டவா பிரசன்னமாகி
 title_rom: Aandavaa Pirasannamaagi
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 85
 youtube:
@@ -14,6 +12,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1857
+artists:
+  - FMPB
 ---
 
 ### v1

@@ -2,10 +2,10 @@
 spec: 1
 id: OCS-00002
 title: One way Jesus
-authors:
-  - Hillsong Worship
 sources:
   - mcruncher:2
+artists:
+  - Hillsong Worship
 ---
 
 ### v1

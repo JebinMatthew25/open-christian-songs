@@ -89,7 +89,7 @@ sources:
 ~ Varangal perugirom
 வளமாய் வாழ்கிறோம்
 ~ Valamaai vaazhgirom
-6. சத்துரு வரும் போது
+சத்துரு வரும் போது
 ~ Satthuru varumpodhu
 எதிராய் கொடி பிடிப்பீர்
 ~ Yedhiraai kodi pidippeer

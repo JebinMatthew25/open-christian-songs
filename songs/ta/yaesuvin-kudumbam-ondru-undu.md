@@ -3,8 +3,6 @@ spec: 1
 id: OCS-00957
 title: இயேசுவின் குடும்பம் ஒன்று உண்டு
 title_rom: Yaesuvin Kudumbam Ondru Undu
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal
 rights: copyrighted
@@ -12,6 +10,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:957
+artists:
+  - FMPB
 ---
 
 ### i1

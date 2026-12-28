@@ -4,7 +4,7 @@ id: OCS-02438
 title: தேவன் தாங்கும் வாசஸ்தலம்
 title_rom: Thaevan Thaangum Vaasasthalam
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 sources:
   - mcruncher:2438
   - Https://Www.Youtube.Com/Watch?V=OxW5E7p97hc

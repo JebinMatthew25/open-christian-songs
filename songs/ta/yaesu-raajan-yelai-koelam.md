@@ -4,7 +4,7 @@ id: OCS-02372
 title: இயேசு ராஜன் ஏழைக் கோலம்
 title_rom: Yaesu Raajan Yelai Koelam
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=I7kUcbiwJ10
 sources:

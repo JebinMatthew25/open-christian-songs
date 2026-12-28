@@ -2,6 +2,8 @@
 spec: 1
 id: OCS-02532
 title: I've Anchored in Jesus
+aka:
+  - Upon life's boundless ocean i have anchored in jesus
 authors:
   - Lewis E. Jones
 tags:

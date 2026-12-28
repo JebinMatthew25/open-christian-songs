@@ -3,8 +3,6 @@ spec: 1
 id: OCS-02145
 title: கடல் கொந்தளித்துப் பொங்க
 title_rom: Kadal Konthalithu Pongga
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 175
 youtube:
@@ -14,6 +12,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:2145
+artists:
+  - FMPB
 ---
 
 ### v1

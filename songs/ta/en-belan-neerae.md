@@ -4,7 +4,7 @@ id: OCS-02384
 title: என் பெலன் நீரே
 title_rom: En Belan Neerae
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=1xiyMISdA-0
 sources:

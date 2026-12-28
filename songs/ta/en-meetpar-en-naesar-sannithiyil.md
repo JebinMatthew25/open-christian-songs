@@ -78,10 +78,12 @@ sources:
 ### v3
 ஆத்துமாவே நீ கலங்குவதேன்
 ~ Aathumaavae nee kalangguvathaen
-நம்பிக்கை இழப்பதேன் -என்
-~ Nambikkai izhappathaen - en
+நம்பிக்கை இழப்பதேன்
+~ Nambikkai izhappathaen
 கர்த்தரையே நீ நம்பியிரு
 ~ Kartharaiyae nee nambiyiru
+
+### c1
 
 ### o3
 அவர் செயல்களை நினைத்துத் துதி

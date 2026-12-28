@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01968
 title: நான் உம்மைப்பற்றி இரட்சகா
 title_rom: Naan Ummaipattri Ratchagaa
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 149
 tags:
@@ -16,6 +14,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1968
+artists:
+  - FMPB
 ---
 
 ### v1

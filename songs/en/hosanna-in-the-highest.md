@@ -3,8 +3,8 @@ spec: 1
 id: OCS-00940
 title: Hosanna In The Highest
 lang:
-  - ta
   - en
+  - ta
 sources:
   - mcruncher:940
 ---

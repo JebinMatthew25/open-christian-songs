@@ -16,7 +16,7 @@ You did not wait for me
 To cry out to You
 But you let me hear
 Your voice calling me
-CHORUS:
+### c1
 And I’m forever grateful to You
 And I’m forever grateful for the cross
 I’m forever grateful to You

@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01549
 title: மாறிடா எம் மா நேசரே
 title_rom: Maaridaa Em Maa Naesarae
-authors:
-  - FMPB
 books:
   - TAC Song Book / 271
 youtube:
@@ -14,6 +12,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1549
+artists:
+  - FMPB
 ---
 
 ### i1

@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01964
 title: திறப்பின் வாசலில் நிற்கும் மனிதனை
 title_rom: Thirappin Vaasalil Nirkkum Manithanai
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 145
 tags:
@@ -14,6 +12,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1964
+artists:
+  - FMPB
 ---
 
 ### c1

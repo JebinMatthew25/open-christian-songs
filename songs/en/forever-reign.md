@@ -2,12 +2,12 @@
 spec: 1
 id: OCS-02171
 title: Forever Reign
-authors:
-  - Hillsong Worship
 youtube:
   - https://youtu.be/3f3sNiYpuF4
 sources:
   - mcruncher:2171
+artists:
+  - Hillsong Worship
 ---
 
 ### v1

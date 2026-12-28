@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01885
 title: கரையேறி உமதண்டை
 title_rom: Karaiyaeri Umathandai
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 99
 youtube:
@@ -14,6 +12,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1885
+artists:
+  - FMPB
 ---
 
 ### v1

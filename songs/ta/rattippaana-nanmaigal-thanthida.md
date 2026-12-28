@@ -4,7 +4,7 @@ id: OCS-02396
 title: இரட்டிப்பான நன்மைகள் தந்திட
 title_rom: Rattippaana Nanmaigal Thanthida
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=cRoqJxsUr6g
 sources:
@@ -46,7 +46,7 @@ sources:
 ### o2
 ஸ்திரீகளுக்குள் மரியாள் பெற்ற பாக்யம்
 ~ Sthireegalukkul mariyaal petrra paakyam
-ஸ்தோத்திரம் பாடி என்றும் தேடுவோம்- இரட்டிப
+ஸ்தோத்திரம் பாடி என்றும் தேடுவோம்
 ~ Sthoaththiram paadi enrum thaeduvoam
 
 ### c1
@@ -60,7 +60,7 @@ sources:
 ### o3
 போர் முனையில் சிறு தாவீது போல
 ~ Poar munaiyil siru thaaveethu poala
-போர் வீரராக என்றும் ஜெயிப்போம்- இரட்டிப்
+போர் வீரராக என்றும் ஜெயிப்போம்
 ~ Poar veeraraaga endrum jeyippoam
 
 ### c1
@@ -74,7 +74,7 @@ sources:
 ### o4
 ஆதி அப்போஸ்தலர் காலம் நடந்த
 ~ Aathi appoasthalar kaalam nadantha
-அற்புதங்கள் நாம் என்றும் காணுவோம்- இரட்டிப்
+அற்புதங்கள் நாம் என்றும் காணுவோம்
 ~ Arputhanggal naam enrum kaanuvoam
 
 ### c1
@@ -88,7 +88,7 @@ sources:
 ### o5
 நீதியின் சூரியன் ஏசுவுடனே
 ~ Neethiyin sooriyan aesuvudanae
-நீதி அணிந்து என்றும் ஆளுவோம்- இரட்டிப்
+நீதி அணிந்து என்றும் ஆளுவோம்
 ~ Neethi aninthu endrum aaluvoam
 
 ### c1
@@ -102,7 +102,7 @@ sources:
 ### o6
 கண்ணிமை நேரத்திலே பறந்தேகி
 ~ Kannimai naeraththilae paranthaeki
-கர்த்தருடன் நாம் என்றும் வாழுவோம்-இரட்டிப்
+கர்த்தருடன் நாம் என்றும் வாழுவோம்
 ~ Karththarudan naam endrum vaazhuvoam
 
 ### c1

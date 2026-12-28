@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01953
 title: என் பாவம் தீர்ந்த நாளையே
 title_rom: En Paavam Theerntha Naalaiyae
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 134
 tags:
@@ -16,6 +14,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1953
+artists:
+  - FMPB
 ---
 
 ### v1

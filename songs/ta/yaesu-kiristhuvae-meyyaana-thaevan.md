@@ -4,7 +4,7 @@ id: OCS-02425
 title: இயேசு கிறிஸ்துவே மெய்யான தேவன்
 title_rom: Yaesu Kiristhuvae Meyyaana Thaevan
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=lxg1NbTmwIs
 sources:

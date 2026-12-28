@@ -34,8 +34,8 @@ sources:
 ### c3
 நான் அமர்வதும் நான் எழுவதும் (x2)
 ~ Naan Amarvathum Naan Ezhuvathum
-நன்றாய் நீர் அறிந்திருக்கின்றீர் – என்னை
-~ Nandraay Neer Arinthirukkindreer – Ennai
+நன்றாய் நீர் அறிந்திருக்கின்றீர்
+~ Nandraay Neer Arinthirukkindreer
 
 ### c1
 
@@ -74,10 +74,12 @@ sources:
 ### c1
 
 ### v3
-கருவை உம் கண்கள் கண்டன – என்
-~ Karuvai Um Kangal Kandana – En
+கருவை உம் கண்கள் கண்டன
+~ Karuvai Um Kangal Kandana
 மறைவாய் வளர்வதை கவனித்தீரே (x2)
 ~ Maraivaay Valarvathai Gavaniththeerae
+
+### c1
 
 ### o3
 அதிசயமாய் பிரமிக்கத்தக்க

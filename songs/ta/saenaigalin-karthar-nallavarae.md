@@ -3,8 +3,6 @@ spec: 1
 id: OCS-02153
 title: சேனைகளின் கர்த்தர் நல்லவரே
 title_rom: Saenaigalin Karthar Nallavarae
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 181
 tags:
@@ -14,6 +12,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:2153
+artists:
+  - FMPB
 ---
 
 ### v1

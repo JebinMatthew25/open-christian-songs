@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01780
 title: துதித்துப் பாடி போற்றுவோம்
 title_rom: Thuthithu Paadi Poattruvoam
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 37
 rights: copyrighted
@@ -12,6 +10,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1780
+artists:
+  - FMPB
 ---
 
 ### c1

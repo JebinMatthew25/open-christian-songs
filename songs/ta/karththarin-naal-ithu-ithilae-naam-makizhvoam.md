@@ -4,7 +4,7 @@ id: OCS-02418
 title: கர்த்தரின் நாள் இது இதிலே நாம் மகிழ்வோம்
 title_rom: Karththarin Naal Ithu Ithilae Naam Makizhvoam
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=mOZgyAodNJw
 sources:

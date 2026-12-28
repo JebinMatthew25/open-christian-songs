@@ -24,8 +24,10 @@ sources:
 ### o1
 தாரணிமீதினில் ஆளுகை செய்திடச்
 ~ Thaaranimeethinil Aalukai Seythidas
-சடுதி வாருமேன். - சாலேமின்
-~ Saduthi Vaarumaen. - Saalaemin
+சடுதி வாருமேன்
+~ Saduthi Vaarumaen.
+
+### v1
 
 ### v2
 சீக்கிரம் வருவோமென்றுரைத்துப்போன
@@ -36,8 +38,10 @@ sources:
 ### o2
 சீயோனின் மாதுகள் தேடித்திரிகின்ற
 ~ Seeyoanin Maathugal Thaediththirikinra
-செய்திகேளீரோ? - சாலேமின்
-~ Seythikaeleeroa? - Saalaemin
+செய்திகேளீரோ?
+~ Seythikaeleeroa?
+
+### v1
 
 ### v3
 எட்டி எட்டி உம்மை அண்ணாந்துபார்த்துக்
@@ -48,8 +52,10 @@ sources:
 ### o3
 சுட்டிக்காட்டிப்போன வாக்குத்தத்தம்
 ~ Suttikkaattippoana Vaakkuththaththam
-நிறைவேறலாகுதே - சாலேமின்
-~ Niraivaeralaakuthae - Saalaemin
+நிறைவேறலாகுதே
+~ Niraivaeralaakuthae
+
+### v1
 
 ### v4
 நங்கை எருசலேம்பட்டணம் உம்மை
@@ -60,8 +66,10 @@ sources:
 ### o4
 நானிலத்திலுள்ள ஜீவப்பிராணிகள்
 ~ Naanilaththilulla Jeevappiraanigal
-தேடிவாடுதே. - சாலேமின்
-~ Thaedivaaduthae. - Saalaemin
+தேடிவாடுதே
+~ Thaedivaaduthae.
+
+### v1
 
 ### v5
 சாட்சியாகச் சுபவிசேஷம்
@@ -72,5 +80,8 @@ sources:
 ### o5
 சாட்சிகளுடைய இரத்தங்களெல்லாம்
 ~ Saatchigaludaiya Iraththanggalellaam
-தாவிக்கூவுதே. - சாலேமின்
-~ Thaavikkoovuthae. - Saalaemin
+தாவிக்கூவுதே
+~ Thaavikkoovuthae.
+
+### v1
+

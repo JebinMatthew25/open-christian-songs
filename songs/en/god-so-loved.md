@@ -2,12 +2,12 @@
 spec: 1
 id: OCS-02152
 title: God So Loved
-authors:
-  - Hillsong Worship
 youtube:
   - https://www.youtube.com/watch?v=sG6yoghwa9A
 sources:
   - mcruncher:2152
+artists:
+  - Hillsong Worship
 ---
 
 ### c1

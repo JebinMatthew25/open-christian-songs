@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01858
 title: ஜெபம் செய்திடுவோம்
 title_rom: Jebam Seithiduvoam
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 86
 tags:
@@ -14,6 +12,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1858
+artists:
+  - FMPB
 ---
 
 ### c1

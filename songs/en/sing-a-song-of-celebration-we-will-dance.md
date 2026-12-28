@@ -1,7 +1,9 @@
 ---
 spec: 1
 id: OCS-02557
-title: Sing A Song Of Celebration (We Will Dance)
+title: Sing A Song Of Celebration
+aka:
+  - We Will Dance
 authors:
   - David Ruis
 tags:

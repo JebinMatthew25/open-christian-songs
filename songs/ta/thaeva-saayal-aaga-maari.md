@@ -4,7 +4,7 @@ id: OCS-02352
 title: தேவ சாயல் ஆக மாறி
 title_rom: Thaeva Saayal Aaga Maari
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://youtu.be/hpgXqy0wU-M
 sources:

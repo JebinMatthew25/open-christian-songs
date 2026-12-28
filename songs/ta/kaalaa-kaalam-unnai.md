@@ -4,7 +4,7 @@ id: OCS-02408
 title: காலா காலம் உன்னை காத்த பிதா
 title_rom: Kaalaa Kaalam Unnai
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=xewyLEv-HO8
 sources:
@@ -14,7 +14,7 @@ sources:
 ### c1
 காலா காலம் உன்னை காத்த பிதா
 ~ Kaalaa Kaalam Unnai Kaaththa Pithaa
-இன்னும் காத்துக் கொள்ளுவார் கடைசி வரை - காலா
+இன்னும் காத்துக் கொள்ளுவார் கடைசி வரை
 ~ Innum Kaathuk Kolluvaar Kadaisi Varai
 
 ### c2

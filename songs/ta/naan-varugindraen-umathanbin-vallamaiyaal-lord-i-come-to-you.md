@@ -5,7 +5,7 @@ title: நான் வருகின்றேன் உமதன்பின�
 title_rom: Naan Varugindraen Umathanbin Vallamaiyaal
 aka:
   - Lord I Come To You
-authors:
+artists:
   - Hillsong Worship
 sources:
   - mcruncher:2135

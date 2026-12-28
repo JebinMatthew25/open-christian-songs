@@ -4,7 +4,7 @@ id: OCS-02362
 title: எந்தன் இயேசுவே உந்தன் நேசமே
 title_rom: Enthan Yesuvae Unthan Naesamae
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=w-I7gtASr4U
 sources:

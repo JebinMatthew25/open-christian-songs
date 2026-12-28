@@ -1,7 +1,9 @@
 ---
 spec: 1
 id: OCS-00007
-title: All Heaven Declares (Forever You Will Be)
+title: All Heaven Declares
+aka:
+  - Forever You Will Be
 youtube:
   - https://www.youtube.com/watch?v=kPkZAjA610k
 sources:

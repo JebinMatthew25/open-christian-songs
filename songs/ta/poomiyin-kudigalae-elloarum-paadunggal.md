@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01854
 title: பூமியின் குடிகளே எல்லோரும் பாடுங்கள்
 title_rom: Poomiyin Kudigalae Elloarum Paadunggal
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 79
 youtube:
@@ -14,6 +12,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1854
+artists:
+  - FMPB
 ---
 
 ### c1

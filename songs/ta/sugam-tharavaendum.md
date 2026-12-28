@@ -36,8 +36,8 @@ sources:
 ### o1
 நிரந்தரமாய் குணமாக்கி
 ~ Nirantharamaai gunamaaki
-உமக்காய் வாழச் செய்தீர் -சுகம்
-~ Umakkai vaazha seitheer-sugam
+உமக்காய் வாழச் செய்தீர்
+~ Umakkai vaazha seitheer
 
 ### c1
 

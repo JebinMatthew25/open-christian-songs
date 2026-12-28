@@ -3,8 +3,6 @@ spec: 1
 id: OCS-02200
 title: இயேசுவுக்கு சொந்தமான பிள்ளைகள்
 title_rom: Yaesuvukku Sonthamaana Pillaigal
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 222
 youtube:
@@ -14,6 +12,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:2200
+artists:
+  - FMPB
 ---
 
 ### c1

@@ -27,8 +27,10 @@ sources:
 ### c2
 அருணோ தயம் ஒளிர் பிரகாசா,
 ~ Arunoa Thayam Olir Piragaasaa,
-அசரீரி ஒரே சரு வேசா! - வர
-~ Asareeri Orae Saru Vaesaa! - Vara
+அசரீரி ஒரே சரு வேசா!
+~ Asareeri Orae Saru Vaesaa!
+
+### c1
 
 ### v1
 வேதா, கருணா கரா, மெய்யான பரா பரா,
@@ -39,8 +41,8 @@ sources:
 ### o1
 தாதாவும் தாய் சகலமும் நீயே;
 ~ Thaathaavum Thaay Sagalamum Neeyae;
-நாதா, உன் தாபரம் நல்குவாயே. - வர
-~ Naathaa, Un Thaaparam Nalkuvaayae. - Vara
+நாதா, உன் தாபரம் நல்குவாயே
+~ Naathaa, Un Thaaparam Nalkuvaayae.
 
 ### c1
 
@@ -53,8 +55,8 @@ sources:
 ### o2
 இடையர் குடிலிடை மேவி எழுந்தாய்,
 ~ Idaiyar Kudilidai Maevi Ezhunthaay,
-இமையவர் அடி தொழு மேன்மையின் எந்தாய், - வர
-~ Imaiyavar Adi Thozhu Maenmaiyin Enthaay, - Vara
+இமையவர் அடி தொழு மேன்மையின் எந்தாய்
+~ Imaiyavar Adi Thozhu Maenmaiyin Enthaay,
 
 ### c1
 
@@ -67,8 +69,8 @@ sources:
 ### o3
 ஞானாகரமே, நடு நிலை யோவா,
 ~ Nyaanaagaramae, Nadu Nilai Yoavaa,
-நண்பா, உனத நன்மையின் மகாதேவா! - வர
-~ Nanpaa, Unatha Nanmaiyin Magaathaevaa! - Vara
+நண்பா, உனத நன்மையின் மகாதேவா!
+~ Nanpaa, Unatha Nanmaiyin Magaathaevaa!
 
 ### c1
 

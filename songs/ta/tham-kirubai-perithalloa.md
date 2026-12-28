@@ -4,7 +4,7 @@ id: OCS-02161
 title: தம் கிருபை பெரிதல்லோ
 title_rom: Tham Kirubai Perithalloa
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 books:
   - Seyalveerar Geethanggal / 191
 tags:

@@ -4,7 +4,7 @@ id: OCS-02424
 title: இயேசுவை போல் யாருமில்லை
 title_rom: Yaesuvai Poal Yaarumillai
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=2XBhOZ3vRVY
 sources:

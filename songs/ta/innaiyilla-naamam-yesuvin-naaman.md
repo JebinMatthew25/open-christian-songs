@@ -4,7 +4,7 @@ id: OCS-02377
 title: இணையில்லா நாமம் இயேசுவின் நாமம்
 title_rom: Innaiyilla Naamam Yesuvin Naaman
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 tags:
   - praise
 youtube:

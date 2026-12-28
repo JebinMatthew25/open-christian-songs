@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01856
 title: உம்மோடு உறவாடும் நேரம்
 title_rom: Ummoadu Uravaadum Naeram
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 81
 youtube:
@@ -14,6 +12,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1856
+artists:
+  - FMPB
 ---
 
 ### c1

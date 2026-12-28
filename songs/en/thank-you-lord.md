@@ -2,10 +2,10 @@
 spec: 1
 id: OCS-00041
 title: Thank you Lord
-authors:
-  - Don Moen
 sources:
   - mcruncher:41
+artists:
+  - Don Moen
 ---
 
 ### v1

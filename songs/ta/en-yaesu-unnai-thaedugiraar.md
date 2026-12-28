@@ -60,8 +60,8 @@ sources:
 ~ Maritha lazarai meedum kandaal
 
 ### o3
-கலங்கிடும் மனிதா வருவாயா – என்
-~ Kalangidum manitha varuvaaya - en
+கலங்கிடும் மனிதா வருவாயா
+~ Kalangidum manitha varuvaaya
 கர்த்தரின் பாதம் விழுவாயா
 ~ Kartharin patham vizhuvaaya
 
@@ -88,8 +88,8 @@ sources:
 ~ Paerum tholvi maari magizhvadainthan
 
 ### o5
-அதிசய தேவனை கண்டு கொண்டான்-என்
-~ Athisaya thaevanai kandu kondaan-en
+அதிசய தேவனை கண்டு கொண்டான்
+~ Athisaya thaevanai kandu kondaan
 ஆண்டவன் பின்னே நடந்து சென்றான்
 ~ Aandavan pinnae nadanthu saendraan
 

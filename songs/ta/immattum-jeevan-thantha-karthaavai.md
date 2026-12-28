@@ -31,8 +31,10 @@ sources:
 ~ Nammai Ratchikka Vanthu
 தம்மைப் பலியாய்த் தந்து
 ~ Thammaip Paliyaayth Thanthu
-நற்சுகம் மேவவும் அற்புதமாகவும். - இம்
-~ Narsugam Maevavum Arputhamaagavum. - Im
+நற்சுகம் மேவவும் அற்புதமாகவும்
+~ Narsugam Maevavum Arputhamaagavum.
+
+### c1
 
 ### v1
 காலம் சொல் போல் கழியும்,
@@ -55,8 +57,8 @@ sources:
 ### p1
 கொண்ட உலகத்தில் அண்ட பரன் எமைக்
 ~ Konda Ulagaththil Anda Paran Emaik
-கண்டு கருணைகள் விண்டு தயவுடன். - இம்
-~ Kandu Karunaigal Vindu Thayavudan. - Im
+கண்டு கருணைகள் விண்டு தயவுடன்
+~ Kandu Karunaigal Vindu Thayavudan.
 
 ### c1
 
@@ -87,8 +89,8 @@ sources:
 ### o3
 காய்ந்த மனதொடு பாய்ந்து விழு கணம்
 ~ Kaayntha Manathodu Paaynthu Vizhu Kanam
-சாய்ந்து கெடவும், ஆராய்ந்து நெறியுடன். - இம்
-~ Saaynthu Kedavum, Aaraaynthu Neriyudan. - Im
+சாய்ந்து கெடவும், ஆராய்ந்து நெறியுடன்
+~ Saaynthu Kedavum, Aaraaynthu Neriyudan.
 
 ### c1
 
@@ -119,8 +121,8 @@ sources:
 ### o5
 சிந்தை யினோடதி விந்தையதாய் உயிர்
 ~ Sinthai Yinoadathi Vinthaiyathaay Uyir
-மைந்தனால் எங்களை இந்த வினோதமாய். - இம்
-~ Mainthanaal Enggalai Intha Vinoathamaay. - Im
+மைந்தனால் எங்களை இந்த வினோதமாய்
+~ Mainthanaal Enggalai Intha Vinoathamaay.
 
 ### c1
 

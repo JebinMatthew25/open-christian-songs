@@ -34,8 +34,8 @@ sources:
 ### o1
 என்னை அவர் நிழலில் வைத்துக் காத்திடுவார்
 ~ Ennai avar nizhalil vaithu kaaththiduvaar
-தலைமேலேற்றி என்னை உயர்த்திடுவார் – என்
-~ Thalai-maelaetrri ennai uyarththiduvaar – en
+தலைமேலேற்றி என்னை உயர்த்திடுவார்
+~ Thalai-maelaetrri ennai uyarththiduvaar
 
 ### c1
 
@@ -50,8 +50,8 @@ sources:
 ### o2
 என் தேவன் அருகில் வந்து என்னைக் காத்து நின்றார்
 ~ En thaevan arugil vanthu ennai kaathu nindraar
-என்னைப் பகைத்தவர்கள் உடனே அழிவாரே – என்
-~ Ennai pagaithavargal udanae azhivaarae – en
+என்னைப் பகைத்தவர்கள் உடனே அழிவாரே
+~ Ennai pagaithavargal udanae azhivaarae
 
 ### c1
 

@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01961
 title: இயேசுவே உம் வரவை நித்தம்
 title_rom: Yaesuvae Um Varavai Niththam
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 142
 rights: copyrighted
@@ -12,6 +10,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1961
+artists:
+  - FMPB
 ---
 
 ### i1

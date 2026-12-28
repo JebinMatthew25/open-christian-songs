@@ -67,8 +67,10 @@ sources:
 ### p5
 இங்கிர்த, இங்கிர்த, இங்கிர்த நமது
 ~ Ingkirtha,] Ingkirtha, Ingkirtha Namathu
-இருதயத்திலும் எங்கும் நிறைந்திட - ஆதி
-~ Iruthayaththilum Engum Nirainthida - Aathi
+இருதயத்திலும் எங்கும் நிறைந்திட
+~ Iruthayaththilum Engum Nirainthida
+
+### c1
 
 ### v1
 ஆதாம் சாதி ஏவினர்;
@@ -79,8 +81,10 @@ sources:
 ### o1
 யூதர் சிம்மாசனத்தாளுகை செய்வோர்
 ~ Yoothar Simmaasanaththaalukai Seyvoar
-ஈசாய் வங்கிஷத்தானுதித்தார். - ஆதி
-~ Eesaay Vangkishaththaanuthiththaar. - Aathi
+ஈசாய் வங்கிஷத்தானுதித்தார்
+~ Eesaay Vangkishaththaanuthiththaar.
+
+### c1
 
 ### c3
 
@@ -105,8 +109,10 @@ sources:
 ### o2
 மேலோக இராஜாதி இராஜன் சிம்மாசனன்
 ~ Maeloaga Iraajaathi Iraajan Simmaasanan
-மேன்மை மகிமைப் பிரதாபன் வந்தார் - ஆதி
-~ Maenmai Makimaip Pirathaapan Vanthaar - Aathi
+மேன்மை மகிமைப் பிரதாபன் வந்தார்
+~ Maenmai Makimaip Pirathaapan Vanthaar
+
+### c1
 
 ### c3
 
@@ -131,8 +137,10 @@ sources:
 ### o3
 அல்லைகள், தொல்லைகள் எல்லாம் நீங்கிட
 ~ Allaigal,[4] Thollaigal Ellaam Neengkida
-அற்புதன் மெய்ப்பரன் தற்பரனார். - ஆதி
-~ Arputhan Meypparan Tharparanaar. - Aathi
+அற்புதன் மெய்ப்பரன் தற்பரனார்
+~ Arputhan Meypparan Tharparanaar.
+
+### c1
 
 ### c3
 

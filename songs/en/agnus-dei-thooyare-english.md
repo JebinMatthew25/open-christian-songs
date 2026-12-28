@@ -1,7 +1,10 @@
 ---
 spec: 1
 id: OCS-02064
-title: Agnus Dei (Thooyare English)
+title: Agnus Dei
+aka:
+  - Thooyare
+  - Thooyare thooyare You are holy holy
 tags:
   - praise
 youtube:

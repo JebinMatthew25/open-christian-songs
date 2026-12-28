@@ -2,6 +2,8 @@
 spec: 1
 id: OCS-02511
 title: Jesus Saviour, Wonderful Saviour
+aka:
+  - jesus saviour wonderful saviour Jesus saviour Wonderful saviour
 authors:
   - Zac Poonen
 tags:

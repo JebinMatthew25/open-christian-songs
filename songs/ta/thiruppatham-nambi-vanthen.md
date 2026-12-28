@@ -4,7 +4,7 @@ id: OCS-00468
 title: திருப்பாதம் நம்பி வந்தேன்
 title_rom: Thiruppatham Nambi Vanthen
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 books:
   - Seyalveerar Geethanggal / 90
   - TAC Song Book / 385

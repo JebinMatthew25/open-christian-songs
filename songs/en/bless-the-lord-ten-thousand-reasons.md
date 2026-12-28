@@ -1,7 +1,9 @@
 ---
 spec: 1
 id: OCS-01473
-title: Bless the Lord (Ten Thousand Reasons)
+title: Bless the Lord
+aka:
+  - Ten Thousand Reasons
 authors:
   - Matt Redman
 youtube:

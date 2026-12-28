@@ -4,7 +4,7 @@ id: OCS-02154
 title: கர்த்தரை நம்பியே ஜீவிப்போம்
 title_rom: Kartharai Nambiyae Jeevippoam
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 books:
   - Seyalveerar Geethanggal / 182
   - TAC Song Book / 386

@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01936
 title: அன்பின் உருவம் ஆண்டவர்
 title_rom: Anbin Uruvam Aandavar
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 125
 rights: copyrighted
@@ -12,6 +10,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1936
+artists:
+  - FMPB
 ---
 
 ### v1

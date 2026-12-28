@@ -4,7 +4,7 @@ id: OCS-01793
 title: எந்தன் உள்ளம் புதுக்கவியாலே பொங்க
 title_rom: Enthan Ullam Puthukkaviyaalae Pongga
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 books:
   - Seyalveerar Geethanggal / 48
 youtube:
@@ -26,10 +26,12 @@ sources:
 ~ Avaraiyae naesikkiraen
 
 ### c1
-அல்லேலூயா துதி அல்லேலூயா - எந்தன்
-~ Allaelooyaa thuthi allaelooyaa - enthan
+அல்லேலூயா துதி அல்லேலூயா
+~ Allaelooyaa thuthi allaelooyaa
 அண்ணலாம் இயேசுவைப் பாடிடுவேன்
 ~ Annalaam Yaesuvai paadiduvaen
+
+### v1
 
 ### c2
 இத்தனை கிருபைகள் நித்தமும் அருளிய

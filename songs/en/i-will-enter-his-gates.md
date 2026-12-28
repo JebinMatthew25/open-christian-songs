@@ -3,8 +3,8 @@ spec: 1
 id: OCS-00740
 title: I will enter His gates
 lang:
-  - ta
   - en
+  - ta
 tags:
   - praise
   - thanksgiving

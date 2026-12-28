@@ -3,8 +3,6 @@ spec: 1
 id: OCS-02243
 title: அனுதின வாழ்க்கையிலே
 title_rom: Anuthina Vaazhkaiyilae
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 250
 tags:
@@ -17,6 +15,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:2243
+artists:
+  - FMPB
 ---
 
 ### c1

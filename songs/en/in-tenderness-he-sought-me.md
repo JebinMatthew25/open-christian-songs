@@ -2,6 +2,8 @@
 spec: 1
 id: OCS-02558
 title: In Tenderness He Sought Me
+aka:
+  - in tenderness he soght me
 authors:
   - W. Spencer Walton
 books:

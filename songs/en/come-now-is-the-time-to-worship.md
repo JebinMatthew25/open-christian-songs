@@ -3,8 +3,8 @@ spec: 1
 id: OCS-02297
 title: Come Now Is The Time To Worship
 lang:
-  - ta
   - en
+  - ta
 sources:
   - mcruncher:2297
 ---

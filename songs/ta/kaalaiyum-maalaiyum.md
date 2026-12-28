@@ -4,7 +4,7 @@ id: OCS-01575
 title: காலையும் மாலையும் எவ்வேளையும்
 title_rom: Kaalaiyum Maalaiyum
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 books:
   - Seyalveerar Geethanggal / 17
   - TAC Song Book / 267

@@ -2,6 +2,8 @@
 spec: 1
 id: OCS-01334
 title: Give Thanks To The Lord
+aka:
+  - forever (his love endures)
 sources:
   - mcruncher:1334
 ---

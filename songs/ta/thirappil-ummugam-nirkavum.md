@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01911
 title: திறப்பில் உம்முகம் நிற்கவும்
 title_rom: Thirappil Ummugam Nirkavum
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 107
 tags:
@@ -14,6 +12,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1911
+artists:
+  - FMPB
 ---
 
 ### i1

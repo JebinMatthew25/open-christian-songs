@@ -30,8 +30,8 @@ sources:
 ### o1
 சீருடன் புவி, வான், அவை பொருள் யாவையுஞ்
 ~ Seerudan Puvi, Vaan, Avai Porul Yaavaiyunj
-சிருட்டித்த மாவலரோ? - ஆர்
-~ Siruttiththa Maavalaroa? - Aar
+சிருட்டித்த மாவலரோ?
+~ Siruttiththa Maavalaroa?
 
 ### c1
 
@@ -44,8 +44,8 @@ sources:
 ### o2
 ஆசையாய் மனிதருக்காய் மரித்திடும் அதி
 ~ Aasaiyaay Manitharukkaay Mariththidum Athi
-அன்புள்ள மனசானோ? - ஆர்
-~ Anbulla Manasaanoa? - Aar
+அன்புள்ள மனசானோ?
+~ Anbulla Manasaanoa?
 
 ### c1
 
@@ -58,8 +58,8 @@ sources:
 ### o3
 மெத்தவே உலகிறுள் நீக்கிடும் அதிசய
 ~ Meththavae Ulakirul Neekkidum Athisaya
-மேவிய விண்ணொளியோ? - ஆர்
-~ Maeviya Vinnoliyoa? - Aar
+மேவிய விண்ணொளியோ?
+~ Maeviya Vinnoliyoa?
 
 ### c1
 
@@ -72,8 +72,8 @@ sources:
 ### o4
 கட்டளை மீறிடும் யாவர்க்கும் மன்னிப்புக்
 ~ Katdalai Meeridum Yaavarkkum Mannippuk
-காட்டிடுந் தாயகனோ? - ஆர்
-~ Kaattidun Thaayaganoa? - Aar
+காட்டிடுந் தாயகனோ?
+~ Kaattidun Thaayaganoa?
 
 ### c1
 
@@ -86,7 +86,7 @@ sources:
 ### o5
 ஆவலாய் ஏழைகள் அடைந்திடும் அடைக்கல
 ~ Aavalaay Aezhaigal Adainthidum Adaikkala
-மானவர் இவர்தானோ? - ஆர்
-~ Maanavar Ivarthaanoa? - Aar
+மானவர் இவர்தானோ?
+~ Maanavar Ivarthaanoa?
 
 ### c1

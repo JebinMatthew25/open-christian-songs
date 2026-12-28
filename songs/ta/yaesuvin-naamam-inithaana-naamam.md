@@ -3,8 +3,6 @@ spec: 1
 id: OCS-00594
 title: இயேசுவின் நாமம் இனிதான நாமம்
 title_rom: Yaesuvin Naamam Inithaana Naamam
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 120
 youtube:
@@ -14,6 +12,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:594
+artists:
+  - FMPB
 ---
 
 ### c1

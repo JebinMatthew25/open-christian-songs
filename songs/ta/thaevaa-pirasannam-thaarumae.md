@@ -4,7 +4,7 @@ id: OCS-01987
 title: தேவா பிரசன்னம் தாருமே
 title_rom: Thaevaa Pirasannam Thaarumae
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 books:
   - Seyalveerar Geethanggal / 171
   - TAC Song Book / 314

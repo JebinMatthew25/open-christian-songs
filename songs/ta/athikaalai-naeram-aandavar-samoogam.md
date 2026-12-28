@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01877
 title: அதிகாலை நேரம் ஆண்டவர் சமூகம்
 title_rom: Athikaalai Naeram Aandavar Samoogam
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 91
 rights: copyrighted
@@ -12,6 +10,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1877
+artists:
+  - FMPB
 ---
 
 ### v1

@@ -4,7 +4,7 @@ id: OCS-02415
 title: கர்த்தரை துதியுங்கள் அவர் நல்லவரே
 title_rom: Karththarai Thuthiyunggal Avar Nallavarae
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=xyBbIvFU_AM
 sources:

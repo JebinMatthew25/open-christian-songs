@@ -1,15 +1,18 @@
 ---
 spec: 1
 id: OCS-02549
-title: Praise Him You Heavens (Great in Power)
-authors:
-  - Hillsong Worship
+title: Praise Him You Heavens
+aka:
+  - Great in Power
+  - praise him you heavens and all thats above great in power
 tags:
   - praise
 youtube:
   - https://youtu.be/Hj5EvY72fT4?si=vo3SZvE1ZfsN4dbX
 sources:
   - mcruncher:2549
+artists:
+  - Hillsong Worship
 ---
 
 ### v1

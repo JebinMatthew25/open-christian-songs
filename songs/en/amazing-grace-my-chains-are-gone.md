@@ -1,7 +1,9 @@
 ---
 spec: 1
 id: OCS-01474
-title: Amazing Grace (my chains are gone)
+title: Amazing Grace
+aka:
+  - my chains are gone
 authors:
   - John Newton
 sources:

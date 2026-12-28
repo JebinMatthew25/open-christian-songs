@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01568
 title: திருக்கரத்தால் தாங்கி என்னை
 title_rom: Thirukkarathaal Thaanggi Ennai
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 92
 rights: copyrighted
@@ -12,6 +10,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1568
+artists:
+  - FMPB
 ---
 
 ### v1

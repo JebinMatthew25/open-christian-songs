@@ -4,7 +4,7 @@ id: OCS-02364
 title: தாவீதின் ஊரில்
 title_rom: Thaaveethin Ooril
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 tags:
   - hope
 youtube:

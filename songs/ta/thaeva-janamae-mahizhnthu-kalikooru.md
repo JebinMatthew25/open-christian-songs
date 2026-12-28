@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01821
 title: தேவ ஜனமே மகிழ்ந்து களிகூறு
 title_rom: Thaeva Janamae Mahizhnthu Kalikooru
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 67
 rights: copyrighted
@@ -12,6 +10,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1821
+artists:
+  - FMPB
 ---
 
 ### c1

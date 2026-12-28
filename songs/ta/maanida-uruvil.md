@@ -4,7 +4,7 @@ id: OCS-02360
 title: மானிட உருவில் அவதரித்த
 title_rom: Maanida Uruvil
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=UIhEZ50dFhs
 sources:

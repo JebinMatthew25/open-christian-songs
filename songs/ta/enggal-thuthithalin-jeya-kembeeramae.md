@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01783
 title: எங்கள் துதித்தலின் ஜெய கெம்பீரமே
 title_rom: Enggal Thuthithalin Jeya Kembeeramae
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 40
 rights: copyrighted
@@ -12,6 +10,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1783
+artists:
+  - FMPB
 ---
 
 ### c1

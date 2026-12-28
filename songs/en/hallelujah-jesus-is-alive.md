@@ -2,10 +2,10 @@
 spec: 1
 id: OCS-02291
 title: Hallelujah Jesus is alive
-authors:
-  - Ron Kenoly
 sources:
   - mcruncher:2291
+artists:
+  - Ron Kenoly
 ---
 
 ### v1

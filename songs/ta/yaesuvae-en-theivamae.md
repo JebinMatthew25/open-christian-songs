@@ -80,8 +80,8 @@ sources:
 ~ Ummai ninaiyaathu thoorap poanean
 என்னை மன்னியும் தெய்வமே இந்த
 ~ Ennai manniyum theyvamea intha
-ஒரு விசை மன்னியுமே – இயேசுவே
-~ Oru visai manniyumea – yaesuvae
+ஒரு விசை மன்னியுமே
+~ Oru visai manniyumea
 
 ### c1
 

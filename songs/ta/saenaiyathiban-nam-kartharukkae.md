@@ -4,7 +4,7 @@ id: OCS-01760
 title: சேனையதிபன் நம் கர்த்தருக்கே
 title_rom: Saenaiyathiban Nam Kartharukkae
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 books:
   - Seyalveerar Geethanggal / 22
   - TAC Song Book / 310

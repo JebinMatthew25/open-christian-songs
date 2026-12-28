@@ -1,13 +1,16 @@
 ---
 spec: 1
 id: OCS-02170
-title: Broken Vessels (Amazing Grace)
-authors:
-  - Hillsong Worship
+title: Broken Vessels
+aka:
+  - Amazing Grace
+  - Broken Vessels (Amazing Grace)
 youtube:
   - https://youtu.be/fiyYoe678yI
 sources:
   - mcruncher:2170
+artists:
+  - Hillsong Worship
 ---
 
 ### v1

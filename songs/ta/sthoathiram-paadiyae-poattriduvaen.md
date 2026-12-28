@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01733
 title: ஸ்தோத்திரம் பாடியே போற்றிடுவேன்
 title_rom: Sthoathiram Paadiyae Poattriduvaen
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 4
   - TAC Song Book / 266
@@ -18,6 +16,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1733
+artists:
+  - FMPB
 ---
 
 ### c1

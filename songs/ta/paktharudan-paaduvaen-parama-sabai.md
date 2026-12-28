@@ -24,8 +24,10 @@ sources:
 ### c2
 அன்பால் அணைக்கும் அருள்நாதன் மார்பினில்
 ~ Anpaal Anaikkum Arulnaathan Maarpinil
-இன்பம் நுகர்ந்திளைப்பாறுவோர் கூட நான். - பக்த
-~ Inpam Nugarnthilaippaaruvoar Kooda Naan. - Paktha
+இன்பம் நுகர்ந்திளைப்பாறுவோர் கூட நான்
+~ Inpam Nugarnthilaippaaruvoar Kooda Naan.
+
+### c1
 
 ### v1
 அன்பு அழியாதல்லோ அவ்வண்ணமே
@@ -36,8 +38,8 @@ sources:
 ### o1
 பொன்னடிப் பூமானின் புத்துயிர் பெற்றதால்
 ~ Ponnadip Poomaanin Puthuyir Perrathaal
-என்னுடன் தங்குவார் எண்ணூழி காலமாய். - பக்த
-~ Ennudan Thanguvaar Ennoozhi Kaalamaay. - Paktha
+என்னுடன் தங்குவார் எண்ணூழி காலமாய்
+~ Ennudan Thanguvaar Ennoozhi Kaalamaay.
 
 ### c1
 
@@ -50,8 +52,8 @@ sources:
 ### o2
 சுகமும் நற்செல்வமும் சுற்றமும் உற்றமும்,
 ~ Sugamum Narselvamum Surramum Urramum,
-இகலில்லா ரட்சகன் இன்பப் பொற்பாதமே - பக்த
-~ Igalillaa Ratsagan Inpap Porpaathamae - Paktha
+இகலில்லா ரட்சகன் இன்பப் பொற்பாதமே
+~ Igalillaa Ratsagan Inpap Porpaathamae
 
 ### c1
 
@@ -64,8 +66,8 @@ sources:
 ### o3
 பாயொளிப் பசும் பொன்னே, பக்தர் சிந்தாமணி,
 ~ Paayolip Pasum Ponnae, Pakthar Sinthaamani,
-தூயா, திருப்பாதத் தரிசனம் தந்தருள். - பக்த
-~ Thooyaa, Thiruppaathath Tharisanam Thantharul. - Paktha
+தூயா, திருப்பாதத் தரிசனம் தந்தருள்
+~ Thooyaa, Thiruppaathath Tharisanam Thantharul.
 
 ### c1
 

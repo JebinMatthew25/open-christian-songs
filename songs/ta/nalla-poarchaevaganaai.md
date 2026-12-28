@@ -28,8 +28,8 @@ sources:
 ### c2
 தேவன் தரும் பெலத்தால் வரும்
 ~ Devan tharum belathaal varum
-தீமைகளை தாங்கிடுவோம் -நல்ல
-~ Theemaigalai thaangiduvom-nalla
+தீமைகளை தாங்கிடுவோம்
+~ Theemaigalai thaangiduvom
 
 ### c1
 

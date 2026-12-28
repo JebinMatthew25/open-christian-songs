@@ -2,12 +2,12 @@
 spec: 1
 id: OCS-02270
 title: Be It Unto Me
-authors:
-  - Don Moen
 youtube:
   - https://www.youtube.com/watch?v=s4D7qgrUw2M
 sources:
   - mcruncher:2270
+artists:
+  - Don Moen
 ---
 
 ### c1

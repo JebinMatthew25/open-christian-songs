@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01587
 title: அழைப்பின் குரல் கேட்டேன்
 title_rom: Azhaippin Kural Kaettaen
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 259
 youtube:
@@ -14,6 +12,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1587
+artists:
+  - FMPB
 ---
 
 ### c1

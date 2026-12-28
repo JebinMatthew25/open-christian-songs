@@ -2,12 +2,14 @@
 spec: 1
 id: OCS-02066
 title: Arise Take Your Place
-authors:
-  - Don Moen
+aka:
+  - Arise One thing we ask of you
 youtube:
   - https://www.youtube.com/watch?v=Zy_8mf80ZE8
 sources:
   - mcruncher:2066
+artists:
+  - Don Moen
 ---
 
 ### c1

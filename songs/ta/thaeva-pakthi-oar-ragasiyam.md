@@ -4,7 +4,7 @@ id: OCS-02442
 title: தேவ பக்தி ஓர் ரகசியம்
 title_rom: Thaeva Pakthi Oar Ragasiyam
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=IIfAYCpe-nU
 sources:

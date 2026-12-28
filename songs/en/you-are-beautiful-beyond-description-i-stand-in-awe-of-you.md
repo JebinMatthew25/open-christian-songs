@@ -1,7 +1,9 @@
 ---
 spec: 1
 id: OCS-02137
-title: You Are Beautiful Beyond Description (I Stand in Awe of You)
+title: You Are Beautiful Beyond Description
+aka:
+  - I Stand in Awe of You
 authors:
   - Mark Altrogge
 tags:

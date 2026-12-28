@@ -4,7 +4,7 @@ id: OCS-02437
 title: உங்கள் துக்கம் சந்தோசமாய் மாறும்
 title_rom: Unggal Thukkam Santhoasamaay Maarum
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 sources:
   - mcruncher:2437
   - Https://Www.Youtube.Com/Watch?V=PsmHo-0UJw0

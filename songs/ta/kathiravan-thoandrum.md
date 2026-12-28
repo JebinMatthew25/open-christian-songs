@@ -4,7 +4,7 @@ id: OCS-02345
 title: கதிரவன் தோன்றும்
 title_rom: Kathiravan Thoandrum
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 books:
   - Kristhava Aikkiya Geethanggal / 16
 tags:

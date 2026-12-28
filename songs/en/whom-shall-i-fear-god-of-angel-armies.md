@@ -1,7 +1,9 @@
 ---
 spec: 1
 id: OCS-02090
-title: Whom Shall I Fear (God of Angel Armies)
+title: Whom Shall I Fear
+aka:
+  - God of Angel Armies
 authors:
   - Chris Tomlin
 youtube:

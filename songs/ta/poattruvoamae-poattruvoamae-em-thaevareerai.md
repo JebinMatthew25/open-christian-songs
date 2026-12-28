@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01807
 title: போற்றுவோமே போற்றுவோமே
 title_rom: Poattruvoamae Poattruvoamae Em Thaevareerai
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 52
 youtube:
@@ -14,6 +12,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1807
+artists:
+  - FMPB
 ---
 
 ### c1

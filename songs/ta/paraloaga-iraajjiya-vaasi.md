@@ -4,7 +4,7 @@ id: OCS-02430
 title: பரலோக இராஜ்ஜிய வாசி
 title_rom: Paraloaga Iraajjiya Vaasi
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=cHfVe1Zp3bY
 sources:

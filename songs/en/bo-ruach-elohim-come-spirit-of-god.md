@@ -1,7 +1,9 @@
 ---
 spec: 1
 id: OCS-02076
-title: Bo ruach elohim (Come Spirit of God)
+title: Bo ruach elohim
+aka:
+  - Come Spirit of God
 sources:
   - mcruncher:2076
 ---

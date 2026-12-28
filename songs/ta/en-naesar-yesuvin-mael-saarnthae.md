@@ -4,7 +4,7 @@ id: OCS-02395
 title: என் நேசர் இயேசுவின் மேல் சார்ந்தே
 title_rom: En Naesar Yesuvin Mael Saarnthae
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=8lE8AqsC5hI
 sources:

@@ -4,7 +4,7 @@ id: OCS-02386
 title: இயேசு பாலனாய் பிறந்தார்
 title_rom: Yesu Balanai Piranthar
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=SjQuaAtT5uc
 sources:
@@ -34,8 +34,10 @@ sources:
 ### o1
 மானிடரில் பிரியம் உண்டாவதாக
 ~ Maanidaril piriyam unndaavathaaga
-என்று தேவ தூதர் பாடிட – இயேசு
-~ Endru thaeva thoothar paadida - Yesu
+என்று தேவ தூதர் பாடிட
+~ Endru thaeva thoothar paadida
+
+### c1
 
 ### c2
 
@@ -50,8 +52,10 @@ sources:
 ### o2
 தன்னைப் பலியாகத் தந்த ஒளி இவர்
 ~ Thannaip paliyaagath thantha oli ivar
-தம்மை பணிந்திடுவோம் வாரும் – இயேசு
-~ Thammai panninthiduvom vaarum - Yesu
+தம்மை பணிந்திடுவோம் வாரும்
+~ Thammai panninthiduvom vaarum
+
+### c1
 
 ### c2
 
@@ -66,8 +70,10 @@ sources:
 ### o3
 பாவங்களின் நாசர் பாவிகளின் நேசர்
 ~ Paavangalin naasar paavigalin naesar
-பாதம் பணிந்திடுவோம் வாரும் – இயேசு
-~ Paatham panninthiduvom vaarum - Yesu
+பாதம் பணிந்திடுவோம் வாரும்
+~ Paatham panninthiduvom vaarum
+
+### c1
 
 ### c2
 
@@ -82,8 +88,10 @@ sources:
 ### o4
 நம் இதயமதில் இயேசு பிறந்திட
 ~ Nam ithayamathil Yesu piranthida
-நம்மை அளித்திடுவோம் வாரும் – இயேசு
-~ Nammai aliththiduvom vaarum - Yesu
+நம்மை அளித்திடுவோம் வாரும்
+~ Nammai aliththiduvom vaarum
+
+### c1
 
 ### c2
 
@@ -98,8 +106,10 @@ sources:
 ### o5
 ஆறுதல் அளித்து அல்லல் அகற்றிடும்
 ~ Aaruthal aliththu allal agatridum
-ஆண்டவரை பணிவோம் வாரும் – இயேசு
-~ Aanndavarai pannivom vaarum - Yesu
+ஆண்டவரை பணிவோம் வாரும்
+~ Aanndavarai pannivom vaarum
+
+### c1
 
 ### c2
 

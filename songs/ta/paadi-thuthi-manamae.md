@@ -3,10 +3,10 @@ spec: 1
 id: OCS-01553
 title: பாடித் துதி மனமே
 title_rom: Paadi Thuthi Manamae
-authors:
-  - FMPB
 sources:
   - mcruncher:1553
+artists:
+  - FMPB
 ---
 
 ### c1

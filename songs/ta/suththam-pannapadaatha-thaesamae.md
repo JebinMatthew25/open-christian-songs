@@ -3,8 +3,6 @@ spec: 1
 id: OCS-02148
 title: சுத்தம் பண்ணப்படாத தேசமே
 title_rom: Suththam Pannapadaatha Thaesamae
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 178
 tags:
@@ -16,6 +14,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:2148
+artists:
+  - FMPB
 ---
 
 ### c1
@@ -39,8 +39,8 @@ sources:
 ### o1
 பாவத்தை சுமக்கும் பாரதத்தில்
 ~ Paavathai sumakkum paarathathil
-தூய்மைக்கு மாதிரி காட்டிடுங்கள். – சுத்தம்
-~ Thooimaiku maathiri kaatidunggal - Sutham
+தூய்மைக்கு மாதிரி காட்டிடுங்கள்
+~ Thooimaiku maathiri kaatidunggal
 
 ### c1
 
@@ -53,8 +53,8 @@ sources:
 ### o2
 தேவைக்கு அதிகம் இருப்பதெல்லாம்
 ~ Thaevaikku athigam irupaathellaam
-ஏழைக்கு தானம் கொடுத்திடுங்கள். – சுத்தம்
-~ Aezhaikku thaanam koduthidunggal -Sutham
+ஏழைக்கு தானம் கொடுத்திடுங்கள்
+~ Aezhaikku thaanam koduthidunggal
 
 ### c1
 
@@ -67,8 +67,8 @@ sources:
 ### o3
 எதிர்காலம் கனவாக மறைவதற்குள்
 ~ Ethirkaalam kanavaaga maraivatharkul
-சுடராக இருளுக்குள் ஒளி கொடுங்கள். – சுத்தம்
-~ Sudaraaga irulukkul oli kodunggal -Sutham
+சுடராக இருளுக்குள் ஒளி கொடுங்கள்
+~ Sudaraaga irulukkul oli kodunggal
 
 ### c1
 

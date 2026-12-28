@@ -14,8 +14,10 @@ sources:
 ### c2
 உம்மாலே ஆகும் எல்லாமும் ஆகும்
 ~ Ummaalae aakum ellaamum aakum
-உந்தன் ஆவியாலே எல்லாமே ஆகும் - இயேசுவே
-~ Unthan aaviyaalae ellaamae aakum - iyaesuvae
+உந்தன் ஆவியாலே எல்லாமே ஆகும்
+~ Unthan aaviyaalae ellaamae aakum
+
+### c1
 
 ### v1
 இல்லாதவைகளை உருவாக்குவீர்
@@ -48,12 +50,14 @@ sources:
 ### v3
 இரதங்களைத் தடுக்கவே
 ~ Rathangkalaith thatukkavae
-சாத்தான் கோட்டையைத் தகர்க்கவே - இயேசுவே
-~ Saaththaan koattaiyaith thakarkkavae - iyaesuvae
+சாத்தான் கோட்டையைத் தகர்க்கவே
+~ Saaththaan koattaiyaith thakarkkavae
 கட்டுகளை முறிக்கவே
 ~ Kattukalai murikkavae
-இரும்பு சங்கிலி அறுக்கவே - இயேசுவே
-~ Irumpu sangkili arukkavae - iyaesuvae
+இரும்பு சங்கிலி அறுக்கவே
+~ Irumpu sangkili arukkavae
+
+### c1
 
 ### c2
 

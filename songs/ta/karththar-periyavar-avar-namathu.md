@@ -4,7 +4,7 @@ id: OCS-02413
 title: கர்த்தர் பெரியவர் அவர் நமது
 title_rom: Karththar Periyavar Avar Namathu
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=K1MnHU2py3A
 sources:

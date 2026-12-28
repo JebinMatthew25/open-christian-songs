@@ -4,7 +4,7 @@ id: OCS-02435
 title: விசுவாச கப்பலில் யாத்திரையே
 title_rom: Visuvaasa Kappalil Yaaththiraiyae
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 sources:
   - mcruncher:2435
   - Https://Www.Youtube.Com/Watch?V=BOSsgeCO6Dw

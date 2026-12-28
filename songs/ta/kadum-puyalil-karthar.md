@@ -4,7 +4,7 @@ id: OCS-02354
 title: கடும் புயலில் கர்த்தர்
 title_rom: Kadum Puyalil Karthar
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 tags:
   - hope
 youtube:

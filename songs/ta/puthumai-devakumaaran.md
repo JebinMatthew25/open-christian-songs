@@ -4,7 +4,7 @@ id: OCS-02375
 title: புதுமை தேவகுமாரன்
 title_rom: Puthumai Devakumaaran
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=Kwp9g6M0cIU
 sources:

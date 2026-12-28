@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01855
 title: தேவ கிருபையில் ஆனந்திப்போம்
 title_rom: Thaeva Kirubaiyil Aananthippoam
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 80
 rights: copyrighted
@@ -12,6 +10,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1855
+artists:
+  - FMPB
 ---
 
 ### c1

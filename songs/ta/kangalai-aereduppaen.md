@@ -22,8 +22,10 @@ sources:
 ### c2
 விண்மண் உண்டாக்கிய வித்தகனிடமிருந்
 ~ Vinman undaakkiya vithakanitamirunthu
-தெண்ணில்லா வொத்தாசை என்றனுக்கே வரும் - கண்
-~ Thennillaa voththaasai endranukkae varum - kan
+தெண்ணில்லா வொத்தாசை என்றனுக்கே வரும்
+~ Thennillaa voththaasai endranukkae varum
+
+### c1
 
 ### v1
 காலைத்தள்ளாட வொட்டார் - உறங்காது காப்பவர்
@@ -34,8 +36,8 @@ sources:
 ### o1
 வேலையில் நின் றிஸ்ர வேலரைக் காத்தவர்
 ~ Vaelaiyil nin risra vaelaraik kaathavar
-காலையும் மாலையும் கண்ணுறங்காரவர் - கண்
-~ Kaalaiyum maalaiyum kannurangkaaravar - kan
+காலையும் மாலையும் கண்ணுறங்காரவர்
+~ Kaalaiyum maalaiyum kannurangkaaravar
 
 ### c1
 
@@ -48,8 +50,8 @@ sources:
 ### o2
 எக்கால நிலைமையில் எனைச் சேதப்படுத்தா-து
 ~ Ekkaala nilaimaiyil enaich saethappaduthaa-thu
-அக்கோலம் கொண்டோனை அக்காலம் புரியவே - கண்
-~ Akkoalam kontoanai akkaalam puriyavae - kan
+அக்கோலம் கொண்டோனை அக்காலம் புரியவே
+~ Akkoalam kontoanai akkaalam puriyavae
 
 ### c1
 
@@ -62,7 +64,7 @@ sources:
 ### o3
 பொல்லா உலகினில் போக்குவரத்தையும்
 ~ Pollaa ulakinil poakkuvarathaiyum
-நல்லாத்துமாவையும் நாடோறும் காப்பவர் - கண்
-~ Nallaathumaavaiyum naadoarum kaappavar - kan
+நல்லாத்துமாவையும் நாடோறும் காப்பவர்
+~ Nallaathumaavaiyum naadoarum kaappavar
 
 ### c1

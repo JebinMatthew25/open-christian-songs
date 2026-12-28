@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01881
 title: பின்மாரி பெய்யட்டும்
 title_rom: Pinmaari Peiyattum
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 95
 rights: copyrighted
@@ -12,6 +10,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1881
+artists:
+  - FMPB
 ---
 
 ### c1

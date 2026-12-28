@@ -4,7 +4,7 @@ id: OCS-02357
 title: ஆனந்த கீதங்கள் எந்நாளும்
 title_rom: Aanantha Geethangal Ennalum
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=ZajAkxrlEz8
 sources:
@@ -32,8 +32,8 @@ sources:
 ### o1
 முன்னுரைப்படியே முன்னணை மீதே
 ~ Munnuraippadiyae munnannai meethae
-மன்னுயிர் மீட்கவே பிறந்தாரே — ஆனந்த
-~ Mannuyir meetkavae piranthaarae — aanantha
+மன்னுயிர் மீட்கவே பிறந்தாரே
+~ Mannuyir meetkavae piranthaarae
 
 ### c1
 
@@ -48,8 +48,8 @@ sources:
 ### o2
 தூதரும் பாட மேய்ப்பரும் போற்ற
 ~ Thootharum paada maeypparum pottra
-துதிக்குப் பாத்திரன் பிறந்தாரே — ஆனந்த
-~ Thuthikkup paaththiran piranthaarae — aanantha
+துதிக்குப் பாத்திரன் பிறந்தாரே
+~ Thuthikkup paaththiran piranthaarae
 
 ### c1
 
@@ -64,8 +64,8 @@ sources:
 ### o3
 மா சமாதானம் மா தேவ அன்பும்
 ~ Maa samaathaanam maa thaeva anpum
-மாறா விஸ்வாசமும் அளித்தாரே — ஆனந்த
-~ Maaraa visvaasamum aliththaarae — aanantha
+மாறா விஸ்வாசமும் அளித்தாரே
+~ Maaraa visvaasamum aliththaarae
 
 ### c1
 
@@ -80,8 +80,8 @@ sources:
 ### o4
 கொடுமை பேயின் பெலன் ஒடுக்கும்
 ~ Koedumai paeyin pelan odukkum
-வலிமை வாய்ந்திடும் நாமமிதே — ஆனந்த
-~ Valimai vaaynthidum naamamithae — aanantha
+வலிமை வாய்ந்திடும் நாமமிதே
+~ Valimai vaaynthidum naamamithae
 
 ### c1
 
@@ -96,8 +96,8 @@ sources:
 ### o5
 எம்முள்ளம் இயேசு பிறந்த பாக்கியம்
 ~ Emmullam Yesu pirantha paakkiyam
-எண்ணியே பாடிக் கொண்டாடுவோம் — ஆனந்த
-~ Ennnniyae paadi konndaaduvom — aanantha
+எண்ணியே பாடிக் கொண்டாடுவோம்
+~ Ennnniyae paadi konndaaduvom
 
 ### c1
 

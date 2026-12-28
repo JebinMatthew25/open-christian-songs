@@ -2,12 +2,12 @@
 spec: 1
 id: OCS-02271
 title: Be Magnified
-authors:
-  - Don Moen
 youtube:
   - https://www.youtube.com/watch?v=XRFbc1KQWtg
 sources:
   - mcruncher:2271
+artists:
+  - Don Moen
 ---
 
 ### v1

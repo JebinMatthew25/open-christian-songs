@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01526
 title: இயேசு இராஜனின் திருவடிக்கு
 title_rom: Yaesu Raajanin Thiruvadikku
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 16
   - TAC Song Book / 254
@@ -14,6 +12,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1526
+artists:
+  - FMPB
 ---
 
 ### c1

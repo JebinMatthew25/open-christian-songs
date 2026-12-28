@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01908
 title: சொன்னதைச் செய்பவரே! நம்பத் தகுந்தவரே!
 title_rom: Sonnathai Cheibavarae! Namba Thagunthavarae!
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 104
 rights: copyrighted
@@ -12,6 +10,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1908
+artists:
+  - FMPB
 ---
 
 ### c1

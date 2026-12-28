@@ -2,10 +2,10 @@
 spec: 1
 id: OCS-02298
 title: Desert Song
-authors:
-  - Hillsong Worship
 sources:
   - mcruncher:2298
+artists:
+  - Hillsong Worship
 ---
 
 ### v1

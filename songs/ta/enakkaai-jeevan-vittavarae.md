@@ -3,8 +3,6 @@ spec: 1
 id: OCS-00141
 title: எனக்காய் ஜீவன் விட்டவரே
 title_rom: Enakkaai Jeevan Vittavarae
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 187
 youtube:
@@ -14,6 +12,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:141
+artists:
+  - FMPB
 ---
 
 ### v1

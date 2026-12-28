@@ -41,8 +41,8 @@ sources:
 ~ Aazhkadalil erinthuvittaar
 காலாலே மிதித்து விட்டார்
 ~ Kaalaalae mithiththu vittaar
-நினைவுகூர மாட்டார் – என்
-~ Ninaivukoora maattaar – en
+நினைவுகூர மாட்டார்
+~ Ninaivukoora maattaar
 நேசரைத் துதிக்கின்றேன் – இனி
 ~ Naesaraith thuthikkindraen – ini
 

@@ -1,10 +1,12 @@
 ---
 spec: 1
 id: OCS-01352
-title: We fall down/Paninthu Um Paatham
+title: We fall down
+aka:
+  - Paninthu Um Paatham
 lang:
-  - ta
   - en
+  - ta
 authors:
   - Prince Ezekiel
 youtube:

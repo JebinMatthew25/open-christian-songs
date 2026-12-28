@@ -4,7 +4,7 @@ id: OCS-02393
 title: கண்ணீரை காண்பவர் இயேசு
 title_rom: Kannerai Kaanbavar Yesu
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=1T0vXakE_sM
 sources:

@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01933
 title: எனக்கின்பம் ஏதெனக் கேளு
 title_rom: Enakkinbam Aethenak Kaelu
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 122
 rights: copyrighted
@@ -12,6 +10,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1933
+artists:
+  - FMPB
 ---
 
 ### v1

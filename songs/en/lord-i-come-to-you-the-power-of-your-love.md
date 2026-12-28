@@ -1,13 +1,15 @@
 ---
 spec: 1
 id: OCS-02139
-title: Lord, I Come To You (The Power of Your Love)
-authors:
-  - Hillsong Worship
+title: Lord, I Come To You
+aka:
+  - The Power of Your Love
 youtube:
   - https://www.youtube.com/watch?v=H9_0jiO5ZRM
 sources:
   - mcruncher:2139
+artists:
+  - Hillsong Worship
 ---
 
 ### v1

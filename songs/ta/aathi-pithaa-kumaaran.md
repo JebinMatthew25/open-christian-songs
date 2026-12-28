@@ -96,5 +96,8 @@ sources:
 ### o8
 பாரில் நேரிடும் அஞ்ஞான சேதமுதற்
 ~ Paaril naeridum angyaana saethamuthar
-சூரியன் முன் இருள் போலவே சிதறும் .- ஆதி
+சூரியன் முன் இருள் போலவே சிதறும்
 ~ Sooriyan mun irul poalavae sitharum
+
+### c1
+

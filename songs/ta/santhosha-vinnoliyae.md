@@ -4,7 +4,7 @@ id: OCS-02358
 title: சந்தோஷ விண்ணொளியே
 title_rom: Santhosha Vinnoliyae
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=tf-uQDtATJY
 sources:

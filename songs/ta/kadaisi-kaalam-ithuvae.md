@@ -4,7 +4,7 @@ id: OCS-02409
 title: கடைசி காலம் இதுவே
 title_rom: Kadaisi Kaalam Ithuvae
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=0nCHZOohg58
 sources:

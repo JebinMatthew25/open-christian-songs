@@ -4,7 +4,7 @@ id: OCS-02401
 title: மனுக்குல தேவன் இயேசு
 title_rom: Manukkula Thaevan Yaesu
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=DgLlOoO1Q7k
 sources:

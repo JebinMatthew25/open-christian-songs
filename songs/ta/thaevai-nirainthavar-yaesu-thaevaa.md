@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01883
 title: தேவை நிறைந்தவர் இயேசு தேவா
 title_rom: Thaevai Nirainthavar Yaesu Thaevaa
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 97
 rights: copyrighted
@@ -12,6 +10,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1883
+artists:
+  - FMPB
 ---
 
 ### c1

@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01820
 title: நன்றியால் பாடிடுவோம்
 title_rom: Nandriyaal Paadiduvoam
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 66
 tags:
@@ -16,6 +14,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1820
+artists:
+  - FMPB
 ---
 
 ### c1

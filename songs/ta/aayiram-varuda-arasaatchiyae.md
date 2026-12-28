@@ -4,7 +4,7 @@ id: OCS-02440
 title: ஆயிரம் வருட அரசாட்சியே
 title_rom: Aayiram Varuda Arasaatchiyae
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=vl8c2ryWcxQ
 sources:

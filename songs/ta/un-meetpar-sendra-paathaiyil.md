@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01974
 title: உன் மீட்பர் சென்ற பாதையில்
 title_rom: Un Meetpar Sendra Paathaiyil
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 156
   - TAC Song Book / 294
@@ -17,6 +15,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1974
+artists:
+  - FMPB
 ---
 
 ### v1

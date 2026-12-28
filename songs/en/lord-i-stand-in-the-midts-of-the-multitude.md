@@ -1,7 +1,9 @@
 ---
 spec: 1
 id: OCS-00097
-title: Lord I stand in the midts of the Multitude
+title: Lord I stand in the midst of the Multitude
+aka:
+  - Lord I stand in the midts of the Multitude
 sources:
   - mcruncher:97
 ---

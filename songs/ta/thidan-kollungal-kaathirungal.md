@@ -4,7 +4,7 @@ id: OCS-02380
 title: திடன் கொள்ளுங்கள் காத்திருங்கள்
 title_rom: Thidan Kollungal Kaathirungal
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 tags:
   - hope
 youtube:

@@ -4,7 +4,7 @@ id: OCS-02385
 title: சீயோனிலே தேவாசீர்வாதம்
 title_rom: Seeyonile Devaaseervatham
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=yzP8j8ZmVEo
 sources:

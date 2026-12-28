@@ -4,7 +4,7 @@ id: OCS-02416
 title: தேவ பிதா தங்கும் சீயோனே
 title_rom: Thaeva Pithaa Thangum Seeyoanae
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=iOO_GGlpG6c
 sources:

@@ -30,8 +30,10 @@ sources:
 ~ Mannan makavaakavae thoanra
 விண் தூதர்கள் பாடல்கள் பாட
 ~ Vin thootharkal paatalkal paata
-விரைவாக நாம் செல்வோம் கேட்க - அதி
-~ Viraivaaka naam chelvoam kaetka - athi
+விரைவாக நாம் செல்வோம் கேட்க
+~ Viraivaaka naam chelvoam kaetka
+
+### c1
 
 ### c2
 
@@ -42,7 +44,9 @@ sources:
 ~ Antha mannavan munnilai nintrae
 தம் கந்தை குளிர்ந்திட போற்றும்
 ~ Tham kanthai kulirnthita poatrrum
-நல்ல காட்சியை கண்டிட வாரீர் - அதி
-~ Nalla kaatchiyai kantita vaareer - athi
+நல்ல காட்சியை கண்டிட வாரீர்
+~ Nalla kaatchiyai kantita vaareer
+
+### c1
 
 ### c2

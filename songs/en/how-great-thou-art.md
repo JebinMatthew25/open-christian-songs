@@ -2,6 +2,8 @@
 spec: 1
 id: OCS-02248
 title: How great Thou art
+aka:
+  - How great Thou art O Lord my God
 books:
   - TAC Song Book / 130(a)
 tags:

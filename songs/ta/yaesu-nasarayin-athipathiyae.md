@@ -24,8 +24,8 @@ sources:
 ### c2
 தேசுறு பரதல வாசப் பிரகாசனே
 ~ Thaesuru Parathala Vaasap Piragaasanae
-ஜீவனே, அமரர் பாவனே மகத்துவ. - யேசு
-~ Jeevanae, Amarar Paavanae Magathuva. - Yaesu
+ஜீவனே, அமரர் பாவனே மகத்துவ
+~ Jeevanae, Amarar Paavanae Magathuva.
 
 ### c1
 
@@ -38,8 +38,8 @@ sources:
 ### o1
 தந்தர அலகை சூழ நின்று வாதாடுதே;
 ~ Thanthara Alakai Soozha Ninru Vaathaaduthae;
-சாமி, பாவியகம் நோயினில் வாடுதே. - யேசு
-~ Saami, Paaviyagam Noayinil Vaaduthae. - Yaesu
+சாமி, பாவியகம் நோயினில் வாடுதே
+~ Saami, Paaviyagam Noayinil Vaaduthae.
 
 ### c1
 
@@ -52,8 +52,8 @@ sources:
 ### o2
 தஞ்சம் உனை அடைந்தேன், தவற விடாது;
 ~ Thanjam Unai Adainthaen, Thavara Vidaathu;
-தாங்கி ஆள் கருணை ஓங்கி எப்போதும். - யேசு
-~ Thaangki Aal Karunai Oangki Eppoathum. - Yaesu
+தாங்கி ஆள் கருணை ஓங்கி எப்போதும்
+~ Thaangki Aal Karunai Oangki Eppoathum.
 
 ### c1
 
@@ -66,8 +66,8 @@ sources:
 ### o3
 பொறுமை, நம்பிக்கை, அன்பு, போதவே தாரும்;
 ~ Porumai, Nampikkai, Anbu, Poathavae Thaarum;
-பொன்னு லோகமதில் என்னையே சேரும். - யேசு
-~ Ponnu Loagamathil Ennaiyae Saerum. - Yaesu
+பொன்னு லோகமதில் என்னையே சேரும்
+~ Ponnu Loagamathil Ennaiyae Saerum.
 
 ### c1
 

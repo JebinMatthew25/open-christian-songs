@@ -4,7 +4,7 @@ id: OCS-02391
 title: காலங்கள் கடந்திட
 title_rom: Kaalangal Kadanthida
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=TvUaQnzDySA
 sources:

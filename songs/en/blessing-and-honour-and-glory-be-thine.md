@@ -2,6 +2,8 @@
 spec: 1
 id: OCS-02546
 title: Blessing and Honour and Glory be Thine
+aka:
+  - blessing and honor and glory be thine honour
 tags:
   - praise
 youtube:

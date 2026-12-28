@@ -2,6 +2,8 @@
 spec: 1
 id: OCS-02510
 title: Wonderful Merciful Savior
+aka:
+  - Wonderful Merciful Saviour You are the one that we praise
 tags:
   - praise
 youtube:

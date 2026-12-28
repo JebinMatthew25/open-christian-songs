@@ -3,8 +3,6 @@ spec: 1
 id: OCS-02241
 title: வெற்றியுள்ள ஒரு வாழ்க்கை
 title_rom: Vettriyulla Oru Vaazhkkai
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 248
 tags:
@@ -16,6 +14,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:2241
+artists:
+  - FMPB
 ---
 
 ### i1

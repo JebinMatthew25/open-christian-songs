@@ -34,8 +34,8 @@ sources:
 ### o1
 முசிப்பாறுதல் இளைத்தோர்க்கெல்லாம்
 ~ Musippaaruthal Ilaiththoarkkellaam
-முற்றும் அந்தப் பெயரே. - விசு
-~ Mutrrum Anthap Peyarae. - Visu
+முற்றும் அந்தப் பெயரே
+~ Mutrrum Anthap Peyarae.
 
 ### c1
 
@@ -50,8 +50,8 @@ sources:
 ### o2
 பயங்கள் யாவும் யேசுவென்றால்
 ~ Payanggal Yaavum Yaesuvenraal
-பறந்தோடியேபோகும். - விசு
-~ Paranthoadiyaepoakum. - Visu
+பறந்தோடியேபோகும்
+~ Paranthoadiyaepoakum.
 
 ### c1
 
@@ -66,8 +66,8 @@ sources:
 ### o3
 மாயைகொண்ட நெஞ்சையது
 ~ Maayaikonda Nenjsaiyathu
-மயக்கமின்றிவிடுக்கும் - விசு
-~ Mayakkaminrividukkum - Visu
+மயக்கமின்றிவிடுக்கும்
+~ Mayakkaminrividukkum
 
 ### c1
 
@@ -82,8 +82,8 @@ sources:
 ### o4
 எல்லா நாளும் மாறாச்செல்வம்
 ~ Ellaa Naalum Maaraasselvam
-யேசுவென்ற பெயரே. - விசு
-~ Yaesuvenra Peyarae. - Visu
+யேசுவென்ற பெயரே
+~ Yaesuvenra Peyarae.
 
 ### c1
 
@@ -98,8 +98,8 @@ sources:
 ### o5
 என்னால் வருந்துதியை நீரே
 ~ Ennaal Varunthuthiyai Neerae
-ஏற்றுக்கொள்ளும், தேவே. - விசு
-~ Aetrrukkollum, Thaevae. - Visu
+ஏற்றுக்கொள்ளும், தேவே
+~ Aetrrukkollum, Thaevae.
 
 ### c1
 

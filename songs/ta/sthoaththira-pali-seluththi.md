@@ -5,7 +5,7 @@ title: தேவ எக்காளம் முழங்கிடுமே
 aka:
   - Sthoaththira Pali Seluththi
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=cBntVozHbdw
 sources:

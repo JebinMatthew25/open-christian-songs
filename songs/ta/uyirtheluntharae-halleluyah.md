@@ -4,7 +4,7 @@ id: OCS-02376
 title: உயிர்த்தெழுந்தாரே அல்லேலூயா
 title_rom: Uyirtheluntharae Halleluyah
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 tags:
   - cross
 youtube:

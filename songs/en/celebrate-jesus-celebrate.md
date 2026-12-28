@@ -2,13 +2,15 @@
 spec: 1
 id: OCS-02105
 title: Celebrate Jesus Celebrate
+aka:
+  - CELEBRATE (TAMIL + MALAY)
 lang:
-  - ta
   - en
-authors:
-  - Don Moen
+  - ta
 sources:
   - mcruncher:2105
+artists:
+  - Don Moen
 ---
 
 ### v1

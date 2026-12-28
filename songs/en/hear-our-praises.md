@@ -11,7 +11,7 @@ May our homes be filled with dancing
 May our streets be filled with joy
 May injustice bow to Jesus
 As the people turn and pray
-CHORUS:
+### c1
 From the mountain to the valley
 Hear our praises rise to You
 From the heavens to the nations
@@ -20,11 +20,11 @@ May our light shine in the darkness
 As we walk before the cross
 May Your glory fill the whole earth
 As the water over the seas
-CHORUS:
+### c2
 From the mountain to the valley
 Hear our praises rise to You
 From the heavens to the nations
 Hear our singing fill the air
-Bridge:
+### b1
 Hallelujah, Hallelujah
 Hallelujah, Hallelujah.

@@ -41,8 +41,8 @@ sources:
 ### o1
 அக்கினி இறக்கிவிடும்
 ~ Akkiri irakividum
-முற்றிலும் எரித்துவிடும் - உகந்த
-~ Muttrilum eritthuvidum –ugandha
+முற்றிலும் எரித்துவிடும்
+~ Muttrilum eritthuvidum
 
 ### c1
 

@@ -26,8 +26,8 @@ sources:
 ~ Vizhunthavaraik Karaiyaerrap,-Paavath
 தழுந்து மனுக்குலத்தை மாற்ற,-விண்ணுக்
 ~ Thazhunthu Manukkulaththai Maarra,-Vinnuk
-கெழுந்து நாம் அவரையே போற்ற, - எழுந்தார்
-~ Kezhunthu Naam Avaraiyae Poarra, - Ezhunthaar
+கெழுந்து நாம் அவரையே போற்ற
+~ Kezhunthu Naam Avaraiyae Poarra,
 
 ### c1
 
@@ -36,8 +36,8 @@ sources:
 ~ Seththavar Meendumae Pizhaikka,-Uyar
 நித்திய ஜீவனை அளிக்கத்,-தேவ
 ~ Niththiya Jeevanai Alikkath,-Thaeva
-பக்தர் யாவரும் களிக்க. - எழுந்தார்
-~ Pakthar Yaavarum Kalikka. - Ezhunthaar
+பக்தர் யாவரும் களிக்க
+~ Pakthar Yaavarum Kalikka.
 
 ### c1
 
@@ -46,8 +46,8 @@ sources:
 ~ Garuthiya Kaariyam Vaaykkath,-Thaeva
 சுருதி மொழிகளெல்லாம் காக்க,-நம்
 ~ Suruthi Mozhigalellaam Kaakka,-Nam
-இரு திறத்தாரையும் சேர்க்க. - எழுந்தார்
-~ Iru Thiraththaaraiyum Saerkka. - Ezhunthaar
+இரு திறத்தாரையும் சேர்க்க
+~ Iru Thiraththaaraiyum Saerkka.
 
 ### c1
 
@@ -56,8 +56,8 @@ sources:
 ~ Saavin Payanggaraththai Ozhikkak,-Ketda
 ஆவியின் வல்லமையை அழிக்க,-இப்
 ~ Aaviyin Vallamaiyai Azhikka,-Ip
-பூவின்மீது சபை செழிக்க. - எழுந்தார்
-~ Poovinmeethu Sapai Sezhikka. - Ezhunthaar
+பூவின்மீது சபை செழிக்க
+~ Poovinmeethu Sapai Sezhikka.
 
 ### c1
 
@@ -66,7 +66,7 @@ sources:
 ~ Aethun Theevinai Seyyaath Thooyan,-Ep
 போதுமே நன்மைபுரி நேயன்,-தப்
 ~ Poathumae Nanmaipuri Naeyan,-Thap
-பாது காத்திடும் நல்லாயன். - எழுந்தார்
-~ Paathu Kaaththidum Nallaayan. - Ezhunthaar
+பாது காத்திடும் நல்லாயன்
+~ Paathu Kaaththidum Nallaayan.
 
 ### c1

@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01917
 title: ஜெபிக்கக் கூடி வந்தோம்
 title_rom: Jebikka Koodi Vanthoam
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 114
 tags:
@@ -14,6 +12,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1917
+artists:
+  - FMPB
 ---
 
 ### c1

@@ -4,7 +4,7 @@ id: OCS-02379
 title: ஆனந்தமாய் இன்பக் கானான்
 title_rom: Aanandhamai Inba Kaanan
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 tags:
   - fellowship
 youtube:
@@ -22,8 +22,10 @@ sources:
 ### c2
 நாளுக்கு நாள் அற்புதமாய் என்னை தாங்கிடும்
 ~ Naalukku naal arputhamaai ennai thaangidum
-நாதன் இயேசு என்னோடிருப்பார் - ஆனந்தமாய்
-~ Naathan Yesu ennotiruppaar - Aanandhamai
+நாதன் இயேசு என்னோடிருப்பார்
+~ Naathan Yesu ennotiruppaar
+
+### c1
 
 ### v1
 சேற்றினின்றென்னைத் தூக்கியெடுத்து
@@ -34,8 +36,10 @@ sources:
 ### o1
 கல்லான என் உள்ளம் உருக்கின கல்வாரியை
 ~ Kallaana en ullam urukkina kalvaariyai
-கண்டு நன்றியுடன் பாடிடுவேன் - ஆனந்தமாய்
-~ Kanndu nantiyudan paadiduvaen - Aanandhamai
+கண்டு நன்றியுடன் பாடிடுவேன்
+~ Kanndu nantiyudan paadiduvaen
+
+### c1
 
 ### v2
 வாலிப நாளில் இயேசுவைக் கண்டேன்
@@ -46,8 +50,10 @@ sources:
 ### o2
 எதற்குமே உதவா என்னையும் கண்டெடுத்தார்
 ~ Etharkumae uthavaa ennaiyum kanndeduththaar
-இயேசுவின் அன்பை நான் என் சொல்லுவேன் - ஆனந்தமாய்
-~ Yesuvin anbai naan en solluvaen - Aanandhamai
+இயேசுவின் அன்பை நான் என் சொல்லுவேன்
+~ Yesuvin anbai naan en solluvaen
+
+### c1
 
 ### v3
 கர்த்தரின் சித்தம் செய்திட நித்தம்
@@ -58,8 +64,10 @@ sources:
 ### o3
 இயேசு அல்லா ஆசை இப்பூவில் வேறே இல்லை
 ~ Yesu allaa aasai ippoovil vaetae illai
-என்றும் எனக்கவர் ஆதரவே - ஆனந்தமாய்
-~ Endrum enakkavar aatharavae - Aanandhamai
+என்றும் எனக்கவர் ஆதரவே
+~ Endrum enakkavar aatharavae
+
+### c1
 
 ### v4
 உம்மைப் பின்சென்று ஊழியம் செய்து
@@ -70,8 +78,10 @@ sources:
 ### o4
 தாரும் தேவா ஏழைக்கு மாறாத உம்கிருபை
 ~ Thaarum thaevaa aelaikku maaraatha umkirupai
-கண்பாரும் என்றும் நான் உம் அடிமை - ஆனந்தமாய்
-~ Kannpaarum entum naan um atimai - Aanandhamai
+கண்பாரும் என்றும் நான் உம் அடிமை
+~ Kannpaarum entum naan um atimai
+
+### c1
 
 ### v5
 தேற்றிடுதே உம் வாக்குகள் என்னை
@@ -82,8 +92,8 @@ sources:
 ### o5
 பெலத்தின் மேல் பெலனடைந்து நான் சேருவேன்
 ~ Belaththin mael belanadainthu naan seruvaen
-பேரின்ப சீயோனில் வாழ்ந்திடுவேன் - ஆனந்தமாய்
-~ Paerinba seeyonil vaalnthiduvaen - Aanandhamai
+பேரின்ப சீயோனில் வாழ்ந்திடுவேன்
+~ Paerinba seeyonil vaalnthiduvaen
 
 ### c1
 

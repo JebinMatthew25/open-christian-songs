@@ -24,8 +24,10 @@ sources:
 ### c2
 என் கன்மலை என் கோட்டை
 ~ En kanmalai en koattai
-ஆபத்துக்காலத்தில் அரணான துணை - என்
+ஆபத்துக்காலத்தில் அரணான துணை
 ~ Aabathukaalathil aranaana thunai
+
+### c1
 
 ### v1
 இயேசுவை நான் ஏற்றுக்கொண்டேன்

@@ -2,10 +2,10 @@
 spec: 1
 id: OCS-01468
 title: Jesus you're my firm foundation
-authors:
-  - Don Moen
 sources:
   - mcruncher:1468
+artists:
+  - Don Moen
 ---
 
 ### c1

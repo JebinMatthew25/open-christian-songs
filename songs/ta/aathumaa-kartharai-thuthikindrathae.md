@@ -27,8 +27,8 @@ sources:
 ### c2
 நேர்த்தியாய்ப் பாடுவேன், நிதங்கனிந்தே எந்தன்
 ~ Naerththiyaayp Paaduvaen, Nithangganinthae Enthan
-பார்த்திப னுட பதந் தினம்பணிந்தே.-இதோ! - ஆத்துமா
-~ Paarththipa Nuda Pathan Thinampaninthae.-Ithoa! - Aathumaa
+பார்த்திப னுட பதந் தினம்பணிந்தே.-இதோ!
+~ Paarththipa Nuda Pathan Thinampaninthae.-Ithoa!
 
 ### c1
 
@@ -41,8 +41,8 @@ sources:
 ### o1
 முடிவில்லா மகிமை செய்தாரே,-பல
 ~ Mudivillaa Makimai Seythaarae,-Pala
-முடையவர் பரிசுத்தர் என்பாரே.-இதோ! - ஆத்துமா
-~ Mudaiyavar Parisuththar Enpaarae.-Ithoa! - Aathumaa
+முடையவர் பரிசுத்தர் என்பாரே.-இதோ!
+~ Mudaiyavar Parisuththar Enpaarae.-Ithoa!
 
 ### c1
 
@@ -55,8 +55,8 @@ sources:
 ### o2
 உயர்த்திடு நரர்களைச் சிதறடிப்பார்,-தன்னை
 ~ Uyarththidu Narargalais Sitharadippaar,-Thannai
-உகந்தவர் தாழ்ந்திடில் உயர்த்துகின்றார்.-இதோ! - ஆத்துமா
-~ Uganthavar Thaazhnthidil Uyarthukinraar.-Ithoa! - Aathumaa
+உகந்தவர் தாழ்ந்திடில் உயர்த்துகின்றார்.-இதோ!
+~ Uganthavar Thaazhnthidil Uyarthukinraar.-Ithoa!
 
 ### c1
 
@@ -69,8 +69,8 @@ sources:
 ### o3
 நட்புடன் நினைவொடு நல்லிசரேல்-அவன்
 ~ Natpudan Ninaivodu Nallisarael-Avan
-நலம்பெற ஆதரித் தார்மறவேல்.-இதோ! - ஆத்துமா
-~ Nalampera Aatharith Thaarmaravael.-Ithoa! - Aathumaa
+நலம்பெற ஆதரித் தார்மறவேல்.-இதோ!
+~ Nalampera Aatharith Thaarmaravael.-Ithoa!
 
 ### c1
 

@@ -4,7 +4,7 @@ id: OCS-01580
 title: வருவாய் தருணமிதுவே
 title_rom: Varuvaai Tharunamithuvae
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 books:
   - TAC Song Book / 292
 youtube:

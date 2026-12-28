@@ -3,8 +3,6 @@ spec: 1
 id: OCS-02239
 title: தரணியில் மலரட்டும் இயேசுவின் ஆட்சி
 title_rom: Tharaniyil Malarattum Yaesuvin Aatchi
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 246
 tags:
@@ -16,6 +14,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:2239
+artists:
+  - FMPB
 ---
 
 ### i1

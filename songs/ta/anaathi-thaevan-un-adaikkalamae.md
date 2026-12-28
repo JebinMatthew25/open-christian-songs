@@ -4,7 +4,7 @@ id: OCS-02229
 title: அநாதி தேவன் உன் அடைக்கலமே
 title_rom: Anaathi Thaevan Un Adaikkalamae
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 books:
   - Seyalveerar Geethanggal / 186
   - TAC Song Book / 275

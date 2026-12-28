@@ -3,8 +3,9 @@ spec: 1
 id: OCS-00939
 title: God Is Good All The Time
 authors:
-  - Don Moen
   - Paul Overstreet
+artists:
+  - Don Moen
 sources:
   - mcruncher:939
 ---

@@ -33,8 +33,8 @@ sources:
 ### c3
 ஜெகதீசு ரேசுரன் சுக நேச
 ~ Jegatheesu Raesuran Suga Naesa
-மீசுரன் மக - ராச
-~ Meesuran Maga - Raasa
+மீசுரன் மக
+~ Meesuran Maga
 
 ### c1
 
@@ -55,8 +55,8 @@ sources:
 ### o2
 நிறைவான காந்தனே!
 ~ Niraivaana Kaanthanae!
-இறையான சாந்தனே! மறை - ராச
-~ Iraiyaana Saanthanae! Marai - Raasa
+இறையான சாந்தனே! மறை
+~ Iraiyaana Saanthanae! Marai
 
 ### c1
 
@@ -77,8 +77,8 @@ sources:
 ### o4
 பத ஆமனாமனா!
 ~ Patha Aamanaamanaa!
-சுதனாமனாமனா! சித- ராச
-~ Suthanaamanaamanaa! Sitha- Raasa
+சுதனாமனாமனா! சித
+~ Suthanaamanaamanaa! Sitha
 
 ### c1
 
@@ -99,8 +99,8 @@ sources:
 ### o6
 கிருபா கரா நரா! சருவேசுரா,
 ~ Kirupaa Karaa Naraa!
-பரா ஸிரீ - ராச
-~ Saruvaesuraa, Paraa Siree - Raasa
+பரா ஸிரீ
+~ Saruvaesuraa, Paraa Siree
 
 ### c1
 
@@ -121,8 +121,8 @@ sources:
 ### o8
 நரவேட மேவினான்;
 ~ Naravaeda Maevinaan;
-சுரராடு கோவினான்;பர - ராச
-~ Suraraadu Koavinaan;Para - Raasa
+சுரராடு கோவினான்;பர
+~ Suraraadu Koavinaan;Para
 
 ### c1
 

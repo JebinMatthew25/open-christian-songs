@@ -4,7 +4,7 @@ id: OCS-02427
 title: பரமண்டலங்களில் இருக்கின்ற
 title_rom: Paramandalanggalil Irukkindra
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 sources:
   - mcruncher:2427
   - Https://Www.Youtube.Com/Watch?V=P7y5_Dh0m0o

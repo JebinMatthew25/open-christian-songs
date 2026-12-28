@@ -4,7 +4,7 @@ id: OCS-02353
 title: நிகரே இல்லாத சர்வேசா
 title_rom: Nigarae Illaatha Sarvaesaa
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 tags:
   - salvation
 youtube:
@@ -36,8 +36,8 @@ sources:
 ### o1
 துதிகளுடன் கவிகளுடன்
 ~ Thuthigaludan kavigaludan
-தூய தூயனை நெருங்கிடுவோம் — நிகரே
-~ Thooya thooyanai nerungiduvom — Nigarae
+தூய தூயனை நெருங்கிடுவோம்
+~ Thooya thooyanai nerungiduvom
 
 ### c1
 
@@ -50,8 +50,8 @@ sources:
 ### o2
 ஆவியோடும் உண்மையோடும்
 ~ Aaviyodum unnmaiyodum
-ஆதி தேவனை வணங்கிடுவோம் — நிகரே
-~ Aathi thaevanai vanangiduvom — Nigarae
+ஆதி தேவனை வணங்கிடுவோம்
+~ Aathi thaevanai vanangiduvom
 
 ### c1
 
@@ -64,8 +64,8 @@ sources:
 ### o3
 இதினும் விலை பெரும் பொருளே
 ~ Ithinum vilai perum porulae
-இயேசு ஆண்டவர் திருவருளே — நிகரே
-~ Yesu aanndavar thiruvarulae — Nigarae
+இயேசு ஆண்டவர் திருவருளே
+~ Yesu aanndavar thiruvarulae
 
 ### c1
 
@@ -78,8 +78,8 @@ sources:
 ### o4
 மனிதனுக்காய் உயிர் கொடுத்தார்
 ~ Manithanukkaai uyir koduththaar
-மாளும் மாந்தரை மீட்டெடுத்தார் — நிகரே
-~ Maalum maantharai meetteduththaar — Nigarae
+மாளும் மாந்தரை மீட்டெடுத்தார்
+~ Maalum maantharai meetteduththaar
 
 ### c1
 
@@ -92,8 +92,8 @@ sources:
 ### o5
 அடங்கிடுமே அதற்றிடவே
 ~ Adangidumae athatridavae
-அக்கரை நாமும் சேர்ந்திடவே — நிகரே
-~ Akkarai naamum sernthidavae — Nigarae
+அக்கரை நாமும் சேர்ந்திடவே
+~ Akkarai naamum sernthidavae
 
 ### c1
 
@@ -106,7 +106,7 @@ sources:
 ### o6
 மறுபடியும் வருவேனென்றார்
 ~ Marupadiyum varuvaenendrar
-மாசந்தோஷ நாள் நெருங்கிடுதே — நிகரே
-~ Maasanthosha naal nerungiduthae — Nigarae
+மாசந்தோஷ நாள் நெருங்கிடுதே
+~ Maasanthosha naal nerungiduthae
 
 ### c1

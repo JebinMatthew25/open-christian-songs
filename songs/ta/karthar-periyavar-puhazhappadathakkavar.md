@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01765
 title: கர்த்தர் பெரியவர் புகழப்படத்தக்கவர்
 title_rom: Karthar Periyavar Puhazhappadathakkavar
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 29
 rights: copyrighted
@@ -12,6 +10,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1765
+artists:
+  - FMPB
 ---
 
 ### c1

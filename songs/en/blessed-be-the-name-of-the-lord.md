@@ -1,10 +1,10 @@
 ---
 spec: 1
 id: OCS-00975
-title: Blessed be the name of the Lord - Bilingual
+title: Blessed be the name of the Lord
 lang:
-  - ta
   - en
+  - ta
 sources:
   - mcruncher:975
 ---

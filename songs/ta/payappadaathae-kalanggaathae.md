@@ -4,7 +4,7 @@ id: OCS-02426
 title: பயப்படாதே கலங்காதே
 title_rom: Payappadaathae Kalanggaathae
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 sources:
   - mcruncher:2426
   - Https://Www.Youtube.Com/Watch?V=Nogc7xx4a4w

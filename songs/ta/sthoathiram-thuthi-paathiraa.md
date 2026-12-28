@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01734
 title: ஸ்தோத்திரம் துதி பாத்திரா
 title_rom: Sthoathiram Thuthi Paathiraa
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 5
   - Kristhava Aikkiya Geethanggal / 28
@@ -17,6 +15,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1734
+artists:
+  - FMPB
 ---
 
 ### c1

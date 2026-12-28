@@ -2,12 +2,12 @@
 spec: 1
 id: OCS-00008
 title: No other name but the name of Jesus
-authors:
-  - Don Moen
 youtube:
   - https://youtu.be/xYCGhuJK53k
 sources:
   - mcruncher:8
+artists:
+  - Don Moen
 ---
 
 ### v1

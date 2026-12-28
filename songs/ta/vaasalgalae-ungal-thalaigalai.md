@@ -4,7 +4,7 @@ id: OCS-02390
 title: வாசல்களே உங்கள் தலைகளை
 title_rom: Vaasalgalae Ungal Thalaigalai
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=hzX6zyzpahs
 sources:

@@ -4,7 +4,7 @@ id: OCS-02428
 title: கர்த்தரின் வருகை நெருங்கிடுதே
 title_rom: Karththarin Varugai Nerungkiduthae
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 sources:
   - mcruncher:2428
   - Https://Www.Youtube.Com/Watch?V=Hlu7hpmwoso

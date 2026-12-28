@@ -20,47 +20,47 @@ sources:
 ### v1
 நாதனே துங்க மெய் – வேதனே பொங்குநற்
 ~ Naathanae thungka mey – vaethanae pongkunatr
-காதலுடன் துய்ய – தூதர் தொழுஞ் செய்ய – பாதம்
-~ Kaathalutan thuyya – thoothar thozhunj cheyya – paatham
+காதலுடன் துய்ய – தூதர் தொழுஞ் செய்ய
+~ Kaathalutan thuyya – thoothar thozhunj cheyya
 
 ### c1
 
 ### v2
 சீறும் புயலினால் – வாரிதி பொங்கிடப்
 ~ Cheerum puyalinaal – vaarithi pongkitap
-பாரில் நடந்தாற்போல் – நீர்மேல் நடந்த உன் – பாதம்
-~ Paaril natanthaatrpoal – neermael natantha un – paatham
+பாரில் நடந்தாற்போல் – நீர்மேல் நடந்த உன்
+~ Paaril natanthaatrpoal – neermael natantha un
 
 ### c1
 
 ### v3
 வீசும் கமல் கொண்ட வாசனைத் தைலத்தை
 ~ Veesum kamal konta vaasanaith thailaththai
-ஆசையுடன் – மரி – பூசிப் பணிந்த பொற் – பாதம்
-~ Aachaiyutan – mari – poochip panintha potr – paatham
+ஆசையுடன் – மரி – பூசிப் பணிந்த பொற்
+~ Aachaiyutan – mari – poochip panintha potr
 
 ### c1
 
 ### v4
 போக்கிடமற்ற எம் ஆக்கினை யாவையும்
 ~ Poakkitamatrra em aakkinai yaavaiyum
-நீக்கிடவே மரந் – தூக்கி நடந்த நற் – பாதம்
-~ Neekkitavae maran – thookki natantha natr – paatham
+நீக்கிடவே மரந் – தூக்கி நடந்த நற்
+~ Neekkitavae maran – thookki natantha natr
 
 ### c1
 
 ### v5
 நானிலத்தோர் உயர் வான் நிலத் தேற வல்
 ~ Naanilaththoar uyar vaan nilath thaera val
-ஆணி துளைத்திடத் – தானே கொடுத்த உன் – பாதம்
-~ Aani thulaiththitath – thaanae kotuththa un – paatham
+ஆணி துளைத்திடத் – தானே கொடுத்த உன்
+~ Aani thulaiththitath – thaanae kotuththa un
 
 ### c1
 
 ### v6
 பாதம் அடைந்தவர்க் – காதரவாய்ப் பிர
 ~ Paatham atainthavark – kaatharavaayp pira
-சாதம் அருள் யேசு – நாதனே என்றும் உன் – பாதம்
-~ Saatham arul yaesu – naathanae enrum un – paatham
+சாதம் அருள் யேசு – நாதனே என்றும் உன்
+~ Saatham arul yaesu – naathanae enrum un
 
 ### c1

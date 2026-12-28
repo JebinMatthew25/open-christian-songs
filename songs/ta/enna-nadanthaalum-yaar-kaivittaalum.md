@@ -30,8 +30,10 @@ sources:
 ### c1
 இதயம் நிறைந்த நன்றி சொல்லுவேன்
 ~ Idhayam niraintha nandri solluvaen
-இரவும் பகலும் புகழ் பாடுவேன் - என்ன
+இரவும் பகலும் புகழ் பாடுவேன்
 ~ Iravum pagalum pugal paaduvaen
+
+### v1
 
 ### v2
 தேடி வந்தீரே தெரிந்து கொண்டீரே

@@ -5,6 +5,7 @@ title: எங்குமுள்ளோர் யாரும் சேர்�
 title_rom: Enggumulloar Yaarum Saernthu
 authors:
   - Emil Jebasingh
+artists:
   - FMPB
 books:
   - Seyalveerar Geethanggal / 12

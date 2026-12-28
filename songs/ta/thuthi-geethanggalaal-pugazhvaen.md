@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01736
 title: துதி கீதங்களால் புகழ்வேன்
 title_rom: Thuthi Geethanggalaal Pugazhvaen
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 8
   - TAC Song Book / 322
@@ -15,6 +13,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1736
+artists:
+  - FMPB
 ---
 
 ### c1

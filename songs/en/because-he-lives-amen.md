@@ -1,7 +1,9 @@
 ---
 spec: 1
 id: OCS-02260
-title: Because he Lives (Amen)
+title: Because he Lives
+aka:
+  - Amen
 youtube:
   - https://www.youtube.com/watch?v=PBvU7arNhQs
 sources:

@@ -3,8 +3,6 @@ spec: 1
 id: OCS-02217
 title: ஒருமுறைதான் வாழ்கிறேன்
 title_rom: Orumuraithaan Vaazhgiraen
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 236
 youtube:
@@ -14,6 +12,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:2217
+artists:
+  - FMPB
 ---
 
 ### c1

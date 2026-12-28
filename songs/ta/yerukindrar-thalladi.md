@@ -4,7 +4,7 @@ id: OCS-02351
 title: ஏறுகின்றார் தள்ளாடித்
 title_rom: Yerukindrar Thalladi
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=YVkxDeKFrp0
 sources:
@@ -32,8 +32,10 @@ sources:
 ### o1
 அந்தப் பிலாத்தும் கையைக் கழுவி
 ~ Anthap pilaaththum kaiyaik kaluvi
-ஆண்டவரை அனுப்புகின்றான் – ஏறு
-~ Aanndavarai anuppukintan - aeru
+ஆண்டவரை அனுப்புகின்றான்
+~ Aanndavarai anuppukintan
+
+### c1
 
 ### c3
 ஏறுகின்றார்
@@ -48,8 +50,10 @@ sources:
 ### o2
 இரத்தமும் நீரும் ஓடி வருதே
 ~ Iraththamum neerum oti varuthae
-இரட்சகரை நோக்கியே பார் – ஏறு
-~ Iratchakarai nokkiyae paar - aeru
+இரட்சகரை நோக்கியே பார்
+~ Iratchakarai nokkiyae paar
+
+### c1
 
 ### c3
 
@@ -62,8 +66,10 @@ sources:
 ### o3
 நேசிக்கின்றாயோ இயேசு நாதரை
 ~ Naesikindrayo Yesu naatharai
-நேசித்து வா குருசெடுத்தே – ஏறு
-~ Naesiththu vaa kuruseduththae - aeru
+நேசித்து வா குருசெடுத்தே
+~ Naesiththu vaa kuruseduththae
+
+### c1
 
 ### c3
 
@@ -76,8 +82,10 @@ sources:
 ### o4
 ஓடி ஒளியும் பேதுருவையும்
 ~ Odi oliyum paethuruvaiyum
-தேடி அன்பாய் நோக்குகின்றார் – ஏறு
-~ Thedi anbaai nokkukindar - aeru
+தேடி அன்பாய் நோக்குகின்றார்
+~ Thedi anbaai nokkukindar
+
+### c1
 
 ### c3
 
@@ -90,8 +98,10 @@ sources:
 ### o5
 காடியைப் போல் கசந்திருக்கும்
 ~ Kaadiyai pol kasanthirukkum
-கஷ்டங்களை அவரிடம் சொல் – ஏறு
-~ Kashdangalai avaridam sol - aeru
+கஷ்டங்களை அவரிடம் சொல்
+~ Kashdangalai avaridam sol
+
+### c1
 
 ### c3
 
@@ -104,7 +114,9 @@ sources:
 ### o6
 எருசலமே! எருசலமே!
 ~ Erusalamae! erusalamae!
-என்றழுதார் கண் கலங்க – ஏறு
-~ Entaluthaar kann kalanga – aeru
+என்றழுதார் கண் கலங்க
+~ Entaluthaar kann kalanga
+
+### c1
 
 ### c3

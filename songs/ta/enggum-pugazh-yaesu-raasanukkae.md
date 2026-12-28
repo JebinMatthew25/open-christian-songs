@@ -22,8 +22,10 @@ sources:
 ### c2
 உங்களையல்லவோ உண்மை வேதங் காக்கும்,
 ~ Unggalaiyallavoa Unmai Vaethang Kaakkum,
-உயர்வீரரெனப் பக்தர் ஓதுகிறார். - எங்கும்
-~ Uyarveerarenap Pakthar Oathukiraar. - Engum
+உயர்வீரரெனப் பக்தர் ஓதுகிறார்
+~ Uyarveerarenap Pakthar Oathukiraar.
+
+### c1
 
 ### v1
 ஆயிரத் தொருவர் ஆவிரல்லோ நீரும்
@@ -34,8 +36,8 @@ sources:
 ### o1
 தாயினும் மடங்கு சதம் அன்புடைய
 ~ Thaayinum Madangu Satham Anbudaiya
-சாமி யேசுவிக்கிதயம் தந்திடுவீர். - எங்கும்
-~ Saami Yaesuvikkithayam Thanthiduveer. - Engum
+சாமி யேசுவிக்கிதயம் தந்திடுவீர்
+~ Saami Yaesuvikkithayam Thanthiduveer.
 
 ### c1
 
@@ -48,8 +50,8 @@ sources:
 ### o2
 பல்வழி அலையும் பாதைதப்பினோரைப்
 ~ Palvazhi Alaiyum Paathaithappinoaraip
-பரிந்து திருப்ப நிதம் பார்த்திடுவீர். - எங்கும்
-~ Parinthu Thiruppa Nitham Paarththiduveer. - Engum
+பரிந்து திருப்ப நிதம் பார்த்திடுவீர்
+~ Parinthu Thiruppa Nitham Paarththiduveer.
 
 ### c1
 
@@ -62,8 +64,8 @@ sources:
 ### o3
 பாழுந்துர்க்குணமும் பாவச் செய்கையாவும்
 ~ Paazhunthurkkunamum Paavas Seykaiyaavum
-பறந்தோடப் பார்ப்பதுங்கள் பாரமன்றோ? - எங்கும்
-~ Paranthoadap Paarppathunggal Paaramandroa? - Engum
+பறந்தோடப் பார்ப்பதுங்கள் பாரமன்றோ?
+~ Paranthoadap Paarppathunggal Paaramandroa?
 
 ### c1
 
@@ -76,7 +78,7 @@ sources:
 ### o4
 கர்த்தரின் பாதத்தில் காலைமாலை தங்கிக்
 ~ Karththarin Paathaththil Kaalaimaalai Thangkik
-கருணை நிறை வசனம் கற்றிடுவீர். - எங்கும்
-~ Karunai Nirai Vasanam Katrriduveer. - Engum
+கருணை நிறை வசனம் கற்றிடுவீர்
+~ Karunai Nirai Vasanam Katrriduveer.
 
 ### c1

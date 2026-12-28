@@ -3,8 +3,6 @@ spec: 1
 id: OCS-02235
 title: வாழ்வின் முதன்மை இயேசுவுக்கு
 title_rom: Vaazhvin Muthanmai Yaesuvukku
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 242
 tags:
@@ -16,6 +14,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:2235
+artists:
+  - FMPB
 ---
 
 ### v1

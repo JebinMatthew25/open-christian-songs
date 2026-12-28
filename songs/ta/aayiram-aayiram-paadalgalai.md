@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01590
 title: ஆயிரம் ஆயிரம் பாடல்களை
 title_rom: Aayiram Aayiram Paadalgalai
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 53
   - Kristhava Aikkiya Geethanggal / 21
@@ -15,6 +13,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1590
+artists:
+  - FMPB
 ---
 
 ### v1

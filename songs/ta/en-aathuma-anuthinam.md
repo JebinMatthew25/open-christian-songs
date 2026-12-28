@@ -4,7 +4,7 @@ id: OCS-02365
 title: என் ஆத்துமா அனுதினமும்
 title_rom: En Aathuma Anuthinam
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 tags:
   - fellowship
 youtube:

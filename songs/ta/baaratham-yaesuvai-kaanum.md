@@ -3,8 +3,6 @@ spec: 1
 id: OCS-02177
 title: நம் பாரதம் இயேசுவைக் காணும்
 title_rom: Baaratham Yaesuvai Kaanum
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 210
 rights: copyrighted
@@ -12,6 +10,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:2177
+artists:
+  - FMPB
 ---
 
 ### c1

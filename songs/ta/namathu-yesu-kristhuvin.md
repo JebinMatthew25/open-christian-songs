@@ -4,7 +4,7 @@ id: OCS-02366
 title: நமது இயேசு கிறிஸ்துவின் நாமம்
 title_rom: Namathu Yesu Kristhuvin
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 tags:
   - fellowship
 youtube:

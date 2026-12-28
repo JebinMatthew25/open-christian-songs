@@ -3,8 +3,6 @@ spec: 1
 id: OCS-02249
 title: எந்தன் நாவில் புதுப்பாட்டு
 title_rom: Enthan Naavil Puthupaattu
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 26
   - TAC Song Book / 327
@@ -16,6 +14,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:2249
+artists:
+  - FMPB
 ---
 
 ### i1

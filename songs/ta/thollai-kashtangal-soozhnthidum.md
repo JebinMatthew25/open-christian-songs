@@ -5,6 +5,7 @@ title: தொல்லை கஷ்டங்கள் சூழ்ந்தி�
 title_rom: Thollai Kashtangal Soozhnthidum
 authors:
   - D.G.S Dinakaran
+artists:
   - FMPB
 books:
   - Seyalveerar Geethanggal / 183

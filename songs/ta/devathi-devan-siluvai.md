@@ -4,7 +4,7 @@ id: OCS-02381
 title: தேவாதி தேவன் சிலுவை
 title_rom: Devathi Devan Siluvai
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=ko8gWFxyARw
 sources:

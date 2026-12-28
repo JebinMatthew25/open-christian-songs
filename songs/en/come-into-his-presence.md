@@ -2,10 +2,10 @@
 spec: 1
 id: OCS-02282
 title: Come Into His Presence
-authors:
-  - Don Moen
 sources:
   - mcruncher:2282
+artists:
+  - Don Moen
 ---
 
 ### c1

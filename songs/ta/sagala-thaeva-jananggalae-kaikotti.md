@@ -4,7 +4,7 @@ id: OCS-02400
 title: சகல தேவ ஜனங்களே கைகொட்டி
 title_rom: Sagala Thaeva Jananggalae Kaikotti
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=_EqlUsVoz8M
 sources:

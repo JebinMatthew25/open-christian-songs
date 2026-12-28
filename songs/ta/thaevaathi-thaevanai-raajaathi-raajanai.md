@@ -4,7 +4,7 @@ id: OCS-02414
 title: தேவாதி தேவனை ராஜாதி ராஜனை
 title_rom: Thaevaathi Thaevanai Raajaathi Raajanai
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=pSoFq4tX22g
 sources:

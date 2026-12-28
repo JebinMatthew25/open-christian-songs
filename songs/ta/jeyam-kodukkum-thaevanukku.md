@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01851
 title: ஜெயம் கொடுக்கும் தேவனுக்கு
 title_rom: Jeyam Kodukkum Thaevanukku
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 71
 youtube:
@@ -14,6 +12,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1851
+artists:
+  - FMPB
 ---
 
 ### c1

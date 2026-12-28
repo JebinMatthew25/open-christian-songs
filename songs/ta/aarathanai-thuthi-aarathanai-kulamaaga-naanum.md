@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01823
 title: ஆராதனை துதி ஆராதனை (குளமாக நானும்)
 title_rom: Aarathanai Thuthi Aarathanai
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 69
 rights: copyrighted
@@ -12,6 +10,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1823
+artists:
+  - FMPB
 ---
 
 ### c1

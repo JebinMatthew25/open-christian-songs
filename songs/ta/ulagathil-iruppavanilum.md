@@ -3,8 +3,6 @@ spec: 1
 id: OCS-02157
 title: உலகத்தில் இருப்பவனிலும்
 title_rom: Ulagathil Iruppavanilum
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 189
 rights: copyrighted
@@ -12,6 +10,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:2157
+artists:
+  - FMPB
 ---
 
 ### c1

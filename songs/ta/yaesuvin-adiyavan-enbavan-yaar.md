@@ -3,8 +3,6 @@ spec: 1
 id: OCS-02220
 title: இயேசுவின் அடியவன் என்பவன் யார்
 title_rom: Yaesuvin Adiyavan Enbavan Yaar
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 239
 tags:
@@ -14,6 +12,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:2220
+artists:
+  - FMPB
 ---
 
 ### c1

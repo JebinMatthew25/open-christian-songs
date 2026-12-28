@@ -58,8 +58,8 @@ sources:
 ~ Kanneer thudaikkum kaarunyamae
 மன்னித்து மறக்கும் தாயுள்ளமே
 ~ Manniththu marakkum thaayullamae
-விண்ணக பேரின்பமே – அப்பா
-~ Vinnaga paerinpamae – appaa
+விண்ணக பேரின்பமே
+~ Vinnaga paerinpamae
 
 ### c1
 

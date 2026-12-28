@@ -1,10 +1,13 @@
 ---
 spec: 1
 id: OCS-02484
-title: I have decided to follow Jesus (Yaesuvin Pinnae)
+title: I have decided to follow Jesus
+aka:
+  - Yaesuvin Pinnae
+  - No turning back Yesuvin Pinne
 lang:
-  - ta
   - en
+  - ta
 tags:
   - sunday-school
 youtube:

@@ -3,8 +3,6 @@ spec: 1
 id: OCS-02149
 title: வெள்ளை புறாவே
 title_rom: Vellai Puraavae
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 179
 tags:
@@ -15,6 +13,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:2149
+artists:
+  - FMPB
 ---
 
 ### c1

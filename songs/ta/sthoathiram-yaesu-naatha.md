@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01548
 title: ஸ்தோத்திரம் இயேசு நாதா
 title_rom: Sthoathiram Yaesu Naatha
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 15
   - Kristhava Aikkiya Geethanggal / 29
@@ -17,6 +15,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1548
+artists:
+  - FMPB
 ---
 
 ### v1

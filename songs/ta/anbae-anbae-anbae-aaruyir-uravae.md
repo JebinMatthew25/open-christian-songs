@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01738
 title: அன்பே அன்பே அன்பே ஆருயிர்
 title_rom: Anbae Anbae Anbae Aaruyir Uravae
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 10
   - TAC Song Book / 273
@@ -15,6 +13,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1738
+artists:
+  - FMPB
 ---
 
 ### c1

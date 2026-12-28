@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01912
 title: தேவா எழுப்புதல் தாரும்
 title_rom: Thaevaa Ezhupputhal Thaarum
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 108
 tags:
@@ -15,6 +13,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1912
+artists:
+  - FMPB
 ---
 
 ### c1

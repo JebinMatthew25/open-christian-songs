@@ -2,6 +2,8 @@
 spec: 1
 id: OCS-00086
 title: Thank You for the Cross The Mighty Cross
+aka:
+  - We are so amazed
 youtube:
   - https://youtu.be/A5O_RraoVIw
 sources:

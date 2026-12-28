@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01591
 title: ஆனந்தமாக அன்பரைப் பாடுவேன்
 title_rom: Aananthamaaga Anbarai Paaduvaen
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 65
 youtube:
@@ -14,6 +12,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1591
+artists:
+  - FMPB
 ---
 
 ### v1

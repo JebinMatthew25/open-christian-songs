@@ -4,7 +4,7 @@ id: OCS-02347
 title: சிலுவை சுமந்த உருவம்
 title_rom: Siluvai Sumantha Uruvam
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 tags:
   - salvation
 youtube:

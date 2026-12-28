@@ -2,12 +2,12 @@
 spec: 1
 id: OCS-02259
 title: Anchor
-authors:
-  - Hillsong Worship
 youtube:
   - https://www.youtube.com/watch?v=uDkxyIraLAw
 sources:
   - mcruncher:2259
+artists:
+  - Hillsong Worship
 ---
 
 ### v1

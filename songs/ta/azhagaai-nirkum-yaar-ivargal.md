@@ -28,8 +28,8 @@ sources:
 ~ Ainthu thaalanthoa upayoakiththoar
 சிறிதானதோ, பெரிதானதோ பெற்ற பணி
 ~ Chirithaanathoa, perithaanathoa petrra pani
-செய்து முடித்தோர் – அழகாய்
-~ Cheythu mudiththoar – azhakaay
+செய்து முடித்தோர்
+~ Cheythu mudiththoar
 
 ### c1
 
@@ -40,8 +40,8 @@ sources:
 ~ Karththar anpaip pakirnthavarkal
 உயர்வினிலும் தாழ்வினிலும்
 ~ Uyarvinilum thaazhvinilum
-ஊக்கமாக ஜெபித்தவர்கள் – அழகாய்
-~ Ookkamaaka jepiththavarkal – azhakaay
+ஊக்கமாக ஜெபித்தவர்கள்
+~ Ookkamaaka jepiththavarkal
 
 ### c1
 
@@ -52,8 +52,8 @@ sources:
 ~ Laasaru poanru ninravarkal
 யாசித்தாலும், போஷித்தாலும்
 ~ Yaachiththaalum, poashiththaalum
-விசுவாசத்தைக் காத்தவர்கள் – அழகாய்
-~ Visuvaasaththaik kaaththavarkal – azhakaay
+விசுவாசத்தைக் காத்தவர்கள்
+~ Visuvaasaththaik kaaththavarkal
 
 ### c1
 
@@ -64,8 +64,8 @@ sources:
 ~ Ellaa mozhiyum paesum makkalaam
 சிலுவையின் கீழ் இயேசு இரத்தத்தால்
 ~ Chiluvaiyin keezh Yaesu iraththaththaal
-சீர் போராட்டம் செய்து முடித்தோர் – அழகாய்
-~ Cheer poaraattam cheythu mutiththoar – azhakaay
+சீர் போராட்டம் செய்து முடித்தோர்
+~ Cheer poaraattam cheythu mutiththoar
 
 ### c1
 
@@ -76,8 +76,8 @@ sources:
 ~ Vellaik kuruththaam oalai pidiththu
 ஆர்ப்பரிப்பார் சிங்காசனம் முன்பு
 ~ Aarpparippaar chingkaasanam munpu
-ஆட்டுக்குட்டிக்கே மகிமையென்று – அழகாய்
-~ Aattukkuttikkae makimaiyenru – azhakaay
+ஆட்டுக்குட்டிக்கே மகிமையென்று
+~ Aattukkuttikkae makimaiyenru
 
 ### c1
 
@@ -88,8 +88,8 @@ sources:
 ~ Ini ivarkal thaakamataiyaar
 வெயிலாகிலும், அனலாகிலும்
 ~ Veyilaakilum, analaakilum
-வேதனையை அளிப்பதில்லை – அழகாய்
-~ Vaethanaiyai alippathillai – azhakaay
+வேதனையை அளிப்பதில்லை
+~ Vaethanaiyai alippathillai
 
 ### c1
 
@@ -100,7 +100,7 @@ sources:
 ~ Ara akatrrith thutaiththituvaar
 அழைத்துச் செல்வார் இன்ப ஊற்றுக்கே
 ~ Azhaiththuch chelvaar inpa ootrrukkae
-அள்ளிப் பருக இயேசு தாமே – அழகாய்
-~ Allip paruka iyaesu thaamae – azhakaay
+அள்ளிப் பருக இயேசு தாமே
+~ Allip paruka iyaesu thaamae
 
 ### c1

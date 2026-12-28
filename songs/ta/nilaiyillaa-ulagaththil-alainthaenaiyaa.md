@@ -4,7 +4,7 @@ id: OCS-02412
 title: நிலையில்லா உலகத்தில் அலைந்தேனையா
 title_rom: Nilaiyillaa Ulagaththil Alainthaenaiyaa
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=xGaDS4C2gzk
 sources:
@@ -26,7 +26,7 @@ sources:
 ### o1
 மடிந்திடும் என்னைக் கண்டு விரைந்தென்னருகில் வந்து
 ~ Madinthidum Ennaik Kandu Virainthennarukil Vanthu
-மனதுருகினீரே ஐயா - என் மேல் - நிலை
+மனதுருகினீரே ஐயா - என் மேல்
 ~ Manathurukineerae Aiyaa - En Mael -
 
 ### c1
@@ -40,8 +40,8 @@ sources:
 ### o2
 இனிய உன் சத்தம் கேட்டேன் கொடிய என் குணம் விட்டேன்
 ~ Iniya Un Saththam Kaetdaen Kodiya En Kunam Vitdaen
-இனிமேல் என் துணை நீரையா - பூவில் - நிலை
-~ Inimael En Thunai Neeraiyaa - Poovil - Nilai
+இனிமேல் என் துணை நீரையா - பூவில்
+~ Inimael En Thunai Neeraiyaa - Poovil
 
 ### c1
 
@@ -68,8 +68,8 @@ sources:
 ### o4
 பலவித இன்னல் கண்டும் சிலவேளை சிட்சை வந்ததும்
 ~ Palavitha Innal Kandum Silavaelai Sitsai Vanthathum
-பதராமல் பொறுப்பேனையா - இன்னும் - நிலை
-~ Patharaamal Poruppaenaiyaa - Innum - Nilai
+பதராமல் பொறுப்பேனையா - இன்னும்
+~ Patharaamal Poruppaenaiyaa - Innum
 
 ### c1
 
@@ -82,8 +82,8 @@ sources:
 ### o5
 விசுவாசப் பிரயாணத்தை தொடங்கின தினமுதல்
 ~ Visuvaasap Pirayaanaththai Thodangkina Thinamuthal
-விசுவாசம் பெருகுதையா - என்னில் - நிலை
-~ Visuvaasam Perukuthaiyaa - Ennil - Nilai
+விசுவாசம் பெருகுதையா - என்னில்
+~ Visuvaasam Perukuthaiyaa - Ennil
 
 ### c1
 
@@ -96,8 +96,8 @@ sources:
 ### o6
 எனக்கிந்த அனுபவம் அளித்திட திரும்பவும்
 ~ Enakkintha Anupavam Aliththida Thirumpavum
-தினம் ஜெபம் செய்கின்றேனையா ஶி தேவா - நிலை
-~ Thinam Jepam Seykinraenaiyaa ஶ்I Thaevaa - Nilai
+தினம் ஜெபம் செய்கின்றேனையா ஶி தேவா
+~ Thinam Jepam Seykinraenaiyaa ஶ்I Thaevaa
 
 ### c1
 
@@ -110,7 +110,7 @@ sources:
 ### o7
 கடைசி முடிவு நாளில் மறவாதீர் என்னை நாதா
 ~ Kadaisi Mudivu Naalil Maravaatheer Ennai Naathaa
-கனிவாய் வேண்டுகின்றேனையா - இப்போ - நிலை
-~ Kanivaay Vaendukinraenaiyaa - Ippoa - Nilai
+கனிவாய் வேண்டுகின்றேனையா - இப்போ
+~ Kanivaay Vaendukinraenaiyaa - Ippoa
 
 ### c1

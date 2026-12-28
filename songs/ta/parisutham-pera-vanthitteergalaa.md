@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01979
 title: பரிசுத்தம் பெற வந்திட்டீர்களா?
 title_rom: Parisutham Pera Vanthitteergalaa
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 162
 tags:
@@ -16,6 +14,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1979
+artists:
+  - FMPB
 ---
 
 ### v1

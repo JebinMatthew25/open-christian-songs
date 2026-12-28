@@ -5,7 +5,7 @@ title: ஆதியிலே வார்த்தை நீரே
 title_rom: Aathiyilae Vaarthai Neerae
 aka:
   - What a Beautiful Name
-authors:
+artists:
   - Hillsong Worship
 tags:
   - praise

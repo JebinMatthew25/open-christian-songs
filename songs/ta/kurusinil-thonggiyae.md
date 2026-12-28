@@ -34,8 +34,10 @@ sources:
 ### o1
 திருக்கரங் கால்களில் ஆணிகளடித்தார்,
 ~ Thirukkarang Kaalgalil Aanigaladiththaar,
-சேனைத்திரள் சூழ. - குருசினில்
-~ Saenaiththiral Soozha. - Kurusinil
+சேனைத்திரள் சூழ
+~ Saenaiththiral Soozha.
+
+### c1
 
 ### v2
 பாதகர் நடுவில் பாவியினேசன்
@@ -46,8 +48,10 @@ sources:
 ### o2
 பாதகர் பரிகாசங்கள் பண்ணிப்
 ~ Paathagar Parigaasanggal Pannip
-படுத்திய கொடுமைதனை. - குருசினில்
-~ Paduththiya Kodumaithanai. - Kurusinil
+படுத்திய கொடுமைதனை
+~ Paduththiya Kodumaithanai.
+
+### c1
 
 ### v3
 சந்திரசூரிய சகல வான் சேனைகள்
@@ -58,8 +62,10 @@ sources:
 ### o3
 சுந்தர மைந்த னுயிர் விடுகாட்சியால்
 ~ Sunthara Maintha Nuyir Vidugaatchiyaal
-துடிக்கா நெஞ்சுண்டோ? - குருசினில்
-~ Thudikkaa Nenjundoa? - Kurusinil
+துடிக்கா நெஞ்சுண்டோ?
+~ Thudikkaa Nenjundoa?
+
+### c1
 
 ### v4
 ஈட்டியால் சேவகன் எட்டியே குத்த
@@ -70,8 +76,10 @@ sources:
 ### o4
 தீட்டிய திட்சைக் குருதியும் ஜலமும்
 ~ Theettiya Thitsaik Kuruthiyum Jalamum
-திறந்தூறோடுது, பார்; - குருசினில்
-~ Thiranthooroaduthu, Paar; - Kurusinil
+திறந்தூறோடுது, பார்;
+~ Thiranthooroaduthu, Paar;
+
+### c1
 
 ### v5
 எருசலேம் மாதே, மறுகி நீயழுது
@@ -82,5 +90,8 @@ sources:
 ### o5
 எருசலையதிபன் இள மணவாளன்
 ~ Erusalaiyathipan Ila Manavaalan
-எடுத்த கோல மிதோ? - குருசினில்
-~ Eduththa Koala Mithoa? - Kurusinil
+எடுத்த கோல மிதோ?
+~ Eduththa Koala Mithoa?
+
+### c1
+

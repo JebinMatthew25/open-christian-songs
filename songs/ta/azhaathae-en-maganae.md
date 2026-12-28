@@ -4,7 +4,7 @@ id: OCS-02436
 title: அழாதே என் மகனே
 title_rom: Azhaathae En Maganae
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 sources:
   - mcruncher:2436
   - Https://Www.Youtube.Com/Watch?V=8_Ui9rNiGuQ

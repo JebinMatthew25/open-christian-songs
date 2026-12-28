@@ -34,10 +34,12 @@ sources:
 ### c1
 
 ### v1
-பயப்படாதே நீ மனமே -நான்
-~ Payappadaathae nee manamae - naan
+பயப்படாதே நீ மனமே
+~ Payappadaathae nee manamae
 காத்திடுவேன் உன்னை தினமே
 ~ Kaathiduvaen unnai thinamae
+
+### c1
 
 ### o1
 அற்புதங்கள் நான் செய்திடுவேன்
@@ -48,10 +50,12 @@ sources:
 ### c1
 
 ### v2
-திகையாதே கலங்காதே மனமே - நான்
-~ Thikaiyaathae kalangkaathae manamae - naan
+திகையாதே கலங்காதே மனமே
+~ Thikaiyaathae kalangkaathae manamae
 உன்னுடனிருக்க பயமேன்
 ~ Unnudanirukka payamaen
+
+### c1
 
 ### o2
 கண்ணீர் யாவையும் துடைத்திடுவேன்
@@ -62,10 +66,12 @@ sources:
 ### c1
 
 ### v3
-அனுதினம் என்னைத் தேடிடுவாய் - நான்
-~ Anuthinam ennaith thaediduvaai - naan
+அனுதினம் என்னைத் தேடிடுவாய்
+~ Anuthinam ennaith thaediduvaai
 அளித்திடும் பெலனைப் பெற்றிடுவாய்
 ~ Aliththidum pelanaip pettriduvaai
+
+### c1
 
 ### o3
 அத்திமரம் போல் செழித்திடுவாய்

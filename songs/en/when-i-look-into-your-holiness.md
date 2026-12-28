@@ -3,8 +3,8 @@ spec: 1
 id: OCS-00906
 title: When I Look Into Your Holiness
 lang:
-  - ta
   - en
+  - ta
 sources:
   - mcruncher:906
 ---

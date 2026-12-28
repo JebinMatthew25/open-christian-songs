@@ -4,7 +4,7 @@ id: OCS-01776
 title: எந்தன் அன்புள்ள ஆண்டவர் இயேசுவே நான்
 title_rom: Enthan Anbulla Aandavar Yaesuvae Naan
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 books:
   - Seyalveerar Geethanggal / 31
   - TAC Song Book / 257

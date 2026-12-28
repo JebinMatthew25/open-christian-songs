@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01546
 title: ஜெபத்தைக் கேட்கும் எங்கள் தேவா
 title_rom: Jebathai Kaetkum Enggal Thaevaa
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 83
   - TAC Song Book / 287
@@ -15,6 +13,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1546
+artists:
+  - FMPB
 ---
 
 ### v1

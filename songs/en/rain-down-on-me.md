@@ -2,12 +2,12 @@
 spec: 1
 id: OCS-02176
 title: Rain down on me
-authors:
-  - Hillsong Worship
 youtube:
   - https://www.youtube.com/watch?v=gMl6AxDi5nA
 sources:
   - mcruncher:2176
+artists:
+  - Hillsong Worship
 ---
 
 ### v1

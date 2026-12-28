@@ -2,10 +2,10 @@
 spec: 1
 id: OCS-02296
 title: All We Like Sheep
-authors:
-  - Don Moen
 sources:
   - mcruncher:2296
+artists:
+  - Don Moen
 ---
 
 ### v1

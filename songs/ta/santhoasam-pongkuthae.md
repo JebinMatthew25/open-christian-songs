@@ -3,12 +3,12 @@ spec: 1
 id: OCS-01582
 title: சந்தோஷம் பொங்குதே
 title_rom: Santhoasam Pongkuthae
-authors:
-  - FMPB
 youtube:
   - https://www.youtube.com/watch?v=K5BEYMfFdIU
 sources:
   - mcruncher:1582
+artists:
+  - FMPB
 ---
 
 ### c1

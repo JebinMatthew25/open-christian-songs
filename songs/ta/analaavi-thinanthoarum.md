@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01907
 title: அனலாவி தினந்தோறும்
 title_rom: Analaavi Thinanthoarum
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 103
 tags:
@@ -15,6 +13,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1907
+artists:
+  - FMPB
 ---
 
 ### c1

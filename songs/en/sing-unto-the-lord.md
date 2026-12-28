@@ -1,10 +1,13 @@
 ---
 spec: 1
 id: OCS-00972
-title: Sing Unto the Lord/I will celebrate
+title: Sing Unto the Lord
+aka:
+  - I will celebrate
+  - Sing Unto the Lord - medley
 lang:
-  - ta
   - en
+  - ta
 sources:
   - mcruncher:972
 ---

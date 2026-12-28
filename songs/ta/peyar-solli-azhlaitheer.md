@@ -4,7 +4,7 @@ id: OCS-02369
 title: பெயர் சொல்லி அழைத்தீர்
 title_rom: Peyar Solli Azhlaitheer
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 sources:
   - mcruncher:2369
 ---

@@ -39,8 +39,8 @@ sources:
 ### o1
 தாரணி யிலே மனுடவ
 ~ Thaarani Yilae Manudava
-தாரம் ஆயினார். - வாரும்
-~ Thaaram Aayinaar. - Vaarum
+தாரம் ஆயினார்
+~ Thaaram Aayinaar.
 
 ### c1
 
@@ -55,8 +55,8 @@ sources:
 ### o2
 மாட்சி உற வேண்டியே
 ~ Maatchi Ura Vaendiyae
-அவர் தாழ்ச்சி ஆயினார். - வாரும்
-~ Avar Thaazhssi Aayinaar. - Vaarum
+அவர் தாழ்ச்சி ஆயினார்
+~ Avar Thaazhssi Aayinaar.
 
 ### c1
 
@@ -71,8 +71,8 @@ sources:
 ### o3
 நம் உயிரை மீட்கவே
 ~ Nam Uyirai Meetkavae
-அவர் தம் உயிர் விட்டார். - வாரும்
-~ Avar Tham Uyir Vittaar. - Vaarum
+அவர் தம் உயிர் விட்டார்
+~ Avar Tham Uyir Vittaar.
 
 ### c1
 
@@ -87,8 +87,8 @@ sources:
 ### o4
 மண்டலத்தி னின்றுயிர்த் தவர்
 ~ Mandalaththi Ninruyirth Thavar
-விண்டலஞ் சென்றார். - வாரும்
-~ Vindalanj Senraar. - Vaarum
+விண்டலஞ் சென்றார்
+~ Vindalanj Senraar.
 
 ### c1
 
@@ -103,8 +103,8 @@ sources:
 ### o5
 பட்சம் வைத் துறும்
 ~ Patsam Vaith Thurum
-தொழும்பரை ரட்சை செய்கிறார். - வாரும்
-~ Thozhumparai Ratsai Seykiraar. - Vaarum
+தொழும்பரை ரட்சை செய்கிறார்
+~ Thozhumparai Ratsai Seykiraar.
 
 ### c1
 

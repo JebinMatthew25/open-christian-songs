@@ -2,12 +2,12 @@
 spec: 1
 id: OCS-00037
 title: This is our God
-authors:
-  - Hillsong Worship
 youtube:
   - https://youtu.be/qT6czqPgJ5s
 sources:
   - mcruncher:37
+artists:
+  - Hillsong Worship
 ---
 
 ### v1

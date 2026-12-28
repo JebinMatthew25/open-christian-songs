@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01970
 title: கல்வாரி மாமலைமேல் கை கால்கள்
 title_rom: Kalvaari Maamalaimael
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 151
 tags:
@@ -16,6 +14,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1970
+artists:
+  - FMPB
 ---
 
 ### v1

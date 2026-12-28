@@ -1,13 +1,13 @@
 ---
 spec: 1
 id: OCS-02262
-title: I Surrender (Hillsong)
-authors:
-  - Hillsong Worship
+title: I Surrender
 youtube:
   - https://www.youtube.com/watch?v=jgsqfjRslzA
 sources:
   - mcruncher:2262
+artists:
+  - Hillsong Worship
 ---
 
 ### v1

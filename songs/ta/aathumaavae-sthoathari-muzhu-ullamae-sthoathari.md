@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01795
 title: ஆத்துமாவே ஸ்தோத்தரி
 title_rom: Aathumaavae Sthoathari Muzhu Ullamae Sthoathari
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 42
 youtube:
@@ -14,6 +12,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1795
+artists:
+  - FMPB
 ---
 
 ### c1

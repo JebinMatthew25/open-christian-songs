@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01541
 title: இயேசு என்ற திரு நாமத்திற்கு
 title_rom: Yaesu Endra Thiru Naamathirkku
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 51
   - TAC Song Book / 255
@@ -16,6 +14,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1541
+artists:
+  - FMPB
 ---
 
 ### c1

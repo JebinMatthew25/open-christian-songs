@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01937
 title: ஒரு நாளில் பாவியாய் அலைந்தேன்
 title_rom: Oru Naalil Paaviyaai Alainthaen
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 126
 rights: copyrighted
@@ -12,6 +10,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1937
+artists:
+  - FMPB
 ---
 
 ### v1

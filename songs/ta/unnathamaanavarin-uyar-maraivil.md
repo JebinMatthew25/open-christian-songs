@@ -4,7 +4,7 @@ id: OCS-01525
 title: உன்னதமானவரின் உயர் மறைவில்
 title_rom: Unnathamaanavarin Uyar Maraivil
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 books:
   - Seyalveerar Geethanggal / 198
   - TAC Song Book / 276

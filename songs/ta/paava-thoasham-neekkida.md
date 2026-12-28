@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01952
 title: பாவ தோஷம் நீக்கிட
 title_rom: Paava Thoasham Neekkida
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 132
 tags:
@@ -15,6 +13,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1952
+artists:
+  - FMPB
 ---
 
 ### v1

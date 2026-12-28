@@ -4,7 +4,7 @@ id: OCS-02404
 title: எந்தன் கிருபை உனக்கு போதும்
 title_rom: Enthan Kirubai Unaku Poethum
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=ZjClsu2NrpY
 sources:

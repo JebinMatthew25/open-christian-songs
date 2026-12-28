@@ -25,8 +25,10 @@ sources:
 ~ Sollungappa senjudaraen
 
 ### c2
-இயேசப்பா இயேசப்பா-என்னப்பா
-~ Yesappa yesappa – yennappaa
+இயேசப்பா இயேசப்பா
+~ Yesappa yesappa
+
+### c1
 
 ### v1
 உங்க ஆசை தான் எனது ஆசை

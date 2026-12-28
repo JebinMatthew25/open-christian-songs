@@ -30,8 +30,8 @@ sources:
 ### o1
 ஐயையா, இப்போ தென்மேல் இரங்கி-வெகு
 ~ Aiyaiyaa, Ippoa Thenmael Irangki-Veku
-அவசியம் வரவேணும், தேவாவி! - ஐயையா
-~ Avasiyam Varavaenum, Thaevaavi! - Aiyaiyaa
+அவசியம் வரவேணும், தேவாவி!
+~ Avasiyam Varavaenum, Thaevaavi!
 
 ### c1
 
@@ -44,8 +44,10 @@ sources:
 ### o2
 தினமும் வந்து வழி நடத்தும்,-ஞான
 ~ Thinamum Vanthu Vazhi Nadathum,-Nyaana
-தீபமே, உன்னத தேவாவி! - ஐயையா
-~ Theepamae, Unnatha Thaevaavi! - Aiyaiyaa
+தீபமே, உன்னத தேவாவி!
+~ Theepamae, Unnatha Thaevaavi!
+
+### c1
 
 ### o1
 
@@ -60,8 +62,8 @@ sources:
 ### o3
 வாகான[1] சுத்த மனம் தருவீர்,-நீர்
 ~ Vaagaana[1] Suththa Manam Tharuveer,-Neer
-வல்லவராகிய தேவாவி. - ஐயையா
-~ Vallavaraakiya Thaevaavi. - Aiyaiyaa
+வல்லவராகிய தேவாவி
+~ Vallavaraakiya Thaevaavi.
 
 ### c1
 
@@ -74,8 +76,8 @@ sources:
 ### o4
 சத்திய வேதப்படி நடக்க,-என்னைத்
 ~ Saththiya Vaethappadi Nadakka,-Ennaith
-தாங்கி நடத்திடும், தேவாவி! - ஐயையா
-~ Thaangki Nadaththidum, Thaevaavi! - Aiyaiyaa
+தாங்கி நடத்திடும், தேவாவி!
+~ Thaangki Nadaththidum, Thaevaavi!
 
 ### c1
 
@@ -88,8 +90,8 @@ sources:
 ### o5
 இன்ப மிகு மெய்ச் சமாதானம்,-இவை
 ~ Inpa Miku Meys Samaathaanam,-Ivai
-யாவும் தருவீரே, தேவாவி! - ஐயையா
-~ Yaavum Tharuveerae, Thaevaavi! - Aiyaiyaa
+யாவும் தருவீரே, தேவாவி!
+~ Yaavum Tharuveerae, Thaevaavi!
 
 ### c1
 
@@ -102,7 +104,7 @@ sources:
 ### o6
 மாசில்லாத் துய்யனே, வந்துதவும்;-நீர்
 ~ Maasillaath Thuyyanae, Vanthuthavum;-Neer
-வராமல் தீராதே, தேவாவி! - ஐயையா
-~ Varaamal Theeraathae, Thaevaavi! - Aiyaiyaa
+வராமல் தீராதே, தேவாவி!
+~ Varaamal Theeraathae, Thaevaavi!
 
 ### c1

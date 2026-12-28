@@ -4,7 +4,7 @@ id: OCS-02423
 title: இயேசுவை துதியுங்கள் இவர் நல்லவர்
 title_rom: Yaesuvai Thuthiyunggal Ivar Nallavar
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=c04pO3OB4MI
 sources:

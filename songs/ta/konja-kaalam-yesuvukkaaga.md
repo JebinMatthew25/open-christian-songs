@@ -4,7 +4,7 @@ id: OCS-02441
 title: கொஞ்ச காலம் இயேசுவுக்காக
 title_rom: Konja Kaalam Yesuvukkaaga
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=Jeaz7C_rWIQ
 sources:

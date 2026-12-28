@@ -2,9 +2,11 @@
 spec: 1
 id: OCS-02151
 title: Shout For Joy, Hallelujah
+aka:
+  - Thuthithuduvom Hallelujah
 lang:
-  - ta
   - en
+  - ta
 sources:
   - mcruncher:2151
 ---

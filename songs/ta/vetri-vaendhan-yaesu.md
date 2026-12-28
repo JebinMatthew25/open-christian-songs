@@ -4,7 +4,7 @@ id: OCS-02373
 title: வெற்றி வேந்தன் இயேசு
 title_rom: Vetri Vaendhan Yaesu
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=igO4pHi1DAU
 sources:

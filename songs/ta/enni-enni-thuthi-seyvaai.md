@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01542
 title: எண்ணி எண்ணி துதி செய்வாய்
 title_rom: Enni Enni Thuthi Seyvaai
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 61
 youtube:
@@ -14,6 +12,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1542
+artists:
+  - FMPB
 ---
 
 ### c1

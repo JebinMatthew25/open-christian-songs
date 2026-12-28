@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01502
 title: அடைக்கலமே உமதடிமை நானே
 title_rom: Adaikkalamae Umathadimai Naanae
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 168
 youtube:
@@ -14,6 +12,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1502
+artists:
+  - FMPB
 ---
 
 ### c1

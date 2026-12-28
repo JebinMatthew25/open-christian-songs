@@ -4,7 +4,7 @@ id: OCS-02223
 title: துதித்துப் பாடிட பாத்திரமே
 title_rom: Thuthithu Paadida Paathiramae
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 books:
   - Seyalveerar Geethanggal / 20
   - TAC Song Book / 270

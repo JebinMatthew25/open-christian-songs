@@ -30,8 +30,8 @@ sources:
 ~ Vendinaargal Kooppittaargal Viduvikkappattaargal
 (முகம்)வெட்கப்பட்டுப் போகவில்லை
 ~ (Mugam) Vetkappattu Pogavillai
-ஏமாற்றம் அடையவில்லை- 2 – முன்னோர்கள்
-~ Yematram Adayavillai- 2 – Munnorgal
+ஏமாற்றம் அடையவில்லை- 2
+~ Yematram Adayavillai- 2
 
 ### c1
 

@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01951
 title: நானும் என் வீட்டாருமோவென்றால்
 title_rom: Naanum En Veettaarumoavendraal
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 131
 youtube:
@@ -14,6 +12,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1951
+artists:
+  - FMPB
 ---
 
 ### c1

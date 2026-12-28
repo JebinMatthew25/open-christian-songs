@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01750
 title: நான் நேசிக்கும் தேவன் இயேசு
 title_rom: Naan Naesikkum Thaevan Yaesu
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 18
 youtube:
@@ -14,6 +12,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1750
+artists:
+  - FMPB
 ---
 
 ### c1

@@ -2,6 +2,8 @@
 spec: 1
 id: OCS-00060
 title: Draw Me Close To You
+aka:
+  - draw me near
 sources:
   - mcruncher:60
 ---

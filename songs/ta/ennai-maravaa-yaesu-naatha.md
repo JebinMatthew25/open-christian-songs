@@ -4,7 +4,7 @@ id: OCS-01572
 title: என்னை மறவா இயேசு நாதா
 title_rom: Ennai Maravaa Yaesu Naatha
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 books:
   - Seyalveerar Geethanggal / 185
   - TAC Song Book / 394
@@ -32,8 +32,8 @@ sources:
 ### o1
 ஆபத்திலே அரும் துணையே
 ~ Aapaththilae arum thunaiyae
-பாதைக்கு நல்ல தீபமதே. - என்னை
-~ Paathaikku nalla theepamathae. - ennai
+பாதைக்கு நல்ல தீபமதே
+~ Paathaikku nalla theepamathae.
 
 ### c1
 
@@ -46,8 +46,8 @@ sources:
 ### o2
 பாசம் என் மேல் நீர் வைத்ததினால்
 ~ Paasam en mael neer vaiththathinaal
-பறிக்க இயலா தெவரு மென்னை - என்னை
-~ Parikka iyalaa thevaru mennai - ennai
+பறிக்க இயலா தெவரு மென்னை
+~ Parikka iyalaa thevaru mennai
 
 ### c1
 
@@ -60,8 +60,8 @@ sources:
 ### o3
 வரைந்தீரன்றோ உம் உள்ளங்கையில்
 ~ Varaintheerantroa um ullangkaiyil
-உன்னதா எந்தன் புகலிடமே. - என்னை
-~ Unnathaa enthan pukalitamae. - ennai
+உன்னதா எந்தன் புகலிடமே
+~ Unnathaa enthan pukalitamae.
 
 ### c1
 
@@ -74,8 +74,8 @@ sources:
 ### o4
 நீர் அறியா தேதும் நேரிடா
 ~ Neer ariyaa thaethum naeritaa
-என் தலைமுடியும் எண்ணினீரே. - என்னை
-~ En thalaimutiyum ennineerae. - ennai
+என் தலைமுடியும் எண்ணினீரே
+~ En thalaimutiyum ennineerae.
 
 ### c1
 
@@ -88,8 +88,8 @@ sources:
 ### o5
 அக்கினியின் மதிலாக
 ~ Akkiniyin mathilaaka
-அன்பரே என்னைக் காத்திடுமே. - என்னை
-~ Anparae ennaik kaaththitumae. - ennai
+அன்பரே என்னைக் காத்திடுமே
+~ Anparae ennaik kaaththitumae.
 
 ### c1
 
@@ -102,8 +102,8 @@ sources:
 ### o6
 பறந்திடுமே உம் நாமத்திலே
 ~ Paranthitumae um naamaththilae
-பரனே எனக்காய் ஜெயக்கொடியே. - என்னை
-~ Paranae enakkaay jeyakkotiyae. - ennai
+பரனே எனக்காய் ஜெயக்கொடியே
+~ Paranae enakkaay jeyakkotiyae.
 
 ### c1
 
@@ -116,7 +116,7 @@ sources:
 ### o7
 எப்படியும் உம் வருகையிலே
 ~ Eppatiyum um varukaiyilae
-ஏழை என்னைச் சேர்த்திடுமே. - என்னை
-~ Aezhai ennaich saerththitumae. - ennai
+ஏழை என்னைச் சேர்த்திடுமே
+~ Aezhai ennaich saerththitumae.
 
 ### c1

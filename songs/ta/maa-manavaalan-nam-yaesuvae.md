@@ -4,7 +4,7 @@ id: OCS-02417
 title: மா மணவாளன் நம் இயேசுவே
 title_rom: Maa Manavaalan Nam Yaesuvae
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=A894Va5gGB0
 sources:

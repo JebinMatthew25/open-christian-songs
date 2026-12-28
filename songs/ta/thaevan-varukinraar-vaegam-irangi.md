@@ -4,7 +4,7 @@ id: OCS-02399
 title: தேவன் வருகின்றார் வேகம் இறங்கி
 title_rom: Thaevan Varukinraar Vaegam Irangi
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=nQIETKkA6bA
 sources:

@@ -4,7 +4,7 @@ id: OCS-02349
 title: ஜீவ கிறிஸ்து
 title_rom: Jeeva Kiristhu
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 tags:
   - salvation
 youtube:

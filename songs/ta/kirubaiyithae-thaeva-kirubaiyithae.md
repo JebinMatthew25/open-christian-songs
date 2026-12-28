@@ -3,8 +3,6 @@ spec: 1
 id: OCS-02156
 title: கிருபையிதே தேவக் கிருபையிதே
 title_rom: Kirubaiyithae Thaeva Kirubaiyithae
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 190
 youtube:
@@ -14,6 +12,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:2156
+artists:
+  - FMPB
 ---
 
 ### c1

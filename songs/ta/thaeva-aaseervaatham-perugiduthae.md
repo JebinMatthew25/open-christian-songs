@@ -4,7 +4,7 @@ id: OCS-02361
 title: தேவ ஆசீர்வாதம் பெருகிடுதே
 title_rom: Thaeva Aaseervaatham Perugiduthae
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=VrJFmylBowU
 sources:

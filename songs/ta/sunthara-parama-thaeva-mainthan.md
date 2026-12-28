@@ -42,8 +42,8 @@ sources:
 ### c5
 சூட்டினார்; கிருபையால்
 ~ Soottinaar; Kirupaiyaal
-தேற்றினாரே, துதி - சுந்தரப்
-~ Thaetrrinaarae, Thuthi - Suntharap
+தேற்றினாரே, துதி
+~ Thaetrrinaarae, Thuthi
 
 ### c1
 

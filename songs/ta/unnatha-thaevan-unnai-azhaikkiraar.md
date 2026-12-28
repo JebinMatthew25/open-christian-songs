@@ -4,7 +4,7 @@ id: OCS-02443
 title: உன்னத தேவன் உன்னை அழைக்கிறார்
 title_rom: Unnatha Thaevan Unnai Azhaikkiraar
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=6jfYpeCjxo0
 sources:

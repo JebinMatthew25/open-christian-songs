@@ -4,7 +4,7 @@ id: OCS-02394
 title: இயேசு ஆபிரகாமிலும் பெரியவர்
 title_rom: Yaesu Aabiragaamilum Periyavar
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=w4Xwj-nFnLE
 sources:

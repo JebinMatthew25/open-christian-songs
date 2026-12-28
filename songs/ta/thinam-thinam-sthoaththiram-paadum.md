@@ -4,7 +4,7 @@ id: OCS-02419
 title: தினம் தினம் ஸ்தோத்திரம் பாடும் -மனம்
 title_rom: Thinam Thinam Sthoaththiram Paadum
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=TiTIXVcKaYg&t=108s
 sources:

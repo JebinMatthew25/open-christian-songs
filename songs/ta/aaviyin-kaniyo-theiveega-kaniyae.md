@@ -4,7 +4,7 @@ id: OCS-02388
 title: ஆவியின் கனியோ தெய்வீகக் கனியே
 title_rom: Aaviyin Kaniyo Theiveega Kaniyae
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=YzbK3Y2nyA8
 sources:

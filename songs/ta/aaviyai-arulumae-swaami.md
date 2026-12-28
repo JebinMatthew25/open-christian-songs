@@ -30,8 +30,8 @@ sources:
 ### o1
 தேவ சமாதானம், நற்குணம், தயவு,
 ~ Thaeva Samaathaanam, Narkunam, Thayavu,
-திட விசுவாசம் சிறிதெனுமில்லை. - ஆவியை
-~ Thida Visuvaasam Sirithenumillai. - Aaviyai
+திட விசுவாசம் சிறிதெனுமில்லை
+~ Thida Visuvaasam Sirithenumillai.
 
 ### c1
 
@@ -44,8 +44,8 @@ sources:
 ### o2
 பாவ அசூசங்கள் விலக்கியே மாற்றும்,
 ~ Paava Asoosanggal Vilakkiyae Maatrrum,
-பரிசுத்தவரந் தந்தென் குறைகளைத் தீரும். - ஆவியை
-~ Parisuththavaran Thanthen Kuraigalaith Theerum. - Aaviyai
+பரிசுத்தவரந் தந்தென் குறைகளைத் தீரும்
+~ Parisuththavaran Thanthen Kuraigalaith Theerum.
 
 ### c1
 
@@ -58,7 +58,7 @@ sources:
 ### o3
 முற்கனி முகங்காணா வெம்பயி ரல்லவோ?
 ~ Murgani Muganggaanaa Vempayi Rallavoa?
-முழுநெஞ்சம் விளைவற்ற உவர்நில மல்லவோ? - ஆவியை
-~ Muzhunenjam Vilaivarra Uvarnila Mallavoa? - Aaviyai
+முழுநெஞ்சம் விளைவற்ற உவர்நில மல்லவோ?
+~ Muzhunenjam Vilaivarra Uvarnila Mallavoa?
 
 ### c1

@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01913
 title: உன்னதர் ஆவியின் பெலன் வேண்டும்
 title_rom: Unnathar Aaviyin Pelan Vaendum
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 109
 tags:
@@ -14,6 +12,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1913
+artists:
+  - FMPB
 ---
 
 ### c1

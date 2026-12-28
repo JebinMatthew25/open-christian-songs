@@ -2,10 +2,10 @@
 spec: 1
 id: OCS-02288
 title: God Is The Strength Of My Heart
-authors:
-  - Don Moen
 sources:
   - mcruncher:2288
+artists:
+  - Don Moen
 ---
 
 ### v1

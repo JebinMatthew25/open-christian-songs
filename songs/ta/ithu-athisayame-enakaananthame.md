@@ -4,7 +4,7 @@ id: OCS-02387
 title: இது அதிசயமே எனக்கானந்தமே
 title_rom: Ithu Athisayame Enakaananthame
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=wBPgbv8LfEo
 sources:

@@ -1,7 +1,9 @@
 ---
 spec: 1
 id: OCS-01407
-title: We wait for You (Shekinah Glory)
+title: We wait for You
+aka:
+  - Shekinah Glory
 sources:
   - mcruncher:1407
 ---

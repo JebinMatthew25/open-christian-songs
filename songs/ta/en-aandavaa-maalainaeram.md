@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01741
 title: என் ஆண்டவா மாலைநேரம்
 title_rom: En Aandavaa Maalainaeram
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 13
 rights: copyrighted
@@ -12,6 +10,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1741
+artists:
+  - FMPB
 ---
 
 ### v1

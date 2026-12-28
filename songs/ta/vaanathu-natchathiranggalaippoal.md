@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01884
 title: வானத்து நட்சத்திரங்களைப்போல்
 title_rom: Vaanathu Natchathiranggalaippoal
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 98
 rights: copyrighted
@@ -12,6 +10,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1884
+artists:
+  - FMPB
 ---
 
 ### v1

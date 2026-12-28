@@ -4,7 +4,7 @@ id: OCS-02421
 title: ஏறெடுப்பேன் என் கண்கள்
 title_rom: Yaereduppaen En Kangal
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=ib_ME5368A8
 sources:

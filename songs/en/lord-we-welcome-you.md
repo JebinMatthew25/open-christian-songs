@@ -2,10 +2,10 @@
 spec: 1
 id: OCS-01366
 title: Lord We Welcome You
-authors:
-  - Don Moen
 sources:
   - mcruncher:1366
+artists:
+  - Don Moen
 ---
 
 ### v1

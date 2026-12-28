@@ -4,7 +4,7 @@ id: OCS-02422
 title: மகிமை மேல் மகிமை அடைந்திடுவேன்
 title_rom: Magimai Mael Magimai Adainthiduvaen
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=dMeaK8FaJJQ
 sources:

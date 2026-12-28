@@ -4,7 +4,7 @@ id: OCS-02398
 title: உன்னதத்தை நோக்கும் பாதை
 title_rom: Unnathaththai Noakkum Paathai
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=XTybioDfYDg
 sources:

@@ -4,7 +4,7 @@ id: OCS-02382
 title: வருவாய் கர்த்தரின் பாதம்
 title_rom: Varuvaai Kartharin Paatham
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=5O-i1wBcY08
 sources:

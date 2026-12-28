@@ -4,7 +4,7 @@ id: OCS-02359
 title: இயேசு மானிடனாய்ப் பிறந்தார்
 title_rom: Yesu Maanidanaai Piranthar
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=1OW2hR7mzcg
 sources:
@@ -32,8 +32,10 @@ sources:
 ### o1
 தூதர்கள் வானத்திலே தோன்றி
 ~ Thootharkal vaanaththilae thontri
-தேவனை துதித்தனரே – இயேசு
-~ Thaevanai thuthiththanarae - Yesu
+தேவனை துதித்தனரே
+~ Thaevanai thuthiththanarae
+
+### c1
 
 ### c3
 இயேசு மானிடனாய்ப் பிறந்தார்
@@ -48,8 +50,10 @@ sources:
 ### o2
 விண் சமாதான பிரபு சர்வ
 ~ Vinn samaathaana pirabu sarva
-வல்லவர் பிறந்தனரே – இயேசு
-~ Vallavar piranthanarae - Yesu
+வல்லவர் பிறந்தனரே
+~ Vallavar piranthanarae
+
+### c1
 
 ### c3
 
@@ -62,8 +66,8 @@ sources:
 ### o3
 தாழ்மையை பின் பற்றுவோம் – அவர்
 ~ Thaalmaiyai pin pattruvom - avar
-ஏழையின் பாதையிலே – இயேசு
-~ Yaelaiyin paathaiyilae - Yesu
+ஏழையின் பாதையிலே
+~ Yaelaiyin paathaiyilae
 
 ### c1
 

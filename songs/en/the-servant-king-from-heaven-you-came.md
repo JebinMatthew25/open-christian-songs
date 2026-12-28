@@ -1,7 +1,10 @@
 ---
 spec: 1
 id: OCS-02548
-title: The Servant King (From Heaven You Came)
+title: The Servant King
+aka:
+  - From Heaven You Came
+  - the servant king from heaven you came
 authors:
   - Graham Kendrick
 tags:

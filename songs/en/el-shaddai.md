@@ -2,6 +2,8 @@
 spec: 1
 id: OCS-02074
 title: El Shaddai
+aka:
+  - El-Shadai El-Shadai Erkamka na Adonai
 authors:
   - Amy Grant
 sources:

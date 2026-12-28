@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01916
 title: பரிசுத்த ஆவியே வாருமையா
 title_rom: Parisutha Aaviyae Vaarumaiyaa
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 113
 tags:
@@ -14,6 +12,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1916
+artists:
+  - FMPB
 ---
 
 ### c1

@@ -2,14 +2,14 @@
 spec: 1
 id: OCS-02517
 title: We are a moment, You are forever
-authors:
-  - Robin Mark
 tags:
   - praise
 youtube:
   - https://www.youtube.com/watch?v=T59UmAh6uEA
 sources:
   - mcruncher:2517
+artists:
+  - Robin Mark
 ---
 
 ### v1

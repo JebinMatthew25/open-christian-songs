@@ -4,7 +4,7 @@ id: OCS-02355
 title: எம் உயர்ந்த வாசஸ்தலமதுவே
 title_rom: Em Uyarntha Vaasasthalamathuvae
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 tags:
   - hope
 youtube:

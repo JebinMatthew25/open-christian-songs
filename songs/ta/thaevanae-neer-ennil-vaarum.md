@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01914
 title: தேவனே நீர் என்னில் வாரும்
 title_rom: Thaevanae Neer Ennil Vaarum
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 111
 tags:
@@ -14,6 +12,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1914
+artists:
+  - FMPB
 ---
 
 ### c1

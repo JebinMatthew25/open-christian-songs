@@ -1,10 +1,13 @@
 ---
 spec: 1
 id: OCS-00938
-title: Give Thanks / Nandri
+title: Give Thanks
+aka:
+  - Nandri
+  - Give Thanks / Nandri
 lang:
-  - ta
   - en
+  - ta
 sources:
   - mcruncher:938
 ---

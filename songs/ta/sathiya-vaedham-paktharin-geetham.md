@@ -4,7 +4,7 @@ id: OCS-02184
 title: சத்தியவேதம் பக்தரின் கீதம்
 title_rom: Sathiya Vaedham Paktharin Geetham
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=MaH20a7PmOA
 sources:

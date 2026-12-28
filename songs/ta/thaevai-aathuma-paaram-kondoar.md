@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01934
 title: தேவை ஆத்தும பாரம் கொண்டோர்
 title_rom: Thaevai Aathuma Paaram Kondoar
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 123
 rights: copyrighted
@@ -12,6 +10,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1934
+artists:
+  - FMPB
 ---
 
 ### c1

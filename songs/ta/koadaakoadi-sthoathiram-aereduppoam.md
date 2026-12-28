@@ -4,8 +4,9 @@ id: OCS-01761
 title: கோடாகோடி ஸ்தோத்திரம் ஏறெடுப்போம்
 title_rom: Koadaakoadi Sthoathiram Aereduppoam
 authors:
+  - Sarah Navaroji
+artists:
   - FMPB
-  - Saral Navoriji
 books:
   - Seyalveerar Geethanggal / 23
   - Kristhava Aikkiya Geethanggal / 13

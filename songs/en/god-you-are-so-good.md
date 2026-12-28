@@ -2,6 +2,8 @@
 spec: 1
 id: OCS-02255
 title: God You Are So Good
+aka:
+  - Amazing love God You're so good
 youtube:
   - https://www.youtube.com/watch?v=yMji7TypHOI
 sources:

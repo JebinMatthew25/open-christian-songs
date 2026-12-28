@@ -22,8 +22,8 @@ sources:
 ~ Theyva cheythiyaiyum aval mun mozhinthita
 மரியாள் பணிந்து அடிமை நான் என்று
 ~ Mariyaal paninthu atimai naan enru
-புகழ்ந்து போற்றினாளே - இயேசு
-~ Pukazhnthu poatrrinaalae - Yaesu
+புகழ்ந்து போற்றினாளே
+~ Pukazhnthu poatrrinaalae
 
 ### c1
 
@@ -34,8 +34,8 @@ sources:
 ~ Meetpin cheythiyaiyum avar mun mozhinthida
 ஆயர் சென்று மீட்பரைக் கண்டு
 ~ Aayar chenru meetparaik kandu
-புகழ்ந்து போற்றினாரே - இயேசு
-~ Pukazhnthu poatrrinaarae - Yaesu
+புகழ்ந்து போற்றினாரே
+~ Pukazhnthu poatrrinaarae
 
 ### c1
 
@@ -46,7 +46,7 @@ sources:
 ~ Moatsam azhikkavae meetpar piranthaarae
 நாமும் சேர்ந்து மீட்பின் செய்தியை
 ~ Naamum saernthu meetpin cheythiyai
-புகழ்ந்து பாடிடுவோம் - இயேசு
-~ Pukazhnthu paadiduvoam - Yaesu
+புகழ்ந்து பாடிடுவோம்
+~ Pukazhnthu paadiduvoam
 
 ### c1

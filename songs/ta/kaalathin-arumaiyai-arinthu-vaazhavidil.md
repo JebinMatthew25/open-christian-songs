@@ -22,8 +22,10 @@ sources:
 ### c2
 ஞாலத்தில் பரனுன்னை நாட்டின நோக்கத்தைச்
 ~ Nyaalaththil Paranunnai Naattina Noakkaththais
-சீலமாய் நினைத்தவர் மூலம் பிழைத்திடுவாய் - காலத்தின்
-~ Seelamaay Ninaiththavar Moolam Pizhaiththiduvaay - Kaalaththin
+சீலமாய் நினைத்தவர் மூலம் பிழைத்திடுவாய்
+~ Seelamaay Ninaiththavar Moolam Pizhaiththiduvaay
+
+### c1
 
 ### v1
 மதியை யிழந்துதீய வழியிலே நீ நடந்தால்
@@ -34,8 +36,8 @@ sources:
 ### o1
 கதியாம் ரக்ஷண்ய வாழ்வை கண்டு நீ மகிழ்ந்திட
 ~ Kathiyaam Rakshanya Vaazhvai Kandu Nee Makizhnthida
-காலம் இதுவே நல்ல காலம் என்றறியாயோ? - காலத்தின்
-~ Kaalam Ithuvae Nalla Kaalam Enrariyaayoa? - Kaalaththin
+காலம் இதுவே நல்ல காலம் என்றறியாயோ?
+~ Kaalam Ithuvae Nalla Kaalam Enrariyaayoa?
 
 ### c1
 
@@ -48,8 +50,8 @@ sources:
 ### o2
 மகத்துவ வேலையை மறந்து தூங்குவாயானால்
 ~ Magathuva Vaelaiyai Maranthu Thoonguvaayaanaal
-பகற்கால முடியும் ராக்காலத்திலென்ன செய்வாய்? - காலத்தின்
-~ Pagargaala Mudiyum Raakkaalaththilenna Seyvaay? - Kaalaththin
+பகற்கால முடியும் ராக்காலத்திலென்ன செய்வாய்?
+~ Pagargaala Mudiyum Raakkaalaththilenna Seyvaay?
 
 ### c1
 
@@ -62,8 +64,8 @@ sources:
 ### o3
 தாவாத கிருபையால் தாங்கி உனக்களித்த
 ~ Thaavaatha Kirupaiyaal Thaangki Unakkaliththa
-தவணையின் காலமிவ் வருட முடியலாமே - காலத்தின்
-~ Thavanaiyin Kaalamiv Varuda Mudiyalaamae - Kaalaththin
+தவணையின் காலமிவ் வருட முடியலாமே
+~ Thavanaiyin Kaalamiv Varuda Mudiyalaamae
 
 ### c1
 
@@ -76,8 +78,8 @@ sources:
 ### o4
 எந்தக் காலமும் சிரஞ்சீவியென்றெண்ணிடாமல்
 ~ Enthak Kaalamum Siranjseeviyenrennidaamal
-ஏற்ற ஆயத்தமாய் எப்போதும் இருந்திடாயோ? - காலத்தின்
-~ Aerra Aayaththamaay Eppoathum Irunthidaayoa? - Kaalaththin
+ஏற்ற ஆயத்தமாய் எப்போதும் இருந்திடாயோ?
+~ Aerra Aayaththamaay Eppoathum Irunthidaayoa?
 
 ### c1
 

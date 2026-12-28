@@ -3,10 +3,10 @@ spec: 1
 id: OCS-01588
 title: அறுப்பு மிகுதி இராஜாவே
 title_rom: Aruppu Miguthi Raajaavae
-authors:
-  - FMPB
 sources:
   - mcruncher:1588
+artists:
+  - FMPB
 ---
 
 ### v1

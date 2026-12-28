@@ -27,8 +27,8 @@ sources:
 ### c2
 விந்தையாய் நமக்கனந்தனந்தமான
 ~ Vinthaiyaai namak-kanantha-nanthamaana
-விள்ளற்கரியதோர் நன்மை மிக மிக (2) – தந்தானை
-~ Villarkariyathoar nanmai miga miga (2) – Thanthaanai
+விள்ளற்கரியதோர் நன்மை மிக மிக (x2)
+~ Villarkariyathoar nanmai miga miga (2)
 
 ### c1
 
@@ -43,8 +43,8 @@ sources:
 ### o1
 ஐயனேசுக்குனின் கையைக் கூப்பித் துதி
 ~ Aiyanaesukunin kaiyai kooppi thuthi
-செய்குவையே மகிழ் கொள்ளுவையே நாமும் (2) – தந்தானை
-~ Seiguvaiyae magizh kolluvaiyae naamum (2) – Thanthaanai
+செய்குவையே மகிழ் கொள்ளுவையே நாமும் (x2)
+~ Seiguvaiyae magizh kolluvaiyae naamum (2)
 
 ### c1
 
@@ -59,8 +59,8 @@ sources:
 ### o2
 எண்ணுக்கடங்காத எத்தனையோ நன்மை
 ~ Ennukkadangaatha ethanaiyoa nanmai
-இன்னுமுன்மேற் சோனா மாரிபோற் பெய்துமே (2) – தந்தானை
-~ Innumunmaer soanaa maarippoar peithumae (2) – Thanthaanai
+இன்னுமுன்மேற் சோனா மாரிபோற் பெய்துமே (x2)
+~ Innumunmaer soanaa maarippoar peithumae (2)
 
 ### c1
 
@@ -75,8 +75,8 @@ sources:
 ### o3
 சத்துக் குலைந்துனைச் சக்தியாக்கத் தம்மின்
 ~ Satthu kulainthunai sakthiyaakka thammin
-ரத்தத்தைச் சிந்தி எடுத்தே உயிர் வரம் (2) – தந்தானை
-~ Rathathai sinthi eduthae uyir varam (2) – Thanthaanai
+ரத்தத்தைச் சிந்தி எடுத்தே உயிர் வரம் (x2)
+~ Rathathai sinthi eduthae uyir varam (2)
 
 ### c1
 
@@ -91,8 +91,8 @@ sources:
 ### o4
 ஆரங்கள் பூட்டி அலங்கரித்து நின்னை
 ~ Aarangal pootti alangarithu ninnai
-அத்தன் மணவாட்டி யாக்கினது என்னை! (2) – தந்தானை
-~ Atthan manavaatti yaakkinathu ennai (2)– Thanthaanai
+அத்தன் மணவாட்டி யாக்கினது என்னை! (x2)
+~ Atthan manavaatti yaakkinathu ennai (2)
 
 ### c1
 
@@ -107,8 +107,8 @@ sources:
 ### o5
 மங்காத உம் மணவாளன் இயேசுதனை
 ~ Mangaatha um manavaalan yaesuthanai
-வாழ்த்தி வாழ்த்தி ஏத்திப் பணிந்திடும் (2) – தந்தானை
-~ Vaazhthi vaazhthi aetthi paninthidum – Thanthaanai
+வாழ்த்தி வாழ்த்தி ஏத்திப் பணிந்திடும் (x2)
+~ Vaazhthi vaazhthi aetthi paninthidum
 
 ### c1
 

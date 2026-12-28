@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01751
 title: ஆதியும் அந்தமுமானவரே அல்பா ஒமெகாவுமானவரே
 title_rom: Aathiyum Anthamumaanavarae Alba Omegaavumaanavarae
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 34
 rights: copyrighted
@@ -12,6 +10,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1751
+artists:
+  - FMPB
 ---
 
 ### v1

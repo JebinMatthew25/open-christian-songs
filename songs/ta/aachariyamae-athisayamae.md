@@ -4,7 +4,7 @@ id: OCS-02434
 title: ஆச்சரியமே அதிசயமே
 title_rom: Aachariyamae Athisayamae
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=t8G41rVke8g
 sources:

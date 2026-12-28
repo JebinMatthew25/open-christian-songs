@@ -74,10 +74,12 @@ sources:
 ~ Naalthoarum kani koduppaen
 
 ### o3
-இலைகள் உதிர்வதில்லை கனிகள் கெடுவதில்லை-என்
-~ Illaigal uthirvathillai kanigal kaeduvathillai-en
+இலைகள் உதிர்வதில்லை கனிகள் கெடுவதில்லை
+~ Illaigal uthirvathillai kanigal kaeduvathillai
 விருந்தும் மருந்தும் நானே - சபைக்கு
 ~ Virunthum marunthum naanae-sabaikku
+
+### c1
 
 ### c2
 

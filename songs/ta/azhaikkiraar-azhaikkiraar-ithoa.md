@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01586
 title: அழைக்கிறார் அழைக்கிறார் இதோ
 title_rom: Azhaikkiraar Azhaikkiraar Ithoa
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 258
 youtube:
@@ -14,6 +12,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1586
+artists:
+  - FMPB
 ---
 
 ### c1

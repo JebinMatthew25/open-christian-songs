@@ -4,7 +4,7 @@ id: OCS-02346
 title: காணாத ஆட்டின் பின்னே
 title_rom: Kaanaatha Aattin Pinnae
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 tags:
   - repentance
 youtube:

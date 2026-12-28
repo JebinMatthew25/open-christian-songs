@@ -1,7 +1,9 @@
 ---
 spec: 1
 id: OCS-00026
-title: My Reedemer lives
+title: My Redeemer lives
+aka:
+  - My Reedemer lives
 sources:
   - mcruncher:26
 ---

@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01759
 title: இதோ மனுஷரின் மத்தியில்
 title_rom: Ithoa Manusharin Maththiyil
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 21
 youtube:
@@ -14,6 +12,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1759
+artists:
+  - FMPB
 ---
 
 ### c1

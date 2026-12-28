@@ -4,7 +4,7 @@ id: OCS-02356
 title: இயேசுவோடு இணைந்த வாழ்வினை
 title_rom: Yesuvodu Inaintha Vaazhlvinai
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 tags:
   - hope
 youtube:

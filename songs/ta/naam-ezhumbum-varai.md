@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01966
 title: நாம் எழும்பும் வரை
 title_rom: Naam Ezhumbum Varai
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 147
 tags:
@@ -15,6 +13,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1966
+artists:
+  - FMPB
 ---
 
 ### i1

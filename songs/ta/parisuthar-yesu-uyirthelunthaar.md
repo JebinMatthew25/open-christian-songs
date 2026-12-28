@@ -4,7 +4,7 @@ id: OCS-02383
 title: பரிசுத்தர் இயேசு உயிர்த்தெழுந்தார்
 title_rom: Parisuthar Yesu Uyirthelunthaar
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=9snn8Xb9Ieo
 sources:
@@ -42,8 +42,10 @@ sources:
 ### o2
 கலங்கிடாமல் நம்பிடுவோம்
 ~ Kalangidamal nambiduvoem
-கைவிடமாட்டார் கடைசி வரை – பரிசுத்தர்
-~ Kaividamaatar kadaisi varai - parisuthar
+கைவிடமாட்டார் கடைசி வரை
+~ Kaividamaatar kadaisi varai
+
+### c1
 
 ### c3
 பரிசுத்தர் இயேசு உயிர்த்தெழுந்தார்
@@ -68,8 +70,10 @@ sources:
 ### o4
 வானாதி வானம் ஏறினாரே
 ~ Vaanathu vaanam erinaare
-வலது பாரிசம் வீற்றிடவே – பரிசுத்தர்
-~ Valathu paarisam veetidavae – parisuthar
+வலது பாரிசம் வீற்றிடவே
+~ Valathu paarisam veetidavae
+
+### c1
 
 ### c3
 
@@ -92,8 +96,10 @@ sources:
 ### o6
 ஆகமதில் உலவுகின்றார்
 ~ Aagamathil ulavugindrar
-ஆனந்த பாக்கியம் அடைகிறோமே – பரிசுத்தர்
-~ Aanantha paakiyam adaigiroemae - parisuthar
+ஆனந்த பாக்கியம் அடைகிறோமே
+~ Aanantha paakiyam adaigiroemae
+
+### c1
 
 ### c3
 
@@ -116,7 +122,9 @@ sources:
 ### o8
 மறுரூபம் கண்ணிமைப் பொழுதே
 ~ Maruroobam kanimai poezhluthe
-மகிமை அடைந்தே பறந்து செல்வோம் – பரிசுத்தர்
-~ Magimai adainthae paranthu selvoem - parisuthar
+மகிமை அடைந்தே பறந்து செல்வோம்
+~ Magimai adainthae paranthu selvoem
+
+### c1
 
 ### c3

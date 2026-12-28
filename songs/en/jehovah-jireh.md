@@ -10,7 +10,7 @@ sources:
 Jehovah Jireh
 My provider
 His grace is sufficient for me
-for me for me……… (x2)
+for me for me (x2)
 
 ### v2
 My God shall supply all my needs

@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01938
 title: நான் பிரம்மித்து நின்று
 title_rom: Naan Piramithu Nindru
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 126
 youtube:
@@ -14,6 +12,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1938
+artists:
+  - FMPB
 ---
 
 ### v1

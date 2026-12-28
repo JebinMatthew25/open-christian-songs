@@ -20,16 +20,18 @@ sources:
 ---
 
 ### c1
-உன்னைக் காண்கிறார் - உன்
-~ Unnai kaankiraar –un
+உன்னைக் காண்கிறார்
+~ Unnai kaankiraar
 கண்ணீர் துடைக்கின்றார் - இயேசு
 ~ Kanneer thudaikiraar –yesu
 
 ### c2
 நீ அழ வேண்டாம்... அழ வேண்டாம்
 ~ Nee azha vaendaam.. azha vaendaam
-அதிசயம் செய்திடுவார் - உன்னை
-~ Adhisayam seithiduvaar –unnai
+அதிசயம் செய்திடுவார்
+~ Adhisayam seithiduvaar
+
+### c1
 
 ### v1
 நோய் நொடியில் வாடுகின்ற உன்னைக் காண்கிறார்

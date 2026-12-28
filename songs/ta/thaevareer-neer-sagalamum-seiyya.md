@@ -18,8 +18,10 @@ sources:
 ### c2
 நீர் செய்ய நினைத்தது நிறைவேறும்
 ~ Neer cheyya ninaiththathu nitraivaerum
-நீர் செய்வதைத் தடுப்பவன் யார் - 2 - தேவரீர்
-~ Neer seyvathai thaduppavan yaar - 2 - thaevareer
+நீர் செய்வதைத் தடுப்பவன் யார் (x2)
+~ Neer seyvathai thaduppavan yaar - 2
+
+### c1
 
 ### v1
 தடைகளை உடைப்பவர் நீரே
@@ -30,8 +32,8 @@ sources:
 ### o1
 கடலையும் ஆற்றையும் கடந்திடுவேன்
 ~ Kadalaiyum aatraiyum kadanthiduvaen
-கன்மலையே உம்மைத் துதித்திடுவேன் - தேவரீர்
-~ Kanmalaiyae ummai thuthithiduvaen - thaevareer
+கன்மலையே உம்மைத் துதித்திடுவேன்
+~ Kanmalaiyae ummai thuthithiduvaen
 
 ### c1
 

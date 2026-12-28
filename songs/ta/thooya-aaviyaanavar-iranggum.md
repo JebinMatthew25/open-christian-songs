@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01859
 title: தூய ஆவியானவர் இறங்கும்
 title_rom: Thooya Aaviyaanavar Iranggum
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 87
 rights: copyrighted
@@ -12,6 +10,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1859
+artists:
+  - FMPB
 ---
 
 ### v1

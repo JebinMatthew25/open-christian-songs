@@ -3,8 +3,6 @@ spec: 1
 id: OCS-02180
 title: சின்னப் பரதேசி
 title_rom: Chinna Parathaesi
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 205
 rights: copyrighted
@@ -12,6 +10,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:2180
+artists:
+  - FMPB
 ---
 
 ### v1

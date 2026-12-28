@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01511
 title: அருள் ஏராளமாய்ப் பெய்யும்
 title_rom: Arul Aeraalamaai Peiyum
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 84
 youtube:
@@ -14,6 +12,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1511
+artists:
+  - FMPB
 ---
 
 ### v1

@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01935
 title: அந்த அற்புதம் நடந்த கதை
 title_rom: Antha Arputham Nadantha Kathai
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 124
 rights: copyrighted
@@ -12,6 +10,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1935
+artists:
+  - FMPB
 ---
 
 ### c1

@@ -2,10 +2,10 @@
 spec: 1
 id: OCS-02294
 title: He Will Carry You
-authors:
-  - Lynda Randle
 sources:
   - mcruncher:2294
+artists:
+  - Lynda Randle
 ---
 
 ### v1

@@ -2,12 +2,12 @@
 spec: 1
 id: OCS-02133
 title: What A Beautiful Name It Is
-authors:
-  - Hillsong Worship
 youtube:
   - https://www.youtube.com/watch?v=nQWFzMvCfLE
 sources:
   - mcruncher:2133
+artists:
+  - Hillsong Worship
 ---
 
 ### v1

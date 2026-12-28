@@ -1,10 +1,13 @@
 ---
 spec: 1
 id: OCS-02065
-title: All Honor All Glory (Ellaa Ganam)
+title: All Honor All Glory
+aka:
+  - Ellaa Ganam
+  - All Honour All Glory Ellaa Ganam Ellaa Magimai Ella Ganam Ellam Ganam
 lang:
-  - ta
   - en
+  - ta
 tags:
   - praise
 youtube:

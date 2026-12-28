@@ -3,8 +3,6 @@ spec: 1
 id: OCS-01778
 title: ஆமென் ஆமென் ஆமென் ஆமென்
 title_rom: Amen Amen Amen Amen Enggal Thaevanukku
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 35
 rights: copyrighted
@@ -12,6 +10,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:1778
+artists:
+  - FMPB
 ---
 
 ### c1

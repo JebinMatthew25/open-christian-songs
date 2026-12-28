@@ -34,7 +34,7 @@ sources:
 ~ Annaal kaettal oru aann kuzhlanthai
 ஆறு பிள்ளைகள் தேவன் கொடுத்தீர்
 ~ Aaru pillaigal dhaevan koduththeer
-மகன் சாமுவேல் தீர்க்கதரிசியானார் - நான்
+மகன் சாமுவேல் தீர்க்கதரிசியானார்
 ~ Magan saamuvael theerkkatharisiyaanaar
 
 ### c1

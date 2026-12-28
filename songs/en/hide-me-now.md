@@ -2,10 +2,10 @@
 spec: 1
 id: OCS-01367
 title: Hide Me Now
-authors:
-  - Don Moen
 sources:
   - mcruncher:1367
+artists:
+  - Don Moen
 ---
 
 ### v1

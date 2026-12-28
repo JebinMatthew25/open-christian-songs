@@ -4,7 +4,7 @@ id: OCS-02439
 title: ஒருபோதும் மறவாத உண்மை
 title_rom: Orupoathum Maravaatha
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 sources:
   - mcruncher:2439
   - Https://Www.Youtube.Com/Watch?V=A7px7D-_4Z8

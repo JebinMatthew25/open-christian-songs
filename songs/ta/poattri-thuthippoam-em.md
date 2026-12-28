@@ -3,8 +3,6 @@ spec: 1
 id: OCS-02230
 title: போற்றித் துதிப்போம் எம்
 title_rom: Poattri Thuthippoam Em
-authors:
-  - FMPB
 books:
   - Seyalveerar Geethanggal / 25
   - TAC Song Book / 318
@@ -15,6 +13,8 @@ notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
 sources:
   - mcruncher:2230
+artists:
+  - FMPB
 ---
 
 ### i1

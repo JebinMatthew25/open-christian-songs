@@ -4,7 +4,7 @@ id: OCS-02411
 title: இயேசுவை நம்பினோர் மாண்டதில்லை
 title_rom: Yaesuvai Nambinoar Maandathillai
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=9q_C8ofoPQc
 sources:

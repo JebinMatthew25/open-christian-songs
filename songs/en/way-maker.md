@@ -2,9 +2,11 @@
 spec: 1
 id: OCS-02251
 title: Way Maker
+aka:
+  - Waymaker Miracle Worker
 lang:
-  - ta
   - en
+  - ta
 tags:
   - praise
 youtube:

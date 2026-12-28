@@ -4,7 +4,7 @@ id: OCS-02389
 title: தேவாதி தேவன் ராஜாதி ராஜன்
 title_rom: Devathi Devan Rajathi Rajan
 authors:
-  - Saral Navoriji
+  - Sarah Navaroji
 youtube:
   - https://www.youtube.com/watch?v=Yn1ETMslwME
 sources:
