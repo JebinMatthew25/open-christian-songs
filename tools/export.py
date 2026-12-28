@@ -9,8 +9,9 @@ songs.json:
   built, songs_count
   search_rules             {lang: rules}, from search-rules/; apps apply them to queries
   songs                    one object per song:
-    id, title, title_rom, aka, lang, authors, translators, artists, books, tags,
-    scripture, tune, youtube, rights, copyright      as in the song file (lists stay lists)
+    id, title, title_rom, aka, translation_of, variant_of, authors, translators, artists,
+    books, tags, scripture, tune, youtube, rights, copyright      as in the song file
+    lang       always present: the song's languages, main language first
     sections   [{name, label, repeat, recall, lines: [{text, rom, meaning, repeat}]}]
                a section with recall: true repeats the earlier section of that name
     search     search keys made with search-rules/ (see tools/search_keys.py):
@@ -26,13 +27,14 @@ from tools.search_keys import load_rules, make_key, rules_path
 from tools.validate import load_dir, to_json
 
 EXPORT_VERSION = 1
-FIELDS = ['id', 'title', 'title_rom', 'aka', 'lang', 'authors', 'translators', 'artists', 'books',
-          'tags', 'scripture', 'tune', 'youtube', 'rights', 'copyright']
+FIELDS = ['id', 'title', 'title_rom', 'aka', 'lang', 'translation_of', 'variant_of', 'authors', 'translators',
+          'artists', 'books', 'tags', 'scripture', 'tune', 'youtube', 'rights', 'copyright']
 
 
 def song_export(s, key):
     j = to_json(s); h = j['header']
     song = {k: h[k] for k in FIELDS if h.get(k)}
+    song['lang'] = h.get('lang') or [s.path.parent.name]  # main language first
     sections = []
     for sec in j['sections']:
         lines = []
