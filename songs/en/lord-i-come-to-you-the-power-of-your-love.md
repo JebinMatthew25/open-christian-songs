@@ -4,6 +4,7 @@ id: OCS-02139
 title: Lord, I Come To You
 aka:
   - The Power of Your Love
+variant_of: OCS-00044
 youtube:
   - https://www.youtube.com/watch?v=H9_0jiO5ZRM
 sources:

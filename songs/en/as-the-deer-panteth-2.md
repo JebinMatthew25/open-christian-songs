@@ -7,6 +7,7 @@ aka:
 lang:
   - en
   - ta
+variant_of: OCS-00902
 sources:
   - mcruncher:1000
 ---

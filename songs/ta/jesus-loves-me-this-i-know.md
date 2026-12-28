@@ -3,6 +3,7 @@ spec: 1
 id: OCS-02254
 title: இயேசு எந்தன் நேசரே
 translation_of: OCS-02570
+variant_of: OCS-02183
 books:
   - TAC Song Book / 113
 tags:

@@ -5,8 +5,11 @@ title: வாலாக்காமல் என்னை
 title_rom: Vaalaakkaamal Ennai Thalaiyaakkuveer
 authors:
   - Gersson Edinbaro
+youtube:
+  - https://www.youtube.com/watch?v=xew-AKQkqI4
 sources:
   - mcruncher:1621
+  - mcruncher:1810
 ---
 
 ### i1

@@ -2,6 +2,8 @@
 spec: 1
 id: OCS-01301
 title: To God be the Glory
+authors:
+  - Fanny Crosby (words 1872)
 sources:
   - mcruncher:1301
 ---

@@ -6,6 +6,7 @@ title_rom: Indraiya Naal
 lang:
   - ta
   - en
+variant_of: OCS-02166
 aka:
   - This is the Day
   - This is the day

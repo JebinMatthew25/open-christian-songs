@@ -4,12 +4,13 @@ id: OCS-00938
 title: Give Thanks
 aka:
   - Nandri
-  - Give Thanks / Nandri
+  - Give Thanks with a Grateful Heart
 lang:
   - en
   - ta
 sources:
   - mcruncher:938
+  - mcruncher:1393
 ---
 
 ### v1

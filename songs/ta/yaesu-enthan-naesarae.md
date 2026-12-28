@@ -3,6 +3,7 @@ spec: 1
 id: OCS-02183
 title: இயேசு எந்தன் நேசரே
 title_rom: Yaesu Enthan Naesarae
+translation_of: OCS-02570
 books:
   - Seyalveerar Geethanggal / 204
 youtube:

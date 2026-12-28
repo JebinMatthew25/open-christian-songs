@@ -2,6 +2,7 @@
 spec: 1
 id: OCS-02514
 title: Trust and Obey
+variant_of: OCS-01310
 authors:
   - John Henry Sammis
 tags:

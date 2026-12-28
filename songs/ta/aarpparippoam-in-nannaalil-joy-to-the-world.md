@@ -3,10 +3,12 @@ spec: 1
 id: OCS-02123
 title: ஆர்ப்பரிப்போம் இன் நன்னாளில்
 title_rom: Aarpparippoam In Nannaalil
-aka:
-  - Joy to the World
+translation_of: OCS-02571
+notes:
+  - Tamil translation of "Joy to the World" (OCS-02571); the translator and the rights of this translation are unknown.
 sources:
   - mcruncher:2123
+  - mcruncher:2309
 ---
 
 ### c1
