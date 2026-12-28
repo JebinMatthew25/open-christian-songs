@@ -45,7 +45,7 @@ It holds `songs.json`: every song with its sections and lines, plus ready-made s
 keys and the search rules to apply to a user's query. The fields are described at the top
 of `tools/export.py`.
 
-Apps using it: Songbook for KOReader (e-readers), coming soon.
+Apps using it: [Christian Songs for KOReader](https://github.com/JebinMatthew25/open-christian-songs-koreader) (Kindle, Kobo, Android and other e-readers).
 
 ## Repository
 
