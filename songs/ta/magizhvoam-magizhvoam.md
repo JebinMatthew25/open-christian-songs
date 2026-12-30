@@ -8,7 +8,6 @@ authors:
 books:
   - Seyalveerar Geethanggal / 56
   - TAC Song Book / 325
-  - Jebathoatta Jeyageethanggal / 9
 youtube:
   - https://www.youtube.com/watch?v=H7gc9CaEU54
 sources:

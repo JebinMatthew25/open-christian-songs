@@ -3,7 +3,7 @@ spec: 1
 id: OCS-02562
 title: Away in a Manger
 authors:
-  - anon. (words 1885)
+  - Anonymous (words, 1885)
   - John T. McFarland (words)
 tags:
   - hymns
