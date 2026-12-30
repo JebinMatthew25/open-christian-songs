@@ -7,7 +7,7 @@ authors:
   - Fr. S. J. Berchmans
 albums:
   - Jebathoatta Jeyageethanggal Vol. 35
-tags:
+topics:
   - salvation
 rights: copyrighted
 notes:

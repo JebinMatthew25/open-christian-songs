@@ -6,7 +6,7 @@ title_rom: Sthoathiram Yaesu Naatha
 books:
   - Seyalveerar Geethanggal / 15
   - Kristhava Aikkiya Geethanggal / 29
-tags:
+topics:
   - praise
 youtube:
   - https://www.youtube.com/watch?v=4ubMEK8XYqc

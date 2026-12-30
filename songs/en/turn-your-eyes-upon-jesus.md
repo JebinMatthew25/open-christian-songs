@@ -4,7 +4,7 @@ id: OCS-02545
 title: Turn Your Eyes Upon Jesus
 authors:
   - Helen H. Lemmel
-tags:
+topics:
   - cross
   - hymns
 youtube:

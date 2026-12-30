@@ -9,7 +9,7 @@ books:
   - Seyalveerar Geethanggal / 185
   - TAC Song Book / 394
   - Kristhava Aikkiya Geethanggal / 17
-tags:
+topics:
   - promise
 youtube:
   - https://www.youtube.com/watch?v=g2VdopOlbgM

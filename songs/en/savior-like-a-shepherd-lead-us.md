@@ -4,7 +4,7 @@ id: OCS-02581
 title: Savior, Like a Shepherd Lead Us
 authors:
   - Dorothy A. Thrupp (words 1836)
-tags:
+topics:
   - hymns
 rights: public_domain
 notes:

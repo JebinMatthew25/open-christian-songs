@@ -3,7 +3,7 @@ spec: 1
 id: OCS-02201
 title: இயேசு வந்த வீட்டிலே சந்தோஷமே
 title_rom: Yaesu Vantha Veetilae Santhoashamae
-tags:
+topics:
   - sunday-school
 youtube:
   - https://www.youtube.com/watch?v=_AH2-CO6WTo

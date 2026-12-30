@@ -4,7 +4,7 @@ id: OCS-02561
 title: All to Jesus I Surrender
 authors:
   - Judson W. Van DeVenter (words 1896)
-tags:
+topics:
   - hymns
 rights: public_domain
 notes:

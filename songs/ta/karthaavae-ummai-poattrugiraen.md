@@ -9,7 +9,7 @@ books:
   - Jebathoatta Jeyageethanggal / 189
 albums:
   - Jebathoatta Jeyageethanggal Vol. 15
-tags:
+topics:
   - promise
 rights: copyrighted
 notes:

@@ -6,7 +6,7 @@ title_rom: Ratcha Perumaanae Paarum
 translation_of: OCS-02581
 books:
   - TAC Song Book / 65
-tags:
+topics:
   - hymns
 notes:
   - Tamil translation of "Savior, Like a Shepherd Lead Us" (OCS-02581); the translator and the rights of this translation are unknown.

@@ -3,7 +3,7 @@ spec: 1
 id: OCS-00948
 title: நன்றியோடு துதிக்கிறோம்
 title_rom: Nandriyoadu Thuthikkiroam
-tags:
+topics:
   - thanksgiving
 sources:
   - mcruncher:948

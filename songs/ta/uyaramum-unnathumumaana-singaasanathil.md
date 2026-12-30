@@ -5,7 +5,7 @@ title: உயரமும் உன்னதமுமான சிங்கா�
 title_rom: Uyaramum Unnathumumaana Singaasanathil
 authors:
   - Wesley Maxwell
-tags:
+topics:
   - praise
 youtube:
   - https://www.youtube.com/watch?v=m-UBvMykDXs

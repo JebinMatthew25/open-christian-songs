@@ -7,7 +7,7 @@ authors:
   - S. Joseph
 books:
   - Geethangalum Keerthanaigalum / 82
-tags:
+topics:
   - keerthanaigal
 youtube:
   - https://www.youtube.com/watch?v=T_ktRHO6Vbs

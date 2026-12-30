@@ -11,7 +11,7 @@ books:
   - Seyalveerar Geethanggal / 210
 albums:
   - Jebathoatta Jeyageethanggal Vol. 5
-tags:
+topics:
   - spirit-filled-life
 youtube:
   - https://www.youtube.com/watch?v=84tvMtmWcOE

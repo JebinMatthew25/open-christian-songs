@@ -5,7 +5,7 @@ title: திரும்பி வந்தான்
 title_rom: Thirumbi Vanthaan
 books:
   - Seyalveerar Geethanggal / 176
-tags:
+topics:
   - repentance
 rights: copyrighted
 notes:

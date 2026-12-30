@@ -5,7 +5,7 @@ title: நன்றி சொல்லி உம்மைப் பாட
 title_rom: Nandri Solli Ummai Paada Vanthoam
 authors:
   - John Jebaraj
-tags:
+topics:
   - thanksgiving
 youtube:
   - https://www.youtube.com/watch?v=rOQO1OQgl7U

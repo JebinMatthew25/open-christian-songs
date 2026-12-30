@@ -5,7 +5,7 @@ title: நேசிக்கிறேன் உம்மையே
 title_rom: Naesikkiraen Ummaiyae
 authors:
   - Freddy Joseph
-tags:
+topics:
   - praise
 youtube:
   - https://www.youtube.com/watch?v=5XwrW5bafiQ

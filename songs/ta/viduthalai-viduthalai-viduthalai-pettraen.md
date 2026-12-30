@@ -5,7 +5,7 @@ title: விடுதலை விடுதலை விடுதலை பெ�
 title_rom: Viduthalai Viduthalai Viduthalai Pettraen
 books:
   - Seyalveerar Geethanggal / 128
-tags:
+topics:
   - holiness
 youtube:
   - https://www.youtube.com/watch?v=RUMDC2AP6xM

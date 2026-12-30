@@ -8,7 +8,7 @@ authors:
 books:
   - TAC Song Book / 232
   - Geethangalum Keerthanaigalum / 213
-tags:
+topics:
   - keerthanaigal
 youtube:
   - https://www.youtube.com/watch?v=CEazUmdrltE

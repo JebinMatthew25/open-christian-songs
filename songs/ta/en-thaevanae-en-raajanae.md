@@ -9,7 +9,7 @@ books:
   - Jebathoatta Jeyageethanggal / 419
 albums:
   - Jebathoatta Jeyageethanggal Vol. 39
-tags:
+topics:
   - fellowship
 youtube:
   - https://www.youtube.com/watch?v=xg_ze_K6-Fs

@@ -6,7 +6,7 @@ title_rom: Eththanai Naavaal Paaduvaen
 translation_of: OCS-02576
 books:
   - TAC Song Book / 10
-tags:
+topics:
   - hymns
 notes:
   - Tamil translation of "O for a Thousand Tongues to Sing" (OCS-02576); the translator and the rights of this translation are unknown.

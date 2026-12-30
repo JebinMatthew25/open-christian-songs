@@ -5,7 +5,7 @@ title: ஆராய்ந்து முடியாத காரியங்�
 title_rom: Aaraainthu Mudiyaatha Kaariyangal
 authors:
   - T. D. John Christopher
-tags:
+topics:
   - praise
 youtube:
   - https://www.youtube.com/watch?v=F5E1wzFPvp4

@@ -3,7 +3,7 @@ spec: 1
 id: OCS-02068
 title: கனத்திற்கும் மகிமைக்கும் பாத்திரரே
 title_rom: Ganathirkkum Magimaikkum Paathirarae
-tags:
+topics:
   - praise
 youtube:
   - https://www.youtube.com/watch?v=R8kmAw21yIk

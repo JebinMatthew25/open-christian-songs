@@ -5,7 +5,7 @@ title: நமஸ்காரம் தேவனே
 title_rom: Namaskaaram Thaevanae
 authors:
   - Paul Thangiah
-tags:
+topics:
   - praise
 sources:
   - mcruncher:2080

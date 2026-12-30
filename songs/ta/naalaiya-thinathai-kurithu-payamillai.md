@@ -9,7 +9,7 @@ books:
   - Jebathoatta Jeyageethanggal / 36
 albums:
   - Visuvaasa Geethanggal Vol. 4
-tags:
+topics:
   - promise
 youtube:
   - https://www.youtube.com/watch?v=dcjUD3N8M2c

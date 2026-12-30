@@ -5,7 +5,7 @@ title: அனுதின வாழ்க்கையிலே
 title_rom: Anuthina Vaazhkaiyilae
 books:
   - Seyalveerar Geethanggal / 250
-tags:
+topics:
   - burden-for-souls
   - discipleship
 youtube:

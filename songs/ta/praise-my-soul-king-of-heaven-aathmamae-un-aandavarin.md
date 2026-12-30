@@ -8,7 +8,7 @@ aka:
   - Praise My Soul King of Heaven
 books:
   - TAC Song Book / 6
-tags:
+topics:
   - hymns
 notes:
   - Tamil translation of "Praise, My Soul, the King of Heaven" (OCS-02579); the translator and the rights of this translation are unknown.

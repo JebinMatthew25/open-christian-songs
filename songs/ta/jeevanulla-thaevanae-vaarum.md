@@ -5,7 +5,7 @@ title: ஜீவனுள்ள தேவனே வாரும்
 title_rom: Jeevanulla Thaevanae Vaarum
 books:
   - Seyalveerar Geethanggal / 170
-tags:
+topics:
   - prayer
   - spirit-filled-life
 youtube:

@@ -4,7 +4,7 @@ id: OCS-02513
 title: Higher Ground | I'm pressing on the upward way
 authors:
   - Johnson Oatman, Jr.
-tags:
+topics:
   - discipleship
 youtube:
   - https://youtu.be/4BI_pCPvx6o

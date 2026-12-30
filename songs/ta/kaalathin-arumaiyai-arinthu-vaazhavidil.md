@@ -5,7 +5,7 @@ title: காலத்தின் அருமையை அறிந்து �
 title_rom: Kaalathin Arumaiyai Arinthu Vaazhavidil
 books:
   - Geethangalum Keerthanaigalum / 424
-tags:
+topics:
   - keerthanaigal
 youtube:
   - https://www.youtube.com/watch?v=dg4llrSErpM

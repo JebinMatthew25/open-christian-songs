@@ -5,7 +5,7 @@ title: ஜீவ கிறிஸ்து
 title_rom: Jeeva Kiristhu
 authors:
   - Sarah Navaroji
-tags:
+topics:
   - salvation
 youtube:
   - https://www.youtube.com/watch?v=M_ko-w19uLQ

@@ -8,7 +8,7 @@ authors:
   - Graham Kendrick
   - Keith Getty
   - Kristyn Getty
-tags:
+topics:
   - praise
 youtube:
   - https://youtu.be/05jKxv8ApuI?si=xvPE1Rp0PJDYCva6

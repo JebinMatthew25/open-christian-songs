@@ -4,7 +4,7 @@ id: OCS-02528
 title: Jesus Is The Name We Honour
 authors:
   - Phil Lawson
-tags:
+topics:
   - praise
 youtube:
   - https://youtu.be/NHdLcMnACIg?si=yjQdGauDQuCHQZ3W

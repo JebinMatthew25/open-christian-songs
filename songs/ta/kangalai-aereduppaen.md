@@ -7,7 +7,7 @@ authors:
   - Aiyathurai Pagavathar
 books:
   - Geethangalum Keerthanaigalum / 22
-tags:
+topics:
   - keerthanaigal
 sources:
   - mcruncher:1573

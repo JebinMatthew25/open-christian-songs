@@ -6,7 +6,7 @@ title_rom: Yaesuvai Nambi
 translation_of: OCS-02563
 books:
   - TAC Song Book / 123
-tags:
+topics:
   - hymns
 youtube:
   - https://www.youtube.com/watch?v=paBdXpIXGJo

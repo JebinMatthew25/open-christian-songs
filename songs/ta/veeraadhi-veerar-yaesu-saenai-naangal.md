@@ -7,7 +7,7 @@ authors:
   - S. Seemon
 books:
   - Geethangalum Keerthanaigalum / 272
-tags:
+topics:
   - keerthanaigal
 sources:
   - mcruncher:2505

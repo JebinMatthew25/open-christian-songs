@@ -8,7 +8,7 @@ lang:
   - en
 aka:
   - Oh Glory to God He has lifted me up
-tags:
+topics:
   - praise
 youtube:
   - https://www.youtube.com/watch?v=tST5xMEyfvA

@@ -9,7 +9,7 @@ books:
   - Jebathoatta Jeyageethanggal / 4
 albums:
   - Visuvaasa Geethanggal Vol. 1
-tags:
+topics:
   - cross
 youtube:
   - https://www.youtube.com/watch?v=RrTWC-4KYX4

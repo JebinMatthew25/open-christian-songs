@@ -5,7 +5,7 @@ title: உலர்ந்த எலும்புகள் சுவாசம�
 title_rom: Ularntha Elumbugal Suvaasam Kolla
 books:
   - Seyalveerar Geethanggal / 148
-tags:
+topics:
   - burden-for-souls
 rights: copyrighted
 notes:

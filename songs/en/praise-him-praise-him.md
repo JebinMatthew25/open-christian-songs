@@ -4,7 +4,7 @@ id: OCS-02578
 title: Praise Him! Praise Him!
 authors:
   - Fanny Crosby (words 1869)
-tags:
+topics:
   - hymns
 rights: public_domain
 notes:

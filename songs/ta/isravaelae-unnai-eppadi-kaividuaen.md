@@ -7,7 +7,7 @@ authors:
   - Fr. S. J. Berchmans
 books:
   - Jebathoatta Jeyageethanggal / 276
-tags:
+topics:
   - promise
 rights: copyrighted
 notes:

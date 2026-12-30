@@ -5,7 +5,7 @@ title: சேனைகளின் கர்த்தர் நல்லவர�
 title_rom: Saenaigalin Karthar Nallavarae
 books:
   - Seyalveerar Geethanggal / 181
-tags:
+topics:
   - promise
 rights: copyrighted
 notes:

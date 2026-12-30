@@ -4,7 +4,7 @@ id: OCS-02522
 title: Lord Give Me Light
 authors:
   - Zac Poonen
-tags:
+topics:
   - discipleship
 youtube:
   - https://youtu.be/3tWcS9RXkF4

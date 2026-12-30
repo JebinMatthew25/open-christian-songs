@@ -2,7 +2,7 @@
 spec: 1
 id: OCS-02485
 title: Father Abraham
-tags:
+topics:
   - sunday-school
 youtube:
   - https://www.youtube.com/watch?v=5o_J30x6E6s

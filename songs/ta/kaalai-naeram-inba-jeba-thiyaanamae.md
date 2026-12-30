@@ -7,7 +7,7 @@ authors:
   - Sarah Navaroji
 books:
   - Seyalveerar Geethanggal / 3
-tags:
+topics:
   - fellowship
   - spirit-filled-life
 youtube:

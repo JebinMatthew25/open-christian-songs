@@ -5,7 +5,7 @@ title: எக்காலமும் நான் துதிப்பேன�
 title_rom: Ekkaalamum Naan Thuthippaen
 authors:
   - Alwin Thomas
-tags:
+topics:
   - praise
 youtube:
   - https://www.youtube.com/watch?v=QgvzbH-5z1g

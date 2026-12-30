@@ -6,7 +6,7 @@ title_rom: Ummandai Kartharae
 translation_of: OCS-02573
 books:
   - TAC Song Book / 68
-tags:
+topics:
   - hymns
 youtube:
   - https://www.youtube.com/watch?v=5ML-F9xT8Js

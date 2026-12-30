@@ -3,7 +3,7 @@ spec: 1
 id: OCS-02527
 title: அன்பில் என்னைப் பரிசுத்தனாக்க
 title_rom: Anbil Ennai Parisuthanaakka
-tags:
+topics:
   - praise
   - thanksgiving
 youtube:

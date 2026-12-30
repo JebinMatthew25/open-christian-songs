@@ -4,7 +4,7 @@ id: OCS-02515
 title: Meekness and Majesty
 authors:
   - Graham Kendrick
-tags:
+topics:
   - praise
 youtube:
   - https://youtu.be/quYFD3jAR0w

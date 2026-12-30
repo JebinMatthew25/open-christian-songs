@@ -5,7 +5,7 @@ title: மோட்ச யாத்திரை
 title_rom: Moatcha Yaathirai
 authors:
   - Sarah Navaroji
-tags:
+topics:
   - promise
 youtube:
   - https://www.youtube.com/watch?v=4LKYezbpgVQ

@@ -5,7 +5,7 @@ title: பாவ தோஷம் நீக்கிட
 title_rom: Paava Thoasham Neekkida
 books:
   - Seyalveerar Geethanggal / 132
-tags:
+topics:
   - burden-for-souls
   - salvation
 rights: copyrighted

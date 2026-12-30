@@ -5,7 +5,7 @@ title: பிதாவே நன்றி சொல்கிறோம்
 title_rom: Pithaavae Nandri Solgiroam
 authors:
   - Selvakumar
-tags:
+topics:
   - thanksgiving
 sources:
   - mcruncher:932

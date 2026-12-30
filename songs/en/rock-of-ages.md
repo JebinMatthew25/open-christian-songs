@@ -4,7 +4,7 @@ id: OCS-02580
 title: Rock of Ages
 authors:
   - Augustus Toplady (words 1776)
-tags:
+topics:
   - hymns
 rights: public_domain
 notes:

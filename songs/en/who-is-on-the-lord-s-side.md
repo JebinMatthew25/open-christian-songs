@@ -4,7 +4,7 @@ id: OCS-01314
 title: Who is on the Lord's Side
 authors:
   - Frances R. Havergal
-tags:
+topics:
   - hymns
 youtube:
   - https://youtu.be/QfunlcqcBXA

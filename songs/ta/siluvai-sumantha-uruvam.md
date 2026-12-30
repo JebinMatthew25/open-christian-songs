@@ -5,7 +5,7 @@ title: சிலுவை சுமந்த உருவம்
 title_rom: Siluvai Sumantha Uruvam
 authors:
   - Sarah Navaroji
-tags:
+topics:
   - salvation
 youtube:
   - https://www.youtube.com/watch?v=PEKOzVI276Q

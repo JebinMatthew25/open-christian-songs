@@ -7,7 +7,7 @@ authors:
   - Mariyan Ubathesiyar
 books:
   - Geethangalum Keerthanaigalum / 203
-tags:
+topics:
   - keerthanaigal
 youtube:
   - https://www.youtube.com/watch?v=3CuCKS1fcpg

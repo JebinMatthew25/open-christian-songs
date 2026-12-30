@@ -6,7 +6,7 @@ title_rom: Athisayangalai Ellaa Idamum
 translation_of: OCS-02574
 books:
   - TAC Song Book / 86
-tags:
+topics:
   - hymns
 notes:
   - Tamil translation of "Now Thank We All Our God" (OCS-02574); the translator and the rights of this translation are unknown.

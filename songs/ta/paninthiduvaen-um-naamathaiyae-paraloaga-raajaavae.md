@@ -3,7 +3,7 @@ spec: 1
 id: OCS-02083
 title: பணிந்திடுவேன் உம் நாமத்தையே (பரலோக இராஜாவே)
 title_rom: Paninthiduvaen Um Naamathaiyae
-tags:
+topics:
   - praise
 youtube:
   - https://www.youtube.com/watch?v=dgEi_k9_P_Y

@@ -4,7 +4,7 @@ id: OCS-02524
 title: The Church Is My Home
 authors:
   - Zac Poonen
-tags:
+topics:
   - discipleship
 youtube:
   - https://youtu.be/gbX8EFqSRtQ

@@ -5,7 +5,7 @@ title: ஆனந்தமாய் இன்பக் கானான்
 title_rom: Aanandhamai Inba Kaanan
 authors:
   - Sarah Navaroji
-tags:
+topics:
   - fellowship
 youtube:
   - https://www.youtube.com/watch?v=WuDC5dsMVCk

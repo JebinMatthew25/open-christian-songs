@@ -6,7 +6,7 @@ title_rom: En Meetpar Raththam
 translation_of: OCS-02572
 books:
   - TAC Song Book / 69
-tags:
+topics:
   - hymns
 youtube:
   - https://www.youtube.com/watch?v=YgRl9ZlHm8E

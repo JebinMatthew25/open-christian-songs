@@ -9,7 +9,7 @@ books:
   - Jebathoatta Jeyageethanggal / 430
 albums:
   - Jebathoatta Jeyageethanggal Vol. 40
-tags:
+topics:
   - holiness
 youtube:
   - https://www.youtube.com/watch?v=IR2PFiZHmUA

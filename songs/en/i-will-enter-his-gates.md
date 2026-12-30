@@ -5,7 +5,7 @@ title: I will enter His gates
 lang:
   - en
   - ta
-tags:
+topics:
   - praise
   - thanksgiving
 sources:

@@ -6,7 +6,7 @@ translation_of: OCS-02570
 variant_of: OCS-02183
 books:
   - TAC Song Book / 113
-tags:
+topics:
   - hymns
 youtube:
   - https://www.youtube.com/watch?v=KBALcN701NU

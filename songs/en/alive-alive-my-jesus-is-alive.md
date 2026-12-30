@@ -2,7 +2,7 @@
 spec: 1
 id: OCS-02542
 title: Alive, alive my Jesus is alive
-tags:
+topics:
   - praise
 youtube:
   - https://youtu.be/YILzD7YttX4?si=6RII2SkDaoJ7ccc5

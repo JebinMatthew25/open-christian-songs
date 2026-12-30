@@ -2,7 +2,7 @@
 spec: 1
 id: OCS-02517
 title: We are a moment, You are forever
-tags:
+topics:
   - praise
 youtube:
   - https://www.youtube.com/watch?v=T59UmAh6uEA

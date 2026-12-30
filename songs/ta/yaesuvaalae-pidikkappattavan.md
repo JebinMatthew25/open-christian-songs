@@ -10,7 +10,7 @@ books:
   - TAC Song Book / 572
 albums:
   - Jebathoatta Jeyageethanggal Vol. 8
-tags:
+topics:
   - spirit-filled-life
 youtube:
   - https://www.youtube.com/watch?v=yxCaawcnOIs

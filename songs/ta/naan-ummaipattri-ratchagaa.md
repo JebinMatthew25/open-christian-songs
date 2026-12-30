@@ -5,7 +5,7 @@ title: நான் உம்மைப்பற்றி இரட்சகா
 title_rom: Naan Ummaipattri Ratchagaa
 books:
   - Seyalveerar Geethanggal / 149
-tags:
+topics:
   - salvation
 youtube:
   - https://www.youtube.com/watch?v=nR1oJUdplK4

@@ -7,7 +7,7 @@ authors:
   - Emil Jebasingh
 books:
   - Seyalveerar Geethanggal / 154
-tags:
+topics:
   - cross
   - holiness
 youtube:

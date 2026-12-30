@@ -5,7 +5,7 @@ title: இயேசுவின் அன்பில் மூழ்கவு�
 title_rom: Yaesuvin Anbil Moozhgavum
 books:
   - Seyalveerar Geethanggal / 251
-tags:
+topics:
   - discipleship
 youtube:
   - https://www.youtube.com/watch?v=ss-vPqhxEDM

@@ -5,7 +5,7 @@ title: விசுவாசியின் காதில் பட
 title_rom: Visuvaasiyin Kaathil Pada
 books:
   - Geethangalum Keerthanaigalum / 423
-tags:
+topics:
   - keerthanaigal
 youtube:
   - https://www.youtube.com/watch?v=l1RRgJu0RDg

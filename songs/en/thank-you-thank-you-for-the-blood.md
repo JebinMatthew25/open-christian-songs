@@ -4,7 +4,7 @@ id: OCS-02165
 title: Thank You Thank You For The Blood
 aka:
   - We sing of all you've done We sing of all you have done You have opened the way
-tags:
+topics:
   - thanksgiving
 youtube:
   - https://www.youtube.com/watch?v=1l-Gs5A602A

@@ -8,7 +8,7 @@ lang:
   - en
 aka:
   - In the Name of Jesus
-tags:
+topics:
   - praise
   - promise
   - sunday-school

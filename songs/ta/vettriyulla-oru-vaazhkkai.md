@@ -5,7 +5,7 @@ title: வெற்றியுள்ள ஒரு வாழ்க்கை
 title_rom: Vettriyulla Oru Vaazhkkai
 books:
   - Seyalveerar Geethanggal / 248
-tags:
+topics:
   - burden-for-souls
 youtube:
   - https://www.youtube.com/watch?v=ZuMXwfVO9vE

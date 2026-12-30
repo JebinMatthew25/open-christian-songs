@@ -7,7 +7,7 @@ books:
   - Seyalveerar Geethanggal / 4
   - TAC Song Book / 266
   - Kristhava Aikkiya Geethanggal / 30
-tags:
+topics:
   - praise
 youtube:
   - https://www.youtube.com/watch?v=h43UJu5fuR4

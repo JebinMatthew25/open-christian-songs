@@ -7,7 +7,7 @@ authors:
   - N. Samuel Iyer
 books:
   - Geethangalum Keerthanaigalum / 219
-tags:
+topics:
   - keerthanaigal
 youtube:
   - https://www.youtube.com/watch?v=4BEpK6RTPaw

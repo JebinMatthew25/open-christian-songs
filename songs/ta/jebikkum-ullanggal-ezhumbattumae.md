@@ -5,7 +5,7 @@ title: ஜெபிக்கும் உள்ளங்கள் எழும�
 title_rom: Jebikkum Ullanggal Ezhumbattumae
 books:
   - Seyalveerar Geethanggal / 115
-tags:
+topics:
   - prayer
 youtube:
   - https://www.youtube.com/watch?v=T2K_1r2OEYM

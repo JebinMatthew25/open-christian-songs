@@ -9,7 +9,7 @@ books:
   - Jebathoatta Jeyageethanggal / 208
 albums:
   - Jebathoatta Jeyageethanggal Vol. 17
-tags:
+topics:
   - holiness
   - prayer
 youtube:

@@ -9,7 +9,7 @@ books:
   - Jebathoatta Jeyageethanggal / 206
 albums:
   - Jebathoatta Jeyageethanggal Vol. 17
-tags:
+topics:
   - prayer
 youtube:
   - https://www.youtube.com/watch?v=OsTeHzler8w

@@ -5,7 +5,7 @@ title: கல்வாரி மாமலைமேல் கை கால்க�
 title_rom: Kalvaari Maamalaimael
 books:
   - Seyalveerar Geethanggal / 151
-tags:
+topics:
   - cross
 youtube:
   - https://www.youtube.com/watch?v=CAvFTNwl1oc

@@ -5,7 +5,7 @@ title: என் இயேசு என் ரட்சகர்
 title_rom: En Yaesu En Ratchagar
 aka:
   - Shout To The Lord
-tags:
+topics:
   - praise
 youtube:
   - https://www.youtube.com/watch?v=UfSku7tfyrU

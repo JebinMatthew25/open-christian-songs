@@ -5,7 +5,7 @@ title: Trust and Obey
 variant_of: OCS-01310
 authors:
   - John Henry Sammis
-tags:
+topics:
   - discipleship
 youtube:
   - https://youtu.be/_cGuRPv5Z4o

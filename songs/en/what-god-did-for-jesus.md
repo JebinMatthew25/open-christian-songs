@@ -4,7 +4,7 @@ id: OCS-02521
 title: What God Did For Jesus
 authors:
   - Zac Poonen
-tags:
+topics:
   - promise
 youtube:
   - https://youtu.be/zbPb5JlGbeM

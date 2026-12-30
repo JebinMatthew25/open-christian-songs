@@ -5,7 +5,7 @@ title: எந்நாளுமே துதிப்பாய்
 title_rom: Ennaalumae Thuthippaai
 books:
   - Geethangalum Keerthanaigalum / 394
-tags:
+topics:
   - keerthanaigal
 sources:
   - mcruncher:1493

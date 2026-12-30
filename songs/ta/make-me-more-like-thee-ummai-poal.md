@@ -8,7 +8,7 @@ lang:
   - en
 aka:
   - Make Me More Like Thee
-tags:
+topics:
   - spirit-filled-life
 sources:
   - mcruncher:2072

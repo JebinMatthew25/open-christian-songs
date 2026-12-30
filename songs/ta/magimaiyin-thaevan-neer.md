@@ -5,7 +5,7 @@ title: மகிமையின் தேவன் நீர்
 title_rom: Magimaiyin Thaevan Neer
 authors:
   - Simon Fernandez
-tags:
+topics:
   - thanksgiving
 youtube:
   - https://www.youtube.com/watch?v=pKQGQp07Deg

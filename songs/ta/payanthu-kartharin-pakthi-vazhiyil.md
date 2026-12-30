@@ -5,7 +5,7 @@ title: பயந்து கர்த்தரின் பக்தி வழ�
 title_rom: Payanthu Kartharin Pakthi Vazhiyil
 books:
   - Geethangalum Keerthanaigalum / 278
-tags:
+topics:
   - keerthanaigal
 youtube:
   - https://www.youtube.com/watch?v=SAl8uJ-w7ro

@@ -5,7 +5,7 @@ title: தூய, தூய , தூயா! சர்வ வல்ல நாத�
 translation_of: OCS-02568
 books:
   - TAC Song Book / 5
-tags:
+topics:
   - hymns
 notes:
   - Tamil translation of "Holy, Holy, Holy! Lord God Almighty" (OCS-02568); the translator and the rights of this translation are unknown.

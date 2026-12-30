@@ -4,7 +4,7 @@ id: OCS-02525
 title: A Sinner Saved By Grace
 authors:
   - Zac Poonen
-tags:
+topics:
   - thanksgiving
 youtube:
   - https://youtu.be/bgU-8p21f5s

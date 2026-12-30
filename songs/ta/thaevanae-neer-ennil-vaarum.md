@@ -5,7 +5,7 @@ title: தேவனே நீர் என்னில் வாரும்
 title_rom: Thaevanae Neer Ennil Vaarum
 books:
   - Seyalveerar Geethanggal / 111
-tags:
+topics:
   - holiness
 rights: copyrighted
 notes:

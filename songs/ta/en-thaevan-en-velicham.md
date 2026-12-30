@@ -5,7 +5,7 @@ title: என் தேவன் என் வெளிச்சம்
 title_rom: En Thaevan En Velicham
 books:
   - TAC Song Book / 307
-tags:
+topics:
   - hymns
 youtube:
   - https://www.youtube.com/watch?v=KO30iONSEFE

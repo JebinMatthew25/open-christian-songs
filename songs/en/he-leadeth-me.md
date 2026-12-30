@@ -4,7 +4,7 @@ id: OCS-02567
 title: He Leadeth Me
 authors:
   - Joseph H. Gilmore (words 1862)
-tags:
+topics:
   - hymns
 rights: public_domain
 notes:

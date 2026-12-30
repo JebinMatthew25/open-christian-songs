@@ -8,7 +8,7 @@ aka:
   - You Are Beautiful
 authors:
   - Mark Altrogge
-tags:
+topics:
   - praise
 youtube:
   - https://www.youtube.com/watch?v=OxepU7eMCXo

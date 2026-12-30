@@ -5,7 +5,7 @@ title: நல் மீட்பர் பட்சம் நில்லும�
 translation_of: OCS-02583
 books:
   - TAC Song Book / 46
-tags:
+topics:
   - hymns
 notes:
   - Tamil translation of "Stand Up, Stand Up for Jesus" (OCS-02583); the translator and the rights of this translation are unknown.

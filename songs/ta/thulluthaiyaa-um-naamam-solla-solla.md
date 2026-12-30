@@ -9,7 +9,7 @@ books:
   - Jebathoatta Jeyageethanggal / 211
 albums:
   - Jebathoatta Jeyageethanggal Vol. 18
-tags:
+topics:
   - spirit-filled-life
 rights: copyrighted
 notes:

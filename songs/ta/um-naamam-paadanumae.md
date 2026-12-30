@@ -8,7 +8,7 @@ authors:
 books:
   - Jebathoatta Jeyageethanggal / 91
   - TAC Song Book / 543
-tags:
+topics:
   - spirit-filled-life
 youtube:
   - https://www.youtube.com/watch?v=7570WtjYpHI

@@ -9,7 +9,7 @@ books:
   - Jebathoatta Jeyageethanggal / 407
 albums:
   - Jebathoatta Jeyageethanggal Vol. 38
-tags:
+topics:
   - praise
 youtube:
   - https://www.youtube.com/watch?v=vNZP7kUxQQI

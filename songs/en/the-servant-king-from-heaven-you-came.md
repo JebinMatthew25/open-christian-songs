@@ -7,7 +7,7 @@ aka:
   - the servant king from heaven you came
 authors:
   - Graham Kendrick
-tags:
+topics:
   - discipleship
 youtube:
   - https://youtu.be/C4FtZ9XzZag?si=6O1nHnTMzvrRV4rv

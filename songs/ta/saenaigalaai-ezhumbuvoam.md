@@ -5,7 +5,7 @@ title: சேனைகளாய் எழும்புவோம்
 title_rom: Saenaigalaai Ezhumbuvoam
 books:
   - Seyalveerar Geethanggal / 144
-tags:
+topics:
   - burden-for-souls
 rights: copyrighted
 notes:

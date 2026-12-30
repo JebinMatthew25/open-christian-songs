@@ -7,7 +7,7 @@ aka:
   - En Meippar Munnae
 books:
   - TAC Song Book / 63
-tags:
+topics:
   - hymns
 youtube:
   - https://www.youtube.com/watch?v=xvDR1GVIdVM

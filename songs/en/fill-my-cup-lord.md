@@ -6,7 +6,7 @@ aka:
   - fill my cup lord like then woman at the well
 authors:
   - Richard E. Blanchard
-tags:
+topics:
   - hymns
 youtube:
   - https://youtu.be/J_qFb2hwAf0?si=fOneKvaqMHNk8woV

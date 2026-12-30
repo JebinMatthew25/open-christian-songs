@@ -10,7 +10,7 @@ variant_of: OCS-02166
 aka:
   - This is the Day
   - This is the day
-tags:
+topics:
   - praise
 sources:
   - mcruncher:2167

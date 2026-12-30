@@ -5,7 +5,7 @@ title: நம்பி வந்தேனே மேசியா
 title_rom: Nambi Vanthaenae Maesiyaa
 books:
   - Geethangalum Keerthanaigalum / 495
-tags:
+topics:
   - keerthanaigal
 sources:
   - mcruncher:1535

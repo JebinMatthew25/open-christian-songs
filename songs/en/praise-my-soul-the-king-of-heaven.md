@@ -4,7 +4,7 @@ id: OCS-02579
 title: Praise, My Soul, the King of Heaven
 authors:
   - Henry F. Lyte (words 1834)
-tags:
+topics:
   - hymns
 rights: public_domain
 notes:

@@ -8,7 +8,7 @@ authors:
 books:
   - Seyalveerar Geethanggal / 167
   - TAC Song Book / 422
-tags:
+topics:
   - holiness
 youtube:
   - https://www.youtube.com/watch?v=gNb8-FZ_SL0

@@ -3,7 +3,7 @@ spec: 1
 id: OCS-02501
 title: ஜீவ தண்ணீர் வேண்டும்
 title_rom: Jeeva Thaneer Vaendum
-tags:
+topics:
   - spirit-filled-life
 youtube:
   - https://youtu.be/6Ihe-Dh4sIw

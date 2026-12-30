@@ -7,7 +7,7 @@ authors:
   - Y. Yaakobu
 books:
   - Geethangalum Keerthanaigalum / 108
-tags:
+topics:
   - keerthanaigal
 youtube:
   - https://www.youtube.com/watch?v=9Qbk38bkWRo

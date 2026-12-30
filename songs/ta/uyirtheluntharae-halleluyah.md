@@ -5,7 +5,7 @@ title: உயிர்த்தெழுந்தாரே அல்லேலூ
 title_rom: Uyirtheluntharae Halleluyah
 authors:
   - Sarah Navaroji
-tags:
+topics:
   - cross
 youtube:
   - https://www.youtube.com/watch?v=bZSy-W28Yko

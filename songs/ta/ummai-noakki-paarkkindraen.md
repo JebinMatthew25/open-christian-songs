@@ -9,7 +9,7 @@ books:
   - Jebathoatta Jeyageethanggal / 33
 albums:
   - Visuvaasa Geethanggal Vol. 4
-tags:
+topics:
   - spirit-filled-life
 youtube:
   - https://www.youtube.com/watch?v=Zj02yitUBcI

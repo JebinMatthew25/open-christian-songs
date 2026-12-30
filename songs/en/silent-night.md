@@ -6,7 +6,7 @@ authors:
   - Joseph Mohr (words 1818)
 translators:
   - John Freeman Young
-tags:
+topics:
   - hymns
 rights: public_domain
 notes:

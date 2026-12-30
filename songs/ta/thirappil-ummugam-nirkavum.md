@@ -5,7 +5,7 @@ title: திறப்பில் உம்முகம் நிற்கவ�
 title_rom: Thirappil Ummugam Nirkavum
 books:
   - Seyalveerar Geethanggal / 107
-tags:
+topics:
   - prayer
 rights: copyrighted
 notes:

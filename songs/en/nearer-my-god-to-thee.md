@@ -4,7 +4,7 @@ id: OCS-02573
 title: Nearer, My God, to Thee
 authors:
   - Sarah Flower Adams (words 1841)
-tags:
+topics:
   - hymns
 rights: public_domain
 notes:

@@ -7,7 +7,7 @@ authors:
   - Fr. S. J. Berchmans
 books:
   - Jebathoatta Jeyageethanggal / 338
-tags:
+topics:
   - praise
 youtube:
   - https://www.youtube.com/watch?v=NcKcNa0xapI

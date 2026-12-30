@@ -7,7 +7,7 @@ authors:
   - Emil Jebasingh
 books:
   - Seyalveerar Geethanggal / 165
-tags:
+topics:
   - holiness
 youtube:
   - https://www.youtube.com/watch?v=YDCtAsuhu-E

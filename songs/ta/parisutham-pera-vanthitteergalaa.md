@@ -5,7 +5,7 @@ title: பரிசுத்தம் பெற வந்திட்டீர�
 title_rom: Parisutham Pera Vanthitteergalaa
 books:
   - Seyalveerar Geethanggal / 162
-tags:
+topics:
   - holiness
 youtube:
   - https://www.youtube.com/watch?v=YZsRgXLKgi8

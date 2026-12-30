@@ -5,7 +5,7 @@ title: தாவீதின் ஊரில்
 title_rom: Thaaveethin Ooril
 authors:
   - Sarah Navaroji
-tags:
+topics:
   - hope
 youtube:
   - https://www.youtube.com/watch?v=URk3qk9UVYQ

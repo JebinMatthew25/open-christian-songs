@@ -2,7 +2,7 @@
 spec: 1
 id: OCS-02544
 title: Holy (7) is the Lord God Almighty
-tags:
+topics:
   - holiness
   - praise
 youtube:

@@ -8,7 +8,7 @@ lang:
 aka:
   - Lord I lift Your Name
   - Lord I lift your name
-tags:
+topics:
   - praise
 sources:
   - mcruncher:21

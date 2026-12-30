@@ -8,7 +8,7 @@ authors:
 books:
   - Seyalveerar Geethanggal / 171
   - TAC Song Book / 314
-tags:
+topics:
   - praise
 youtube:
   - https://www.youtube.com/watch?v=feNPtsbyoL8

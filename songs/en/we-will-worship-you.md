@@ -2,7 +2,7 @@
 spec: 1
 id: OCS-02531
 title: We Will Worship You
-tags:
+topics:
   - praise
 youtube:
   - https://youtu.be/y8NDJ3JdXZg?si=KyxMJIT2GsEQZSa5

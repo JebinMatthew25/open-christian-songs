@@ -6,7 +6,7 @@ title_rom: Un Meetpar Sendra Paathaiyil
 books:
   - Seyalveerar Geethanggal / 156
   - TAC Song Book / 294
-tags:
+topics:
   - burden-for-souls
 youtube:
   - https://www.youtube.com/watch?v=ka-vfGWw4bA

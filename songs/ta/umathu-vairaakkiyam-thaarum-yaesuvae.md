@@ -5,7 +5,7 @@ title: உமது வைராக்கியம் தாரும் இய�
 title_rom: Umathu Vairaakkiyam Thaarum Yaesuvae
 books:
   - Seyalveerar Geethanggal / 106
-tags:
+topics:
   - prayer
 rights: copyrighted
 notes:

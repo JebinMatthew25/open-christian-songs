@@ -4,7 +4,7 @@ id: OCS-02543
 title: Yet not I, but through Christ in me
 authors:
   - Rich Thompson
-tags:
+topics:
   - salvation
 youtube:
   - https://youtu.be/YN9ujVyjQQo?si=aweS7tjQprlEkQ-V

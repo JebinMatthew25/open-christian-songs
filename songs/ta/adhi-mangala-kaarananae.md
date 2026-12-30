@@ -7,7 +7,7 @@ authors:
   - Devavaram Munshi
 books:
   - Geethangalum Keerthanaigalum / 77
-tags:
+topics:
   - keerthanaigal
 youtube:
   - https://www.youtube.com/watch?v=ft7lL03_kuY

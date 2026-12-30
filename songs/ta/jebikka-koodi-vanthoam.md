@@ -5,7 +5,7 @@ title: ஜெபிக்கக் கூடி வந்தோம்
 title_rom: Jebikka Koodi Vanthoam
 books:
   - Seyalveerar Geethanggal / 114
-tags:
+topics:
   - prayer
 rights: copyrighted
 notes:

@@ -5,7 +5,7 @@ title: பரிசுத்த ஆவியே வாருமையா
 title_rom: Parisutha Aaviyae Vaarumaiyaa
 books:
   - Seyalveerar Geethanggal / 113
-tags:
+topics:
   - holiness
 rights: copyrighted
 notes:

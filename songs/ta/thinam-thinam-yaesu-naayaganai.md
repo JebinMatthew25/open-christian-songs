@@ -5,7 +5,7 @@ title: தினம் தினம் யேசு நாயகனை
 title_rom: Thinam Thinam Yaesu Naayaganai
 books:
   - Kristhava Aikkiya Geethanggal / 18
-tags:
+topics:
   - praise
 youtube:
   - https://youtu.be/yj9RJe4_xbM?si=ezERK6dkTsjwW4Dg

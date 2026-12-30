@@ -7,7 +7,7 @@ authors:
   - Kingsley Arunodhaya Kumar
 books:
   - Seyalveerar Geethanggal / 240
-tags:
+topics:
   - discipleship
 youtube:
   - https://www.youtube.com/watch?v=R4bwsrq0UBU

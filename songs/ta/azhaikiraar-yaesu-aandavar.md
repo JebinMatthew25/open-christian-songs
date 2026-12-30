@@ -3,7 +3,7 @@ spec: 1
 id: OCS-02499
 title: அழைக்கிறார் இயேசு ஆண்டவர்
 title_rom: Azhaikiraar Yaesu Aandavar
-tags:
+topics:
   - praise
 youtube:
   - https://youtu.be/rBHG_3MCQg8

@@ -4,7 +4,7 @@ id: OCS-02275
 title: Blind Man Stood By The Road
 aka:
   - Blind Man Walked on the road Blind Man Sat By The Road
-tags:
+topics:
   - sunday-school
 youtube:
   - https://www.youtube.com/watch?v=CFaRT9K2KkY

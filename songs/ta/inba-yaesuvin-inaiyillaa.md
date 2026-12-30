@@ -7,7 +7,7 @@ authors:
   - The Pentecostal Mission
 books:
   - Kristhava Aikkiya Geethanggal / 24
-tags:
+topics:
   - praise
 youtube:
   - https://youtu.be/wxEnzDimH0k?si=-phsMhTAExAZufb-

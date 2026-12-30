@@ -2,7 +2,7 @@
 spec: 1
 id: OCS-02534
 title: He's just the same today
-tags:
+topics:
   - praise
 youtube:
   - https://youtu.be/t4ZodlxAUVs?si=V6AfZGeMLNG66E9U

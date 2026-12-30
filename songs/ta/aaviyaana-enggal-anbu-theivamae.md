@@ -9,7 +9,7 @@ books:
   - Jebathoatta Jeyageethanggal / 184
 albums:
   - Jebathoatta Jeyageethanggal Vol. 15
-tags:
+topics:
   - prayer
   - spirit-filled-life
 rights: copyrighted

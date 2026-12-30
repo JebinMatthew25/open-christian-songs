@@ -6,7 +6,7 @@ aka:
   - How great Thou art O Lord my God
 books:
   - TAC Song Book / 130(a)
-tags:
+topics:
   - hymns
 youtube:
   - https://www.youtube.com/watch?v=3GKhDCsLrUg

@@ -5,7 +5,7 @@ title: இயேசுவின் அன்பினை அறிவித்�
 title_rom: Yaesuvin Anbinai Arivithida
 books:
   - Seyalveerar Geethanggal / 137
-tags:
+topics:
   - burden-for-souls
 youtube:
   - https://www.youtube.com/watch?v=h74Oe6AmE7g

@@ -5,7 +5,7 @@ title: திடன் கொள்ளுங்கள் காத்திர�
 title_rom: Thidan Kollungal Kaathirungal
 authors:
   - Sarah Navaroji
-tags:
+topics:
   - hope
 youtube:
   - https://www.youtube.com/watch?v=basTFyfL2oY

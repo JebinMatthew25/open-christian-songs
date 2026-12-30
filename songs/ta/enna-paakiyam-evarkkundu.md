@@ -7,7 +7,7 @@ authors:
   - Gabriel Ubathesiyaar
 books:
   - Geethangalum Keerthanaigalum / 111
-tags:
+topics:
   - keerthanaigal
 youtube:
   - https://www.youtube.com/watch?v=U2apAMgha3E

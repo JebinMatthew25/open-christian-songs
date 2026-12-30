@@ -4,7 +4,7 @@ id: OCS-02547
 title: Yield Not To Temptation
 authors:
   - Horatio R. Palmer
-tags:
+topics:
   - hymns
 youtube:
   - https://youtu.be/n0EDnIbrFZs?si=Tw2i2lo4PlzTaqJC

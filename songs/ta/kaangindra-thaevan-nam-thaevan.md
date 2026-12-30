@@ -9,7 +9,7 @@ books:
   - Jebathoatta Jeyageethanggal / 2
 albums:
   - Visuvaasa Geethanggal Vol. 1
-tags:
+topics:
   - discipleship
 youtube:
   - https://www.youtube.com/watch?v=9lceTRKANTI

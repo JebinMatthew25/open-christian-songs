@@ -4,7 +4,7 @@ id: OCS-02512
 title: I stand amazed in the presence
 authors:
   - Charles H. Gabriel
-tags:
+topics:
   - praise
 youtube:
   - https://youtu.be/aRC4g7AipE0

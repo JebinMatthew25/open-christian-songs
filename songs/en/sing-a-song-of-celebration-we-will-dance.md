@@ -6,7 +6,7 @@ aka:
   - We Will Dance
 authors:
   - David Ruis
-tags:
+topics:
   - praise
 youtube:
   - https://youtu.be/3PGMGFsApWc?si=PbihWbxrTLb177Gd

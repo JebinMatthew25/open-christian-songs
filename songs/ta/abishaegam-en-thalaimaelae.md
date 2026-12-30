@@ -9,7 +9,7 @@ books:
   - Jebathoatta Jeyageethanggal / 347
 albums:
   - Jebathoatta Jeyageethanggal Vol. 32
-tags:
+topics:
   - burden-for-souls
 youtube:
   - https://www.youtube.com/watch?v=dZF7tneq48s

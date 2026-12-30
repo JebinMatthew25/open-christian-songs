@@ -7,7 +7,7 @@ authors:
   - Arulanantham
 books:
   - Geethangalum Keerthanaigalum / 84
-tags:
+topics:
   - keerthanaigal
 youtube:
   - https://www.youtube.com/watch?v=8eRoGjhzwNI

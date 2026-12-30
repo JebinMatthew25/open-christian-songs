@@ -4,7 +4,7 @@ id: OCS-02577
 title: O God, Our Help in Ages Past
 authors:
   - Isaac Watts (words 1719)
-tags:
+topics:
   - hymns
 rights: public_domain
 notes:

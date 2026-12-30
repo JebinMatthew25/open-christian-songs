@@ -7,7 +7,7 @@ authors:
   - Fr. S. J. Berchmans
 books:
   - Jebathoatta Jeyageethanggal / 342
-tags:
+topics:
   - thanksgiving
 youtube:
   - https://www.youtube.com/watch?v=BKKsvfOPYSk

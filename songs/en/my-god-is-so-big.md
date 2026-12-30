@@ -2,7 +2,7 @@
 spec: 1
 id: OCS-02486
 title: My God is so Big
-tags:
+topics:
   - sunday-school
 youtube:
   - https://www.youtube.com/watch?v=KA2D4C-8EF4

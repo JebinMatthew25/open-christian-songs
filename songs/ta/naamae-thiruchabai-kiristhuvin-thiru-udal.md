@@ -9,7 +9,7 @@ books:
   - Jebathoatta Jeyageethanggal / 254
 albums:
   - Jebathoatta Jeyageethanggal Vol. 22
-tags:
+topics:
   - fellowship
 youtube:
   - https://www.youtube.com/watch?v=uSdfmMYOwIc

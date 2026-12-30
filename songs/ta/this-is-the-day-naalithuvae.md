@@ -9,7 +9,7 @@ lang:
 aka:
   - This is the Day
   - This is the day
-tags:
+topics:
   - praise
 sources:
   - mcruncher:2166

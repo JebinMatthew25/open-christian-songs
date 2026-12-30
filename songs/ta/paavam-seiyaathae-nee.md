@@ -5,7 +5,7 @@ title: பாவம் செய்யாதே நீ
 title_rom: Paavam Seiyaathae Nee
 books:
   - Seyalveerar Geethanggal / 177
-tags:
+topics:
   - repentance
 rights: copyrighted
 notes:

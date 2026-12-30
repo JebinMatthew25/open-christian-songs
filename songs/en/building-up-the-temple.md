@@ -2,7 +2,7 @@
 spec: 1
 id: OCS-02482
 title: Building up the Temple
-tags:
+topics:
   - sunday-school
 youtube:
   - https://www.youtube.com/watch?v=GaMN5WVCp4Q

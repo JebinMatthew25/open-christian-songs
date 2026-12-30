@@ -4,7 +4,7 @@ id: OCS-02537
 title: Standing on the promises of Christ, my King
 authors:
   - Russel Kelso Carter
-tags:
+topics:
   - praise
 youtube:
   - https://youtu.be/Ru6RpmO0NTk?si=SMtlFk-dQeDv65Vq

@@ -7,7 +7,7 @@ authors:
   - Y. Palmer
 books:
   - Geethangalum Keerthanaigalum / 215
-tags:
+topics:
   - keerthanaigal
 youtube:
   - https://www.youtube.com/watch?v=9MAg28cIdCk

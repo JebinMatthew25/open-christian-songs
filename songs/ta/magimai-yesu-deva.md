@@ -5,7 +5,7 @@ title: மகிமை இயேசு தேவா
 title_rom: Magimai Yesu Deva
 authors:
   - Sarah Navaroji
-tags:
+topics:
   - fellowship
 youtube:
   - https://www.youtube.com/watch?v=gSSJ_4WUDJ8

@@ -369,8 +369,8 @@ def main(db, outdir):
         albums = [re.sub(r'\s+(\d+)$', r' Vol. \1', re.sub(r'\s+', ' ', meta['album']).strip())] if meta.get('album') else []
         if books: h.append(('books', books))
         if albums: h.append(('albums', albums))
-        tags = sorted({slug(t) for t in st[sid]} - {'english', 'bilingual'} - {slug(b) for b in books_all})
-        if tags: h.append(('tags', tags))
+        song_topics = sorted({slug(t) for t in st[sid]} - {'english', 'bilingual'} - {slug(b) for b in books_all})
+        if song_topics: h.append(('topics', song_topics))
         if meta.get('bibleref'): h.append(('scripture', [meta['bibleref']]))
         url = meta.get('mediaurl') or meta.get('medaiurl') or meta.get('mediarurl')
         if not url and YT.search(comments or ''): url = YT.search(comments).group(0)

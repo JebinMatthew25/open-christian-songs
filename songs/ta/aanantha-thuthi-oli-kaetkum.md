@@ -7,7 +7,7 @@ authors:
   - Dr. Ezekiah Francis
 books:
   - Kristhava Aikkiya Geethanggal / 20
-tags:
+topics:
   - praise
 youtube:
   - https://youtu.be/N_l6Ez3wOws?si=lZQF5b7P0uvf8MyK

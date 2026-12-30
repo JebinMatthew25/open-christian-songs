@@ -6,7 +6,7 @@ aka:
   - Upon life's boundless ocean i have anchored in jesus
 authors:
   - Lewis E. Jones
-tags:
+topics:
   - discipleship
 youtube:
   - https://youtu.be/ES1NQu3TTlw?si=wPpHwtQCded2Bmiz

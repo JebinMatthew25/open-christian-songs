@@ -10,7 +10,7 @@ books:
   - Kristhava Aikkiya Geethanggal / 2
 albums:
   - Visuvaasa Geethanggal Vol. 2
-tags:
+topics:
   - thanksgiving
 youtube:
   - https://www.youtube.com/watch?v=bFwP4r5acLI

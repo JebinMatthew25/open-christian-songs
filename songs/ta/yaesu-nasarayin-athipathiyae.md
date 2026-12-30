@@ -7,7 +7,7 @@ authors:
   - Savarimuthu Ubathiyayar
 books:
   - Geethangalum Keerthanaigalum / 202
-tags:
+topics:
   - keerthanaigal
 youtube:
   - https://www.youtube.com/watch?v=hGjQDAxws7s

@@ -3,7 +3,7 @@ spec: 1
 id: OCS-02500
 title: இயேசுவே வழி சத்தியம் ஜீவன்
 title_rom: Yaesuvae Vazhi Sathiyam Jeevan
-tags:
+topics:
   - praise
 sources:
   - mcruncher:2500

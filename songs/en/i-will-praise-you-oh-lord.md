@@ -2,7 +2,7 @@
 spec: 1
 id: OCS-02541
 title: I will praise you oh Lord
-tags:
+topics:
   - praise
 youtube:
   - https://youtu.be/2zSpWkMc9iw?si=yPZDS6zmB1KJTlcY

@@ -4,7 +4,7 @@ id: OCS-02570
 title: Jesus Loves Me
 authors:
   - Anna B. Warner (words 1860)
-tags:
+topics:
   - hymns
 rights: public_domain
 notes:

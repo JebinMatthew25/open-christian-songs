@@ -7,7 +7,7 @@ authors:
   - Sarah Navaroji
 books:
   - Kristhava Aikkiya Geethanggal / 16
-tags:
+topics:
   - praise
 youtube:
   - https://www.youtube.com/watch?v=-nMkElef2iY

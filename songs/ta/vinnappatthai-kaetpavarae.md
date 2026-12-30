@@ -11,7 +11,7 @@ books:
   - TAC Song Book / 586
 albums:
   - Jebathoatta Jeyageethanggal Vol. 10
-tags:
+topics:
   - prayer
 youtube:
   - https://www.youtube.com/watch?v=qOQKKqgum3o

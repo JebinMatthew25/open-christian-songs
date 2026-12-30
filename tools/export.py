@@ -10,7 +10,7 @@ songs.json:
   search_rules             {lang: rules}, from search-rules/; apps apply them to queries
   songs                    one object per song:
     id, title, title_rom, aka, translation_of, variant_of, authors, translators, artists,
-    books, albums, tags, scripture, tune, youtube, rights, copyright      as in the song file
+    books, albums, topics, scripture, tune, youtube, rights, copyright      as in the song file
     lang       always present: the song's languages, main language first
     sections   [{name, label, repeat, recall, lines: [{text, rom, meaning, repeat}]}]
                a section with recall: true repeats the earlier section of that name
@@ -28,7 +28,7 @@ from tools.validate import load_dir, to_json
 
 EXPORT_VERSION = 1
 FIELDS = ['id', 'title', 'title_rom', 'aka', 'lang', 'translation_of', 'variant_of', 'authors', 'translators',
-          'artists', 'books', 'albums', 'tags', 'scripture', 'tune', 'youtube', 'rights', 'copyright']
+          'artists', 'books', 'albums', 'topics', 'scripture', 'tune', 'youtube', 'rights', 'copyright']
 
 
 def song_export(s, key):

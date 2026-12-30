@@ -9,7 +9,7 @@ books:
   - Jebathoatta Jeyageethanggal / 404
 albums:
   - Jebathoatta Jeyageethanggal Vol. 37
-tags:
+topics:
   - spirit-filled-life
 scripture:
   - Psalm 1

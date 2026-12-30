@@ -10,7 +10,7 @@ books:
   - TAC Song Book / 617
 albums:
   - Visuvaasa Geethanggal Vol. 1
-tags:
+topics:
   - promise
 youtube:
   - https://www.youtube.com/watch?v=cgwiL_djqpE

@@ -7,7 +7,7 @@ authors:
   - Gnanamani Iyer
 books:
   - Geethangalum Keerthanaigalum / 116
-tags:
+topics:
   - keerthanaigal
 youtube:
   - https://www.youtube.com/watch?v=T3Oz6FnGM6c

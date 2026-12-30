@@ -4,7 +4,7 @@ id: OCS-02584
 title: What a Friend We Have in Jesus
 authors:
   - Joseph M. Scriven (words 1855)
-tags:
+topics:
   - hymns
 rights: public_domain
 notes:

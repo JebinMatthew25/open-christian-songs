@@ -6,7 +6,7 @@ title_rom: Paavathin Palan Naragam O Paavi
 books:
   - Seyalveerar Geethanggal / 133
   - TAC Song Book / 288
-tags:
+topics:
   - repentance
 youtube:
   - https://www.youtube.com/watch?v=mEvvyJ1JdN4

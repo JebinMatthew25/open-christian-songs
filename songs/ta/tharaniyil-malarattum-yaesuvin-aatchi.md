@@ -5,7 +5,7 @@ title: தரணியில் மலரட்டும் இயேசுவ�
 title_rom: Tharaniyil Malarattum Yaesuvin Aatchi
 books:
   - Seyalveerar Geethanggal / 246
-tags:
+topics:
   - burden-for-souls
 youtube:
   - https://www.youtube.com/watch?v=ASn09pSgkIg

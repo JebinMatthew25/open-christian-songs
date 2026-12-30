@@ -5,7 +5,7 @@ title: இணையில்லா நாமம் இயேசுவின் �
 title_rom: Innaiyilla Naamam Yesuvin Naaman
 authors:
   - Sarah Navaroji
-tags:
+topics:
   - praise
 youtube:
   - https://www.youtube.com/watch?v=RFqBZ7qRfsw

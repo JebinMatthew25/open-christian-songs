@@ -5,7 +5,7 @@ title: தாசரே இத்ததரணியை அன்பாய்
 title_rom: Thaasarae Ittharaniyai Anbaai
 books:
   - Geethangalum Keerthanaigalum / 268
-tags:
+topics:
   - keerthanaigal
 sources:
   - mcruncher:1494

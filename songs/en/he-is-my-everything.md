@@ -2,7 +2,7 @@
 spec: 1
 id: OCS-02293
 title: He Is My Everything
-tags:
+topics:
   - sunday-school
 sources:
   - mcruncher:2293

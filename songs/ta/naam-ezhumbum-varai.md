@@ -5,7 +5,7 @@ title: நாம் எழும்பும் வரை
 title_rom: Naam Ezhumbum Varai
 books:
   - Seyalveerar Geethanggal / 147
-tags:
+topics:
   - burden-for-souls
   - revival
 rights: copyrighted

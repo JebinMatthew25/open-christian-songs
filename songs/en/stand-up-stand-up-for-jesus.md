@@ -4,7 +4,7 @@ id: OCS-02583
 title: Stand Up, Stand Up for Jesus
 authors:
   - George Duffield Jr. (words 1858)
-tags:
+topics:
   - hymns
 rights: public_domain
 notes:

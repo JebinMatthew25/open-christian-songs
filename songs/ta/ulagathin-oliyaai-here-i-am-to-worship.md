@@ -5,7 +5,7 @@ title: உலகத்தின் ஒளியாய்
 title_rom: Ulagathin Oliyaai
 aka:
   - Here I am to Worship
-tags:
+topics:
   - praise
 sources:
   - mcruncher:2122

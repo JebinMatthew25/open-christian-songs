@@ -7,7 +7,7 @@ authors:
   - Arulanantham Pirasangiyar
 books:
   - Geethangalum Keerthanaigalum / 309
-tags:
+topics:
   - keerthanaigal
 youtube:
   - https://www.youtube.com/watch?v=MsgPE3EUmTE

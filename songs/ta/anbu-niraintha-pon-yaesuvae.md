@@ -5,7 +5,7 @@ title: அன்பு நிறைந்த பொன் இயேசுவே
 title_rom: Anbu Niraintha Pon Yaesuvae
 authors:
   - Pushparaj
-tags:
+topics:
   - discipleship
 youtube:
   - https://youtu.be/iCvFYVoNPmQ

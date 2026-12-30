@@ -4,7 +4,7 @@ id: OCS-02510
 title: Wonderful Merciful Savior
 aka:
   - Wonderful Merciful Saviour You are the one that we praise
-tags:
+topics:
   - praise
 youtube:
   - https://youtu.be/72mzKbEAP5g

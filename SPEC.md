@@ -15,7 +15,7 @@ title: நான் இயேசுவின் பிள்ளை
 title_rom: Naan Yesuvin Pillai
 books:
   - Jebathoatta Jeyageethanggal / 176
-tags:
+topics:
   - praise
 ---
 
@@ -52,7 +52,7 @@ Required: `spec`, `id`, `title`. Everything else is optional.
 | `artists` | Singers or ministries |
 | `books` | Songbooks, with the song's number if it has one: `Book name / 176` |
 | `albums` | Recordings the song is on (cassettes, CDs): `Album name Vol. 3` |
-| `tags` | Topics |
+| `topics` | What the song is about: `praise`, `prayer`, `burden-for-souls` |
 | `scripture` | Bible references, e.g. `John 3:16` |
 | `tune` | Tune name, or raga and tala |
 | `youtube` | Links to recordings |
@@ -66,8 +66,8 @@ Required: `spec`, `id`, `title`. Everything else is optional.
 
 **Writing values:**
 
-- For several values, write one per line starting with `- ` (as `books` and `tags` above).
-  A single value can stay on the same line: `tags: praise`.
+- For several values, write one per line starting with `- ` (as `books` and `topics` above).
+  A single value can stay on the same line: `topics: praise`.
 - Put a value in quotes if it contains `: ` or ` #`:
   `notes: "Source: CSI Hymnal"`.
 
@@ -98,7 +98,7 @@ A long line's `~` may continue on the next line with another `~`.
 
 - **Files**: UTF-8, NFC, LF line endings. The header is YAML front matter. Read every value
   as a string (no booleans, numbers or dates; e.g. PyYAML `BaseLoader`). List keys (`aka`,
-  `authors`, `translators`, `artists`, `books`, `albums`, `tags`, `scripture`, `youtube`, `sources`,
+  `authors`, `translators`, `artists`, `books`, `albums`, `topics`, `scripture`, `youtube`, `sources`,
   `notes`) also accept a single string.
 - **Ids**: `OCS-` + 5 digits (more when needed). A workflow on the main branch assigns the
   next number to merged files with an empty `id`, one merge at a time. Imported songs keep

@@ -5,7 +5,7 @@ title: திரிமுதல் கிருபாசனனே சரணம�
 title_rom: Thirimuthal Kirubasanane Saranam
 books:
   - Geethangalum Keerthanaigalum / 11
-tags:
+topics:
   - keerthanaigal
 youtube:
   - https://www.youtube.com/watch?v=0qX-ewkMj4g

@@ -2,7 +2,7 @@
 spec: 1
 id: OCS-02530
 title: You Are The Way
-tags:
+topics:
   - praise
 youtube:
   - https://youtu.be/8kgD17xGDlk?si=KRdsfYphNeT5HbTa

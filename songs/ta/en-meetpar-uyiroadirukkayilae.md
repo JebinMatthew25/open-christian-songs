@@ -7,7 +7,7 @@ authors:
   - N. Samuel Iyer
 books:
   - Geethangalum Keerthanaigalum / 501
-tags:
+topics:
   - keerthanaigal
 rights: public_domain
 notes:

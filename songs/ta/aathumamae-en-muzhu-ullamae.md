@@ -7,7 +7,7 @@ authors:
   - Thairiyam Writer
 books:
   - Geethangalum Keerthanaigalum / 191
-tags:
+topics:
   - keerthanaigal
 sources:
   - mcruncher:1488

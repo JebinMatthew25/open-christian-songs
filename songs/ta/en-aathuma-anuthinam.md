@@ -5,7 +5,7 @@ title: என் ஆத்துமா அனுதினமும்
 title_rom: En Aathuma Anuthinam
 authors:
   - Sarah Navaroji
-tags:
+topics:
   - fellowship
 youtube:
   - https://www.youtube.com/watch?v=CngD8aVMk-w

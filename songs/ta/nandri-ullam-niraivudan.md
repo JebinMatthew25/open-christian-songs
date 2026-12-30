@@ -3,7 +3,7 @@ spec: 1
 id: OCS-00659
 title: நன்றி உள்ளம் நிறைவுடன்
 title_rom: Nandri Ullam Niraivudan
-tags:
+topics:
   - thanksgiving
 sources:
   - mcruncher:659

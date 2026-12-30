@@ -5,7 +5,7 @@ title: உன்னதர் ஆவியின் பெலன் வேண்�
 title_rom: Unnathar Aaviyin Pelan Vaendum
 books:
   - Seyalveerar Geethanggal / 109
-tags:
+topics:
   - holiness
 rights: copyrighted
 notes:

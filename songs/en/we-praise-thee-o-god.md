@@ -2,7 +2,7 @@
 spec: 1
 id: OCS-02538
 title: We Praise Thee, O God
-tags:
+topics:
   - praise
 youtube:
   - https://youtu.be/fYLTUNvu_z4?si=ec6Banz0p1IqRR4G

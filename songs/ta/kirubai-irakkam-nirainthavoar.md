@@ -3,7 +3,7 @@ spec: 1
 id: OCS-02497
 title: கிருபை இரக்கம் நிறைந்தவோர்
 title_rom: Kirubai Irakkam Nirainthavoar
-tags:
+topics:
   - praise
 youtube:
   - https://youtu.be/6B4KuEBQIG8

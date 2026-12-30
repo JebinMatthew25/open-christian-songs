@@ -5,7 +5,7 @@ title: வானாதி வானங்கள்
 title_rom: Vaanaathi Vaanangal
 authors:
   - Leo Rakesh
-tags:
+topics:
   - praise
 youtube:
   - https://youtu.be/zBg9LBcoR1k?si=ivQmFNcByrMpDpb1

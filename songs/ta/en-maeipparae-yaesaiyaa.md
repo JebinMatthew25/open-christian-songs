@@ -9,7 +9,7 @@ books:
   - Jebathoatta Jeyageethanggal / 39
 albums:
   - Visuvaasa Geethanggal Vol. 4
-tags:
+topics:
   - thanksgiving
 youtube:
   - https://www.youtube.com/watch?v=pwmTt5TA9xU&feature=youtu.be

@@ -4,7 +4,7 @@ id: OCS-02523
 title: From This Earth I Will Soon Be Departing
 authors:
   - Zac Poonen
-tags:
+topics:
   - discipleship
 youtube:
   - https://youtu.be/sTQFOeOLYW8

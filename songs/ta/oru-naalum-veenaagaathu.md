@@ -9,7 +9,7 @@ books:
   - Jebathoatta Jeyageethanggal / 375
 albums:
   - Jebathoatta Jeyageethanggal Vol. 34
-tags:
+topics:
   - discipleship
 youtube:
   - https://www.youtube.com/watch?v=F1EaZNYkL_8

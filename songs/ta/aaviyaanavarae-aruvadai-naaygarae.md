@@ -5,7 +5,7 @@ title: ஆவியானவரே அறுவடை நாயகரே
 title_rom: Aaviyaanavarae Aruvadai Naaygarae
 books:
   - Seyalveerar Geethanggal / 105
-tags:
+topics:
   - prayer
 rights: copyrighted
 notes:

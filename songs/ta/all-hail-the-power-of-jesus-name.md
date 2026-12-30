@@ -5,7 +5,7 @@ title: எல்லாருக்கும் மா உன்னதர்
 translation_of: OCS-02560
 books:
   - TAC Song Book / 3
-tags:
+topics:
   - hymns
 notes:
   - Tamil translation of "All Hail the Power of Jesus' Name" (OCS-02560); the translator and the rights of this translation are unknown.

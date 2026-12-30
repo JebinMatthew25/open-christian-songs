@@ -8,7 +8,7 @@ authors:
 books:
   - TAC Song Book / 160
   - Geethangalum Keerthanaigalum / 190
-tags:
+topics:
   - keerthanaigal
 sources:
   - mcruncher:1492

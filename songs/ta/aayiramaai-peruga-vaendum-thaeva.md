@@ -5,7 +5,7 @@ title: ஆயிரமாய் பெருகவேண்டும் தே�
 title_rom: Aayiramaai Peruga Vaendum Thaeva
 books:
   - Seyalveerar Geethanggal / 136
-tags:
+topics:
   - prayer
 rights: copyrighted
 notes:

@@ -5,7 +5,7 @@ title: நீர் செய்த நன்மைகளை (நன்றி �
 title_rom: Neer Seitha Nanmaigalai
 authors:
   - Gersson Edinbaro
-tags:
+topics:
   - thanksgiving
 sources:
   - mcruncher:1886

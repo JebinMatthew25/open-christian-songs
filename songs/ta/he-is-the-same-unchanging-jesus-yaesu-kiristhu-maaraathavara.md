@@ -8,7 +8,7 @@ lang:
   - en
 aka:
   - He is the same unchanging Jesus
-tags:
+topics:
   - praise
 youtube:
   - https://www.youtube.com/watch?v=tg683KKTJN0

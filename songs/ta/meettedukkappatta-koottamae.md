@@ -5,7 +5,7 @@ title: மீட்டெடுக்கப்பட்ட கூட்டமே
 title_rom: Meettedukkappatta Koottamae
 books:
   - Seyalveerar Geethanggal / 146
-tags:
+topics:
   - burden-for-souls
 rights: copyrighted
 notes:

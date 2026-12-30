@@ -5,7 +5,7 @@ title: எங்கும் புகழ் யேசு ராசனுக்�
 title_rom: Enggum Pugazh Yaesu Raasanukkae
 books:
   - Geethangalum Keerthanaigalum / 388
-tags:
+topics:
   - keerthanaigal
 youtube:
   - https://www.youtube.com/watch?v=-kZiUvXlkmo

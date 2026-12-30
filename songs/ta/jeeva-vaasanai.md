@@ -5,7 +5,7 @@ title: ஜீவ வாசனை
 title_rom: Jeeva Vaasanai
 books:
   - Seyalveerar Geethanggal / 158
-tags:
+topics:
   - prayer
 rights: copyrighted
 notes:

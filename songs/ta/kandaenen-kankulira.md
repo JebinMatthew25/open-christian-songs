@@ -5,7 +5,7 @@ title: கண்டேனென் கண்குளிர
 title_rom: Kandaenen Kankulira
 books:
   - Geethangalum Keerthanaigalum / 110
-tags:
+topics:
   - keerthanaigal
 youtube:
   - https://www.youtube.com/watch?v=ibRdSWppL4E

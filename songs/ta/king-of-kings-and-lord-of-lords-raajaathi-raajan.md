@@ -8,7 +8,7 @@ lang:
   - en
 aka:
   - King of Kings and Lord of Lords
-tags:
+topics:
   - sunday-school
 youtube:
   - https://www.youtube.com/watch?v=91r2ZVQyZkA

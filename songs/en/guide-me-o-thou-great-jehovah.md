@@ -6,7 +6,7 @@ authors:
   - William Williams (words 1745)
 translators:
   - Peter Williams
-tags:
+topics:
   - hymns
 rights: public_domain
 notes:

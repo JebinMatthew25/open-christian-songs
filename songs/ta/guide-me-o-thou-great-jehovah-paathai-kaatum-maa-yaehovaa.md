@@ -6,7 +6,7 @@ title_rom: Paathai Kaatum Maa Yaehovaa
 translation_of: OCS-02565
 books:
   - TAC Song Book / 67
-tags:
+topics:
   - hymns
 notes:
   - Tamil translation of "Guide Me, O Thou Great Jehovah" (OCS-02565); the translator and the rights of this translation are unknown.

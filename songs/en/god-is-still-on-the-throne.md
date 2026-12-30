@@ -4,7 +4,7 @@ id: OCS-02516
 title: God is still on the throne
 authors:
   - Kittie L. Suffield
-tags:
+topics:
   - promise
 youtube:
   - https://youtu.be/AI6N4I_63Q8

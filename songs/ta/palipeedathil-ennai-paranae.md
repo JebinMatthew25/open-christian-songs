@@ -5,7 +5,7 @@ title: பலிபீடத்தில் என்னைப் பரனே
 title_rom: Palipeedathil Ennai Paranae
 books:
   - Seyalveerar Geethanggal / 243
-tags:
+topics:
   - discipleship
   - spirit-filled-life
 youtube:

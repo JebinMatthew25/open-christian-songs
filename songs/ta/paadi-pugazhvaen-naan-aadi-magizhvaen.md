@@ -5,7 +5,7 @@ title: பாடி புகழ்வேன் நான் ஆடி மகி
 title_rom: Paadi Pugazhvaen Naan Aadi Magizhvaen
 authors:
   - Gersson Edinbaro
-tags:
+topics:
   - praise
 youtube:
   - https://www.youtube.com/watch?v=2Unp_trDt-M

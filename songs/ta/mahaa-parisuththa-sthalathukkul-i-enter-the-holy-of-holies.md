@@ -8,7 +8,7 @@ lang:
   - en
 aka:
   - I Enter the Holy of Holies
-tags:
+topics:
   - praise
 sources:
   - mcruncher:2079

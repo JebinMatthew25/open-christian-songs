@@ -9,7 +9,7 @@ books:
   - Jebathoatta Jeyageethanggal / 360
 albums:
   - Jebathoatta Jeyageethanggal Vol. 33
-tags:
+topics:
   - discipleship
 youtube:
   - https://www.youtube.com/watch?v=fIBC6hNpGWc

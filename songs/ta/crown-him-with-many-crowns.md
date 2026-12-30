@@ -3,7 +3,7 @@ spec: 1
 id: OCS-02224
 title: தெய்வாட்டுக் குட்டிக்கு
 translation_of: OCS-02564
-tags:
+topics:
   - hymns
 notes:
   - Tamil translation of "Crown Him with Many Crowns" (OCS-02564); the translator and the rights of this translation are unknown.

@@ -5,7 +5,7 @@ title: ஆட்கள் தேவை பரன் பணிக்கு
 title_rom: Aatkal Thaevai Paran Panikku
 books:
   - Seyalveerar Geethanggal / 260
-tags:
+topics:
   - burden-for-souls
 rights: copyrighted
 notes:

@@ -6,7 +6,7 @@ title_rom: Thaen Inimaiyilum
 books:
   - TAC Song Book / 180
   - Geethangalum Keerthanaigalum / 422
-tags:
+topics:
   - keerthanaigal
 youtube:
   - https://www.youtube.com/watch?v=x9hzx6q29to

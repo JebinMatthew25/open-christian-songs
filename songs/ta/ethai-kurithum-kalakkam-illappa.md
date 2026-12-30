@@ -9,7 +9,7 @@ books:
   - Jebathoatta Jeyageethanggal / 228
 albums:
   - Jebathoatta Jeyageethanggal Vol. 19
-tags:
+topics:
   - spirit-filled-life
 youtube:
   - https://www.youtube.com/watch?v=Nww-X8MzJ_8

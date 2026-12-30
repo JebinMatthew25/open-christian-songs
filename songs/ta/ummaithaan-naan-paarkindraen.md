@@ -9,7 +9,7 @@ books:
   - Jebathoatta Jeyageethanggal / 368
 albums:
   - Jebathoatta Jeyageethanggal Vol. 34
-tags:
+topics:
   - spirit-filled-life
 youtube:
   - https://www.youtube.com/watch?v=94p43iA1A8U

@@ -6,7 +6,7 @@ title_rom: Away in a Manger
 translation_of: OCS-02562
 books:
   - TAC Song Book / 26
-tags:
+topics:
   - hymns
 youtube:
   - https://www.youtube.com/watch?v=AnwO_0DrpCk

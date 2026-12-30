@@ -9,7 +9,7 @@ books:
   - Jebathoatta Jeyageethanggal / 356
 albums:
   - Jebathoatta Jeyageethanggal Vol. 32
-tags:
+topics:
   - discipleship
   - spirit-filled-life
   - thanksgiving

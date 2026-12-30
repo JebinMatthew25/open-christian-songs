@@ -7,7 +7,7 @@ aka:
   - What a Beautiful Name
 artists:
   - Hillsong Worship
-tags:
+topics:
   - praise
 youtube:
   - https://www.youtube.com/watch?v=1z4s_sRvg3s

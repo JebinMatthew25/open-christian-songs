@@ -5,7 +5,7 @@ title: எலியாவின் தேவன் நம் தேவன்
 title_rom: Eliyaavin Thaevan Nam Thaevan
 books:
   - Seyalveerar Geethanggal / 112
-tags:
+topics:
   - revival
 rights: copyrighted
 notes:

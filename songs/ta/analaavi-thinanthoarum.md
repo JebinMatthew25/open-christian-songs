@@ -5,7 +5,7 @@ title: அனலாவி தினந்தோறும்
 title_rom: Analaavi Thinanthoarum
 books:
   - Seyalveerar Geethanggal / 103
-tags:
+topics:
   - holiness
   - prayer
 rights: copyrighted

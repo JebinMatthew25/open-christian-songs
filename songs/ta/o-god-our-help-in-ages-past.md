@@ -5,7 +5,7 @@ title: கர்த்தாவே யுகயுகமாய்
 translation_of: OCS-02577
 books:
   - TAC Song Book / 14
-tags:
+topics:
   - hymns
 notes:
   - Tamil translation of "O God, Our Help in Ages Past" (OCS-02577); the translator and the rights of this translation are unknown.

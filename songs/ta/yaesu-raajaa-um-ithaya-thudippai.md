@@ -8,7 +8,7 @@ authors:
 books:
   - Jebathoatta Jeyageethanggal / 142
   - TAC Song Book / 593
-tags:
+topics:
   - discipleship
   - prayer
 rights: copyrighted

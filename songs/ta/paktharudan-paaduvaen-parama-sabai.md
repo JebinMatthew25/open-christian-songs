@@ -7,7 +7,7 @@ authors:
   - Yesudasan Savarirayan
 books:
   - Geethangalum Keerthanaigalum / 355
-tags:
+topics:
   - keerthanaigal
 youtube:
   - https://www.youtube.com/watch?v=voEl06AubkU

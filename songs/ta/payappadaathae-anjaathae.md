@@ -9,7 +9,7 @@ books:
   - Jebathoatta Jeyageethanggal / 418
 albums:
   - Jebathoatta Jeyageethanggal Vol. 39
-tags:
+topics:
   - promise
 youtube:
   - https://youtu.be/Q8WeUxjzmkg

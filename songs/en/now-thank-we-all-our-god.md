@@ -6,7 +6,7 @@ authors:
   - Martin Rinkart (words)
 translators:
   - Catherine Winkworth
-tags:
+topics:
   - hymns
 rights: public_domain
 notes:

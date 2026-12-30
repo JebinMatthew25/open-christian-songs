@@ -2,7 +2,7 @@
 spec: 1
 id: OCS-02091
 title: What A Mighty God We Serve
-tags:
+topics:
   - sunday-school
 sources:
   - mcruncher:2091

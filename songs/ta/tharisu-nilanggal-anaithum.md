@@ -5,7 +5,7 @@ title: தரிசு நிலங்கள் அனைத்தும்
 title_rom: Tharisu Nilanggal Anaithum
 books:
   - Seyalveerar Geethanggal / 140
-tags:
+topics:
   - burden-for-souls
 rights: copyrighted
 notes:

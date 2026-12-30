@@ -5,7 +5,7 @@ title: Away in a Manger
 authors:
   - Anonymous (words, 1885)
   - John T. McFarland (words)
-tags:
+topics:
   - hymns
 rights: public_domain
 notes:

@@ -11,7 +11,7 @@ books:
   - TAC Song Book / 549
 albums:
   - Jebathoatta Jeyageethanggal Vol. 6
-tags:
+topics:
   - prayer
 rights: copyrighted
 notes:

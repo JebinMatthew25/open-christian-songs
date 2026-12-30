@@ -11,7 +11,7 @@ books:
   - TAC Song Book / 537
 albums:
   - Jebathoatta Jeyageethanggal Vol. 5
-tags:
+topics:
   - repentance
 youtube:
   - https://www.youtube.com/watch?v=mtR9soSreJw

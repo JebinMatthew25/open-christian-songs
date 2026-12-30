@@ -5,7 +5,7 @@ title: எம் உயர்ந்த வாசஸ்தலமதுவே
 title_rom: Em Uyarntha Vaasasthalamathuvae
 authors:
   - Sarah Navaroji
-tags:
+topics:
   - hope
 youtube:
   - https://www.youtube.com/watch?v=WfSzi1ghWkY

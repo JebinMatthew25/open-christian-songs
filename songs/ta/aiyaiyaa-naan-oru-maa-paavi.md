@@ -7,7 +7,7 @@ authors:
   - P. Davethu Iyer
 books:
   - Geethangalum Keerthanaigalum / 313
-tags:
+topics:
   - keerthanaigal
 youtube:
   - https://www.youtube.com/watch?v=YZiA3ACaVUQ

@@ -5,7 +5,7 @@ title: செல்லுவோம் நாம் ஒன்றாக
 title_rom: Selluvoam Naam Ondraaga
 books:
   - Seyalveerar Geethanggal / 135
-tags:
+topics:
   - burden-for-souls
 rights: copyrighted
 notes:

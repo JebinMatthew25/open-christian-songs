@@ -5,7 +5,7 @@ title: நன்றியால் பாடிடுவோம்
 title_rom: Nandriyaal Paadiduvoam
 books:
   - Seyalveerar Geethanggal / 66
-tags:
+topics:
   - thanksgiving
 youtube:
   - https://www.youtube.com/watch?v=Tf4kGaq-dxE

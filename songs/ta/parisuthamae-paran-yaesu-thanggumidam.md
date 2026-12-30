@@ -9,7 +9,7 @@ books:
   - Jebathoatta Jeyageethanggal / 18
 albums:
   - Visuvaasa Geethanggal Vol. 2
-tags:
+topics:
   - holiness
 youtube:
   - https://www.youtube.com/watch?v=K1W4IcqbqG0

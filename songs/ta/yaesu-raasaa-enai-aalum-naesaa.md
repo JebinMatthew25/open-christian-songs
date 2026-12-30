@@ -7,7 +7,7 @@ authors:
   - Vedhanayagam Sasthiriyar
 books:
   - Geethangalum Keerthanaigalum / 492
-tags:
+topics:
   - praise
 rights: public_domain
 notes:

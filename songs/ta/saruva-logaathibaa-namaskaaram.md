@@ -9,7 +9,7 @@ books:
   - TAC Song Book / 134
   - Seyalveerar Geethanggal / 442
   - Geethangalum Keerthanaigalum / 13
-tags:
+topics:
   - keerthanaigal
 youtube:
   - https://www.youtube.com/watch?v=FCBLl7YwXdg

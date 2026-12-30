@@ -5,7 +5,7 @@ title: கடும் புயலில் கர்த்தர்
 title_rom: Kadum Puyalil Karthar
 authors:
   - Sarah Navaroji
-tags:
+topics:
   - hope
 youtube:
   - https://www.youtube.com/watch?v=qsihSYmvQyc

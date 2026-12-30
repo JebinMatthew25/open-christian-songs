@@ -3,7 +3,7 @@ spec: 1
 id: OCS-02495
 title: யார் அந்த இயேசு
 title_rom: Yaar Antha Yaesu
-tags:
+topics:
   - sunday-school
 youtube:
   - https://www.youtube.com/watch?v=0GAAxvCV_Qs

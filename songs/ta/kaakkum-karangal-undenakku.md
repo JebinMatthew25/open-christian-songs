@@ -5,7 +5,7 @@ title: காக்கும் கரங்கள் உண்டெனக்�
 title_rom: Kaakkum Karangal Undenakku
 books:
   - Seyalveerar Geethanggal / 197
-tags:
+topics:
   - promise
 youtube:
   - https://www.youtube.com/watch?v=EeUhKjHpX5Y

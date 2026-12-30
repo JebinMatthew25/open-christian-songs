@@ -7,7 +7,7 @@ authors:
   - Mariyan Ubathesiyar
 books:
   - Geethangalum Keerthanaigalum / 251
-tags:
+topics:
   - keerthanaigal
 sources:
   - mcruncher:1574

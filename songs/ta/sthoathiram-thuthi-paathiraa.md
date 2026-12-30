@@ -6,7 +6,7 @@ title_rom: Sthoathiram Thuthi Paathiraa
 books:
   - Seyalveerar Geethanggal / 5
   - Kristhava Aikkiya Geethanggal / 28
-tags:
+topics:
   - praise
 youtube:
   - https://www.youtube.com/watch?v=jqQsGCA95Wo

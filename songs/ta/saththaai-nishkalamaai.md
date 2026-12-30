@@ -5,7 +5,7 @@ title: சத்தாய் நிஷ்களமாய்
 title_rom: Saththaai Nishkalamaai
 books:
   - Geethangalum Keerthanaigalum / 10
-tags:
+topics:
   - keerthanaigal
 youtube:
   - https://www.youtube.com/watch?v=uknGrLQhWO0

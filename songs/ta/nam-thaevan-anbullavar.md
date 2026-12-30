@@ -5,7 +5,7 @@ title: நம் தேவன் அன்புள்ளவர்
 title_rom: Nam Thaevan Anbullavar
 books:
   - Kristhava Aikkiya Geethanggal / 19
-tags:
+topics:
   - praise
 youtube:
   - https://youtu.be/rEr6hZBsCe4?si=Xmqo9Hk584ZefM8V

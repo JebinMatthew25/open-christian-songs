@@ -10,7 +10,7 @@ books:
   - Seyalveerar Geethanggal / 184
 albums:
   - Visuvaasa Geethanggal Vol. 1
-tags:
+topics:
   - promise
 youtube:
   - https://www.youtube.com/watch?v=vliGJTAEuXk

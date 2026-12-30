@@ -7,7 +7,7 @@ authors:
   - V. Masilamani Iyer
 books:
   - Geethangalum Keerthanaigalum / 18
-tags:
+topics:
   - keerthanaigal
 youtube:
   - https://www.youtube.com/watch?v=VL_zwRUT72g

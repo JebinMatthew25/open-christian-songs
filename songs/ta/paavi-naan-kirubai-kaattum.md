@@ -5,7 +5,7 @@ title: பாவி நான் கிருபை காட்டும்
 title_rom: Paavi Naan Kirubai Kaattum
 books:
   - Seyalveerar Geethanggal / 249
-tags:
+topics:
   - burden-for-souls
   - discipleship
 youtube:

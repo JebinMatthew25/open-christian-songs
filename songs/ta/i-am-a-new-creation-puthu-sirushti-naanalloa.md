@@ -8,7 +8,7 @@ lang:
   - en
 aka:
   - I am a New Creation
-tags:
+topics:
   - salvation
 youtube:
   - https://www.youtube.com/watch?v=EYkNtE3l1gc

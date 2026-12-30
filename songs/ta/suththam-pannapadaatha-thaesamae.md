@@ -5,7 +5,7 @@ title: சுத்தம் பண்ணப்படாத தேசமே
 title_rom: Suththam Pannapadaatha Thaesamae
 books:
   - Seyalveerar Geethanggal / 178
-tags:
+topics:
   - repentance
 youtube:
   - https://www.youtube.com/watch?v=aXVD_396nJQ

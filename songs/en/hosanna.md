@@ -2,7 +2,7 @@
 spec: 1
 id: OCS-02071
 title: Hosanna
-tags:
+topics:
   - praise
 sources:
   - mcruncher:2071

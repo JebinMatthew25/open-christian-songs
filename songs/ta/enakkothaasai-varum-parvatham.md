@@ -3,7 +3,7 @@ spec: 1
 id: OCS-02168
 title: எனக்கொத்தாசை வரும் பர்வதம்
 title_rom: Enakkothaasai Varum Parvatham
-tags:
+topics:
   - promise
 sources:
   - mcruncher:2168

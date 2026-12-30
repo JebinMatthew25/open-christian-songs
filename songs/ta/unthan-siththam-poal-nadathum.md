@@ -5,7 +5,7 @@ title: உந்தன் சித்தம் போல் நடத்து�
 title_rom: Unthan Siththam Poal Nadathum
 books:
   - Seyalveerar Geethanggal / 173
-tags:
+topics:
   - discipleship
 youtube:
   - https://www.youtube.com/watch?v=2U7hZQjb23c

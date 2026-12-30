@@ -5,7 +5,7 @@ title: பிரமிக்கும் விதமாகச் செயல�
 title_rom: Piramikkum Vithamaaga
 books:
   - Seyalveerar Geethanggal / 101
-tags:
+topics:
   - prayer
 rights: copyrighted
 notes:

@@ -5,7 +5,7 @@ title: நற்கனி தேடிடும் நல்லாண்டவ�
 title_rom: Narkani Thaedidum Nallaandavaa
 books:
   - Seyalveerar Geethanggal / 180
-tags:
+topics:
   - spirit-filled-life
 rights: copyrighted
 notes:

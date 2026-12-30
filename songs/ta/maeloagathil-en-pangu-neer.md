@@ -5,7 +5,7 @@ title: மேலோகத்தில் என் பங்கு நீர்
 title_rom: Maeloagathil En Pangu Neer
 books:
   - Seyalveerar Geethanggal / 206
-tags:
+topics:
   - discipleship
 sources:
   - mcruncher:2182

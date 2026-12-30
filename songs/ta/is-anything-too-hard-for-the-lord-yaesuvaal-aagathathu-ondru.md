@@ -9,7 +9,7 @@ lang:
 aka:
   - Is Anything Too Hard For The Lord
   - Is anything too hard for the Lord
-tags:
+topics:
   - sunday-school
 youtube:
   - https://youtu.be/2Ew4r4YYzmg

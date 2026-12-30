@@ -8,7 +8,7 @@ lang:
   - en
 aka:
   - He is the King of Kings
-tags:
+topics:
   - praise
   - sunday-school
 sources:

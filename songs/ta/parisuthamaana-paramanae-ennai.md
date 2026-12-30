@@ -5,7 +5,7 @@ title: பரிசுத்தமான பரமனே என்னை
 title_rom: Parisuthamaana Paramanae Ennai
 books:
   - Seyalveerar Geethanggal / 161
-tags:
+topics:
   - holiness
 rights: copyrighted
 notes:

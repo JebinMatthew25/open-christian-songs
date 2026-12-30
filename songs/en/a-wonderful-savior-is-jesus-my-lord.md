@@ -4,7 +4,7 @@ id: OCS-02529
 title: A Wonderful Savior is Jesus my Lord
 authors:
   - Fanny Crosby
-tags:
+topics:
   - praise
 youtube:
   - https://youtu.be/Iu5E2351QFw?si=V-lEF08CsT6U39SX

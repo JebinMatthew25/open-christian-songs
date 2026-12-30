@@ -2,7 +2,7 @@
 spec: 1
 id: OCS-02536
 title: Mighty Name!
-tags:
+topics:
   - praise
 youtube:
   - https://youtu.be/9Abe30XjMgk?si=Znp6G38v6CVzVbp8

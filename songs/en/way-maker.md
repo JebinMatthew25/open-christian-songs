@@ -7,7 +7,7 @@ aka:
 lang:
   - en
   - ta
-tags:
+topics:
   - praise
 youtube:
   - https://www.youtube.com/watch?v=VyQHIVrHweM

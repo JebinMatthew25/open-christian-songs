@@ -5,7 +5,7 @@ title: Crown Him with Many Crowns
 authors:
   - Matthew Bridges (words 1851)
   - Godfrey Thring (words 1874)
-tags:
+topics:
   - hymns
 rights: public_domain
 notes:

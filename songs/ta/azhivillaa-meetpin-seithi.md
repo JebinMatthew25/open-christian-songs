@@ -7,7 +7,7 @@ authors:
   - Kingsley Arunodhaya Kumar
 books:
   - Seyalveerar Geethanggal / 139
-tags:
+topics:
   - burden-for-souls
 sources:
   - mcruncher:1958

@@ -10,7 +10,7 @@ books:
   - TAC Song Book / 598
 albums:
   - Visuvaasa Geethanggal Vol. 1
-tags:
+topics:
   - discipleship
 youtube:
   - https://www.youtube.com/watch?v=PexWQdATeBM

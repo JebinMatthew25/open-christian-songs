@@ -5,7 +5,7 @@ title: குயவனே குயவனே படைப்பின் கா�
 title_rom: Kuyavanae Kuyavanae Padaippin Kaarananae
 authors:
   - B. Rajan
-tags:
+topics:
   - renewal
 youtube:
   - https://youtu.be/CmlIL3uNHBY

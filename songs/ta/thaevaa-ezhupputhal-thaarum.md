@@ -5,7 +5,7 @@ title: தேவா எழுப்புதல் தாரும்
 title_rom: Thaevaa Ezhupputhal Thaarum
 books:
   - Seyalveerar Geethanggal / 108
-tags:
+topics:
   - prayer
   - revival
 rights: copyrighted

@@ -9,7 +9,7 @@ books:
   - Jebathoatta Jeyageethanggal / 175
 albums:
   - Jebathoatta Jeyageethanggal Vol. 14
-tags:
+topics:
   - repentance
 youtube:
   - https://www.youtube.com/watch?v=fP7gMSSPtlA

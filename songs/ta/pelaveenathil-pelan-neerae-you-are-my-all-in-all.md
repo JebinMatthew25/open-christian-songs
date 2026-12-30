@@ -5,7 +5,7 @@ title: பெலவீனத்தில் பெலன் நீரே
 title_rom: Pelaveenathil Pelan Neerae
 aka:
   - You are my all in all
-tags:
+topics:
   - praise
 sources:
   - mcruncher:2106

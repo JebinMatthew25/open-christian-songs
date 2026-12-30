@@ -11,7 +11,7 @@ books:
   - Kristhava Aikkiya Geethanggal / 23
 albums:
   - Jebathoatta Jeyageethanggal Vol. 3
-tags:
+topics:
   - praise
 youtube:
   - https://www.youtube.com/watch?v=rBS8aQO1Gec

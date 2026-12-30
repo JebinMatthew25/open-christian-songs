@@ -5,7 +5,7 @@ title: நேசிக்கிறேன் உம்மைத்தானே (�
 title_rom: Naesikkiraen Ummaithaanae
 authors:
   - Gersson Edinbaro
-tags:
+topics:
   - promise
 youtube:
   - https://www.youtube.com/watch?v=BVj80gpGTiA

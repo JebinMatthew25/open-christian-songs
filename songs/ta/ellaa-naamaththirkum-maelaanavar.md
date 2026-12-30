@@ -8,7 +8,7 @@ lang:
   - en
 authors:
   - Robert Roy
-tags:
+topics:
   - praise
 youtube:
   - https://www.youtube.com/watch?v=vqlhxm6uFgI

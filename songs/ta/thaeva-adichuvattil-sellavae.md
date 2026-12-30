@@ -5,7 +5,7 @@ title: தேவ அடிச்சுவட்டில் செல்லவ�
 title_rom: Thaeva Adichuvattil Sellavae
 books:
   - Seyalveerar Geethanggal / 247
-tags:
+topics:
   - burden-for-souls
   - discipleship
 sources:

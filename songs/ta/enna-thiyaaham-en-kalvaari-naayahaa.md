@@ -5,7 +5,7 @@ title: என்ன தியாகம் என் கல்வாரி நா
 title_rom: Enna Thiyaaham En Kalvaari Naayahaa
 books:
   - Seyalveerar Geethanggal / 153
-tags:
+topics:
   - cross
 rights: copyrighted
 notes:

@@ -4,7 +4,7 @@ id: OCS-02563
 title: Blessed Assurance
 authors:
   - Fanny Crosby (words 1873)
-tags:
+topics:
   - hymns
 rights: public_domain
 notes:

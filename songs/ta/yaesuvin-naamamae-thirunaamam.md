@@ -7,7 +7,7 @@ authors:
   - Gnanamani Iyer
 books:
   - Geethangalum Keerthanaigalum / 201
-tags:
+topics:
   - keerthanaigal
 rights: public_domain
 notes:

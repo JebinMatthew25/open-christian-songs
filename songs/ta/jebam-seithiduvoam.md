@@ -5,7 +5,7 @@ title: ஜெபம் செய்திடுவோம்
 title_rom: Jebam Seithiduvoam
 books:
   - Seyalveerar Geethanggal / 86
-tags:
+topics:
   - prayer
 rights: copyrighted
 notes:

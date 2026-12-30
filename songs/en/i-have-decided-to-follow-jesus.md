@@ -8,7 +8,7 @@ aka:
 lang:
   - en
   - ta
-tags:
+topics:
   - sunday-school
 youtube:
   - https://www.youtube.com/watch?v=_L9h9UjIkMM

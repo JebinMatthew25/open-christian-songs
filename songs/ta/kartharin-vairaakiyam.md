@@ -5,7 +5,7 @@ title: கர்த்தரின் வைராக்கியம்
 title_rom: Kartharin Vairaakiyam
 books:
   - Seyalveerar Geethanggal / 203
-tags:
+topics:
   - praise
 youtube:
   - https://www.youtube.com/watch?v=uX5QqaQQIIw

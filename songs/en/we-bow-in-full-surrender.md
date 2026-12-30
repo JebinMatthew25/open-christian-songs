@@ -4,7 +4,7 @@ id: OCS-02520
 title: We Bow In Full Surrender
 authors:
   - Zac Poonen
-tags:
+topics:
   - discipleship
 youtube:
   - https://youtu.be/NQwsQFl1BQQ

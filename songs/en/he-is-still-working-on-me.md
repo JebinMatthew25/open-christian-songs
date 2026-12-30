@@ -4,7 +4,7 @@ id: OCS-02459
 title: He is Still Working on me
 authors:
   - Joel Hemphill
-tags:
+topics:
   - sunday-school
 youtube:
   - https://www.youtube.com/watch?v=TryWSimZjeg

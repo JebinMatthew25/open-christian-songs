@@ -5,7 +5,7 @@ title: சிலுவை சுமந்தோனாக
 title_rom: Siluvai Sumanthoanaaga
 books:
   - Seyalveerar Geethanggal / 172
-tags:
+topics:
   - discipleship
 youtube:
   - https://www.youtube.com/watch?v=y7Bmrq42F14

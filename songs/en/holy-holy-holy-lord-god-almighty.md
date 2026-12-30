@@ -4,7 +4,7 @@ id: OCS-02568
 title: Holy, Holy, Holy! Lord God Almighty
 authors:
   - Reginald Heber (words 1826)
-tags:
+topics:
   - hymns
 rights: public_domain
 notes:

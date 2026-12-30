@@ -5,7 +5,7 @@ title: பிளவுண்ட மலையே
 translation_of: OCS-02580
 books:
   - TAC Song Book / 70
-tags:
+topics:
   - hymns
 notes:
   - Tamil translation of "Rock of Ages" (OCS-02580); the translator and the rights of this translation are unknown.

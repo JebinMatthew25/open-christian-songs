@@ -9,7 +9,7 @@ books:
   - Jebathoatta Jeyageethanggal / 15
 albums:
   - Visuvaasa Geethanggal Vol. 2
-tags:
+topics:
   - burden-for-souls
   - thanksgiving
 youtube:

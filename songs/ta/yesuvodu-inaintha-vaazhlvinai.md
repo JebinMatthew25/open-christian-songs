@@ -5,7 +5,7 @@ title: இயேசுவோடு இணைந்த வாழ்வினை
 title_rom: Yesuvodu Inaintha Vaazhlvinai
 authors:
   - Sarah Navaroji
-tags:
+topics:
   - hope
 youtube:
   - https://www.youtube.com/watch?v=3Q6HgXVrHYc

@@ -11,7 +11,7 @@ books:
   - TAC Song Book / 581
 albums:
   - Jebathoatta Jeyageethanggal Vol. 9
-tags:
+topics:
   - thanksgiving
 youtube:
   - https://www.youtube.com/watch?v=HU22eXcyNu4

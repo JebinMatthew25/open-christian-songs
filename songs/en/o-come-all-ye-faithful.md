@@ -6,7 +6,7 @@ authors:
   - John Francis Wade (words)
 translators:
   - Frederick Oakeley
-tags:
+topics:
   - hymns
 rights: public_domain
 notes:

@@ -5,7 +5,7 @@ title: மாசற்ற தூயநல் அன்பே
 title_rom: Maasattra Thooyanal Anbae
 books:
   - Seyalveerar Geethanggal / 152
-tags:
+topics:
   - cross
 rights: copyrighted
 notes:

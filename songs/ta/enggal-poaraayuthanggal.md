@@ -9,7 +9,7 @@ books:
   - Jebathoatta Jeyageethanggal / 394
 albums:
   - Jebathoatta Jeyageethanggal Vol. 36
-tags:
+topics:
   - revival
 youtube:
   - https://www.youtube.com/watch?v=P8MyxPR_0mk

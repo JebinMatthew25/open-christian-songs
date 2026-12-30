@@ -5,7 +5,7 @@ title: திறப்பின் வாசலில் நிற்கும�
 title_rom: Thirappin Vaasalil Nirkkum Manithanai
 books:
   - Seyalveerar Geethanggal / 145
-tags:
+topics:
   - burden-for-souls
 rights: copyrighted
 notes:

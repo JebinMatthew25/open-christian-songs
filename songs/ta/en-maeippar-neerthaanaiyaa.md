@@ -9,7 +9,7 @@ books:
   - Jebathoatta Jeyageethanggal / 382
 albums:
   - Jebathoatta Jeyageethanggal Vol. 35
-tags:
+topics:
   - thanksgiving
 rights: copyrighted
 notes:

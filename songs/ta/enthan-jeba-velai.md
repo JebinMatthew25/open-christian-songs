@@ -5,7 +5,7 @@ title: எந்தன் ஜெபவேளை
 title_rom: Enthan Jeba Velai
 books:
   - Seyalveerar Geethanggal / 102
-tags:
+topics:
   - prayer
 youtube:
   - https://www.youtube.com/watch?v=CthmBCOJRGg

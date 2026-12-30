@@ -7,7 +7,7 @@ authors:
   - S. Paramanantham Iyer
 books:
   - Geethangalum Keerthanaigalum / 178
-tags:
+topics:
   - keerthanaigal
 youtube:
   - https://www.youtube.com/watch?v=2b3aSGo6lYU

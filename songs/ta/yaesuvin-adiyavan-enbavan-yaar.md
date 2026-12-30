@@ -5,7 +5,7 @@ title: இயேசுவின் அடியவன் என்பவன் �
 title_rom: Yaesuvin Adiyavan Enbavan Yaar
 books:
   - Seyalveerar Geethanggal / 239
-tags:
+topics:
   - discipleship
 rights: copyrighted
 notes:

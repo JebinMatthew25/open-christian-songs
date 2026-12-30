@@ -9,7 +9,7 @@ lang:
 aka:
   - I'm in the Lord's Army
   - I may never march in the infantry
-tags:
+topics:
   - sunday-school
 youtube:
   - https://youtu.be/0hsYLfMz2I4

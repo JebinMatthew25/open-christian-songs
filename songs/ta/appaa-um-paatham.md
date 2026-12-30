@@ -7,7 +7,7 @@ authors:
   - Fr. S. J. Berchmans
 books:
   - Jebathoatta Jeyageethanggal / 344
-tags:
+topics:
   - repentance
 youtube:
   - https://www.youtube.com/watch?v=kW6Ojo747Mg

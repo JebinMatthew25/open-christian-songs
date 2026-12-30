@@ -5,7 +5,7 @@ title: ஆராதனை தேவனே ஆராதனை இயேசுவ�
 title_rom: Aaraathanai Thaevanae Aaraathanai Yaesuvae
 authors:
   - Paul Thangiah
-tags:
+topics:
   - praise
 youtube:
   - https://www.youtube.com/watch?v=ppPhJPZ-Sps

@@ -6,7 +6,7 @@ title_rom: Praise Him Praise Him
 translation_of: OCS-02578
 books:
   - TAC Song Book / 4
-tags:
+topics:
   - hymns
 youtube:
   - https://www.youtube.com/watch?v=nGXmnjxMBk8

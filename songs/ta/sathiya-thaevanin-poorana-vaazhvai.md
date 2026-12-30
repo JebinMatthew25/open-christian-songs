@@ -5,7 +5,7 @@ title: சத்திய தேவனின் பூரண வாழ்வை
 title_rom: Sathiya Thaevanin Poorana Vaazhvai
 books:
   - Seyalveerar Geethanggal / 241
-tags:
+topics:
   - discipleship
 youtube:
   - https://www.youtube.com/watch?v=coDndTeGFAM

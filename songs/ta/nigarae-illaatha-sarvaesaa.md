@@ -5,7 +5,7 @@ title: நிகரே இல்லாத சர்வேசா
 title_rom: Nigarae Illaatha Sarvaesaa
 authors:
   - Sarah Navaroji
-tags:
+topics:
   - salvation
 youtube:
   - https://www.youtube.com/watch?v=EFrvR1mk6vc

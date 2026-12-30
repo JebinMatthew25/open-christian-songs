@@ -5,7 +5,7 @@ title: தேசத்தின் எல்லையெங்கும் ந�
 title_rom: Thaesathin Ellaiyenggum Naasagar Thollaitheera
 books:
   - Seyalveerar Geethanggal / 138
-tags:
+topics:
   - burden-for-souls
 sources:
   - mcruncher:1957

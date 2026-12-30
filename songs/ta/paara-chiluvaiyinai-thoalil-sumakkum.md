@@ -5,7 +5,7 @@ title: பாரச் சிலுவையினை தோளில் சு�
 title_rom: Paara Chiluvaiyinai Thoalil Sumakkum
 books:
   - Seyalveerar Geethanggal / 150
-tags:
+topics:
   - cross
 rights: copyrighted
 notes:

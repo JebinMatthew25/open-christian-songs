@@ -9,7 +9,7 @@ books:
   - Jebathoatta Jeyageethanggal / 405
 albums:
   - Jebathoatta Jeyageethanggal Vol. 37
-tags:
+topics:
   - burden-for-souls
 rights: copyrighted
 notes:

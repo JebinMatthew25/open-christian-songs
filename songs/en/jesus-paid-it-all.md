@@ -6,7 +6,7 @@ aka:
   - I hear the Saviour say
 authors:
   - Elvina M. Hall
-tags:
+topics:
   - thanksgiving
 youtube:
   - https://youtu.be/K8YwHrYYhOs?si=FkImMCa3X_n38j6k

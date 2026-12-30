@@ -5,7 +5,7 @@ title: நமது இயேசு கிறிஸ்துவின் நா�
 title_rom: Namathu Yesu Kristhuvin
 authors:
   - Sarah Navaroji
-tags:
+topics:
   - fellowship
 youtube:
   - https://www.youtube.com/watch?v=bfIpotUSIAs

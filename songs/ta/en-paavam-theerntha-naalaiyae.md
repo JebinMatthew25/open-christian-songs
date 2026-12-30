@@ -5,7 +5,7 @@ title: என் பாவம் தீர்ந்த நாளையே
 title_rom: En Paavam Theerntha Naalaiyae
 books:
   - Seyalveerar Geethanggal / 134
-tags:
+topics:
   - salvation
 youtube:
   - https://www.youtube.com/watch?v=_c4bgesjUCU

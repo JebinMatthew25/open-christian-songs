@@ -5,7 +5,7 @@ title: பொன்னான இயேசுவை
 title_rom: Ponnaana Yaesuvai
 books:
   - Seyalveerar Geethanggal / 143
-tags:
+topics:
   - burden-for-souls
 youtube:
   - https://www.youtube.com/watch?v=ZhA1pFWaSZg

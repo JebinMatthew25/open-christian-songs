@@ -5,7 +5,7 @@ title: கர்த்தரின் சத்தம் வல்லமைய�
 title_rom: Kartharin Saththam Vallamaiyullathu
 books:
   - Seyalveerar Geethanggal / 195
-tags:
+topics:
   - praise
 youtube:
   - https://www.youtube.com/watch?v=hIDch_ElA24

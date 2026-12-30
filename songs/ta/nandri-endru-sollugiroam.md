@@ -9,7 +9,7 @@ books:
   - Jebathoatta Jeyageethanggal / 180
 albums:
   - Jebathoatta Jeyageethanggal Vol. 14
-tags:
+topics:
   - thanksgiving
 youtube:
   - https://www.youtube.com/watch?v=_IMiBGq054I

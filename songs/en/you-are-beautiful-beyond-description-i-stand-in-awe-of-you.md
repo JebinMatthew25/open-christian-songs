@@ -6,7 +6,7 @@ aka:
   - I Stand in Awe of You
 authors:
   - Mark Altrogge
-tags:
+topics:
   - praise
 youtube:
   - https://www.youtube.com/watch?v=No1MfYkcNuU

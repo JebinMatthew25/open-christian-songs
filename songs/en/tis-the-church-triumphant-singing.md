@@ -4,7 +4,7 @@ id: OCS-02539
 title: Tis The Church Triumphant Singing
 authors:
   - John Kent
-tags:
+topics:
   - praise
 youtube:
   - https://youtu.be/ZOl__0qVx8M?si=GZoX2KGvDd41BdZE

@@ -6,7 +6,7 @@ title_rom: Yaesuvukkae Oppuvithaen
 translation_of: OCS-02561
 books:
   - TAC Song Book / 129
-tags:
+topics:
   - hymns
 notes:
   - Tamil translation of "All to Jesus I Surrender" (OCS-02561); the translator and the rights of this translation are unknown.

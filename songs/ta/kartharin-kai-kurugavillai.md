@@ -8,7 +8,7 @@ authors:
   - Nataraja Mudhaliyar
 books:
   - Seyalveerar Geethanggal / 196
-tags:
+topics:
   - holiness
 youtube:
   - https://www.youtube.com/watch?v=UTpeUL46698

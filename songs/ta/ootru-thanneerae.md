@@ -10,7 +10,7 @@ books:
   - TAC Song Book / 594
 albums:
   - Visuvaasa Geethanggal Vol. 2
-tags:
+topics:
   - prayer
 youtube:
   - https://www.youtube.com/watch?v=Nz23y4RH9m4

@@ -7,7 +7,7 @@ authors:
   - M. Samuel
 books:
   - Geethangalum Keerthanaigalum / 225
-tags:
+topics:
   - keerthanaigal
 youtube:
   - https://www.youtube.com/watch?v=QnGQfwRDTVM

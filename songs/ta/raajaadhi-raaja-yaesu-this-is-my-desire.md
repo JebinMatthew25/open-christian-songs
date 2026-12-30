@@ -6,7 +6,7 @@ title_rom: Raajaadhi Raaja Yaesu
 aka:
   - This is My Desire
   - You are my all in all
-tags:
+topics:
   - praise
 youtube:
   - https://www.youtube.com/watch?v=kqsmmfMS5PQ

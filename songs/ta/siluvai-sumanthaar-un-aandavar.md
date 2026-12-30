@@ -5,7 +5,7 @@ title: சிலுவை சுமந்தார் உன் ஆண்டவ�
 title_rom: Siluvai Sumanthaar Un Aandavar
 books:
   - Seyalveerar Geethanggal / 159
-tags:
+topics:
   - cross
 rights: copyrighted
 notes:

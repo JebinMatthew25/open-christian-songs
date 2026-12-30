@@ -11,7 +11,7 @@ books:
   - Seyalveerar Geethanggal / 211
 albums:
   - Jebathoatta Jeyageethanggal Vol. 1
-tags:
+topics:
   - praise
 youtube:
   - https://www.youtube.com/watch?v=-GRq2fWNrwc

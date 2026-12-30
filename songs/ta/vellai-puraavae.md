@@ -5,7 +5,7 @@ title: வெள்ளை புறாவே
 title_rom: Vellai Puraavae
 books:
   - Seyalveerar Geethanggal / 179
-tags:
+topics:
   - holiness
   - spirit-filled-life
 rights: copyrighted

@@ -9,7 +9,7 @@ books:
   - Jebathoatta Jeyageethanggal / 177
 albums:
   - Jebathoatta Jeyageethanggal Vol. 14
-tags:
+topics:
   - renewal
   - spirit-filled-life
 youtube:

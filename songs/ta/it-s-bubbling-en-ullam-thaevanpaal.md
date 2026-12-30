@@ -8,7 +8,7 @@ lang:
   - en
 aka:
   - It's Bubbling
-tags:
+topics:
   - sunday-school
 youtube:
   - https://www.youtube.com/watch?v=nx5ZqXACZx8

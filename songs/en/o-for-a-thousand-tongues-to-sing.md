@@ -4,7 +4,7 @@ id: OCS-02576
 title: O for a Thousand Tongues to Sing
 authors:
   - Charles Wesley (words 1739)
-tags:
+topics:
   - hymns
 rights: public_domain
 notes:

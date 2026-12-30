@@ -4,7 +4,7 @@ id: OCS-02560
 title: All Hail the Power of Jesus' Name
 authors:
   - Edward Perronet (words 1779)
-tags:
+topics:
   - hymns
 rights: public_domain
 notes:

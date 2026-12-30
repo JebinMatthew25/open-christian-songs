@@ -4,7 +4,7 @@ id: OCS-02572
 title: My Hope Is Built on Nothing Less
 authors:
   - Edward Mote (words 1834)
-tags:
+topics:
   - hymns
 rights: public_domain
 notes:

@@ -5,7 +5,7 @@ title: கிறிஸ்தோரே எல்லாரும்
 translation_of: OCS-02575
 books:
   - TAC Song Book / 20
-tags:
+topics:
   - hymns
 notes:
   - Tamil translation of "O Come, All Ye Faithful" (OCS-02575); the translator and the rights of this translation are unknown.

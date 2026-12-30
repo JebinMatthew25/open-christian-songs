@@ -4,7 +4,7 @@ id: OCS-02460
 title: I've got the Joy, Joy, Joy, Joy
 aka:
   - ive got the joy joy joy joy I got the I have got the
-tags:
+topics:
   - sunday-school
 youtube:
   - https://www.youtube.com/watch?v=GTW5WCY37zU

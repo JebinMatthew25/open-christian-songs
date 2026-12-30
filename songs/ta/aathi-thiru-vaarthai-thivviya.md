@@ -7,7 +7,7 @@ authors:
   - Vedhanayagam Sasthiriyar
 books:
   - Geethangalum Keerthanaigalum / 76
-tags:
+topics:
   - keerthanaigal
 youtube:
   - https://www.youtube.com/watch?v=xyHR7iSpVRc

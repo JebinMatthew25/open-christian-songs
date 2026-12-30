@@ -5,7 +5,7 @@ title: ஆயிரம் ஆயிரம் நன்மைகள்
 title_rom: Aayiram Aayiram Nanmaigal
 authors:
   - Johnsam Joyson
-tags:
+topics:
   - thanksgiving
 youtube:
   - https://www.youtube.com/watch?v=1lRfwHi9l8c

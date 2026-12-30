@@ -5,7 +5,7 @@ title: வாழ்வின் முதன்மை இயேசுவுக�
 title_rom: Vaazhvin Muthanmai Yaesuvukku
 books:
   - Seyalveerar Geethanggal / 242
-tags:
+topics:
   - discipleship
 youtube:
   - https://www.youtube.com/watch?v=IjJDYI3a9M8

@@ -7,7 +7,7 @@ authors:
   - Fr. S. J. Berchmans
 books:
   - Jebathoatta Jeyageethanggal / 340
-tags:
+topics:
   - spirit-filled-life
 rights: copyrighted
 notes:

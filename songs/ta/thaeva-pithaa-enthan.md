@@ -7,7 +7,7 @@ authors:
   - T. Yosepu
 books:
   - Geethangalum Keerthanaigalum / 504
-tags:
+topics:
   - keerthanaigal
 sources:
   - mcruncher:1561
