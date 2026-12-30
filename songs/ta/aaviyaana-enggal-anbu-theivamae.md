@@ -7,6 +7,7 @@ authors:
   - Fr. S. J. Berchmans
 books:
   - Jebathoatta Jeyageethanggal / 184
+albums:
   - Jebathoatta Jeyageethanggal Vol. 15
 tags:
   - prayer

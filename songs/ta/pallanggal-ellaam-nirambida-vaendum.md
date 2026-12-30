@@ -7,6 +7,7 @@ authors:
   - Fr. S. J. Berchmans
 books:
   - Jebathoatta Jeyageethanggal / 175
+albums:
   - Jebathoatta Jeyageethanggal Vol. 14
 tags:
   - repentance

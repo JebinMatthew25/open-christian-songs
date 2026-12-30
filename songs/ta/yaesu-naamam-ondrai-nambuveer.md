@@ -4,7 +4,7 @@ id: OCS-02246
 title: யேசு நாமம் ஒன்றை நம்புவீர்
 title_rom: Yaesu Naamam Ondrai Nambuveer
 authors:
-  - E.S. Pakianathan
+  - E. S. Pakianathan
 books:
   - TAC Song Book / 183
   - Geethangalum Keerthanaigalum / 425

@@ -2,7 +2,7 @@
 spec: 1
 id: OCS-02311
 title: Behold the Lamb
-authors:
+artists:
   - Passion
 youtube:
   - https://youtu.be/_e1QRtxUF50

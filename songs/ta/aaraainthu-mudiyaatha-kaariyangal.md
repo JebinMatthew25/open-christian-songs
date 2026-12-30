@@ -4,7 +4,7 @@ id: OCS-02494
 title: ஆராய்ந்து முடியாத காரியங்கள்
 title_rom: Aaraainthu Mudiyaatha Kaariyangal
 authors:
-  - T.D. John Christopher
+  - T. D. John Christopher
 tags:
   - praise
 youtube:

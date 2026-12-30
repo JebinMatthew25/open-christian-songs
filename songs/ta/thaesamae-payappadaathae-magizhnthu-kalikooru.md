@@ -8,6 +8,7 @@ authors:
 books:
   - Jebathoatta Jeyageethanggal / 7
   - Seyalveerar Geethanggal / 184
+albums:
   - Visuvaasa Geethanggal Vol. 1
 tags:
   - promise

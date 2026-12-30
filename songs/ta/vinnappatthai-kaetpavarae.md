@@ -9,6 +9,7 @@ books:
   - Seyalveerar Geethanggal / 116
   - Jebathoatta Jeyageethanggal / 135
   - TAC Song Book / 586
+albums:
   - Jebathoatta Jeyageethanggal Vol. 10
 tags:
   - prayer

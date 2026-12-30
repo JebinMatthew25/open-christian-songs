@@ -8,6 +8,7 @@ authors:
 books:
   - Jebathoatta Jeyageethanggal / 120
   - TAC Song Book / 572
+albums:
   - Jebathoatta Jeyageethanggal Vol. 8
 tags:
   - spirit-filled-life

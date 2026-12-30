@@ -8,7 +8,7 @@ from pathlib import Path
 import yaml
 
 SPEC = '1'
-LIST_KEYS = {'aka', 'authors', 'translators', 'artists', 'books', 'tags', 'scripture',
+LIST_KEYS = {'aka', 'authors', 'translators', 'artists', 'books', 'albums', 'tags', 'scripture',
              'youtube', 'sources', 'notes'}
 STR_KEYS = {'spec', 'id', 'title', 'title_rom', 'translation_of', 'variant_of', 'rights',
             'copyright', 'license', 'ccli', 'tune', 'merged_into'}

@@ -7,6 +7,7 @@ authors:
   - Fr. S. J. Berchmans
 books:
   - Jebathoatta Jeyageethanggal / 31
+albums:
   - Visuvaasa Geethanggal Vol. 4
 youtube:
   - https://www.youtube.com/watch?v=kyKX6ZVHZuE

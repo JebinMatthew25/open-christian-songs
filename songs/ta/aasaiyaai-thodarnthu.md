@@ -7,6 +7,7 @@ authors:
   - Fr. S. J. Berchmans
 books:
   - Jebathoatta Jeyageethanggal / 417
+albums:
   - Jebathoatta Jeyageethanggal Vol. 39
 tags:
   - discipleship

@@ -8,6 +8,7 @@ authors:
 books:
   - Jebathoatta Jeyageethanggal / 11
   - Kristhava Aikkiya Geethanggal / 2
+albums:
   - Visuvaasa Geethanggal Vol. 2
 tags:
   - thanksgiving

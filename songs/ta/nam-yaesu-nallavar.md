@@ -8,6 +8,7 @@ authors:
 books:
   - Jebathoatta Jeyageethanggal / 146
   - TAC Song Book / 610
+albums:
   - Jebathoatta Jeyageethanggal Vol. 11
 youtube:
   - https://www.youtube.com/watch?v=8cQjzGpykeA

@@ -9,6 +9,7 @@ books:
   - Jebathoatta Jeyageethanggal / 108
   - TAC Song Book / 560
   - Kristhava Aikkiya Geethanggal / 174
+albums:
   - Jebathoatta Jeyageethanggal Vol. 7
 youtube:
   - https://www.youtube.com/watch?v=XQlFL9_rcoY

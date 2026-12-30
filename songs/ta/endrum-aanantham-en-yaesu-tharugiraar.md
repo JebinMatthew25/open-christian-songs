@@ -9,6 +9,7 @@ books:
   - Jebathoatta Jeyageethanggal / 62
   - TAC Song Book / 513
   - Kristhava Aikkiya Geethanggal / 23
+albums:
   - Jebathoatta Jeyageethanggal Vol. 3
 tags:
   - praise

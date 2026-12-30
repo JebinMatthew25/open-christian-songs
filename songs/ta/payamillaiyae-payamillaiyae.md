@@ -7,6 +7,7 @@ authors:
   - Fr. S. J. Berchmans
 books:
   - Jebathoatta Jeyageethanggal / 250
+albums:
   - Jebathoatta Jeyageethanggal Vol. 22
 tags:
   - promise

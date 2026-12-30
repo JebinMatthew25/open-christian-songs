@@ -8,6 +8,7 @@ authors:
 books:
   - Seyalveerar Geethanggal / 75
   - Jebathoatta Jeyageethanggal / 166
+albums:
   - Jebathoatta Jeyageethanggal Vol. 13
 youtube:
   - https://www.youtube.com/watch?v=9asDvV8PR20

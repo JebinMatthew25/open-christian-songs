@@ -8,6 +8,7 @@ authors:
 books:
   - Jebathoatta Jeyageethanggal / 34
   - TAC Song Book / 599
+albums:
   - Visuvaasa Geethanggal Vol. 4
 tags:
   - praise

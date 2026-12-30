@@ -7,6 +7,7 @@ authors:
   - Fr. S. J. Berchmans
 books:
   - Jebathoatta Jeyageethanggal / 274
+albums:
   - Jebathoatta Jeyageethanggal Vol. 24
 tags:
   - burden-for-souls

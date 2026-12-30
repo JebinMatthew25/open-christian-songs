@@ -5,7 +5,7 @@ title: நான் மன்னிப்படைய
 title_rom: Naan Mannippadaiya
 authors:
   - Fr. S. J. Berchmans
-books:
+albums:
   - Jebathoatta Jeyageethanggal Vol. 35
 tags:
   - salvation

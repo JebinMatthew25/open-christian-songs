@@ -8,6 +8,7 @@ authors:
 books:
   - Jebathoatta Jeyageethanggal / 9
   - TAC Song Book / 597
+albums:
   - Visuvaasa Geethanggal Vol. 1
 tags:
   - prayer

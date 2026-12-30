@@ -9,6 +9,7 @@ books:
   - Seyalveerar Geethanggal / 74
   - Jebathoatta Jeyageethanggal / 129
   - TAC Song Book / 581
+albums:
   - Jebathoatta Jeyageethanggal Vol. 9
 tags:
   - thanksgiving

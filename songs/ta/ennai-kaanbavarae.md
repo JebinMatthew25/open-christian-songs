@@ -7,6 +7,7 @@ authors:
   - Fr. S. J. Berchmans
 books:
   - Jebathoatta Jeyageethanggal / 429
+albums:
   - Jebathoatta Jeyageethanggal Vol. 40
 tags:
   - thanksgiving

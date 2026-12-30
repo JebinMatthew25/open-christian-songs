@@ -50,7 +50,8 @@ Required: `spec`, `id`, `title`. Everything else is optional.
 | `authors` | Writers, e.g. `Isaac Watts (words 1719)` |
 | `translators` | Translators |
 | `artists` | Singers or ministries |
-| `books` | Songbook or album, with a number if it has one: `Book name / 176` |
+| `books` | Songbooks, with the song's number if it has one: `Book name / 176` |
+| `albums` | Recordings the song is on (cassettes, CDs): `Album name Vol. 3` |
 | `tags` | Topics |
 | `scripture` | Bible references, e.g. `John 3:16` |
 | `tune` | Tune name, or raga and tala |
@@ -97,7 +98,7 @@ A long line's `~` may continue on the next line with another `~`.
 
 - **Files**: UTF-8, NFC, LF line endings. The header is YAML front matter. Read every value
   as a string (no booleans, numbers or dates; e.g. PyYAML `BaseLoader`). List keys (`aka`,
-  `authors`, `translators`, `artists`, `books`, `tags`, `scripture`, `youtube`, `sources`,
+  `authors`, `translators`, `artists`, `books`, `albums`, `tags`, `scripture`, `youtube`, `sources`,
   `notes`) also accept a single string.
 - **Ids**: `OCS-` + 5 digits (more when needed). A workflow on the main branch assigns the
   next number to merged files with an empty `id`, one merge at a time. Imported songs keep

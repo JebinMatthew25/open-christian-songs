@@ -8,6 +8,7 @@ authors:
 books:
   - Jebathoatta Jeyageethanggal / 1
   - TAC Song Book / 598
+albums:
   - Visuvaasa Geethanggal Vol. 1
 tags:
   - discipleship

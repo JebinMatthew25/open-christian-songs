@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02284
 title: Every Move I Make
 authors:
+  - David Ruis
+artists:
   - David Crowder Band
 sources:
   - mcruncher:2284

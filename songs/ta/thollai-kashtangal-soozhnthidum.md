@@ -4,7 +4,7 @@ id: OCS-00993
 title: தொல்லை கஷ்டங்கள் சூழ்ந்திடும்
 title_rom: Thollai Kashtangal Soozhnthidum
 authors:
-  - D.G.S Dinakaran
+  - D. G. S. Dinakaran
 artists:
   - FMPB
 books:

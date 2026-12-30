@@ -4,7 +4,7 @@ id: OCS-02193
 title: சோர்ந்து போகாதே மனமே
 title_rom: Soarnthu Poagaathae Manamae
 authors:
-  - D.G.S Dinakaran
+  - D. G. S. Dinakaran
 books:
   - Seyalveerar Geethanggal / 219
 youtube:

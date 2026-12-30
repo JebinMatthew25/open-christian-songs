@@ -7,6 +7,7 @@ authors:
   - Fr. S. J. Berchmans
 books:
   - Jebathoatta Jeyageethanggal / 291
+albums:
   - Jebathoatta Jeyageethanggal Vol. 26
 youtube:
   - https://www.youtube.com/watch?v=P3vyWmJkpck

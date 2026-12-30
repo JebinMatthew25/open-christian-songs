@@ -4,7 +4,7 @@ id: OCS-01629
 title: நீர் இல்லாத நாளெல்லாம்
 title_rom: Neer Illaatha Naalellaam
 authors:
-  - D.G.S Dinakaran
+  - D. G. S. Dinakaran
 sources:
   - mcruncher:1629
 ---

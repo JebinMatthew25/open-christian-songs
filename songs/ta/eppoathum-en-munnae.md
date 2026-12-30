@@ -7,6 +7,7 @@ authors:
   - Fr. S. J. Berchmans
 books:
   - Jebathoatta Jeyageethanggal / 347
+albums:
   - Jebathoatta Jeyageethanggal Vol. 31
 tags:
   - spirit-filled-life

@@ -3,7 +3,7 @@ spec: 1
 id: OCS-02518
 title: Once it was the blessing,Now it is the Lord
 authors:
-  - AB Simpson
+  - A. B. Simpson
 tags:
   - discipleship
 youtube:

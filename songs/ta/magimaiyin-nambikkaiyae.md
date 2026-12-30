@@ -8,6 +8,7 @@ authors:
 books:
   - Jebathoatta Jeyageethanggal / 90
   - TAC Song Book / 542
+albums:
   - Jebathoatta Jeyageethanggal Vol. 5
 rights: copyrighted
 notes:

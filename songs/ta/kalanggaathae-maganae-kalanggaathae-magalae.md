@@ -8,6 +8,7 @@ authors:
 books:
   - Jebathoatta Jeyageethanggal / 6
   - TAC Song Book / 617
+albums:
   - Visuvaasa Geethanggal Vol. 1
 tags:
   - promise

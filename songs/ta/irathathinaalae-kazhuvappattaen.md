@@ -7,6 +7,7 @@ authors:
   - Fr. S. J. Berchmans
 books:
   - Jebathoatta Jeyageethanggal / 383
+albums:
   - Jebathoatta Jeyageethanggal Vol. 35
 tags:
   - salvation

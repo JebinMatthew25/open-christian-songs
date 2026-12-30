@@ -4,7 +4,7 @@ id: OCS-02162
 title: தேவா உம் சாட்சி நான்
 title_rom: Thaevaa Um Saatchi Naan
 authors:
-  - Immanuel ranjith
+  - Immanuel Ranjith
 books:
   - Seyalveerar Geethanggal / 192
 youtube:

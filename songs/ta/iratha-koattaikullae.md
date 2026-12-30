@@ -9,6 +9,7 @@ books:
   - Jebathoatta Jeyageethanggal / 113
   - TAC Song Book / 565
   - Seyalveerar Geethanggal / 202
+albums:
   - Jebathoatta Jeyageethanggal Vol. 8
 youtube:
   - https://www.youtube.com/watch?v=XwxF49d9IIU

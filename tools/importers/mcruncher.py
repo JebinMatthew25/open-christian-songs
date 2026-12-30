@@ -366,9 +366,9 @@ def main(db, outdir):
             authors.append(f'{name} ({role})' if role else name)
         if authors: h.append(('authors', authors))
         books = [f'{b} / {e.strip()}' if e.strip() else b for b, e in sb[sid]]
-        if meta.get('album'):
-            books.append(re.sub(r'\s+(\d+)$', r' Vol. \1', re.sub(r'\s+', ' ', meta['album']).strip()))
+        albums = [re.sub(r'\s+(\d+)$', r' Vol. \1', re.sub(r'\s+', ' ', meta['album']).strip())] if meta.get('album') else []
         if books: h.append(('books', books))
+        if albums: h.append(('albums', albums))
         tags = sorted({slug(t) for t in st[sid]} - {'english', 'bilingual'} - {slug(b) for b in books_all})
         if tags: h.append(('tags', tags))
         if meta.get('bibleref'): h.append(('scripture', [meta['bibleref']]))
@@ -376,7 +376,7 @@ def main(db, outdir):
         if not url and YT.search(comments or ''): url = YT.search(comments).group(0)
         if url and 'youtu' in url: h.append(('youtube', [url]))
         if copyright: h.append(('copyright', copyright))
-        if books: h += rights_for(h, is_ta, bool(langs) or latin_lyrics, sid, title)
+        if books or albums: h += rights_for(h, is_ta, bool(langs) or latin_lyrics, sid, title)
         if ccli: h.append(('ccli', ccli))
         src = [f'mcruncher:{sid}'] + ([url] if url and 'youtu' not in url else [])
         h.append(('sources', src))

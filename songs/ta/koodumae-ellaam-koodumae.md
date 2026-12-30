@@ -7,6 +7,7 @@ authors:
   - Fr. S. J. Berchmans
 books:
   - Jebathoatta Jeyageethanggal / 229
+albums:
   - Jebathoatta Jeyageethanggal Vol. 20
 tags:
   - praise

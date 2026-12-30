@@ -9,6 +9,7 @@ books:
   - Jebathoatta Jeyageethanggal / 83
   - TAC Song Book / 535
   - Seyalveerar Geethanggal / 210
+albums:
   - Jebathoatta Jeyageethanggal Vol. 5
 tags:
   - spirit-filled-life

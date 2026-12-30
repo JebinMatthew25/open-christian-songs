@@ -8,6 +8,7 @@ authors:
 books:
   - Jebathoatta Jeyageethanggal / 14
   - TAC Song Book / 604
+albums:
   - Visuvaasa Geethanggal Vol. 2
 youtube:
   - https://www.youtube.com/watch?v=1HXOAb7Dv2Q

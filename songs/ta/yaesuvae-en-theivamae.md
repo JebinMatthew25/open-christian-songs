@@ -9,6 +9,7 @@ books:
   - Seyalveerar Geethanggal / 82
   - Jebathoatta Jeyageethanggal / 85
   - TAC Song Book / 537
+albums:
   - Jebathoatta Jeyageethanggal Vol. 5
 tags:
   - repentance
