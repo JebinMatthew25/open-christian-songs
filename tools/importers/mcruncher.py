@@ -1,16 +1,27 @@
-"""One-time import of mcruncher/worshipsongs-db-dev (an OpenLP sqlite database) into song files.
+"""Import of mcruncher/worshipsongs-db-dev (an OpenLP sqlite database) into song files,
+and updates from it later.
 
-Usage: python -m tools.importers.mcruncher path/to/songs.sqlite songs
+  python -m tools.importers.mcruncher path/to/songs.sqlite songs
+      The first import (how the starting data was made). It overwrites the song files,
+      including any edits made since: only use it on a fresh data folder.
+
+  python -m tools.importers.mcruncher update path/to/worshipsongs-db-dev [songs]
+      Bring in what changed in their repository since SYNCED (a clone with its history).
+      Both versions are imported as above, into a temporary folder, and compared song by
+      song (by mcruncher id): a new song is added; a changed field or lyrics replace ours
+      only where ours is still what was imported, else they are listed for review; a song
+      gone from theirs is listed, never deleted. SYNCED then names their latest commit.
+
 Reads rights/authors.yaml and search-rules/ta.yaml next to the songs folder.
 Writes a review report to stdout.
-
-Kept to record how the starting data was made. Running it again overwrites the song
-files, including any edits made since: only use it on a fresh data folder.
 """
-import json, re, sqlite3, sys, collections, unicodedata
+import contextlib, io, json, re, sqlite3, shutil, subprocess, sys, tempfile, collections, unicodedata
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from tools.search_keys import load_rules, make_key, rules_path
+
+# their commit our songs were last brought up to date with (update rewrites this line)
+SYNCED = '37818d1781c1b7a609d42dae0cfd08039be0e723'  # 2026-09-01
 
 skel = None  # search-key function, set in main() from search-rules/ta.yaml
 
@@ -387,5 +398,95 @@ def main(db, outdir):
         print(f'\n## {k}: {len(v)}'); [print('  -', x) for x in v[:5]]
 
 
+# ---------------------------------------------------------------- updates
+
+def split_song(text):
+    """A song file -> ({key: block text}, key order, body)."""
+    head, body = text.split('\n---\n', 1)
+    blocks, order, key = {}, [], None
+    for line in head.split('\n')[1:]:
+        m = re.match(r'^(\w+):', line)
+        if m: key = m.group(1); order.append(key); blocks[key] = ''
+        if key: blocks[key] += line + '\n'
+    return blocks, order, body
+
+
+def by_source(folder):
+    """{mcruncher id: [song files]} of a songs folder."""
+    out = collections.defaultdict(list)
+    for p in sorted(Path(folder).glob('*/*.md')):
+        for sid in re.findall(r'^  - mcruncher:(\d+)$', p.read_text(), re.M): out[int(sid)].append(p)
+    return out
+
+
+def import_at(clone, commit, tmp, songs):
+    """Their database at a commit, imported into tmp/<commit>/songs; returns {mcruncher id: file}."""
+    root = Path(tmp) / commit; (root / 'songs').mkdir(parents=True)
+    for d in ('rights', 'search-rules'): (root / d).symlink_to(Path(songs).resolve().parent / d)
+    db = root / 'songs.sqlite'
+    db.write_bytes(subprocess.run(['git', '-C', clone, 'show', f'{commit}:songs.sqlite'], check=True, capture_output=True).stdout)
+    report.clear()
+    with contextlib.redirect_stdout(io.StringIO()): main(db, root / 'songs')
+    return {sid: ps[0] for sid, ps in by_source(root / 'songs').items()}
+
+
+def update(clone, songs='songs'):
+    latest = subprocess.run(['git', '-C', clone, 'rev-parse', 'HEAD'], check=True, capture_output=True, text=True).stdout.strip()
+    if latest == SYNCED: return print(f'Up to date with {latest[:7]}.')
+    ours = by_source(songs)
+    taken = {m for p in Path(songs).glob('*/*.md') for m in re.findall(r'^id: (OCS-\d+)$', p.read_text(), re.M)}
+    out = collections.defaultdict(list)
+    with tempfile.TemporaryDirectory() as tmp:
+        old, new = import_at(clone, SYNCED, tmp, songs), import_at(clone, latest, tmp, songs)
+        for sid in sorted(set(old) | set(new)):
+            if sid not in new:
+                out['gone from theirs (kept here, please review)'] += [str(p) for p in ours.get(sid, [])] or [f'mcruncher:{sid}']
+                continue
+            n_text = new[sid].read_text()
+            if sid not in old:
+                if sid in ours: continue  # already here
+                blocks, _, _ = split_song(n_text)
+                sid_id = blocks['id'].split(': ')[1].strip()
+                if sid_id in taken:  # their number is used here by a song of our own: the next free one
+                    sid_id = 'OCS-%05d' % (max(int(t[4:]) for t in taken) + 1)
+                    n_text = n_text.replace(blocks['id'], f'id: {sid_id}\n', 1)
+                taken.add(sid_id)
+                p = Path(songs) / new[sid].parent.name / new[sid].name
+                k = 2
+                while p.exists(): p = p.with_name(f'{new[sid].stem}-{k}.md'); k += 1
+                p.parent.mkdir(parents=True, exist_ok=True); p.write_text(n_text)
+                out['added'].append(f'{p}  {sid_id}')
+                continue
+            o_text = old[sid].read_text()
+            if o_text == n_text: continue
+            ob, _, obody = split_song(o_text); nb, norder, nbody = split_song(n_text)
+            for path in ours.get(sid, []):
+                text = path.read_text(); yb, yorder, ybody = split_song(text)
+                applied, review = [], []
+                for k in [k for k in dict.fromkeys(list(ob) + list(nb)) if k != 'id' and ob.get(k) != nb.get(k)]:
+                    if yb.get(k) == nb.get(k): continue  # already so here
+                    if yb.get(k) != ob.get(k): review.append(k); continue
+                    if k in nb and k in yb: text = text.replace(yb[k], nb[k], 1)
+                    elif k in nb:  # a new field: after the one before it in theirs (else first)
+                        before = next((yb[b] for b in reversed(norder[:norder.index(k)]) if b in yb), None)
+                        text = text.replace(before, before + nb[k], 1) if before else text.replace('---\n', '---\n' + nb[k], 1)
+                    else: text = text.replace(yb[k], '', 1)
+                    yb = split_song(text)[0]
+                    applied.append(k)
+                if obody != nbody and ybody != nbody:
+                    if ybody == obody: text = text.split('\n---\n', 1)[0] + '\n---\n' + nbody; applied.append('lyrics')
+                    else: review.append('lyrics')
+                if applied: path.write_text(text); out['updated'].append(f'{path}: {", ".join(applied)}')
+                if review: out['changed there and here (please review)'].append(f'{path}: {", ".join(review)}  (theirs: mcruncher:{sid})')
+            if not ours.get(sid): out['changed there, not here (please review)'].append(f'mcruncher:{sid}')
+    me = Path(__file__); me.write_text(re.sub(r"^SYNCED = .*$", f"SYNCED = '{latest}'  # " + subprocess.run(
+        ['git', '-C', clone, 'log', '-1', '--format=%ad', '--date=short'], capture_output=True, text=True).stdout.strip(),
+        me.read_text(), count=1, flags=re.M))
+    print(f'Updated from {SYNCED[:7]} to {latest[:7]}.')
+    for k, v in out.items():
+        print(f'\n## {k}: {len(v)}'); [print('  -', x) for x in v]
+
+
 if __name__ == '__main__':
-    main(sys.argv[1], sys.argv[2])
+    if sys.argv[1] == 'update': update(*sys.argv[2:])
+    else: main(sys.argv[1], sys.argv[2])

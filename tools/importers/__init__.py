@@ -1,1 +1,1 @@
-"""One-time imports of existing song collections."""
+"""Imports of existing song collections (and updates from them)."""

@@ -59,7 +59,13 @@ tools/
   validate.py   python -m tools.validate songs
   export.py     python -m tools.export dist/songs.zip
   search_keys.py
-  importers/    one-time imports (the starting data came from mcruncher/worshipsongs-db-dev)
+  importers/    imports (the starting data came from mcruncher/worshipsongs-db-dev)
 ```
+
+To bring in what mcruncher changed since we last did (the commit is kept in
+`tools/importers/mcruncher.py` as `SYNCED`), clone their repository and run
+`python -m tools.importers.mcruncher update path/to/worshipsongs-db-dev`. Their new
+songs are added and their changes applied where our files still have what was imported;
+a song we have edited in the same place is listed for review instead.
 
 The tools need Python 3 with PyYAML. Tool code is MIT licensed (`LICENSE`).
