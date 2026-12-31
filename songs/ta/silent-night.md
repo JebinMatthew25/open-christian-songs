@@ -5,6 +5,7 @@ title: ஒப்பில்லா – திரு இரா
 translation_of: OCS-02582
 books:
   - TAC Song Book / 18
+  - Paamaalai / 59
 topics:
   - hymns
 youtube:

@@ -5,6 +5,7 @@ title: யூத ராஜ சிங்கம் உயிர்த்தெழ�
 title_rom: Yootha Raaja Singam Uyirthezhunthaar
 books:
   - Geethangalum Keerthanaigalum / 180
+  - Kristhava Keerthanaigal / 388
 topics:
   - keerthanaigal
 youtube:

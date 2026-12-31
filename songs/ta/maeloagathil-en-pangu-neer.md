@@ -5,8 +5,11 @@ title: மேலோகத்தில் என் பங்கு நீர்
 title_rom: Maeloagathil En Pangu Neer
 books:
   - Seyalveerar Geethanggal / 206
+  - Paamaalai / 351
 topics:
   - discipleship
+notes:
+  - "Paamaalai heads it: \"Whom have I Lord in heaven but Thee\" (original hymn or tune), metre 8, 6, 8, 6, 8, 8, 8, 6."
 sources:
   - mcruncher:2182
 ---

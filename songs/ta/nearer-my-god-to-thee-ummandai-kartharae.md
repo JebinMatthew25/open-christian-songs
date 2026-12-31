@@ -6,12 +6,15 @@ title_rom: Ummandai Kartharae
 translation_of: OCS-02573
 books:
   - TAC Song Book / 68
+  - Paamaalai / 336
 topics:
   - hymns
+tune: Horbary, Bethany (6, 4, 6, 4, 6, 6, 4)
 youtube:
   - https://www.youtube.com/watch?v=5ML-F9xT8Js
 notes:
   - Tamil translation of "Nearer, My God, to Thee" (OCS-02573); the translator and the rights of this translation are unknown.
+  - "Paamaalai heads it: \"Nearer my God to Thee / Horbary, Bethany\" (the original hymn, then its tune), metre 6, 4, 6, 4, 6, 6, 4."
 sources:
   - mcruncher:2205
 ---

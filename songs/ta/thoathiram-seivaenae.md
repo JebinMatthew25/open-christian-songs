@@ -7,6 +7,7 @@ authors:
   - T. Sathiyanathan Pillai
 books:
   - Geethangalum Keerthanaigalum / 196
+  - Kristhava Keerthanaigal / 85
 topics:
   - keerthanaigal
 sources:

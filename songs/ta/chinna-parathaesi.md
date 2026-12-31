@@ -5,9 +5,11 @@ title: சின்னப் பரதேசி
 title_rom: Chinna Parathaesi
 books:
   - Seyalveerar Geethanggal / 205
+  - Paamaalai / 241
 rights: copyrighted
 notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
+  - "Paamaalai heads it: \"Eudoxia\" (original hymn or tune), metre 6, 5, 6, 5."
 sources:
   - mcruncher:2180
 artists:

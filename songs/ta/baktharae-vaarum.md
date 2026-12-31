@@ -4,6 +4,8 @@ id: OCS-02585
 title: பக்தரே வாரும்
 title_rom: Baktharae Vaarum
 translation_of: OCS-02575
+books:
+  - Paamaalai / 61
 topics:
   - hymns
 rights: public_domain

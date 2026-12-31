@@ -1,0 +1,47 @@
+---
+spec: 1
+id: OCS-02851
+title: என்னிடத்தில் பாலர் யாரும்
+title_rom: Ennidaththil Paalar Yaarum
+books:
+  - Paamaalai / 240
+topics:
+  - hymns
+rights: public_domain
+notes:
+  - "Public domain: printed without a writer's name in the old Gnaanappaattu hymn books of 1861 and 1898 (per the church app's list)."
+  - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
+  - "Paamaalai heads it: \"Alleluya\" (original hymn or tune), metre 8, 7, 8, 7 D.."
+sources:
+  - csi-devakottai-church-app:P240
+---
+
+### v1
+என்னிடத்தில் பாலர் யாரும்
+வர வேண்டும் என்கிறார்
+இப்பேர்ப்பட்டவர் எல்லாரும்
+வான ராஜ்யம் அடைவார்
+என்று சொல்லி, நேசக் கையில்
+இயேசு ஏந்தி அணைத்தார்
+பாலர் அவரை உள்ளத்தில்
+அன்பாய் எண்ணிப் போற்றுவார்
+
+### v2
+தாவீதின் குமாரனுக்கு
+ஓசன்னா மா ஸ்தோத்திரம்
+என்று பாடி, சீயோனுக்கு
+நேரே சென்ற சமயம்
+வாழ்த்தல் செய்த வண்ணம் நாமும்
+வாழ்த்திப் பாடி, பக்தியாய்
+இயேசுவை வணங்கி, என்றும்
+ஸ்தோத்தரிப்போம் ஏகமாய்
+
+### v3
+பாலனாய் பிறந்த மீட்பர்
+ராஜாவாக வருவார்
+கூட வரும் தெய்வ தூதர்
+மேகமீது தோன்றுவார்
+நல்லோர் தீயோர் இயேசுவாலே
+தீர்ப்படையும் நேரத்தில்
+பாலர் போன்ற குணத்தாரே
+வாழ்வடைவார் மோட்சத்தில்

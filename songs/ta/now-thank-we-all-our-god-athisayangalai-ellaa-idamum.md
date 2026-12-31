@@ -6,10 +6,13 @@ title_rom: Athisayangalai Ellaa Idamum
 translation_of: OCS-02574
 books:
   - TAC Song Book / 86
+  - Paamaalai / 386
 topics:
   - hymns
+tune: Bavarian 125 (6, 7, 6, 7, 6, 6, 6, 6)
 notes:
   - Tamil translation of "Now Thank We All Our God" (OCS-02574); the translator and the rights of this translation are unknown.
+  - "Paamaalai heads it: \"Now thank we all our God / Bavarian 125\" (the original hymn, then its tune), metre 6, 7, 6, 7, 6, 6, 6, 6."
 sources:
   - mcruncher:2227
 ---

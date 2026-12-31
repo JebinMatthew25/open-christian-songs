@@ -3,6 +3,8 @@ spec: 1
 id: OCS-01538
 title: உருகாயோ நெஞ்சமே
 title_rom: Urugaayoa Nenjamae
+books:
+  - Kristhava Keerthanaigal / 59
 sources:
   - mcruncher:1538
 ---

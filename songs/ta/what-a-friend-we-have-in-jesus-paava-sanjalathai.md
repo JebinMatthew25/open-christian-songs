@@ -6,10 +6,12 @@ title_rom: Paava Sanjalathai
 translation_of: OCS-02584
 books:
   - TAC Song Book / 74
+  - Paamaalai / 376
 topics:
   - hymns
 notes:
   - Tamil translation of "What a Friend We Have in Jesus" (OCS-02584); the translator and the rights of this translation are unknown.
+  - "Paamaalai heads it: \"What a Friend we have in Jesus\" (original hymn or tune), metre 8, 7, 8, 7 D.."
 sources:
   - mcruncher:2209
 ---

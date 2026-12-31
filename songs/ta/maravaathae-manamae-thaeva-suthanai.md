@@ -1,0 +1,46 @@
+---
+spec: 1
+id: OCS-02762
+title: மறவாதே, மனமே, தேவ சுதனை
+title_rom: Maravaathae Manamae Thaeva Suthanai
+authors:
+  - Vedhanayagam Sasthiriyar
+books:
+  - Kristhava Keerthanaigal / 320
+topics:
+  - keerthanaigal
+rights: public_domain
+notes:
+  - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."
+  - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
+sources:
+  - csi-devakottai-church-app:K320
+---
+
+### c1
+மறவாதே, மனமே, தேவ சுதனை
+மறவாதே, மனமே, ஒருபொழுதும்
+
+### v1
+திறமதாக உனைத் தேடிப் புவியில் வந்து,
+அறமதாகச் செய்த ஆதி சுதன் தயவை - மறவாதே
+
+### v2
+விண்ணின் வாழ்வும் அதன் மேன்மை அனைத்தும் விட்டு
+மண்ணில் ஏழையாக வந்த மானு வேலை - மறவாதே
+
+### v3
+கெட்ட மாந்தர் பின்னும் கிருபை பெற்று வாழ,
+மட்டில்லாத பரன் மானிடனான தயவை - மறவாதே
+
+### v4
+நீண்ட தீமை யாவும் நீக்கிச் சுகம் அளித்திவ்
+வாண்டு முழுதும் காத்த ஆண்டவனை எந்நாளும் - மறவாதே
+
+### v5
+நித்தம் நித்தம் செய்த நிந்தனை பாவங்கள்
+அத்தனையும் பொறுத்த அருமை ரட்சகனை - மறவாதே
+
+### v6
+வருடம், வருடம் தோறும் மாறாத் தமதிரக்கம்
+பெருகப் பெருகச் செய்யும் பிதாவின் அனுக்ரகத்தை- மறவாதே

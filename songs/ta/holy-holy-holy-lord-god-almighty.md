@@ -5,6 +5,7 @@ title: தூய, தூய , தூயா! சர்வ வல்ல நாத�
 translation_of: OCS-02568
 books:
   - TAC Song Book / 5
+  - Paamaalai / 22
 topics:
   - hymns
 notes:

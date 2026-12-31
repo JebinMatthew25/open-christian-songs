@@ -5,6 +5,7 @@ title: குருசினில் தொங்கியே
 title_rom: Kurusinil Thonggiyae
 books:
   - Geethangalum Keerthanaigalum / 155
+  - Kristhava Keerthanaigal / 64
 topics:
   - keerthanaigal
 youtube:

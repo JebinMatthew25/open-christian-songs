@@ -7,6 +7,7 @@ authors:
   - S. Paramanantham Iyer
 books:
   - Geethangalum Keerthanaigalum / 253
+  - Kristhava Keerthanaigal / 311
 topics:
   - keerthanaigal
 sources:

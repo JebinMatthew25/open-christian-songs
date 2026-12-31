@@ -5,6 +5,7 @@ title: தெய்வன்பின் வெள்ளமே
 title_rom: Theivanbin Vellamae
 books:
   - Seyalveerar Geethanggal / 238
+  - Kristhava Keerthanaigal / 8
 youtube:
   - https://www.youtube.com/watch?v=UjKej7LghGM
 sources:

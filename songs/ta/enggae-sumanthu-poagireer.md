@@ -3,6 +3,8 @@ spec: 1
 id: OCS-01534
 title: எங்கே சுமந்து போகிறீர்
 title_rom: Enggae Sumanthu Poagireer
+books:
+  - Kristhava Keerthanaigal / 60
 sources:
   - mcruncher:1534
 ---

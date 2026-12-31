@@ -1,0 +1,42 @@
+---
+spec: 1
+id: OCS-02683
+title: பரனே, திருக்கடைக்கண் பாராயோ?
+title_rom: Paranae Thirukkadaikkan Paaraayoa
+authors:
+  - Vedhanayagam Sasthiriyar
+books:
+  - Kristhava Keerthanaigal / 177
+topics:
+  - keerthanaigal
+rights: public_domain
+notes:
+  - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."
+  - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
+sources:
+  - csi-devakottai-church-app:K177
+---
+
+### c1
+பரனே, திருக்கடைக்கண் பாராயோ? என்றன்
+பாவத்துயர் அனைத்தும் தீராயோ?
+
+### v1
+திறம் இலாத எனை முனியாமல், - யான்
+செய்த குற்றம் ஒன்றும் நினையாமல். - பரனே
+
+### v2
+மாய வலையில் பட்டுச் சிக்காமல், லோக
+வாழ்வில் மயங்கி மனம் புக்காமல். - பரனே
+
+### v3
+அடியேனுக் கருள் செய் இப்போது, உன
+தடிமைக் குன்னை அன்றிக் கதி ஏது? - பரனே
+
+### v4
+வஞ்சகக் கவலை கெடுத் தோட்டாயோ? என்றன்
+மனது களிக்க வர மாட்டாயோ? - பரனே
+
+### v5
+ஏசுவின் முகத்துக் காய் மாத்ரம்-எனக்
+கிரக்கம் செய்யும்; உமக்கே தோத்ரம்! - பரனே

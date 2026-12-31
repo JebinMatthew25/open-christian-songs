@@ -6,8 +6,11 @@ title_rom: Kael Jenmitha Raayarkkae
 translation_of: OCS-02566
 books:
   - TAC Song Book / 21
+  - Paamaalai / 62
+tune: Mendelssohn (7, 7, 7, 7 D with refrain)
 notes:
   - Tamil translation of "Hark! the Herald Angels Sing" (OCS-02566); the translator and the rights of this translation are unknown.
+  - "Paamaalai heads it: \"Hark! the herald angels sing / Mendelssohn\" (the original hymn, then its tune), metre 7, 7, 7, 7 D with refrain."
 sources:
   - mcruncher:2308
 ---

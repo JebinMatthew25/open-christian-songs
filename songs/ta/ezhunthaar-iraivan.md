@@ -7,6 +7,7 @@ authors:
   - S. Paramanantham Iyer
 books:
   - Geethangalum Keerthanaigalum / 178
+  - Kristhava Keerthanaigal / 68
 topics:
   - keerthanaigal
 youtube:

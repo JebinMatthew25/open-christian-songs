@@ -1,0 +1,44 @@
+---
+spec: 1
+id: OCS-02715
+title: சிந்தனைப் படாதே, நெஞ்சமே, உனை ரட்சித்த
+title_rom: Sinthanaib Padaathae Nenjamae Unai Radsiththa
+authors:
+  - Vedhanayagam Sasthiriyar
+books:
+  - Kristhava Keerthanaigal / 230
+topics:
+  - keerthanaigal
+rights: public_domain
+notes:
+  - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."
+  - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
+sources:
+  - csi-devakottai-church-app:K230
+---
+
+### c1
+சிந்தனைப் படாதே, நெஞ்சமே, உனை ரட்சித்த
+தேவ சுதன் இருக்கிறார்.
+
+### p1
+அந்தியும் சந்தியுமாக ஆர் பகை செய்தாலும் என்ன?
+எந்த வினை வந்தும், மயிர் எண்ணப் பட்டிருக்கையிலே. - சிந்
+
+### v1
+ஐந்து சிட்டு ரண்டு காச தாக விற்றும் அங்கதில் ஓன்
+றும் தரையி லேவிழாதென் றுத்தமன் உரைத்திருக்க,
+புந்தியில் விசாரமுடன் போக்கிடம் அற்றவர் போல,
+சந்தேகத்தினால் உழன்று, தவித்துத் தவித்து நின்று. சிந்
+
+### v2
+சோங்கில் அயர் சீடரின்முன் பாங்குடன் தயவளித்துத்
+தூங்கினோர் உனையும் வந்து தாங்குவார், என வந்தாலும்;
+ஓங்கும் இஸ்றாவேல் ராசன் தூங்கவும் இலையே; சும்மா
+ஏங்கி ஏங்கிச் சஞ்சலம் கொண்டேமாந் தேமாந்து நின்று - சிந்
+
+### v3
+எத்திசையினும் அடர்ந்த சத்துரு எல்லாம் ஜெயம்கொண்டு
+அத்தனின் வலத்தில் நித்திய துத்தியத் திருந் தரசாள்
+கர்த்தனாம் கிறிஸ்து நாதர் சித்தம தல்லாமல் வீணில்
+தத்தி விழுந் தென்ன வரும்? பித்தது பித்தது கொண்டு. - சிந்

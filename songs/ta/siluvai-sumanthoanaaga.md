@@ -5,10 +5,13 @@ title: சிலுவை சுமந்தோனாக
 title_rom: Siluvai Sumanthoanaaga
 books:
   - Seyalveerar Geethanggal / 172
+  - Paamaalai / 311
 topics:
   - discipleship
 youtube:
   - https://www.youtube.com/watch?v=y7Bmrq42F14
+notes:
+  - "Paamaalai heads it: \"Jesus I my cross have taken\" (original hymn or tune), metre 8, 7, 8, 7 D.."
 sources:
   - mcruncher:2060
 ---

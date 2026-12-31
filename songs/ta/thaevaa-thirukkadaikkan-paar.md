@@ -1,0 +1,49 @@
+---
+spec: 1
+id: OCS-02687
+title: தேவா, திருக்கடைக்கண் பார்
+title_rom: Thaevaa Thirukkadaikkan Paar
+authors:
+  - Vedhanayagam Sasthiriyar
+books:
+  - Kristhava Keerthanaigal / 182
+topics:
+  - keerthanaigal
+rights: public_domain
+notes:
+  - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."
+  - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
+sources:
+  - csi-devakottai-church-app:K182
+---
+
+### c1
+தேவா, திருக்கடைக்கண் பார், ஐயா!
+வினைதீர், ஐயா, வினைதீர், ஐயா.
+
+### p1
+கோவாய் உலகில் வந்த யோவா, சச்சிதானந்தா!
+
+### v1
+மேவிய தயை நிரம்பி, ஆவலுடனே விரும்பி,
+பாவி எனையே திரும்பிப் பார், ஐயா, ஸ்வாமி! - தேவா
+
+### v2
+பொல்லா உலகம் பகை, எல்லாச் செல்வமும் புகை;
+வல்லா, உனின் கிருபை கூர், ஐயா, ஸ்வாமி. - தேவா
+
+### v3
+அந்தி சந்தியும் விடாமல், தந்திரப் பசாசடாமல்,
+எந்த விதமும் கெடாமல் ஆளுமே, ஸ்வாமி! - தேவா
+
+### v4
+சர்ப்பனை யதாய் உலகம் இப்படித் துரோகம் செய்தால்,
+எப்படி அடிமை கரை யேறுவேன், ஸ்வாமி! - தேவா
+
+### v5
+எத்தனை துயர் அடைந்தேன்! மெத்தவும் மன துடைந்தேன்;
+சித்தம் இரங்காய், என் மணவாளனே, ஸ்வாமி! - தேவா
+
+### v6
+இந்தத் தினத்தில் எனக்குத் தந்த சுகத்துக்குனக்கு
+வந்தனம்! அனந்தனந்தம் ஸ்தோத்திரமே, ஸ்வாமி! - தேவா

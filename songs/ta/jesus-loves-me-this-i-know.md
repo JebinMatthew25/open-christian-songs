@@ -6,12 +6,14 @@ translation_of: OCS-02570
 variant_of: OCS-02183
 books:
   - TAC Song Book / 113
+  - Paamaalai / 238
 topics:
   - hymns
 youtube:
   - https://www.youtube.com/watch?v=KBALcN701NU
 notes:
   - Tamil translation of "Jesus Loves Me" (OCS-02570); the translator and the rights of this translation are unknown.
+  - "Paamaalai heads it: \"Jesus love me this I know\" (original hymn or tune), metre 7, 7, 7, 7 with refrain.."
 sources:
   - mcruncher:2254
 ---

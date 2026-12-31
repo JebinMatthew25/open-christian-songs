@@ -1,0 +1,49 @@
+---
+spec: 1
+id: OCS-02588
+title: அமலா, தயாபரா, அருள்கூர், ஐயா
+title_rom: Amalaa Thayaabaraa Arulkoor Aiyaa
+authors:
+  - Vedhanayagam Sasthiriyar
+books:
+  - Kristhava Keerthanaigal / 12
+topics:
+  - keerthanaigal
+rights: public_domain
+notes:
+  - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."
+  - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
+sources:
+  - csi-devakottai-church-app:K12
+---
+
+### c1
+அமலா, தயாபரா, அருள்கூர், ஐயா, குருபரா
+
+### v1
+சமயம் ஈராறோர் ஆறு சாஸ்திரங்கள் வேத நான்கும்
+அமையும் தத்துவம் தொண்ணூற் றாறும், ஆறுங்கடந்த - அம
+
+### v2
+அந்தம் அடி நடு இல் லாத தற்பரன் ஆதி,
+சுந்தரம் மிகும் அதீத சோதிப்பிரகாச நீதி. - அம
+
+### v3
+ஞானத் ரவிய வேத நன்மைப் பரம போத,
+வானத் தேவப்ரசாத மகிமைக் களவில்லாத. - அம
+
+### v4
+காணப்படா அரூப, கருணைச் சுய சொரூப,
+தோணப்படா வியாப, சுகிர்தத் திருத் தயாப. - அம
+
+### v5
+சத்ய வசன நேயா, சமஸ்த புண்ய சகாயா,
+கர்த்தத்துவ உபாயா, கருணை பொழியும் வாயா - அம
+
+### v6
+எல்லை இல்லா மெய்ஞ் ஞான ஏக பர வஸ்தான
+சொல் அரிதாம் நிதான, துல்லிபத் தொன்றாம் மேலான - அம
+
+### v7
+கருணாகரா, உப காரா, நிராகரா,
+பரமேசுரா, கிரு பாகரா, சர்வேசுரா - அம

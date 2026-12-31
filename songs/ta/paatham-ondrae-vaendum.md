@@ -5,6 +5,7 @@ title: பாதம் ஒன்றே வேண்டும்
 title_rom: Paatham Ondrae Vaendum
 books:
   - Geethangalum Keerthanaigalum / 497
+  - Kristhava Keerthanaigal / 201
 topics:
   - keerthanaigal
 sources:

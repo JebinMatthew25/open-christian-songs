@@ -5,10 +5,13 @@ title: நள்ளிரவில் மா தெளிவாய்
 translation_of: OCS-02569
 books:
   - TAC Song Book / 22
+  - Paamaalai / 66
+tune: Noel (D.C.M.)
 youtube:
   - https://www.youtube.com/watch?v=k8mTLFSWWyM
 notes:
   - Tamil translation of "It Came Upon the Midnight Clear" (OCS-02569); the translator and the rights of this translation are unknown.
+  - "Paamaalai heads it: \"It came upon the mid-night / Noel\" (the original hymn, then its tune), metre D.C.M.."
 sources:
   - mcruncher:2300
 ---

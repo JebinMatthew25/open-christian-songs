@@ -7,6 +7,7 @@ authors:
   - Thairiyam Writer
 books:
   - Geethangalum Keerthanaigalum / 191
+  - Kristhava Keerthanaigal / 78
 topics:
   - keerthanaigal
 sources:

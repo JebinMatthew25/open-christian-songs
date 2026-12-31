@@ -1,0 +1,41 @@
+---
+spec: 1
+id: OCS-02846
+title: காரிருளால் மூடப்பட்ட
+title_rom: Kaarirulaal Moodappatta
+books:
+  - Paamaalai / 208
+topics:
+  - hymns
+rights: public_domain
+notes:
+  - "Public domain: printed without a writer's name in the old Gnaanappaattu hymn books of 1861 and 1898 (per the church app's list)."
+  - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
+  - "Paamaalai heads it: \"Dismissal. Regent Square\" (original hymn or tune), metre 8, 7, 8, 7, 4, 7."
+sources:
+  - csi-devakottai-church-app:P208
+---
+
+### v1
+காரிருளால் மூடப்பட்ட
+பர்வதங்கள் மேலே பார்
+வாக்குத்தத்தம் பண்ணப்பட்ட
+ஜோதி தோன்றச் செய்கிறார்
+அதற்காக
+நெஞ்சமே, மகிழ்ச்சி கொள்.
+
+### v2
+அதைத் தேசத்தார் எல்லாரும்
+காணச் செய்யும் கர்த்தரே
+அந்தகாரமுள்ள யாரும்
+அதால் சீராவார்களே;
+நீர் சகித்த
+சாவின் பலன் அதுவே.
+
+### v3
+இப்போ லட்ச லட்சமான
+பேர்கள் அருள் பெற்றது
+உம்முடைய உண்மையான
+அன்பினாலே ஆயிற்று;
+அதற்காக
+உமக்கே மா ஸ்தோத்திரம்.

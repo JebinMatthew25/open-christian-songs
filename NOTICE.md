@@ -30,6 +30,17 @@ official source, or removed, see [TAKEDOWN.md](TAKEDOWN.md). We act promptly.
   under the Apache License 2.0. It was converted to this format by
   `tools/importers/mcruncher.py`. Their licence covers their own work, not the lyrics.
 
+- **CSI Devakottai church app** — the words of the public-domain Paamaalai and Keerthanai
+  songs, with their writers and the old books they were printed in, come from the song list
+  in https://github.com/rajkumar171284/csi-devakottai-church-app (`songs.json`). It was
+  converted by `tools/importers/csi_songbook.py`. Only songs that list gives as public domain
+  (writer died by 1965, or printed unsigned more than 60 years ago) carry their words.
+- **Paamaalai e-book** (https://archive.org/details/tamil-christian-ebook-01-pamalai) — the
+  original hymn, tune and metre printed at the head of each Paamaalai hymn.
+- **ஞானப்பாட்டு மாலை** (Tranquebar, 1898; Tamil Digital Library's copy at
+  https://archive.org/details/tdl.45194-nuul-nyaannnppaattttu-maalai-itilee-nyaannnppaattttuklloottu-iraakngkll-ceer)
+  — used to check old hymns' words.
+
 ## Contributions
 
 Contributors' own work in this repository — metadata, romanized (`~`) lines, meaning

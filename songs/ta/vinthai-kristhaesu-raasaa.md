@@ -7,6 +7,7 @@ authors:
   - V. Santhiagu
 books:
   - Geethangalum Keerthanaigalum / 493
+  - Kristhava Keerthanaigal / 192
 topics:
   - keerthanaigal
   - praise

@@ -1,0 +1,39 @@
+---
+spec: 1
+id: OCS-02774
+title: சந்தத மங்களம், மங்களமே!
+title_rom: Santhatha Manggalam Manggalamae
+authors:
+  - Vedhanayagam Sasthiriyar
+books:
+  - Kristhava Keerthanaigal / 347
+topics:
+  - keerthanaigal
+rights: public_domain
+notes:
+  - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."
+  - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
+sources:
+  - csi-devakottai-church-app:K347
+---
+
+### c1
+சந்தத மங்களம், மங்களமே!
+சந்தத மங்களம், மங்களமே!
+
+### p1
+அந்தம் ஆதி இலான் அருள் சேயா,
+எந்தை யேசு கிறிஸ்து சகாயா. - சந்தத
+
+### v1
+அந்தரம், பரம் பூமி அடங்கலும் விந்தை மேவி நிறைந்த விசாலா,
+இந்த நாள் மணம் செய்யும் இவர்க் கருள் தந்துன் ஆசிடைய
+சாற்றும், தயாபரா. - சந்தத
+
+### v2
+வையமுற்ற மணவறைப் பந்தலில், ஐயனே, உன் அருட்கொடி வந்திருந்து
+உய்ய ஐங் குறியாலும் உவந்தருள் செய்யும், ஏக திரித்துவ தேவா - சந்தத
+
+### v3
+கர்த்தனே, கருணைக் கடலே, உயர் பெத்தலைப் பிரதாப விசேடா!
+புத்திரர் பெறவும் புகழ் ஓங்கவும் சித்தம் வைத்தே இவர்க் கருள் செய்திடும். - சந்தத

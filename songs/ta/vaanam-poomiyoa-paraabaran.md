@@ -1,0 +1,50 @@
+---
+spec: 1
+id: OCS-02598
+title: வானம் பூமியோ? பராபரன்
+title_rom: Vaanam Poomiyoa Paraabaran
+authors:
+  - Vedhanayagam Sasthiriyar
+books:
+  - Kristhava Keerthanaigal / 27
+topics:
+  - keerthanaigal
+rights: public_domain
+notes:
+  - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."
+  - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
+sources:
+  - csi-devakottai-church-app:K27
+---
+
+### c1
+வானம் பூமியோ? பராபரன்
+மானிடன் ஆனாரோ? என்ன இது?
+
+### p1
+ஞானவான்களே, நிதானவான்களே, - என்ன இது? - வானம்
+
+### v1
+பொன்னகரத் தாளும், உன்னதமே நீளும்
+பொறுமைக் கிருபாசனத்துரை,
+பூபதி வந்ததே அதிசயம்! ஆ! என்ன இது! - வானம்
+
+### v2
+சத்ய சருவேசன், துத்ய கிருபைவாசன்
+நித்ய பிதாவினோர்ம
+கத்துவக் குமாரனோ இவர்? ஆ! என்ன இது? - வானம்
+
+### v3
+மந்தைக் காட்டிலே மாட்டுக்கொட்டிலிலே
+கந்தைத் துணியைப் பொதிந்த சூட்சி,
+நிந்தைப் பாவிகள் சொந்தக் கண்காட்சி! ஆ! என்ன இது? - வானம்
+
+### v4
+வேறே பேரல்ல, சுரர் விண்ணவர் ஆருமல்ல;
+மாறில்லாத ஈறில்லாத
+வல்லமைத் தேவனே புல்லில் கிடக்கிறார்! - ஆ! என்ன இது? - வானம்
+
+### v5
+சீயோனின் மாதே, இனி க்ஷெணந்தரியாதே,
+மாயமென்ன? உனக்குச் சொல்லவோ?
+வந்தவர் மணவாளனல்லவோ? ஆ! என்ன இது? - வானம்

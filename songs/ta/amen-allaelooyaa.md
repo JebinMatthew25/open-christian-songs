@@ -5,6 +5,7 @@ title: ஆமென் அல்லேலூயா
 title_rom: Amen Allaelooyaa
 books:
   - Geethangalum Keerthanaigalum / 177
+  - Kristhava Keerthanaigal / 67
 topics:
   - keerthanaigal
 sources:

@@ -3,6 +3,8 @@ spec: 1
 id: OCS-01435
 title: பூலோகத்தாரே யாவரும்
 title_rom: Poologatharae Yaavarum
+books:
+  - Paamaalai / 9
 sources:
   - mcruncher:1435
 ---

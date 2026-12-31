@@ -1,0 +1,48 @@
+---
+spec: 1
+id: OCS-02719
+title: நெஞ்சமே, தள்ளாடி நொந்து
+title_rom: Nenjamae Thallaadi Nonthu
+authors:
+  - Y. Palmer
+books:
+  - Kristhava Keerthanaigal / 236
+topics:
+  - keerthanaigal
+rights: public_domain
+notes:
+  - "Public domain: Y. Palmer died 1883 (per the church app's list; please verify)."
+  - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
+sources:
+  - csi-devakottai-church-app:K236
+---
+
+### c1
+நெஞ்சமே, தள்ளாடி நொந்து,
+நீ கலங்காதே; - கிறிஸ்
+தேசுவே உனக்கு நல்ல
+நேச துணையே.
+
+### v1
+தஞ்சமான தோழர்களும் வஞ்சகமாக-உன்னை
+தாக்கியே பகைஞராக நின்றபோதிலும். - நெஞ்சமே
+
+### v2
+அன்னை தந்தை ஆனவரும் பின்ன பேதமாய்-உனை
+அங்கலாய்க்க விட்டெளிஞன் ஆன போதிலும். - நெஞ்சமே
+
+### v3
+ஜீவனம் இழந்து துன்பம் மேவினாலும், மா
+சிறுமையாய்ச் சகிக்கொணா வறுமை கொண்டாலும். - நெஞ்சமே
+
+### v4
+பஞ்சமும் பசியும் வந்து கெஞ்ச வைத்தாலும், மிகு
+பாரமாய்ச் சுமை உன் மேலே பற்றி நின்றாலும். - நெஞ்சமே
+
+### v5
+கெட்ட நோயிலும் நீ அகப் பட்டுழன்றாலும், எந்தக்
+கேடுகள் உன்மேலே வந்து மூடினாலும். - நெஞ்சமே
+
+### v6
+ஆன வீடு தானும் கொள்ளை ஆன போதிலும், கிறிஸ்
+தண்ணலே, உனக் கெல்லாம் என் றெண்ணி நிறைவாய் - நெஞ்சமே

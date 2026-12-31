@@ -1,0 +1,42 @@
+---
+spec: 1
+id: OCS-02859
+title: இறங்கும், தெய்வ ஆவியே
+title_rom: Iranggum Theyva Aaviyae
+books:
+  - Paamaalai / 273
+topics:
+  - hymns
+tune: Warrington (L.M.)
+rights: public_domain
+notes:
+  - "Public domain: printed without a writer's name in the old Gnaanappaattu hymn books of 1861 and 1898 (per the church app's list)."
+  - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
+  - "Paamaalai heads it: \"Komm heiliger Christ Herre Gott / Warrington\" (the original hymn, then its tune), metre L.M.."
+sources:
+  - csi-devakottai-church-app:P273
+---
+
+### v1
+இறங்கும், தெய்வ ஆவியே
+அடியார் ஆத்துமத்திலே
+பரத்தின் வரம் ஈந்திடும்
+மிகுந்த அன்பை ஊற்றிடும்.
+
+### v2
+உம்மாலே தோன்றும் ஜோதியால்
+எத்தேசத்தாரையும் அன்பால்
+சம்பந்தமாக்கி, யாவர்க்கும்
+மெய் நம்பிக்கையை ஈந்திடும்.
+
+### v3
+பரத்தின் தூய தீபமே,
+பரத்துக்கேறிப் போகவே
+வானாட்டு வழி காண்பியும்
+விழாதவாறு தாங்கிடும்.
+
+### v4
+களிப்பிலும் தவிப்பிலும்
+பிழைப்பிலும் இறப்பிலும்
+எப்போதும் ஊக்கமாகவே
+இருக்கும்படி செய்யுமே.

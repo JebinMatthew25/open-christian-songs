@@ -1,0 +1,46 @@
+---
+spec: 1
+id: OCS-02592
+title: சுய அதிகாரா, சுந்தரக் குமாரா!
+title_rom: Suya Athigaaraa Suntharak Kumaaraa
+authors:
+  - Y. Palmer
+books:
+  - Kristhava Keerthanaigal / 16
+topics:
+  - keerthanaigal
+rights: public_domain
+notes:
+  - "Public domain: Y. Palmer died 1883 (per the church app's list; please verify)."
+  - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
+sources:
+  - csi-devakottai-church-app:K16
+---
+
+### c1
+சுய அதிகாரா, சுந்தரக் குமாரா!
+சொந்த உலகந்தனைத் துறந்த மரி மைந்தனான - சுய
+
+### v1
+அகிலத்தை ஒரு சொல்லால் அமைத்தனையே,
+அதையொரு பம்பரம் போலிசைத்தனையே,
+துகில்போலா காயமதை லகுவாய்ச் சமைத்ததிலே
+சோதி பல மாதிரியாய்த் தூக்கி அங்கிலங்க வைத்த - சுய
+
+### v2
+கரை மத கற்ற குளம் புவியிலுண்டோ?
+கடலுக்கவன் சொல்லயன்றிக் கரைகளுண்டோ?
+திரைதிரையாகச்சலம் மலைபோல் குவிழ்ந்தெழுந்தும்
+சேதமின்றிப் பூதலத்தை மாதயவாய்ப் பாதுகாக்கும் - சுய
+
+### v3
+நரர் பலர் கூடியொரு மனைமுடிக்க
+நாளெல்லாம் உழைத்திட்டாலும் நாள் பிடிக்குமே;
+மரமுயிர் தாது இன்னும் வான்புவி அனைத்தையும் ஓர்
+வார்த்தையால் க்ஷணப்பொழுதில் நேர்த்தியாய் உண்டாக்கி வைத்த - சுய
+
+### v4
+பாவமனுவோர் முகத்தைப் பார்த்தாயே,
+பாவச்சுமை தோள் சுமந்து தீர்த்தாயே;
+சுவாமியுனைப் பற்றும் தேவ தாசருக்கிரங்கவேண்டும்,
+தஞ்சம் தஞ்சம் ஓடிவந்தோம், கெஞ்சமனு கேட்டருள் வாய்-சுய

@@ -7,6 +7,7 @@ authors:
   - Vedhanayagam Sasthiriyar
 books:
   - Geethangalum Keerthanaigalum / 193
+  - Kristhava Keerthanaigal / 81
 topics:
   - keerthanaigal
 rights: public_domain

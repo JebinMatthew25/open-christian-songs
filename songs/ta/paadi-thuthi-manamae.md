@@ -3,6 +3,8 @@ spec: 1
 id: OCS-01553
 title: பாடித் துதி மனமே
 title_rom: Paadi Thuthi Manamae
+books:
+  - Kristhava Keerthanaigal / 18
 sources:
   - mcruncher:1553
 artists:

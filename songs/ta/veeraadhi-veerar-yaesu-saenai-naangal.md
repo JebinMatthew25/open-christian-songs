@@ -7,6 +7,7 @@ authors:
   - S. Seemon
 books:
   - Geethangalum Keerthanaigalum / 272
+  - Kristhava Keerthanaigal / 272
 topics:
   - keerthanaigal
 sources:

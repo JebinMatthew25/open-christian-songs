@@ -5,6 +5,7 @@ title: ஆனந்தமே ஜெயா ஜெயா
 title_rom: Aananthamae Jeyaa Jeyaa
 books:
   - Geethangalum Keerthanaigalum / 393
+  - Kristhava Keerthanaigal / 359
 topics:
   - keerthanaigal
 youtube:

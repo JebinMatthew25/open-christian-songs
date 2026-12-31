@@ -1,0 +1,50 @@
+---
+spec: 1
+id: OCS-02779
+title: பொன்னகர்ப் பயணம் போகும் புண்ணியர்களே
+title_rom: Ponnagarp Payanam Poagum Punniyarkalae
+authors:
+  - G. S. Vedhanayagam
+books:
+  - Kristhava Keerthanaigal / 356
+topics:
+  - keerthanaigal
+rights: public_domain
+notes:
+  - "Public domain: G. S. Vedhanayagam died 1932 (per the church app's list; please verify)."
+  - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
+sources:
+  - csi-devakottai-church-app:K356
+---
+
+### c1
+பொன்னகர்ப் பயணம் போகும் புண்ணியர்களே, மகிமை
+என்னவென் றுரைக்க வல்லோர் யாருமில்லையே.
+
+### v1
+உன்னத சுதனுக் கேதும் ஒப்புமை யுண்டோ? அவர்
+தன்னுதிரந் தந்து கொண்ட தன்மை யருமை. - பொன்
+
+### v2
+லாசருக் கழுத கண்ணீர் நம்முடையதே; அவர்
+நேசமார்பில் சாய்ந்து கொள்ளும் நித்திரையிதே. - பொன்
+
+### v3
+வந்தழைத்துப் போயென்னோடு வைப்பே னென்றவர்-இன்று
+வந்தழைத்துப் போகுமேன்மை மாந்தருக் குண்டோ? - பொன்
+
+### v4
+மண்ணினா லுண்டான வுடல் மண்ணேயாயினும், யேசு
+தன்னுரு வோடே எழும்பும் சத்தியம் இதே. - பொன்
+
+### v5
+கண்ணீர் துடைத்தெம்மை யாற்றும் கர்த்தரருகில்-சென்றோர்
+நண்ணியே ஜீவகனி யுண் டின்னல் நீங்குவார். - பொன்
+
+### v6
+ஆட்டுக்குட்டியானவர் சிங்காசனங் கண்டு-புதுப்
+பாட்டுக்கள் பாடும் சுத்தர் கூட்டமடைந்தார். - பொன்
+
+### v7
+கர்த்தருக் குள்ளே மரிப்போர் பாக்கியரென்று-சொல்லும்
+உத்தம வேதத்தின் உண்மை உன்னத மல்லோ? - பொன்

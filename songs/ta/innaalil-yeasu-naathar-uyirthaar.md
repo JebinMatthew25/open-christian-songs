@@ -5,6 +5,7 @@ title: இந்நாளில் ஏசுநாதர் உயிர்த�
 title_rom: Innaalil Yeasu Naathar Uyirthaar
 books:
   - Geethangalum Keerthanaigalum / 179
+  - Kristhava Keerthanaigal / 69
 topics:
   - keerthanaigal
 youtube:

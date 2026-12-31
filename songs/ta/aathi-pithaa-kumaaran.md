@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02067
 title: ஆதி பிதா குமாரன்
 title_rom: Aathi Pithaa Kumaaran
+books:
+  - Kristhava Keerthanaigal / 10
 youtube:
   - https://www.youtube.com/watch?v=zE1nc96-sIg
 sources:

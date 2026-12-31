@@ -1,0 +1,36 @@
+---
+spec: 1
+id: OCS-02614
+title: என்றைக்கு காண்பேனோ, என் ஏசு தேவா?
+title_rom: Endraikku Kaanbaenoa En Aesu Thaevaa
+authors:
+  - Vedhanayagam Sasthiriyar
+books:
+  - Kristhava Keerthanaigal / 73
+topics:
+  - keerthanaigal
+rights: public_domain
+notes:
+  - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."
+  - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
+sources:
+  - csi-devakottai-church-app:K73
+---
+
+### c1
+என்றைக்கு காண்பேனோ, என் ஏசு தேவா?
+
+### p1
+குன்றாத தேவ குமாரனைத் தானே நான்
+
+### v1
+பரகதி திறந்து, பாரினில் பிறந்து,
+நரர் வடிவாய், வந்த ராஜ உல்லசானை.
+
+### v2
+ஐந்தப்பம் கொண்டு அநேகருக்குப் பகிர்ந்து,
+சிந்தையில் உவந்த வசீகர சினேகனை.
+
+### v3
+மாசிலாத நாதன், மாமறை நூலன்,
+ஏசுவின் திருமுக தரிசனம் நோக்கி நான். - என்

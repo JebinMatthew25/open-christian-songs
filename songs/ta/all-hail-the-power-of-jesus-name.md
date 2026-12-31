@@ -5,10 +5,13 @@ title: எல்லாருக்கும் மா உன்னதர்
 translation_of: OCS-02560
 books:
   - TAC Song Book / 3
+  - Paamaalai / 261
 topics:
   - hymns
+tune: Mileslane. SS 203 II (Coronation) (C.M.)
 notes:
   - Tamil translation of "All Hail the Power of Jesus' Name" (OCS-02560); the translator and the rights of this translation are unknown.
+  - "Paamaalai heads it: \"All hall the power of Jesus' Name / Mileslane. SS 203 II (Coronation)\" (the original hymn, then its tune), metre C.M.."
 sources:
   - mcruncher:2213
 ---

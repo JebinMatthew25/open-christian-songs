@@ -5,10 +5,13 @@ title: பிளவுண்ட மலையே
 translation_of: OCS-02580
 books:
   - TAC Song Book / 70
+  - Paamaalai / 350
 topics:
   - hymns
+tune: Redhead 76. SS 277 (7, 7, 7, 7, 7, 7)
 notes:
   - Tamil translation of "Rock of Ages" (OCS-02580); the translator and the rights of this translation are unknown.
+  - "Paamaalai heads it: \"Rock of Ages cleft for me / Redhead 76. SS 277\" (the original hymn, then its tune), metre 7, 7, 7, 7, 7, 7."
 sources:
   - mcruncher:2222
 ---

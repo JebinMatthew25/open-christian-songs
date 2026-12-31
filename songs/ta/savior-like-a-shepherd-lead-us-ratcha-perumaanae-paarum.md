@@ -6,10 +6,13 @@ title_rom: Ratcha Perumaanae Paarum
 translation_of: OCS-02581
 books:
   - TAC Song Book / 65
+  - Paamaalai / 326
 topics:
   - hymns
+tune: Neale. SS 1164 (8, 7, 8, 7, 8, 7)
 notes:
   - Tamil translation of "Savior, Like a Shepherd Lead Us" (OCS-02581); the translator and the rights of this translation are unknown.
+  - "Paamaalai heads it: \"Saviour like a shepherd lead us / Neale. SS 1164\" (the original hymn, then its tune), metre 8, 7, 8, 7, 8, 7."
 sources:
   - mcruncher:2207
 ---

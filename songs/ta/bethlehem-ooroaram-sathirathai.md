@@ -5,6 +5,7 @@ title: பெத்தலேகம் ஊரோரம் சத்திரத�
 title_rom: Bethlehem Ooroaram Sathirathai
 books:
   - Geethangalum Keerthanaigalum / 105
+  - Kristhava Keerthanaigal / 32
 topics:
   - keerthanaigal
 youtube:

@@ -6,12 +6,15 @@ title_rom: Away in a Manger
 translation_of: OCS-02562
 books:
   - TAC Song Book / 26
+  - Paamaalai / 244
 topics:
   - hymns
+tune: Cradle Song (11, 11, 11, 11)
 youtube:
   - https://www.youtube.com/watch?v=AnwO_0DrpCk
 notes:
   - Tamil translation of "Away in a Manger" (OCS-02562); the translator and the rights of this translation are unknown.
+  - "Paamaalai heads it: \"Away in a manger / Cradle Song\" (the original hymn, then its tune), metre 11, 11, 11, 11."
 sources:
   - mcruncher:2299
 ---

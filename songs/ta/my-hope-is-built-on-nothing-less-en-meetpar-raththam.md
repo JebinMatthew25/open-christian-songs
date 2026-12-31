@@ -6,12 +6,15 @@ title_rom: En Meetpar Raththam
 translation_of: OCS-02572
 books:
   - TAC Song Book / 69
+  - Paamaalai / 339
 topics:
   - hymns
+tune: Credo (8, 8, 8, 8, 8, 8)
 youtube:
   - https://www.youtube.com/watch?v=YgRl9ZlHm8E
 notes:
   - Tamil translation of "My Hope Is Built on Nothing Less" (OCS-02572); the translator and the rights of this translation are unknown.
+  - "Paamaalai heads it: \"My hope is built on nothing less Credo / Credo\" (the original hymn, then its tune), metre 8, 8, 8, 8, 8, 8."
 sources:
   - mcruncher:2250
 ---

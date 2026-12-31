@@ -1,0 +1,62 @@
+---
+spec: 1
+id: OCS-02759
+title: அருமை ரட்சகா, கூடிவந்தோம்
+title_rom: Arumai Radsagaa Koodivanthoam
+authors:
+  - V. Santhiyagu
+books:
+  - Kristhava Keerthanaigal / 310
+topics:
+  - keerthanaigal
+rights: public_domain
+notes:
+  - "Public domain: V. Santhiyagu died 1929 (per the church app's list; please verify)."
+  - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
+sources:
+  - csi-devakottai-church-app:K310
+---
+
+### c1
+அருமை ரட்சகா, கூடிவந்தோம்; உம
+தன்பின் விருந்தருந்த வந்தோம்.
+
+### p1
+அறிவுக் கெட்டாத ஆச்சரியமான
+அன்பை நினைக்க - அருமை
+
+### v1
+ஆராயும் எமதுள்ளங்களை, பல
+வாறான நோக்கம் எண்ணங்களைச்
+சீராய்ச் சுத்தமனதாய் உட்கொள்ள நீர்
+திருவருள் கூரும்.
+
+### v2
+ஜீவ அப்பமும் பானமும் நீர், எங்கள்
+தேவையாவும் திருப்தி செய்வீர்;
+கோவே! மா பயபக்தியாய் விருந்து
+கொண்டாட இப்போ.
+
+### v3
+உமதன்பின் பிரசன்னம் பெற்றோம்; உம-து
+ஒளி முகதரிசன முற்றோம்;
+சமாதானம், அன்பு சந்தோஷமும் எமில்
+தங்கச் செய்திடும்.
+
+### v4
+கிருபை விருந்தின் இந்த ஐக்யம்-பூவில்
+கிடைத் தற்கரிய பெரும் பாக்கியம்;
+அரும் பிரியத்தோ டெங்களை நேசிக்கும்
+குருவே, வந்தனம்!
+
+### v5
+எங்கட்காய் உமை ஒப்புவித்தீர்; கொடும்
+ஈனச் சிலுவையில் மரித்தீர்;
+பொங்கும் பேரன்பை எங்கும் தெரிவிப்போம்,
+புண்ணிய நாதரே!
+
+### v6
+பந்திக் கெசமான் நீர் யேசுவே! எமைச்
+சொந்தமாய் வரவழைத்தீரே;
+உந்தம் கிருபை வல்லமை பெற்றுமக்
+கூழியஞ் செய்ய. - அருமை

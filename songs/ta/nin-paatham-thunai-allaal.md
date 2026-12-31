@@ -1,0 +1,41 @@
+---
+spec: 1
+id: OCS-02693
+title: நின் பாதம் துணை அல்லால்
+title_rom: Nin Paatham Thunai Allaal
+authors:
+  - Vedhanayagam Sasthiriyar
+books:
+  - Kristhava Keerthanaigal / 190
+topics:
+  - keerthanaigal
+rights: public_domain
+notes:
+  - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."
+  - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
+sources:
+  - csi-devakottai-church-app:K190
+---
+
+### c1
+நின் பாதம் துணை அல்லால், வேறொரு துணை இல்லை,
+நித்ய பரம போதா.
+
+### p1
+என் பாவம் போக்கியே கிருபை புரியும், சுவாமீ,
+ஏக வஸ்துவான ஏசுக் கிறிஸ்து நாதா! - நின்
+
+### v1
+ஆதி மனிதருக்கன் றோதியபடி மனு அவதாரமாய்ப் பிறந்தீர்;
+ஜாதி அனைத்தும் உய்ய, நீதிக்கென்று தலைசாய்த்துக்
+குருசில் இறந்தீர்;
+வேதம் முழுதும் நிறைவேற்றிக் கடைசியிலே வெற்றி முடியும் சிறந்தீர்;
+ஏதம் இல்லாத அனாதி திருமகனே.
+எங்கும் நிறைந்திலங்கும் ஏசுகிறிஸ்தென் தேவா! - நின்
+
+### v2
+தேவரீருக் கேற்காத குற்றம் செய்திருந்தாலும், சித்தம் இரங்கி வாரும்;
+மேவி எனது வினை யாவும் அகல இந்த வேளை எனையும் காரும்;
+பாவிக்குதவியாக, மனுவேலே, நீர் பட்ட பாடனைத்தையும் பாரும்;
+ஆவலாக உனை அடைந்து சரண் புகுந்தேன்;
+ஆபத்தை நீக்கும், ஐயா, இப்போ மெய்யாய்! - நின்

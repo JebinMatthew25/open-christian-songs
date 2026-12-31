@@ -7,12 +7,14 @@ aka:
   - En Meippar Munnae
 books:
   - TAC Song Book / 63
+  - Paamaalai / 320
 topics:
   - hymns
 youtube:
   - https://www.youtube.com/watch?v=xvDR1GVIdVM
 notes:
   - Tamil translation of "He Leadeth Me" (OCS-02567); the translator and the rights of this translation are unknown.
+  - "Paamaalai heads it: \"He leadeth me O blessed though\" (original hymn or tune), metre L.M. with refrain."
 sources:
   - mcruncher:2279
 ---

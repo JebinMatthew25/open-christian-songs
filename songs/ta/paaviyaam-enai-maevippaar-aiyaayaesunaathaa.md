@@ -1,0 +1,50 @@
+---
+spec: 1
+id: OCS-02669
+title: பாவியாம் எனை மேவிப்பார், ஐயா-யேசுநாதா
+title_rom: Paaviyaam Enai Maevippaar Aiyaayaesunaathaa
+authors:
+  - Y. Palmer
+books:
+  - Kristhava Keerthanaigal / 161
+topics:
+  - keerthanaigal
+rights: public_domain
+notes:
+  - "Public domain: Y. Palmer died 1883 (per the church app's list; please verify)."
+  - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
+sources:
+  - csi-devakottai-church-app:K161
+---
+
+### v1
+பாவியாம் எனை மேவிப்பார், ஐயா-யேசுநாதா, ஸ்வாமி;
+பட்சமாக என் பாவந் தீர் ஐயா.
+
+### v2
+தேவத்ரோகி பாவி நான் அன்றோ, யேசுநாதா, ஸ்வாமி,
+சீர்பதம் துணையன்றி வேறுண்டோ?
+
+### v3
+தீவினையுறு சாவு மேவிற்றே, யேசுநாதா, ஸ்வாமி;
+சித்தம் வைத்திரட்சித்தாள் ஏழையே.
+
+### v4
+சஞ்சல மிகுந்தஞ்சல் ஆயினேன், யேசுநாதா, ஸ்வாமி;
+தங்கும் உனை விட்டெங்கே ஏகுவேன்?
+
+### v5
+மனது, வாக்கு, வினைகளில் எல்லாம், யேசுநாதா, ஸ்வாமி;
+மாசுளோனாய்க் கூசினேன், ஐயா.
+
+### v6
+என்தன் நீதி ஓர் கந்தை அல்லவோ, யேசுநாதா, ஸ்வாமி;
+என்செய்வேனே? மறு தஞ்சம் இல்லையே.
+
+### v7
+அலகையோடெனை உலகம் ஏய்க்குமே, யேசுநாதா, ஸ்வாமி;
+ஆதரவில்லை, பாதுகா, ஐயா.
+
+### v8
+மன்னுயிர்க் கெனத் தன்னுயிர் விட்ட, யேசுநாதா, ஸ்வாமி;
+வந்தெனது நிர்ப்பந்தம் பார், ஐயா.

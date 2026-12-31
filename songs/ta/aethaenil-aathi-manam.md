@@ -3,6 +3,11 @@ spec: 1
 id: OCS-01880
 title: ஏதேனில் ஆதி மணம்
 title_rom: Aethaenil Aathi Manam
+books:
+  - Paamaalai / 216
+tune: St. Alphege, Matrimony (7, 6, 7, 6)
+notes:
+  - "Paamaalai heads it: \"The Voice that breathed o'er Eden / St. Alphege, Matrimony\" (the original hymn, then its tune), metre 7, 6, 7, 6."
 sources:
   - mcruncher:1880
 ---

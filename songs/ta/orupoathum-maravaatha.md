@@ -5,6 +5,8 @@ title: ஒருபோதும் மறவாத உண்மை
 title_rom: Orupoathum Maravaatha
 authors:
   - Sarah Navaroji
+books:
+  - Kristhava Keerthanaigal / 341
 sources:
   - mcruncher:2439
 ---

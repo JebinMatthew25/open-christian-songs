@@ -1,0 +1,45 @@
+---
+spec: 1
+id: OCS-02607
+title: பரனே, பரப்பொருளே-நித்ய-பாக்கியனே சத்ய வாக்கியனே
+title_rom: Paranae Parapporulaenithyabaakkiyanae Sathya Vaakkiyanae
+authors:
+  - Vedhanayagam Sasthiriyar
+books:
+  - Kristhava Keerthanaigal / 53
+topics:
+  - keerthanaigal
+rights: public_domain
+notes:
+  - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."
+  - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
+sources:
+  - csi-devakottai-church-app:K53
+---
+
+### v1
+பரனே, பரப்பொருளே-நித்ய-பாக்கியனே சத்ய வாக்கியனே,
+நரரான பாவிகட்காய்-இந்த-நானிலத்தில் வந்த வானவனே!
+
+### v2
+காவில் அதம் ஏவை-தேவ-கற்பனை மறீனதால் உலகில்
+மேவிய பாவம் அற-பொல்லா-வெஞ்சினக் கூளியின் வஞ்சமற
+வேறோர் மலர்க்காவில்-சென்று-வேதனைப் போற்றி, மனம் நொறுங்கி
+ஆறாக் கொடுந் துயரம்-உந்தன்- ஆத்துமத்தில் வரலானதுவோ?
+
+### v3
+ஈராறு சீடர்களில்-பண இச்சை-மிகுந்த ஒரு சீடன்,
+பேர் யூதாஸ்காரி யோத்தாம், அவன்-பேசினதின்படி காசு பெற்று.
+
+### v4
+ஒன்னாரின் கும்புகளை-அழைத்-தோடிவந்தே, உம்மை நாடி வந்தே,
+கன்னத்தில் முத்தமிட்டே, உம்மைக்-காட்டிக் கொடுக்கத் துணிந்தானோ?
+
+### v5
+காட்டிக் கொடுத்திடவும், அந்த-காதகராகிய பாதகர் கை
+போட்டே பிடித்திடவும், பின்னும்-பொற்கரங் கட்டி
+இழுத்திடவும்.
+
+### v6
+செம்புருவையைப் போலே-கூடச்-சென்றிடக் காய்பாமுன் நின்றிடவும்,
+அம்பரனே, உந்தனுக்கு-இந்த-ஆபத்துவந்த தென் பாவம் அல்லோ?

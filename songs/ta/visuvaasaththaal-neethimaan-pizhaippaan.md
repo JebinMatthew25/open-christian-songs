@@ -1,0 +1,46 @@
+---
+spec: 1
+id: OCS-02712
+title: விசுவாசத்தால் நீதிமான் பிழைப்பான்
+title_rom: Visuvaasaththaal Neethimaan Pizhaippaan
+authors:
+  - N. Samuel Iyer
+books:
+  - Kristhava Keerthanaigal / 226
+topics:
+  - keerthanaigal
+rights: public_domain
+notes:
+  - "Public domain: N. Samuel Iyer died 1927 (per the church app's list; please verify)."
+  - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
+sources:
+  - csi-devakottai-church-app:K226
+---
+
+### c1
+விசுவாசத்தால் நீதிமான் பிழைப்பான்; மெய்
+விசுவாசமுள்ளவன் தான் தழைப்பான்.
+
+### v1
+நிசமாக நாம் பாவத்தினில் பிறந்தோர்; முழு
+விஷமான பாவத்தினால் இறந்தோர்.
+
+### v2
+உய்யும் வகையறியோம்; பெலனேயில்லை; நரர்
+செய்யும் கிரியைகளில் நலனேயில்லை.
+
+### v3
+பாவக் கடனொழிக்கப் பலமே யற்றோம்; எச்
+சாபம் அழிவினுக்கும் தகைமை யுற்றோம்.
+
+### v4
+தேவன் கிருபையொன்றே நமைப் பார்க்கும்; அவர்
+மாவன்பே பாவிகளின் கடன் தீர்க்கும்.
+
+### v5
+நீதிமானைக் குற்றஞ்சாட்ட யாராலேயாகும்? அவன்
+பாதகம் பழிமரணம், யாவுமே போகும். - விசு
+
+### v6
+தேவனின் பிள்ளை நானென்றே அவன் துள்ளுவான்; தீய
+பாவ வழிதனைப் பகைத்தே தள்ளுவான். - விசு

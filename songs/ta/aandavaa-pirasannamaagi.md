@@ -5,11 +5,13 @@ title: ஆண்டவா பிரசன்னமாகி
 title_rom: Aandavaa Pirasannamaagi
 books:
   - Seyalveerar Geethanggal / 85
+  - Paamaalai / 367
 youtube:
   - https://www.youtube.com/watch?v=W1ByHDwuSWo
 rights: copyrighted
 notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
+  - "Paamaalai heads it: \"God is here and that to bless us\" (original hymn or tune), metre 8, 7, 8, 7 with refrain."
 sources:
   - mcruncher:1857
 artists:

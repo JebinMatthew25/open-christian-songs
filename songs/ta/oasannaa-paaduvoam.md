@@ -3,6 +3,8 @@ spec: 1
 id: OCS-01495
 title: ஓசன்னா பாடுவோம்
 title_rom: Oasannaa Paaduvoam
+books:
+  - Kristhava Keerthanaigal / 43
 sources:
   - mcruncher:1495
 ---

@@ -6,10 +6,13 @@ title_rom: Paathai Kaatum Maa Yaehovaa
 translation_of: OCS-02565
 books:
   - TAC Song Book / 67
+  - Paamaalai / 324
 topics:
   - hymns
+tune: Mannheion. Rhondda (8, 7, 8, 7, 4, 7)
 notes:
   - Tamil translation of "Guide Me, O Thou Great Jehovah" (OCS-02565); the translator and the rights of this translation are unknown.
+  - "Paamaalai heads it: \"Guide me O Thou great Jehovah / Mannheion. Rhondda\" (the original hymn, then its tune), metre 8, 7, 8, 7, 4, 7."
 sources:
   - mcruncher:2204
 ---

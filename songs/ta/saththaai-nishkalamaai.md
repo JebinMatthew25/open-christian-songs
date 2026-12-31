@@ -5,6 +5,7 @@ title: சத்தாய் நிஷ்களமாய்
 title_rom: Saththaai Nishkalamaai
 books:
   - Geethangalum Keerthanaigalum / 10
+  - Kristhava Keerthanaigal / 1
 topics:
   - keerthanaigal
 youtube:
@@ -82,5 +83,32 @@ sources:
 ~ Parasaen Patrrukilaenenaip Patrriya Patrruvidaay
 அரசேயுன்னை யல்லாலெனக்கார் துணை யாருறவே
 ~ Arasaeyunnai Yallaalenakkaar Thunai Yaaruravae
+
+### c1
+
+### v6
+<!-- from Kristhava Keerthanaigal / 1, as printed in the church app's list -->
+தாயே, தந்தை தமர், குருசம்பத்து நட்பெவையும்
+நீயே எம்பெருமான், கதிவேறிலை நிண்ணயங்காண்,
+ஏயே என்றிகழு உலகோடெனக் கென்னுரிமை?
+ஆயே, உன்னையல்லால் எனக்கார்துணை, யாருறவே?
+
+### c1
+
+### v7
+<!-- from Kristhava Keerthanaigal / 1, as printed in the church app's list -->
+பித்தே றிச்சுழலும் ஜெகப்பேய்பிடித் துப்பவத்தே
+செத்தேன்; உன்னருளால் பிழைத்தேன்மறு ஜென்மமதாய்;
+எத்தோ ஷங்களையும் பொறுத்தென்றும் இரங்குகவென்று
+அத்தா, உன்னையல்லால் எனக்கார்துணை, யாருறவே?
+
+### c1
+
+### v8
+<!-- from Kristhava Keerthanaigal / 1, as printed in the church app's list -->
+துப்பார் சிந்தையிலேன் மறைந்தீட்டிய தொல்வினையும்
+தப்பா தேவெளியா நடுநாளெனைத் தாங்கிக்கொள்ள,
+இப்பா ருய்யவென்றே மனுக்கோலமெ டுத்த எங்கள்
+அப்பா உன்னையல்லால் எனக்கார் துணை, யாருறவே?
 
 ### c1
