@@ -18,24 +18,40 @@ sources:
 
 ### v1
 சீர் ஆவியால் இரக்கமாய்
+~ Seer Aaviyaal Irakkamaay
 உண்டான வேதமே,
+~ Undaana Vaethamae,
 ஒப்பற்ற ஞானமுள்ளதாய்
+~ Oppattra Gnaanamullathaay
 நமக்குண்டாயிற்றே.
+~ Namakkundaayittrae.
 
 ### v2
 அதில் பிறக்கும் போதனை
+~ Athil Pirakkum Poathanai
 விளக்கைப்போலவே,
+~ Vilakkaippoalavae,
 நற்கதி சேரும் மார்க்கத்தை
+~ Narkathi Saerum Maarkkaththai
 விளக்கிக் காட்டுமே.
+~ Vilakkik Kaattumae.
 
 ### v3
 இருள் நிறைந்த பூமியில்
+~ Irul Niraintha Poomiyil
 அதே என் வெளிச்சம்
+~ Athae En Veliccham
 பரத்தை நோக்கிப் போகையில்
+~ Paraththai Noakkip Poagaiyil
 அதே நட்சத்திரம்.
+~ Athae Natsaththiram.
 
 ### v4
 கர்த்தாவின் அருளால் அதே
+~ Karththaavin Arulaal Athae
 மகா ஈவாயிற்று
+~ Magaa Eevaayittru
 அதைக்குறித்தென் நெஞ்சமே
+~ Athaikkuriththen Nenjamae
 சந்தோஷமாயிரு.
+~ Santhoashamaayiru.

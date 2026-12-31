@@ -19,28 +19,46 @@ sources:
 
 ### c1
 ஏசு நாயகனைத் துதி செய், செய்,
+~ Aesu Naayaganaith Thuthi Sey, Sey,
 செய், செய், செய், ஏசு நாயகனை.
+~ Sey, Sey, Sey, Aesu Naayaganai.
 
 ### v1
 பாசந்தனிலுழலும் பேய் மதியே, ஐயன்
+~ Paasanthaniluzhalum Paey Mathiyae, Aiyan
 பாதத்தை அன்றி உனக்கார் கதியே?
+~ Paathaththai Andri Unakkaar Kathiyae?
 பூசும் மாங்கிஷ மொடு புவி நிதியே வெறும்
+~ Poosum Maanggisha Modu Puvi Nithiyae Verum
 பொய், பொய், பொய், பொய், பொய்.
+~ Poy, Poy, Poy, Poy, Poy.
 
 ### v2
 ஆணுவ மெனும் பேயினை முடுக்கும், பர
+~ Aanuva Menum Paeyinai Mudukkum, Para
 மானந்த சுகக்கிரக பதம் கொடுக்கும்,
+~ Maanantha Sugakkiraga Patham Kodukkum,
 வேணஅபீஷ்டங்கள் வந்தடுக்கும், இது
+~ Vaenaabeeshtanggal Vanthadukkum, Ithu
 மெய், மெய், மெய், மெய், மெய்.
+~ Mey, Mey, Mey, Mey, Mey.
 
 ### v3
 தகை பெறும் விண்டலந் தனிலுதயம் செயும்
+~ Thagai Perum Vindalan Thaniluthayam Seyum
 சசி, கதிர், மீன் முதல் பொருளெதையும்
+~ Sasi, Kathir, Meen Muthal Porulethaiyum
 வகையுடன் அருள் கடவுளை இருதயந்தனில்
+~ Vagaiyudan Arul Kadavulai Iruthayanthanil
 வை, வை, வை, வை, வை.
+~ Vai, Vai, Vai, Vai, Vai.
 
 ### v4
 நாதபூத பெளதீக ஸ்தாபகனை, வேத
+~ Naathabootha Pelatheega Sthaabaganai, Vaetha
 நாவலர் மீதிலென்றும் ஞாபகனை
+~ Naavalar Meethilendrum Gnaabaganai
 ஓதரிதான சர்வ வியாபகனைப் பணிந்து
+~ Oatharithaana Sarva Viyaabaganaip Paninthu
 உய், உய், உய், உய், உய். - ஏசு
+~ Uy, Uy, Uy, Uy, Uy. - Aesu

@@ -19,24 +19,40 @@ sources:
 
 ### v1
 இறங்கும், தெய்வ ஆவியே
+~ Iranggum, Theyva Aaviyae
 அடியார் ஆத்துமத்திலே
+~ Adiyaar Aaththumaththilae
 பரத்தின் வரம் ஈந்திடும்
+~ Paraththin Varam Eenthidum
 மிகுந்த அன்பை ஊற்றிடும்.
+~ Miguntha Anbai Oottridum.
 
 ### v2
 உம்மாலே தோன்றும் ஜோதியால்
+~ Ummaalae Thoandrum Joathiyaal
 எத்தேசத்தாரையும் அன்பால்
+~ Eththaesaththaaraiyum Anbaal
 சம்பந்தமாக்கி, யாவர்க்கும்
+~ Sambanthamaakki, Yaavarkkum
 மெய் நம்பிக்கையை ஈந்திடும்.
+~ Mey Nambikkaiyai Eenthidum.
 
 ### v3
 பரத்தின் தூய தீபமே,
+~ Paraththin Thooya Theebamae,
 பரத்துக்கேறிப் போகவே
+~ Paraththukkaerip Poagavae
 வானாட்டு வழி காண்பியும்
+~ Vaanaattu Vazhi Kaanbiyum
 விழாதவாறு தாங்கிடும்.
+~ Vizhaathavaaru Thaanggidum.
 
 ### v4
 களிப்பிலும் தவிப்பிலும்
+~ Kalippilum Thavippilum
 பிழைப்பிலும் இறப்பிலும்
+~ Pizhaippilum Irappilum
 எப்போதும் ஊக்கமாகவே
+~ Eppoathum Ookkamaagavae
 இருக்கும்படி செய்யுமே.
+~ Irukkumbadi Seyyumae.

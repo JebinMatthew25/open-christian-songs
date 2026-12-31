@@ -18,24 +18,40 @@ sources:
 
 ### v1
 ஜெயித்த இயேசு நாதர்தாம்
+~ Jeyiththa Yaesu Naatharthaam
 சம்பாதித்த மெய் ஆஸ்தியாம்
+~ Sambaathiththa Mey Aasthiyaam
 சாகாத ஜீவன் பூரிப்பும்
+~ Saagaatha Jeevan Poorippum
 நமக்கென்றைக்கும் கிடைக்கும்
+~ Namakkendraikkum Kidaikkum
 
 ### v2
 பயமும் நோவும் இயேசுவால்
+~ Payamum Noavum Yaesuvaal
 முற்றும் விலகிப் போவதால்
+~ Muttrum Vilagip Poavathaal
 சந்தோஷமாய்ப் போராடுவோம்
+~ Santhoashamaayp Poaraaduvoam
 அவரால் வெற்றி கொள்ளுவோம்
+~ Avaraal Vettri Kolluvoam
 
 ### v3
 சாமட்டும் நிலைநின்றவன்
+~ Saamattum Nilainindravan
 போராட்டம் செய்து வென்றவன்
+~ Poaraattam Seythu Vendravan
 வானோரின் சங்கம் சேருவான்
+~ Vaanoarin Sanggam Saeruvaan
 தன் மீட்பரோடு வாழுவான்
+~ Than Meetparoadu Vaazhuvaan
 
 ### v4
 வெற்றி சிறந்த தேவரீர்
+~ Vettri Sirantha Thaevareer
 ஜெயிக்கப் பாதை காண்பித்தீர்
+~ Jeyikkap Paathai Kaanbiththeer
 நீர் வென்ற வண்ணம் நாங்களும்
+~ Neer Vendra Vannam Naanggalum
 வென்றேறத் தயை அருளும்
+~ Vendraerath Thayai Arulum

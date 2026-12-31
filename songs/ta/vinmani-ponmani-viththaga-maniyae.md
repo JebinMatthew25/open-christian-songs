@@ -19,18 +19,30 @@ sources:
 
 ### v1
 விண்மணி, பொன்மணி, வித்தக மணியே,
+~ Vinmani, Ponmani, Viththaga Maniyae,
 விட்புலம் பூவிற்கு விழைத்திடுங் கனியே,
+~ Vitpulam Poovirku Vizhaiththidung Kaniyae,
 சொன்மணி மாலை தொகுத்த நல்மணியே,
+~ Sonmani Maalai Thoguththa Nalmaniyae,
 சோதியாய் இங்கெழுந் தருள் சூடாமணியே!
+~ Soathiyaay Inggezhun Tharul Soodaamaniyae!
 
 ### v2
 பன்மணி கோத்தொளிர் பாவலர் மணியே,
+~ Panmani Koaththolir Paavalar Maniyae,
 பாக்கியம் தருஞ்சீவ காருண்ய மணியே,
+~ Paakkiyam Tharunjeeva Kaarunya Maniyae,
 கண்மணி பொன்றினோர் கண்மணி யருளக்
+~ Kanmani Pondrinoar Kanmani Yarulak
 கண்டனர் உரைகேட்டக் கண்ணருள் மணியே!
+~ Kandanar Uraigaettak Kannarul Maniyae!
 
 ### v3
 மங்கை சீயோன்மகள் பூண்ட வானணியே,
+~ Manggai Seeyoanmagal Poonda Vaananiyae,
 மாசிலார் உளமதில் ஒளிரும் அம்மணியே,
+~ Maasilaar Ulamathil Olirum Ammaniyae,
 நங்கைமரிகன்னி யீன்ற கண்மணியே,
+~ Nanggaimariganni Yeendra Kanmaniyae,
 நரர்சுரர் போற்றிடு நாயக மணியே!
+~ Nararsurar Poattridu Naayaga Maniyae!

@@ -19,28 +19,46 @@ sources:
 
 ### c1
 சித்தம் கலங்காதே, பிள்ளையே,
+~ Siththam Kalanggaathae, Pillaiyae,
 செய்வதெ னென்று.
+~ Seyvathe Nendru.
 
 ### v1
 சுத்தனுக்குன் நிலை காட்டு,
+~ Suththanukkun Nilai Kaattu,
 குவலையெல்லாம் நீ யோட்டு,
+~ Kuvalaiyellaam Nee Yoattu,
 அத்தனே உந்தனை மீட்டு
+~ Aththanae Unthanai Meettu
 அரவணைப்பார் நீ சாட்டு.
+~ Aravanaippaar Nee Saattu.
 
 ### v2
 மெய்யானுக்குன் குறை சொல்லு,
+~ Meyyaanukkun Kurai Sollu,
 வேண்டியதடைந்து கொள்ளு,
+~ Vaendiyathadainthu Kollu,
 துய்யனிடம் நீ செல்லு,
+~ Thuyyanidam Nee Sellu,
 துர் ஆசாபாசங்கள் வெல்லு.
+~ Thur Aasaabaasanggal Vellu.
 
 ### v3
 எங்கே நானேகுவே னென்று
+~ Enggae Naanaeguvae Nendru
 ஏங்கித் தவிக்காதே நின்று,
+~ Aenggith Thavikkaathae Nindru,
 துங்க னெல்லாத்தையும் வென்று
+~ Thungga Nellaaththaiyum Vendru
 சுகமளிப் பாரோ வென்று.
+~ Sugamalip Paaroa Vendru.
 
 ### v4
 பரலோக வாழ்வை நாடு,
+~ Paraloaga Vaazhvai Naadu,
 பரன் தயவை நீ தேடு,
+~ Paran Thayavai Nee Thaedu,
 தரை யின்பம் விட்டுப் போடு,
+~ Tharai Yinbam Vittup Poadu,
 தகாக் கவலை விட் டோடு. - சித்தம்
+~ Thagaak Kavalai Vit Doadu. - Siththam

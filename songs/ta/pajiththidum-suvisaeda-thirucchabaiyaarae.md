@@ -19,22 +19,36 @@ sources:
 
 ### c1
 பஜித்திடும் சுவிசேட திருச்சபையாரே,
+~ Pajiththidum Suvisaeda Thirucchabaiyaarae,
 பரனை நினைத்துத் தினம் மகிழ்வீரே.
+~ Paranai Ninaiththuth Thinam Magizhveerae.
 
 ### v1
 பஜித்திடும் சுவிசேஷசபைக்குள் வந்தோரே,
+~ Pajiththidum Suvisaeshasabaikkul Vanthoarae,
 பரனருளால் ஜெயமடைந்தீரே,
+~ Paranarulaal Jeyamadaintheerae,
 துஜம் பிடித்தே ஜெயமெனப் புகல்வீரே,
+~ Thujam Pidiththae Jeyamenap Pugalveerae,
 தோத்ரசங்கீர்த்தனம் துத்யம் செய்வீரே.
+~ Thoathrasanggeerththanam Thuthyam Seyveerae.
 
 ### v2
 நித்ய சுவிசேடமே நேர்வழியாமே,
+~ Nithya Suvisaedamae Naervazhiyaamae,
 நிமலனருள் வழிபோவேமே.
+~ Nimalanarul Vazhiboavaemae.
 சத்ய மறைபிடிக்கில் வழிதவறோமே,
+~ Sathya Maraibidikkil Vazhithavaroamae,
 தத்வ குணாகரன் தனைத்துதிப்போமே.
+~ Thathva Kunaagaran Thanaiththuthippoamae.
 
 ### v3
 திருக்குருசில் மரித்தோரது நேசம்,
+~ Thirukkurusil Mariththoarathu Naesam,
 தினம் மறவாதே, வைவிசுவாசம்.
+~ Thinam Maravaathae, Vaivisuvaasam.
 இரக்க புண்ணியங்களால் எழில் நகர்வாசம்,
+~ Irakka Punniyanggalaal Ezhil Nagarvaasam,
 இனிபெறலாமென வெண்ணுதல் மோசம். - பஜி
+~ Iniberalaamena Vennuthal Moasam. - Paji

@@ -19,39 +19,64 @@ sources:
 
 ### c1
 ஜெபம் மறவாதே நேசனே- எக்காலமும் நீ!
+~ Jebam Maravaathae Naesanae- Ekkaalamum Nee!
 
 ### v1
 ஜெபம் பரமனுடன் பேச்சு;
+~ Jebam Paramanudan Paecchu;
 தேவை யெல்லாம் அத்தா லாச்சு;
+~ Thaevai Yellaam Aththaa Laacchu;
 தப விசுவாசி மூச்சு;
+~ Thaba Visuvaasi Moocchu;
 தகாதெலாம் அத்தால் போச்சு.
+~ Thagaathelaam Aththaal Poacchu.
 
 ### v2
 அம்பரன் கற்பனை நோக்கு;
+~ Ambaran Karpanai Noakku;
 அவரதருமை வாக்கு;
+~ Avaratharumai Vaakku;
 நம்பிச் சந்தேகம் போக்கு;
+~ Nambich Santhaegam Poakku;
 நலம் வரத் தீமை நீக்கு.
+~ Nalam Varath Theemai Neekku.
 
 ### v3
 பேயை ஜெபத்தோடு வென்ற,
+~ Paeyai Jebaththoadu Vendra,
 பிரிய நாமமுங் கொண்ட,
+~ Piriya Naamamung Konda,
 நேய சுதன்தனைத் தந்த,
+~ Naeya Suthanthanaith Thantha,
 நின் மலனுக்கே யுகந்த.
+~ Nin Malanukkae Yugantha.
 
 ### v4
 விசுவாச நேசத்தோடு
+~ Visuvaasa Naesaththoadu
 மிகும் பக்தியோடு நாடு;
+~ Migum Pakthiyoadu Naadu;
 நிச்சயமாய் பரனைத் தேடு;
+~ Nicchayamaay Paranaith Thaedu;
 நேர்மையுடனே ஓடு.
+~ Naermaiyudanae Oadu.
 
 ### v5
 பகலுடன் இரவிலும்,
+~ Pagaludan Iravilum,
 பணிவுடன் குறைவிலும்,
+~ Panivudan Kuraivilum,
 திகிலிலும் மகிழ்விலும்,
+~ Thigililum Magizhvilum,
 செல்வம் வறுமையிலும்.
+~ Selvam Varumaiyilum.
 
 ### v6
 தேவ அரசாட்சிக்காக
+~ Thaeva Arasaatsikkaaga
 ஜெபி, உன்றன் குறைபோக,
+~ Jebi, Undran Kuraiboaga,
 ஆவலுடன் பிறர்க்காக
+~ Aavaludan Pirarkkaaga
 அன்புடன் ஜெபிப்பா யாக. - ஜெப
+~ Anbudan Jebippaa Yaaga. - Jeba

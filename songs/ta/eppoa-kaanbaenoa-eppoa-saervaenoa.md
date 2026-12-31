@@ -19,28 +19,42 @@ sources:
 
 ### c1
 எப்போ காண்பேனோ? எப்போ சேர்வேனோ?
+~ Eppoa Kaanbaenoa? Eppoa Saervaenoa?
 எது என் சீயோனோ? அதின்னம் எத்தனை தொலையோ?
+~ Ethu En Seeyoanoa? Athinnam Eththanai Tholaiyoa?
 
 ### v1
 என் யேசுநாதர், என் ஆத்தும மீட்பர்,
+~ En Yaesunaathar, En Aaththuma Meetpar,
 என் ரட்சகராகிய யேசுகிறிஸ்து இருக்கிற இடத்தை,
+~ En Ratsagaraagiya Yaesugiristhu Irukkira Idaththai,
 
 ### v2
 தூதர்கள் கூடிச்-சோபனம் பாடி,
+~ Thootharkal Koodich-soabanam Paadi,
 நாதன் கிறிஸ்துவைப் போற்றும் பரமநல் வாழ்வை.
+~ Naathan Kiristhuvaip Poattrum Paramanal Vaazhvai.
 
 ### v3
 ஜீவ கிரீடம், திவ்விய வாழ்வு,
+~ Jeeva Kireedam, Thivviya Vaazhvu,
 பாவி எனக்குப் பரிசுத்தவான்களின் பங்குமுண்டாமே.
+~ Paavi Enakkup Parisuththavaankalin Panggumundaamae.
 
 ### v4
 துன்பங்கள் மாறும், சுகம் வந்து சேரும்;
+~ Thunbanggal Maarum, Sugam Vanthu Saerum;
 இன்பக் கிறிஸ்துவினிடத்தில் சேர்ந்தால் என் மனம் ஆறும். - எப்
+~ Inbak Kiristhuvinidaththil Saernthaal En Manam Aarum. - Ep
 
 ### v5
 உலகத்தின் கவலை-ஒன்றும் செய்யாதே;
+~ Ulagaththin Kavalai-ondrum Seyyaathae;
 பலவிதத்தொல்லை இராது, அங்கே பாக்கியம் கொள்வேன். - எப்
+~ Palavithaththollai Iraathu, Anggae Paakkiyam Kolvaen. - Ep
 
 ### v6
 கைகளில் எடுத்தேன்-கண்ணீரைத் துடைப்பார்;
+~ Kaigalil Eduththaen-ganneeraith Thudaippaar;
 ஐயன் கிறிஸ்துமேல் கவிபாடி நான் ஆனந்தம் கொள்வேன். - எப்
+~ Aiyan Kiristhumael Kavibaadi Naan Aanantham Kolvaen. - Ep

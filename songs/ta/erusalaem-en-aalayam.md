@@ -19,30 +19,50 @@ sources:
 
 ### v1
 எருசலேம் என் ஆலயம்,
+~ Erusalaem En Aalayam,
 ஆசித்த வீடதே
+~ Aasiththa Veedathae
 நான் அதைக் கண்டு பாக்கியம்
+~ Naan Athaik Kandu Paakkiyam
 அடையவேண்டுமே.
+~ Adaiyavaendumae.
 
 ### v2
 பொற்றளம் போட்ட வீதியில்
+~ Pottralam Poatta Veethiyil
 எப்போதுலாவுவேன்?
+~ Eppoathulaavuvaen?
 பளிங்காய்த் தோன்றும் ஸ்தலத்தில்
+~ Palinggaayth Thoandrum Sthalaththil
 எப்போது பணிவேன்?
+~ Eppoathu Panivaen?
 
 ### v3
 எந்நாளும் கூட்டம் கூட்டமாய்
+~ Ennaalum Koottam Koottamaay
 நிற்கும் அம்மோட்சத்தார்
+~ Nirkum Ammoatsaththaar
 கர்த்தாவைப் போற்றிக் களிப்பாய்
+~ Karththaavaip Poattrik Kalippaay
 ஓய்வின்றிப் பாடுவார்.
+~ Oayvindrip Paaduvaar.
 
 ### v4
 நானும் அங்குள்ள கூட்டத்தில்
+~ Naanum Anggulla Koottaththil
 சேர்ந்தும்மைக் காணவே
+~ Saernthummaik Kaanavae
 வாஞ்சித்து, லோக துன்பத்தில்
+~ Vaanjiththu, Loaga Thunbaththil
 களிப்பேன், இயேசுவே.
+~ Kalippaen, Yaesuvae.
 
 ### v5
 எருசலேம் என் ஆலயம்,
+~ Erusalaem En Aalayam,
 நான் உன்னில் வாழுவேன்
+~ Naan Unnil Vaazhuvaen
 என் ஆவல், என் அடைக்கலம்,
+~ En Aaval, En Adaikkalam,
 எப்போது சேருவேன்?
+~ Eppoathu Saeruvaen?

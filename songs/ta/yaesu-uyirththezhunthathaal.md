@@ -19,35 +19,60 @@ sources:
 
 ### v1
 இயேசு உயிர்த்தெழுந்ததால்,
+~ Yaesu Uyirththezhunthathaal,
 சாவின் பயம் அணுகாது
+~ Saavin Payam Anugaathu
 உயிர்த்தெழுந்தார் ஆதலால்
+~ Uyirththezhunthaar Aathalaal
 சாவு நம்மை மேற்கொள்ளாது
+~ Saavu Nammai Maerkollaathu
 அல்லேலூயா!
+~ Allaelooyaa!
 
 ### v2
 உயிர்த்தெழுந்தார்! மரணம்
+~ Uyirththezhunthaar! Maranam
 நித்திய ஜீவ வாசல் ஆகும்
+~ Niththiya Jeeva Vaasal Aagum
 இதினால் பயங்கரம்
+~ Ithinaal Payanggaram
 சாவில் முற்றும் நீங்கிப்போகும்
+~ Saavil Muttrum Neenggippoagum
 அல்லேலூயா!
+~ Allaelooyaa!
 
 ### v3
 உயிர்த்தெழுந்தார்! மாந்தர்க்காய்
+~ Uyirththezhunthaar! Maantharkkaay
 ஜீவன் ஈந்து மாண்டதாலே
+~ Jeevan Eenthu Maandathaalae
 இயேசுவை மா நேசமாய்
+~ Yaesuvai Maa Naesamaay
 சேவிப்போம் மெய் பக்தியோடே
+~ Saevippoam Mey Pakthiyoadae
 அல்லேலூயா!
+~ Allaelooyaa!
 
 ### v4
 உயிர்த்தெழுந்தார்! பேரன்பை
+~ Uyirththezhunthaar! Paeranbai
 நீக்கமுடியாது ஏதும்
+~ Neekkamudiyaathu Aethum
 ஜீவன் சாவிலும் நம்மை
+~ Jeevan Saavilum Nammai
 அது கைவிடாது காக்கும்
+~ Athu Kaividaathu Kaakkum
 அல்லேலூயா!
+~ Allaelooyaa!
 
 ### v5
 உயிர்த்தெழுந்தார்! வேந்தராய்
+~ Uyirththezhunthaar! Vaentharaay
 சர்வ லோகம் அரசாள்வார்
+~ Sarva Loagam Arasaalvaar
 அவரோடானந்தமாய்
+~ Avaroadaananthamaay
 பக்தர் இளைப்பாறி வாழ்வார்
+~ Pakthar Ilaippaari Vaazhvaar
 அல்லேலூயா!
+~ Allaelooyaa!

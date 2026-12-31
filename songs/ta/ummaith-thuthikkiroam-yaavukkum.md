@@ -19,25 +19,44 @@ sources:
 
 ### v1
 உம்மைத் துதிக்கிறோம் யாவுக்கும்
+~ Ummaith Thuthikkiroam Yaavukkum
 வல்ல பிதாவே
+~ Valla Pithaavae
 உம்மைப் பணிகிறோம், ஸ்வாமி
+~ Ummaip Panigiroam, Svaami
 ராஜாதி ராஜாவே
+~ Raajaathi Raajaavae
 உமது மா
+~ Umathu Maa
 மகிமைக்காக கர்த்தா
+~ Magimaikkaaga Karththaa
 ஸ்தோத்திரம் சொல்லுகிறோமே
+~ Sthoaththiram Sollugiroamae
 
 ### v2
 கிறிஸ்துவே இரங்கும் சுதனே
+~ Kiristhuvae Iranggum Suthanae
 கடன் செலுத்தி
+~ Kadan Seluththi
 லோகத்தின் பாவத்தை நீக்கிடும்
+~ Loagaththin Paavaththai Neekkidum
 தெய்வாட்டுக்குட்டி
+~ Theyvaattukkutti
 எங்கள் மனு
+~ Enggal Manu
 கேளும் பிதாவினது
+~ Kaelum Pithaavinathu
 ஆசனத் தோழா இரங்கும்
+~ Aasanath Thoazhaa Iranggum
 
 ### v3
 நித்ய பிதாவின் மகிமையில்
+~ Nithya Pithaavin Magimaiyil
 இயேசுவே நீரே
+~ Yaesuvae Neerae
 பரிசுத்தாவியோடேகமாய் ஆளுகிறீரே
+~ Parisuththaaviyoadaegamaay Aalugireerae
 ஏகமாய் நீர் அர்ச்சிக்கப்படுகிறீர்
+~ Aegamaay Neer Arcchikkappadugireer
 உன்னத கர்த்தரே ஆமென்
+~ Unnatha Karththarae Aamen

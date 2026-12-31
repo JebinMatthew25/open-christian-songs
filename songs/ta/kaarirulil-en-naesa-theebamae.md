@@ -19,24 +19,42 @@ sources:
 
 ### v1
 காரிருளில் என் நேச தீபமே,
+~ Kaarirulil En Naesa Theebamae,
 நடத்துமேன்;
+~ Nadaththumaen;
 வேறொளியில்லை; வீடும் தூரமே,
+~ Vaeroliyillai; Veedum Thooramae,
 நடத்துமேன்;
+~ Nadaththumaen;
 நீர் தாங்கின், தூரக் காட்சி ஆசியேன்;
+~ Neer Thaanggin, Thoorak Kaatsi Aasiyaen;
 ஓர் அடி மட்டும் என் முன் காட்டுமேன்.
+~ Oar Adi Mattum En Mun Kaattumaen.
 
 ### v2
 என் இஷ்டப்படி நடந்தேன், ஐயோ!
+~ En Ishtappadi Nadanthaen, Aiyoa!
 முன்னாளிலே;
+~ Munnaalilae;
 ஒத்தாசை தேடவில்லை இப்போதோ
+~ Oththaasai Thaedavillai Ippoathoa
 நடத்துமே;
+~ Nadaththumae;
 உல்லாசம் நாடினேன், திகிலிலும்
+~ Ullaasam Naadinaen, Thigililum
 வீம்பு கொண்டேன் அன்பாக மன்னியும்.
+~ Veembu Kondaen Anbaaga Manniyum.
 
 ### v3
 இம்மட்டும் என்னை ஆசீர்வதித்தீர்;
+~ Immattum Ennai Aaseervathiththeer;
 இனிமேலும்
+~ Inimaelum
 காடாறு சேறு குன்றில் தேவரீர்
+~ Kaadaaru Saeru Kundril Thaevareer
 நடத்திடும்;
+~ Nadaththidum;
 உதய நேரம் வர, களிப்பேன்,
+~ Uthaya Naeram Vara, Kalippaen,
 மறைந்து போன நேசரைக் காண்பேன்.
+~ Marainthu Poana Naesaraik Kaanbaen.

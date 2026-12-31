@@ -19,25 +19,40 @@ sources:
 
 ### c1
 ஆர் இவர் ஆரோ? ஆர் இவர் ஆரோ?
+~ Aar Ivar Aaroa? Aar Ivar Aaroa?
 ஆர் இவர்? பரன் வார்த்தை மாமிசம்
+~ Aar Ivar? Paran Vaarththai Maamisam
 ஆயினர் இவரோ?
+~ Aayinar Ivaroa?
 
 ### v1
 ஈர் ஐந்து குணம் இல்லாதோர் போலே,
+~ Eer Ainthu Kunam Illaathoar Poalae,
 பாரினில் ஓர் எளிய கன்னிகையின்
+~ Paarinil Oar Eliya Kannigaiyin
 பாலர் ஆனாரோ? - ஆர்
+~ Paalar Aanaaroa? - Aar
 
 ### v2
 ஊரில் ஓர் இடமும் உகந்திட இல்லையோ?
+~ Ooril Oar Idamum Uganthida Illaiyoa?
 சீர் அல்லாக் குடியிற் பிறந்தார் அதி
+~ Seer Allaak Kudiyir Piranthaar Athi
 சயம் ஆனவரோ? - ஆர்
+~ Sayam Aanavaroa? - Aar
 
 ### v3
 கர்த்தத்துவமோ காணாது தோள் மேல்;
+~ Karththaththuvamoa Kaanaathu Thoal Mael;
 சுற்றிவைக்கப் பழந்துணியோ? இவர்
+~ Suttrivaikkap Pazhanthuniyoa? Ivar
 தூங்கப் புல் அணையோ? - ஆர்
+~ Thoonggap Pul Anaiyoa? - Aar
 
 ### v4
 சேனை தூதர் இதோ! சிறப்புடன் பாட,
+~ Saenai Thoothar Ithoa! Sirappudan Paada,
 கானகக் கோனர் காண வர, இவர்
+~ Kaanagak Koanar Kaana Vara, Ivar
 கர்த்தர் ஆவாரோ? - ஆர்
+~ Karththar Aavaaroa? - Aar

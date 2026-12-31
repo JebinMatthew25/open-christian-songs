@@ -19,25 +19,40 @@ sources:
 
 ### c1
 அல்லேலுயா ஜெயமே அமலன் எழுந்தார் அதிசயமே
+~ Allaeluyaa Jeyamae Amalan Ezhunthaar Athisayamae
 
 ### p1
 பொல்லாப் பேய் நடுங்கிவிழப்
+~ Pollaap Paey Nadunggivizhap
 பொற்பரனின் சேயர் மகிழ.
+~ Porparanin Saeyar Magizha.
 
 ### v1
 பாவம் பேயோடு மரணம்,
+~ Paavam Paeyoadu Maranam,
 பாழன் பேயினது அரணம்,
+~ Paazhan Paeyinathu Aranam,
 சீவபரனால் திரணம்,
+~ Seevabaranaal Thiranam,
 திடமாயடைவோம் அவர் சரணம்.
+~ Thidamaayadaivoam Avar Saranam.
 
 ### v2
 வலுசிங்கம் சிறையாச்சு,
+~ Valusinggam Siraiyaacchu,
 மாற்றானின் வல்லமை போச்சு,
+~ Maattraanin Vallamai Poacchu,
 அலகையுளதோ பேச்சு
+~ Alagaiyulathoa Paecchu
 அதுவிடலாமோ இனி முச்சு.
+~ Athuvidalaamoa Ini Mucchu.
 
 ### v3
 திருநாதர் பேயிருபேர்
+~ Thirunaathar Paeyirubaer
 செய்தார் கொடியதா மொருபோர்
+~ Seythaar Kodiyathaa Moruboar
 அருணாதர் தாம் ஜெயம் நேர்
+~ Arunaathar Thaam Jeyam Naer
 அடைந்தார் ஓ சபையே களிகூர். - அல்
+~ Adainthaar Oa Sabaiyae Kaligoor. - Al

@@ -19,18 +19,26 @@ sources:
 
 ### c1
 என்றைக்கு காண்பேனோ, என் ஏசு தேவா?
+~ Endraikku Kaanbaenoa, En Aesu Thaevaa?
 
 ### p1
 குன்றாத தேவ குமாரனைத் தானே நான்
+~ Kundraatha Thaeva Kumaaranaith Thaanae Naan
 
 ### v1
 பரகதி திறந்து, பாரினில் பிறந்து,
+~ Paragathi Thiranthu, Paarinil Piranthu,
 நரர் வடிவாய், வந்த ராஜ உல்லசானை.
+~ Narar Vadivaay, Vantha Raaja Ullasaanai.
 
 ### v2
 ஐந்தப்பம் கொண்டு அநேகருக்குப் பகிர்ந்து,
+~ Ainthappam Kondu Anaegarukkup Pagirnthu,
 சிந்தையில் உவந்த வசீகர சினேகனை.
+~ Sinthaiyil Uvantha Vaseegara Sinaeganai.
 
 ### v3
 மாசிலாத நாதன், மாமறை நூலன்,
+~ Maasilaatha Naathan, Maamarai Noolan,
 ஏசுவின் திருமுக தரிசனம் நோக்கி நான். - என்
+~ Aesuvin Thirumuga Tharisanam Noakki Naan. - En

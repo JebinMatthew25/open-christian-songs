@@ -19,24 +19,36 @@ sources:
 
 ### c1
 தந்தை சருவேஸ்பரனே, உந்தன் மகன் யேசுவுக்காய்
+~ Thanthai Saruvaesparanae, Unthan Magan Yaesuvukkaay
 எந்தன் முகம் பார்த்திரங்குவாயே-இம்மாத்ரம் நீயே,
+~ Enthan Mugam Paarththirangguvaayae-immaathram Neeyae,
 
 ### v1
 அந்தமதிலா அகாரி சந்ததமுமே விசாரி,
+~ Anthamathilaa Agaari Santhathamumae Visaari,
 விந்தை அருள் மேவும் அசரீரி, மெய்ஞ்ஞான வாரி! - தந்தை
+~ Vinthai Arul Maevum Asareeri, Meygngnaana Vaari! - Thanthai
 
 ### v2
 ஞானபரனே, ஒருத்வ மானமுதலே, திரித்வ
+~ Gnaanabaranae, Oruthva Maanamuthalae, Thirithva
 மேன்மை வடிவான மகத்வ மேலான தத்வ! - தந்தை
+~ Maenmai Vadivaana Magathva Maelaana Thathva! - Thanthai
 
 ### v3
 விற்பன விவேக நூலா, அற்புதமான சீலா,
+~ Virpana Vivaega Noolaa, Arputhamaana Seelaa,
 நற்பரம லோக அனுகூலா, நன்மை க்ருபாலா! - தந்தை
+~ Narparama Loaga Anugoolaa, Nanmai Krubaalaa! - Thanthai
 
 ### v4
 ஆதிமுதலான நேசா, வேதமறை மீதுலாசா,
+~ Aathimuthalaana Naesaa, Vaethamarai Meethulaasaa,
 பேதகம் இலாத சத்ய வாசா, ஞான ப்ரகாசா! - தந்தை
+~ Paethagam Ilaatha Sathya Vaasaa, Gnaana Pragaasaa! - Thanthai
 
 ### v5
 வந்த வினை யாவும் தீரும், நிந்தை அணுகாமல் காரும்;
+~ Vantha Vinai Yaavum Theerum, Ninthai Anugaamal Kaarum;
 சிந்தை மகிழ்ந்தே, கண்ணாலே பாரும்; சீர்பாதம் தாரும்! - தந்தை
+~ Sinthai Magizhnthae, Kannaalae Paarum; Seerpaatham Thaarum! - Thanthai

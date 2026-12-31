@@ -19,32 +19,54 @@ sources:
 
 ### c1
 தருணம் இதுவே, கிருபை கூரும்,
+~ Tharunam Ithuvae, Kirubai Koorum,
 வழிபாரும், பதம் தாரும், தாரும்.
+~ Vazhibaarum, Patham Thaarum, Thaarum.
 
 ### v1
 கருணை தெய்வ குமாரா, கன மனுடவதாரா;
+~ Karunai Theyva Kumaaraa, Kana Manudavathaaraa;
 அருமை ரட்சக யேசு நாதா, உல
+~ Arumai Ratsaga Yaesu Naathaa, Ula
 கனைத்தும் வணங்கும் சத்ய வேதா, உன்றன்
+~ Kanaiththum Vananggum Sathya Vaethaa, Undran
 அடியர்க் கருளும் திருப் பாதா, சத்ப்ர
+~ Adiyark Karulum Thirup Paathaa, Sathpra
 சாதா, நீதா!
+~ Saathaa, Neethaa!
 
 ### v2
 வானத்திலிருந்து வந்த ஞானத்தொளி சிறந்த
+~ Vaanaththilirunthu Vantha Gnaanaththoli Sirantha
 மகிமைப் பிதாவின் திருப் பாலா, ஆதி
+~ Magimaip Pithaavin Thirup Paalaa, Aathi
 மைந்தர்க் கிரங்கும் அனுகூலா, கன
+~ Mainthark Kiranggum Anugoolaa, Kana
 விந்தைக் கருணை மனுவேலா, மெய்ந்
+~ Vinthaik Karunai Manuvaelaa, Meyn
 நூலா, சீலா!
+~ Noolaa, Seelaa!
 
 ### v3
 அற்ப உலக வாழ்வில் அலைந்து, நிலை குலைந்து,
+~ Arpa Ulaga Vaazhvil Alainthu, Nilai Kulainthu,
 அலகைப்படு குழியில் வீழ்ந்து, தாழ்ந்து,
+~ Alagaippadu Kuzhiyil Veezhnthu, Thaazhnthu,
 அஞ்சி அஞ்சி நலிந் தேனே; அடிமைக்
+~ Anji Anji Nalin Thaenae; Adimaik
 கஞ்சல் என்றுசொல்லும் கோனே, சீ
+~ Kanjal Endrusollum Koanae, See
 மானே, தானே!
+~ Maanae, Thaanae!
 
 ### v4
 இந்த உலகத் தெமைச் சந்தித் தனுக்கிரகித்த
+~ Intha Ulagath Themaich Santhith Thanukkiragiththa
 சொந்தக் கிருபைகள் மா காத்ரம், அவை
+~ Sonthak Kirubaigal Maa Kaathram, Avai
 சிந்தித்து முடியாவிச் சேத்ரம், நிர்ப்
+~ Sinthiththu Mudiyaavich Saethram, Nirp
 பந்த அடியர்கள் எம் மாத்ரம்! பத
+~ Pantha Adiyarkal Em Maathram! Patha
 தோத்ரம்! தோத்ரம்! - தருணம்
+~ Thoathram! Thoathram! - Tharunam

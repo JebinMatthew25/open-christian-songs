@@ -5,11 +5,13 @@ welcome), as plain-text files anyone can read, correct and add to.
 
 With thanks to **[mcruncher](https://github.com/mcruncher/worshipsongs-db-dev)** and
 the [Worship Songs](https://github.com/mcruncher/worshipsongs-android) app team, whose
-diligent work over many years is the source of the starting data.
+diligent work over many years is the source of the starting data, and to the
+**[CSI Devakottai church app](https://github.com/rajkumar171284/csi-devakottai-church-app)**,
+whose song list brought in the public-domain Paamaalai and Keerthanai songs.
 
 ## Features
 
-- **1,500+ songs** in `songs/<language>/`, one file per song: lyrics, romanized lines
+- **1,800+ songs** in `songs/<language>/`, one file per song: lyrics, romanized lines
   (Tamil in English letters), songbook numbers, authors and recordings
 - **Search that forgives spelling**: `yesuvin naamam`, `yaesuvin namam` and
   `இயேசுவின் நாமமே` find the same song (rules in `search-rules/`)
@@ -59,7 +61,8 @@ tools/
   validate.py   python -m tools.validate songs
   export.py     python -m tools.export dist/songs.zip
   search_keys.py
-  importers/    imports (the starting data came from mcruncher/worshipsongs-db-dev)
+  importers/    imports: mcruncher/worshipsongs-db-dev (the starting data), and the
+                Paamaalai and Keerthanai list of the CSI Devakottai church app
 ```
 
 To bring in what mcruncher changed since we last did (the commit is kept in
@@ -67,5 +70,10 @@ To bring in what mcruncher changed since we last did (the commit is kept in
 `python -m tools.importers.mcruncher update path/to/worshipsongs-db-dev`. Their new
 songs are added and their changes applied where our files still have what was imported;
 a song we have edited in the same place is listed for review instead.
+
+The Paamaalai and Keerthanai songs came from the church app's `songs.json`:
+`python -m tools.importers.csi_songbook path/to/songs.json` adds songs we lack (with
+`~` lines), adds book numbers and missing verses to songs we have, and reports anything
+a person should check. Running it again adds nothing twice.
 
 The tools need Python 3 with PyYAML. Tool code is MIT licensed (`LICENSE`).

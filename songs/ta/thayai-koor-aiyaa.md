@@ -19,27 +19,46 @@ sources:
 
 ### c1
 தயை கூர், ஐயா; என் ஸ்வாமீ, பாவி நான்,
+~ Thayai Koor, Aiyaa; En Svaamee, Paavi Naan,
 தயை கூர், ஐயா; நின்தாசன், ஏசையா;
+~ Thayai Koor, Aiyaa; Ninthaasan, Aesaiyaa;
 தயை கூர், ஐயா.
+~ Thayai Koor, Aiyaa.
 
 ### v1
 ஜெய மனுவேலன், நய அனுகூலன்,
+~ Jeya Manuvaelan, Naya Anugoolan,
 சீரா, தீரா, அதிகாரா, திருக்குமார,
+~ Seeraa, Theeraa, Athigaaraa, Thirukkumaara,
 சேயர்கள் பணிவிடை மேவிய நேச வி
+~ Saeyarkal Panividai Maeviya Naesa Vi
 லாச க்ருபாசன யேசு நரேந்திரா!
+~ Laasa Krubaasana Yaesu Naraenthiraa!
 வானத்திலிருந்து வந்து, ஞானத் துரு உவந்து,
+~ Vaanaththilirunthu Vanthu, Gnaanath Thuru Uvanthu,
 வளமை கொண்டு, கிருபை விண்டு, குடில் கண்டு,
+~ Valamai Kondu, Kirubai Vindu, Kudil Kandu,
 மாடடை வீடதி னூடு புல் மேடையில்
+~ Maadadai Veedathi Noodu Pul Maedaiyil
 நீடின போதினி மோடியதாமோ? - தயை
+~ Needina Poathini Moadiyathaamoa? - Thayai
 
 ### v2
 தந்தை பிதாவின் மைந்தன் மைந்தர் வடிவமாகி,
+~ Thanthai Pithaavin Mainthan Mainthar Vadivamaagi,
 தராதலமேவி வா, பாவி எனக் கூவி,
+~ Tharaathalamaevi Vaa, Paavi Enak Koovi,
 சாங்கமதாய் அருள் ஓங்கி, மகா பெரு
+~ Saanggamathaay Arul Oanggi, Magaa Peru
 ஈங்கிசையாய் உயிர் நீங்கினதாலே நீ.
+~ Eenggisaiyaay Uyir Neengginathaalae Nee.
 
 ### v3
 தேவ ரட்சிப்பனைத்தும் பாவிகட்காய் விளைத்தும்,
+~ Thaeva Ratsippanaiththum Paavigatkaay Vilaiththum,
 சிலுவையில் மாண்டும், துயர் பூண்டும், சிறை மீண்டும்
+~ Siluvaiyil Maandum, Thuyar Poondum, Sirai Meendum
 ஜீவனோடதிபதி பராபரனார் வல
+~ Jeevanoadathibathi Paraabaranaar Vala
 பாரிசமே அர சாளும் இந் நேரம் நீ - தயை
+~ Paarisamae Ara Saalum In Naeram Nee - Thayai

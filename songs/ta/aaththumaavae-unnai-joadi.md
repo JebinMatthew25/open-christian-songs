@@ -19,32 +19,56 @@ sources:
 
 ### v1
 ஆத்துமாவே உன்னை ஜோடி
+~ Aaththumaavae Unnai Joadi
 தோஷம் யாவையும் விடு
+~ Thoasham Yaavaiyum Vidu
 மீட்பரண்டை சேர ஓடி
+~ Meetparandai Saera Oadi
 நன்றாய் ஜாக்கிரதைப்படு
+~ Nandraay Jaakkirathaippadu
 கர்த்தர் உன்னை
+~ Karththar Unnai
 பந்திக்கு அழைக்கிறார்
+~ Panthikku Azhaikkiraar
 
 ### v2
 இந்தப் போஜனத்தின் மேலே
+~ Inthap Poajanaththin Maelae
 வாஞ்சையாய் இருக்கிறேன்
+~ Vaanjaiyaay Irukkiraen
 உம்மையே இம்மானுவேலே
+~ Ummaiyae Immaanuvaelae
 பக்தியாய் உட்கொள்ளுவேன்
+~ Pakthiyaay Utkolluvaen
 தேவரீரே
+~ Thaevareerae
 ஜீவ அப்பமானவர்
+~ Jeeva Appamaanavar
 
 ### v3
 மாசில்லாத ரத்தத்தாலே
+~ Maasillaatha Raththaththaalae
 என்னை அன்பாய் ரட்சித்தீர்
+~ Ennai Anbaay Ratsiththeer
 அதை நீர் இரக்கத்தாலே
+~ Athai Neer Irakkaththaalae
 எனக்கென்றும் ஈகிறீர்
+~ Enakkendrum Eegireer
 இந்தப் பானம்
+~ Inthap Paanam
 என்னை நித்தம் காக்கவே
+~ Ennai Niththam Kaakkavae
 
 ### v4
 உம்முடைய சாவின் லாபம்
+~ Ummudaiya Saavin Laabam
 மாட்சிமை மிகுந்தது
+~ Maatsimai Migunthathu
 என்னிடத்திலுள்ள சாபம்
+~ Ennidaththilulla Saabam
 உம்மால்தானே நீங்கிற்று
+~ Ummaalthaanae Neenggittru
 அப்பமாக
+~ Appamaaga
 உம்மை நான் அருந்தவே.
+~ Ummai Naan Arunthavae.

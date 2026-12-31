@@ -106,13 +106,21 @@ sources:
 ### v8
 <!-- from Kristhava Keerthanaigal / 330, as printed in the church app's list -->
 இன்றும் என்மீட்பைப் பயம் நடுக்கத்தோ
+~ Indrum Enmeetpaip Payam Nadukkaththoa
 டேயடியேன் நடத்தப்,
+~ Daeyadiyaen Nadaththap,
 பொன்றிடா பலமே தாரும், என் நாளைப்
+~ Pondridaa Palamae Thaarum, En Naalaip
 பூவுலகில் கடத்த.
+~ Poovulagil Kadaththa.
 
 ### v9
 <!-- from Kristhava Keerthanaigal / 330, as printed in the church app's list -->
 இந்த நாளிலுமே திருச்சபை வளர
+~ Intha Naalilumae Thirucchabai Valara
 ஏகா தயைகூரும்.
+~ Aegaa Thayaigoorum.
 தந்தையே, நானதற் குதவியாயிருக்கத்
+~ Thanthaiyae, Naanathar Kuthaviyaayirukkath
 தற்பரா வரந்தாரும்.
+~ Tharparaa Varanthaarum.

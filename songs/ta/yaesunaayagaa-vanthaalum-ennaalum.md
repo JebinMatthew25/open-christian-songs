@@ -19,23 +19,34 @@ sources:
 
 ### c1
 யேசுநாயகா, வந்தாளும்; எந்நாளும், திவ்ய
+~ Yaesunaayagaa, Vanthaalum; Ennaalum, Thivya
 யேசுநாயகா, வந்தாளும்.
+~ Yaesunaayagaa, Vanthaalum.
 
 ### p1
 ஆசீர்வாதமாக இந்த நேச மணமே நன்றாக.
+~ Aaseervaathamaaga Intha Naesa Manamae Nandraaga.
 
 ### v1
 சுந்தரம் மிகும்படி முன் அந்த மணவீட்டில்
+~ Suntharam Migumbadi Mun Antha Manaveettil
 உந்தன் அருள் தந்த தயை போல, அன்பாலே - யேசு
+~ Unthan Arul Thantha Thayai Poala, Anbaalae - Yaesu
 
 ### v2
 உத்தம சன்மார்க்க நெறி, பக்தி, விசுவாசம்,
+~ Uththama Sanmaarkka Neri, Pakthi, Visuvaasam,
 நித்திய சமாதானம் உற்று, வாழ, மிக வாழ. - யேசு
+~ Niththiya Samaathaanam Uttru, Vaazha, Miga Vaazha. - Yaesu
 
 ### v3
 துங்கம் மிகு நன் கனம் விளங்கி, வளமாக
+~ Thunggam Migu Nan Kanam Vilanggi, Valamaaga
 மங்களம தோங்க, நலம் தாங்க, நலம் தாங்க. - யேசு
+~ Manggalama Thoangga, Nalam Thaangga, Nalam Thaangga. - Yaesu
 
 ### v4
 நித்திய சுபசோபனமோ டெத்திசையினும் பெருகப்
+~ Niththiya Subasoabanamoa Deththisaiyinum Perugap
 புத்திர சந்தானமே செழிக்கத், தழைக்க. - யேசு
+~ Puththira Santhaanamae Sezhikkath, Thazhaikka. - Yaesu

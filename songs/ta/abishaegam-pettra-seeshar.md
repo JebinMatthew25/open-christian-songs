@@ -18,30 +18,50 @@ sources:
 
 ### v1
 அபிஷேகம் பெற்ற சீஷர்
+~ Abishaegam Pettra Seeshar
 தெய்வ வாக்கைக் கூறினார்
+~ Theyva Vaakkaik Koorinaar
 கட்டளை கொடுத்த மீட்பர்
+~ Kattalai Koduththa Meetpar
 “கூட இருப்பேன்” என்றார்.
+~ “Gooda Iruppaen” Endraar.
 
 ### v2
 இயேசுவே, நீர் சொன்ன வண்ணம்
+~ Yaesuvae, Neer Sonna Vannam
 ஏழை அடியாருக்கே
+~ Aezhai Adiyaarukkae
 ஊக்கம் தந்து நல்ல எண்ணம்
+~ Ookkam Thanthu Nalla Ennam
 சித்தியாகச் செய்வீரே.
+~ Siththiyaagach Seyveerae.
 
 ### v3
 முத்திரிக்கப்பட்ட யாரும்
+~ Muththirikkappatta Yaarum
 ஆவியால் நிறைந்தோராய்
+~ Aaviyaal Nirainthoaraay
 வாக்கைக் கூற வரம் தாரும்,
+~ Vaakkaik Koora Varam Thaarum,
 அனல்மூட்டும் தயவாய்.
+~ Analmoottum Thayavaay.
 
 ### v4
 வாக்குத்தத்தம் நிறைவேற
+~ Vaakkuththaththam Niraivaera
 சர்வ தேசத்தார்களும்
+~ Sarva Thaesaththaarkalum
 உந்தன் பாதம் வந்து சேர
+~ Unthan Paatham Vanthu Saera
 அநுக்கிரகம் செய்திடும்.
+~ Anukkiragam Seythidum.
 
 ### v5
 பிதா, சுதன், தூய ஆவி
+~ Pithaa, Suthan, Thooya Aavi
 என்னும் தேவரீருக்கே
+~ Ennum Thaevareerukkae
 தோத்திரம், புகழ்ச்சி, கீர்த்தி
+~ Thoaththiram, Pugazhcchi, Keerththi
 விண் மண்ணில் உண்டாகுமே.
+~ Vin Mannil Undaagumae.

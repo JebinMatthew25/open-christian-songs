@@ -19,48 +19,88 @@ sources:
 
 ### v1
 எல்லாம் சிஷ்டித்த நமது
+~ Ellaam Sishtiththa Namathu
 தயாபர பிதாவுக்கு
+~ Thayaabara Pithaavukku
 அநந்த காலமாக
+~ Anantha Kaalamaaga
 அல்லேலூயா மகத்துவம்
+~ Allaelooyaa Magaththuvam
 பலம், மகிழ்ச்சி, தோத்திரம்
+~ Palam, Magizhcchi, Thoaththiram
 உண்டாய் இருப்பதாக
+~ Undaay Iruppathaaga
 பார்ப்பார், காப்பார்
+~ Paarppaar, Kaappaar
 வல்லமையும் கிருபையும்
+~ Vallamaiyum Kirubaiyum
 அன்பும் எங்கும்
+~ Anbum Enggum
 அவர் செய்கையால் விளங்கும்
+~ Avar Seykaiyaal Vilanggum
 
 ### v2
 மண் நீசருக்கு மீட்பரும்
+~ Man Neesarukku Meetparum
 கர்த்தாவுமாம் சுதனுக்கும்
+~ Karththaavumaam Suthanukkum
 ரட்சிப்பின் அன்புக்காக
+~ Ratsippin Anbukkaaga
 அல்லேலூயா புகழ்ச்சியும்
+~ Allaelooyaa Pugazhcchiyum
 அநந்த ராஜரீகமும்
+~ Anantha Raajareegamum
 உண்டாய் இருப்பதாக
+~ Undaay Iruppathaaga
 பாவம், சாபம்
+~ Paavam, Saabam
 எந்தத் தீங்கும் அதால் நீங்கும்
+~ Enthath Theenggum Athaal Neenggum
 என்றென்றைக்கும்
+~ Endrendraikkum
 பாக்கியம் எல்லாம் கிடைக்கும்
+~ Paakkiyam Ellaam Kidaikkum
 
 ### v3
 மனந்திருப்பி எங்களை
+~ Mananthiruppi Enggalai
 பர்த்தாவாம் இயேசுவண்டையே
+~ Parththaavaam Yaesuvandaiyae
 அழைத்து, நேர்த்தியாக
+~ Azhaiththu, Naerththiyaaga
 சிங்காரிக்கும் தேவாவிக்கும்
+~ Singgaarikkum Thaevaavikkum
 அல்லேலூயா புகழ்ச்சியும்
+~ Allaelooyaa Pugazhcchiyum
 வணக்கமும் உண்டாக
+~ Vanakkamum Undaaga
 வான, ஞான
+~ Vaana, Gnaana
 வாழ்வினாலும், செல்வத்தாலும்
+~ Vaazhvinaalum, Selvaththaalum
 தேற்றி வாறார்
+~ Thaettri Vaaraar
 அதின்முன் ருசியைத் தாறார்
+~ Athinmun Rusiyaith Thaaraar
 
 ### v4
 எல்லா சிஷ்டிகளாலேயும்
+~ Ellaa Sishtigalaalaeyum
 பிதா குமாரன் ஆவிக்கும்
+~ Pithaa Kumaaran Aavikkum
 அநந்த காலமாக
+~ Anantha Kaalamaaga
 அல்லேலூயா மகத்துவம்
+~ Allaelooyaa Magaththuvam
 பலம், புகழ்ச்சி, தோத்திரம்
+~ Palam, Pugazhcchi, Thoaththiram
 உண்டாய் இருப்பதாக
+~ Undaay Iruppathaaga
 ஆமேன் ஆமேன்
+~ Aamaen Aamaen
 நீர் அநந்தம், ஆதியந்தம்
+~ Neer Anantham, Aathiyantham
 பரிசுத்தம்
+~ Parisuththam
 பரிசுத்தம்பரிசுத்தம்
+~ Parisuththambarisuththam

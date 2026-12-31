@@ -19,23 +19,34 @@ sources:
 
 ### c1
 துதிதுதி பரன்றனையே-சுகிர்தமாக.
+~ Thuthithuthi Parandranaiyae-sugirthamaaga.
 
 ### v1
 துதிதுதி பரனையே துல்லிய நிர்மலனையே,
+~ Thuthithuthi Paranaiyae Thulliya Nirmalanaiyae,
 கதிதரு கரனையே கர்த்தாதி கர்த்தனையே. - துதி
+~ Kathitharu Karanaiyae Karththaathi Karththanaiyae. - Thuthi
 
 ### v2
 இருளின் ராஜாங்கம்வென்று இரவி யாரணங் கொண்டு,
+~ Irulin Raajaanggamvendru Iravi Yaaranang Kondu,
 மருள்வீண்பத்தியினின்று வல்லன் ஜெயித்தாரென்று. - துதி
+~ Marulveenbaththiyinindru Vallan Jeyiththaarendru. - Thuthi
 
 ### v3
 சுவிசேட எக்காளம் தொனித்தவுடன் வேதாளம்
+~ Suvisaeda Ekkaalam Thoniththavudan Vaethaalam
 பவிசை யிழந்தகோலம் பார் இந்த நற்காலம். - துதி
+~ Pavisai Yizhanthagoalam Paar Intha Narkaalam. - Thuthi
 
 ### v4
 இத்தனை யாண்டாக இயேசுவை நன்றாகப்
+~ Iththanai Yaandaaga Yaesuvai Nandraagap
 பக்தர்கள் பணிவாகப் பருவாய்ப் போதித்தற்காக. - துதி
+~ Paktharkal Panivaagap Paruvaayp Poathiththarkaaga. - Thuthi
 
 ### v5
 நேயன் யேசுவைத்தேடி நிதமவர் பதம் நாடித்
+~ Naeyan Yaesuvaiththaedi Nithamavar Patham Naadith
 தூயன்றனைக் கொண்டாடிச் சுபகீதங்களைப் பாடித். - துதி
+~ Thooyandranaik Kondaadich Subageethanggalaip Paadith. - Thuthi

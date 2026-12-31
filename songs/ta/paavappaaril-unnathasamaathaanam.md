@@ -19,24 +19,36 @@ sources:
 
 ### c1
 பாவப்பாரில் உன்னத-சமாதானம்;
+~ Paavappaaril Unnatha-samaathaanam;
 தேவ வாக்கிதுவல்லோ?
+~ Thaeva Vaakkithuvalloa?
 
 ### v1
 பாவீ, உன்தனுக் கிந்த ஓவிய வாக்கை யீந்த
+~ Paavee, Unthanuk Kintha Oaviya Vaakkai Yeentha
 பாவநாசர் யேசுரத்தம் ஆறுதலைப் பேசுஞ் சத்தம். - பாவப்
+~ Paavanaasar Yaesuraththam Aaruthalaip Paesugn Saththam. - Paavap
 
 ### v2
 கடுத்தவேலை கூடவே, வருத்தந்தொல்லை நீடவே,
+~ Kaduththavaelai Koodavae, Varuththanthollai Needavae,
 கர்த்தரின் சித்தந்தனைக் கருத்தாய்ச்செய்வ தாறுதல். - பாவப்
+~ Karththarin Siththanthanaik Karuththaayccheyva Thaaruthal. - Paavap
 
 ### v3
 உறவர், நம் முற்றநேசர் புறமொதுங்கினும் யேசு
+~ Uravar, Nam Muttranaesar Puramothungginum Yaesu
 உறங்காது யாவரையும் உரமாய் அரவணைப்பார்.
+~ Uranggaathu Yaavaraiyum Uramaay Aravanaippaar.
 
 ### v4
 வருங்காலான வைகளும் மரணகாலவிருளும்
+~ Varunggaalaana Vaigalum Maranagaalavirulum
 அறவே நம் யேசுவேந்தர் அருளுவர் சமாதானம்
+~ Aravae Nam Yaesuvaenthar Aruluvar Samaathaanam
 
 ### v5
 பரமானந்தமே ஓங்கும், தரணித்துன்பமும் நீங்கும்,
+~ Paramaananthamae Oanggum, Tharaniththunbamum Neenggum,
 பரலோகச் சமாதானப் பரவசம் ஆகுவோம் நாம். - பாவப்
+~ Paraloagach Samaathaanap Paravasam Aaguvoam Naam. - Paavap

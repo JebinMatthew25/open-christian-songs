@@ -19,32 +19,52 @@ sources:
 
 ### c1
 ஓ! ஸ்திரீ வித்தேசையா,
+~ Oa! Sthiree Viththaesaiyaa,
 அன்புகூராய்? துன்பம் தீராயோ?
+~ Anbugooraay? Thunbam Theeraayoa?
 
 ### p1
 வஸ்தோரே, கிறிஸ்துவேதா, மானுவேலே, யேசுநாதா,
+~ Vasthoarae, Kiristhuvaethaa, Maanuvaelae, Yaesunaathaa,
 வந்தெமை க்ருபைக் கண் பாராயோ? - ஓ!
+~ Vanthemai Krubaik Kan Paaraayoa? - Oa!
 
 ### v1
 ஆதி மானிடர் புரிந்த பாதகம் தொலைக்க வந்த
+~ Aathi Maanidar Purintha Paathagam Tholaikka Vantha
 அண்ணலே, உமக் கபயமே!
+~ Annalae, Umak Kabayamae!
 ஓ! ஸ்திரீ வித்தேசையா,
+~ Oa! Sthiree Viththaesaiyaa,
 ஆதரித் திரங்க வேண்டுமே. - ஓ!
+~ Aatharith Thirangga Vaendumae. - Oa!
 
 ### v2
 எத்தனை மனக் கிலேசம்? நித்தமும் சத்துருக்கள் மோசம்;
+~ Eththanai Manak Kilaesam? Niththamum Saththurukkal Moasam;
 எந்தையே கைவிட்டுவிடாதேயும்,
+~ Enthaiyae Kaivittuvidaathaeyum,
 ஓ! ஸ்திரீ வித்தேசையா,
+~ Oa! Sthiree Viththaesaiyaa,
 எப்படியும் காத்தருள் மெய்யா. - ஓ!
+~ Eppadiyum Kaaththarul Meyyaa. - Oa!
 
 ### v3
 ஆடுகள் சிதறிப்போச்சோ? அன்னியருக் கிஷ்டம் ஆச்சோ?
+~ Aadugal Sitharippoacchoa? Anniyaruk Kishtam Aacchoa?
 பாடுபட்ட பட்சக் கோனாரே,
+~ Paadubatta Patsak Koanaarae,
 ஓ! ஸ்திரீ வித்தேசையா,
+~ Oa! Sthiree Viththaesaiyaa,
 காடுகளில் தேடிப் பாருமேன். - ஓ!
+~ Kaadugalil Thaedip Paarumaen. - Oa!
 
 ### v4
 மந்தையை க்ருபை கண் பாரும்; சிந்தையில் துயரம் தீரும்,
+~ Manthaiyai Krubai Kan Paarum; Sinthaiyil Thuyaram Theerum,
 சந்ததம் தொழுவம் சேருமேன்,
+~ Santhatham Thozhuvam Saerumaen,
 ஓ! ஸ்திரீ வித்தேசையா,
+~ Oa! Sthiree Viththaesaiyaa,
 வந்தனம், உமக்குத் தோத்திரமே! - ஓ!
+~ Vanthanam, Umakkuth Thoaththiramae! - Oa!

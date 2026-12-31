@@ -2,7 +2,7 @@
 spec: 1
 id: OCS-02703
 title: தினமே நானுனைத் தேடிப்பணியச்
-title_rom: Thinamae Naanunaith Thaedippaniyas
+title_rom: Thinamae Naanunaith Thaedippaniyach
 authors:
   - S. Paramaanandham
 books:
@@ -19,26 +19,42 @@ sources:
 
 ### c1
 தினமே நானுனைத் தேடிப்பணியச்
+~ Thinamae Naanunaith Thaedippaniyach
 செயும்துணையே நித்ய ஏக தெய்வமே.
+~ Seyumthunaiyae Nithya Aega Theyvamae.
 
 ### p1
 மனநிலை தவறி மருகினேன் நானே.
+~ Mananilai Thavari Maruginaen Naanae.
 மாசிலானே அனுகூலநற் கோனே.
+~ Maasilaanae Anugoolanar Koanae.
 
 ### v1
 அருள் நாயகனே, அம்பரத் தீசா,
+~ Arul Naayaganae, Ambarath Theesaa,
 ஆதியாய் நின்றபேர் அருள்நிறை பாசா,
+~ Aathiyaay Nindrabaer Arulnirai Paasaa,
 மருள்பவ நாசா, மனுக்குல ராசா,
+~ Marulpava Naasaa, Manukkula Raasaa,
 மகிமை யடைந்தமா மகத்துவ நேசா!
+~ Magimai Yadainthamaa Magaththuva Naesaa!
 
 ### v2
 செத்தேன், எனக்குன் ஜீவன் அளித்தாய்,
+~ Seththaen, Enakkun Jeevan Aliththaay,
 தீயனென் மேல் திருத் தீர்த்தம் தெளித்தாய்,
+~ Theeyanen Mael Thiruth Theerththam Theliththaay,
 முத்தேயென் நன்மைக் காக மரித்தாய்,
+~ Muththaeyen Nanmaik Kaaga Mariththaay,
 மோதிய தீவினை யாவும் அழித்தாய்.
+~ Moathiya Theevinai Yaavum Azhiththaay.
 
 ### v3
 திரளென் பாவங்கள் தீர்த்திட வாராய்,
+~ Thiralen Paavanggal Theerththida Vaaraay,
 தீமை மறந்துநான் சீர்பெறக்கூராய்,
+~ Theemai Maranthunaan Seerperakkooraay,
 கரள் குணமாற்றிக் கனிந்தெனைச் சேராய்,
+~ Karal Kunamaattrik Kaninthenaich Saeraay,
 களிப்புடன் பாடிடக் கருணைக்கண் பாராய். - தின
+~ Kalippudan Paadidak Karunaikkan Paaraay. - Thina

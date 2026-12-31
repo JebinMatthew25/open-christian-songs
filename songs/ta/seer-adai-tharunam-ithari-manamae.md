@@ -19,21 +19,34 @@ sources:
 
 ### c1
 சீர் அடை தருணம் இதறி மனமே;
+~ Seer Adai Tharunam Ithari Manamae;
 சிதைவு படும் முனமே
+~ Sithaivu Padum Munamae
 சீர் அடை; தருணம் இதறி, மனமே;
+~ Seer Adai; Tharunam Ithari, Manamae;
 
 ### p1
 பார் உடலொடு வலுபோர் இடும் அலகை யும்-(ரீ)
+~ Paar Udalodu Valuboar Idum Alagai Yum-(ree)
 ஆரவாரம் எடுத் தழிக்கும் உனை கணத்தில். - சீர்
+~ Aaravaaram Eduth Thazhikkum Unai Kanaththil. - Seer
 
 ### v1
 நொடியதில் அழிவடை புடவியில் நணுகுதல் நலமோ, பேதாய்?
+~ Nodiyathil Azhivadai Pudaviyil Nanuguthal Nalamoa, Paethaay?
 நோய் துயர் உறும்இது மேலுல கிற்கிணை பங்கோ?
+~ Noay Thuyar Urumithu Maelula Kirkinai Panggoa?
 கடினப்படுத்து வலு மறம் அது நிலை அற-(ர)
+~ Kadinappaduththu Valu Maram Athu Nilai Ara-(ra)
 காதலோடு நல் வேத நெறி தொடர்ந்து.
+~ Kaathaloadu Nal Vaetha Neri Thodarnthu.
 
 ### v2
 பொருள் அதில் உறு விருப்பதி சிதைவுளதென அறியாய்? ஓகோ
+~ Porul Athil Uru Viruppathi Sithaivulathena Ariyaay? Oagoa
 போர் இடு பல பல தீதுகளுக் கது வேரே;
+~ Poar Idu Pala Pala Theethugaluk Kathu Vaerae;
 மருளைத் தவிர்க்கும் இறை அருளைக் கருதி நனி-(ரீ)
+~ Marulaith Thavirkkum Irai Arulaik Karuthi Nani-(ree)
 மாசிலாத தெய் வீகன் அடி பணிந்து. - சீர்
+~ Maasilaatha They Veegan Adi Paninthu. - Seer

@@ -2,7 +2,7 @@
 spec: 1
 id: OCS-02733
 title: திரும்பிப் பாராதே, சோதோமைத்
-title_rom: Thirumbib Paaraathae Soathoamaith
+title_rom: Thirumbip Paaraathae Soathoamaith
 authors:
   - Vedhanayagam Sasthiriyar
 books:
@@ -19,32 +19,52 @@ sources:
 
 ### c1
 திரும்பிப் பாராதே, சோதோமைத்
+~ Thirumbip Paaraathae, Soathoamaith
 திரும்பிப் பாராதே.
+~ Thirumbip Paaraathae.
 
 ### p1
 விரும்பிப் பார்த்து, லோத்தின் பெண்டு
+~ Virumbip Paarththu, Loaththin Pendu
 வெறுமுப்புத் தூண் ஆனதைக் கண்டு.
+~ Verumupputh Thoon Aanathaik Kandu.
 
 ### v1
 சந்தைக் கூட்டும் பொம்மலாட்டு, மாதர்
+~ Santhaik Koottum Pommalaattu, Maathar
 சந்தடி செய்யும் சீராட்டு,
+~ Santhadi Seyyum Seeraattu,
 விந்தையான போரோட்டு, மந்தை
+~ Vinthaiyaana Poaroattu, Manthai
 வேடிக்கை என்று விட்டோட்டு.
+~ Vaedikkai Endru Vittoattu.
 
 ### v2
 செல்வத்திலே மெத்தச் செருக்கு; - நீ
+~ Selvaththilae Meththach Serukku; - Nee
 செய்வதெல்லாம் முழுத்- திருக்கு,
+~ Seyvathellaam Muzhuth- Thirukku,
 பல் வழி நீரோட்டப் பெருக்கு; ஏன்
+~ Pal Vazhi Neeroattap Perukku; Aen
 பண்ணுகிறாய் இந்த முறுக்கு?
+~ Pannugiraay Intha Murukku?
 
 ### v3
 அங்கும் இங்கும் சுற்றித் தயங்கிறாய்; உல
+~ Anggum Inggum Suttrith Thayanggiraay; Ula
 காசையினால் மெத்த தியங்கிறாய்;
+~ Kaasaiyinaal Meththa Thiyanggiraay;
 சங்கடத்துள்பட்டு மயங்கிறாய், வீண்
+~ Sanggadaththulpattu Mayanggiraay, Veen
 சண்டாளரோடு ஏன் முயங்கிறாய்?
+~ Sandaalaroadu Aen Muyanggiraay?
 
 ### v4
 ஆண்டவர் யேசு சகாயமே, உனக்
+~ Aandavar Yaesu Sagaayamae, Unak
 கடைக்கலம் ஐந்து காயம்;
+~ Kadaikkalam Ainthu Kaayam;
 வேண்டிக் கொள்வது நேயம்; கை
+~ Vaendik Kolvathu Naeyam; Kai
 விடாதே இந்த உபாயம். - திரு
+~ Vidaathae Intha Ubaayam. - Thiru

@@ -19,28 +19,46 @@ sources:
 
 ### c1
 தரி-தாழ்மையே தெரிந்து, வெறு
+~ Thari-thaazhmaiyae Therinthu, Veru
 தாட்டிகமதை உரிந்து.
+~ Thaattigamathai Urinthu.
 
 ### v1
 திரித்துவத் தொருவராம் கிறிஸ்தேசு
+~ Thiriththuvath Thoruvaraam Kiristhaesu
 செயலதை நீ குறி மனமே; அவர்
+~ Seyalathai Nee Kuri Manamae; Avar
 தரித்திர னிகராய் இகத்தில் உற்பவமாய்த்
+~ Thariththira Nigaraay Igaththil Urpavamaayth
 தாழ்ந்திருந்தார் அனுதினமே
+~ Thaazhnthirunthaar Anuthinamae
 
 ### v2
 மனத்தரித்திரர் தாம் பாக்கியர் எனவே
+~ Manaththariththirar Thaam Paakkiyar Enavae
 வாகுடன் அவர் உரைத்தாரே; நெஞ்சே
+~ Vaagudan Avar Uraiththaarae; Nenjae
 உனக்குள் இத்தகையான நற்குணமே
+~ Unakkul Iththagaiyaana Narkunamae
 உண்டோ என் றாய்ந்து நீ பாரே.
+~ Undoa En Raaynthu Nee Paarae.
 
 ### v3
 மேட்டிமை யுடையோர் மீது தற்பரனார்
+~ Maettimai Yudaiyoar Meethu Tharparanaar
 வெறுப்படைந் தகற்றுவார் உடனே; நல்ல
+~ Veruppadain Thagattruvaar Udanae; Nalla
 தாட்டிகமதிலாத் தாழ்ந்த சிந்தையினோர்
+~ Thaattigamathilaath Thaazhntha Sinthaiyinoar
 தமக்கருள் புரிகுவர் திடனே.
+~ Thamakkarul Puriguvar Thidanae.
 
 ### v4
 ஆதியில் தூதர்களில் சிலர் கெர்வம்
+~ Aathiyil Thootharkalil Silar Kervam
 அடைந்து நல் வாசமற்றாரே; உடன்
+~ Adainthu Nal Vaasamattraarae; Udan
 தீதறு பேய்களால் எரிநகரில்
+~ Theetharu Paeykalaal Erinagaril
 சேர்ந்ததி சாபமுற்றாரே. - தரி
+~ Saernthathi Saabamuttraarae. - Thari

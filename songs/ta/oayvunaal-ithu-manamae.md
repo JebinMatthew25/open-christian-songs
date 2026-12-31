@@ -17,26 +17,42 @@ sources:
 
 ### c1
 ஓய்வுநாள் இது, மனமே, தேவனின்
+~ Oayvunaal Ithu, Manamae, Thaevanin
 உரையைத் தியா னஞ் செய் கவனமே.
+~ Uraiyaith Thiyaa Nagn Sey Kavanamae.
 
 ### p1
 நேய தந்தையர் சேயர்க் குதவிய
+~ Naeya Thanthaiyar Saeyark Kuthaviya
 நெறி இச் சுவிசேஷ வசனமே.
+~ Neri Ich Suvisaesha Vasanamae.
 
 ### v1
 ஜீவ சுக புத்ர செல்வம் தந்தவர்
+~ Jeeva Suga Puthra Selvam Thanthavar
 சேவடி உனக் கபயமே;
+~ Saevadi Unak Kabayamae;
 மேவி அவர் கிருபாசனத்தின் முன்
+~ Maevi Avar Kirubaasanaththin Mun
 வேண்டிக்கொள், இது சமயமே.
+~ Vaendikkol, Ithu Samayamae.
 
 ### v2
 ஆறு நாளுனக் களித்தவர், இளைப்
+~ Aaru Naalunak Kaliththavar, Ilaip
 பாறி எழினில் களித்தவர்;
+~ Paari Ezhinil Kaliththavar;
 கூறும் பூரண ஆசீர்வாதத்தைக்
+~ Koorum Poorana Aaseervaathaththaik
 குறித்துணை இதற் கழைக்கிறார்.
+~ Kuriththunai Ithar Kazhaikkiraar.
 
 ### v3
 கர்த்தர் ஆசனம் குறுகிக் கேள் இன்று
+~ Karththar Aasanam Kurugik Kael Indru
 காலை நண் பகல் மாலையும்;
+~ Kaalai Nan Pagal Maalaiyum;
 சுத்தம் நாடுவோர் யாவரும் வந்து
+~ Suththam Naaduvoar Yaavarum Vanthu
 துதி செய்யும் இத் தேவாலயம்.
+~ Thuthi Seyyum Ith Thaevaalayam.

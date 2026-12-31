@@ -2,7 +2,7 @@
 spec: 1
 id: OCS-02742
 title: உச்சித மோட்ச பட்டணம் போக
-title_rom: Ucchitha Moadsa Pattanam Poaga
+title_rom: Ucchitha Moatsa Pattanam Poaga
 authors:
   - S. E. Christmas
 books:
@@ -19,23 +19,38 @@ sources:
 
 ### c1
 உச்சித மோட்ச பட்டணம் போக
+~ Ucchitha Moatsa Pattanam Poaga
 ஓடி நடப்போமே; அங்கே
+~ Oadi Nadappoamae; Anggae
 உன்னத யேசு மன்னவருண்டு, ஓயா இன்பமுண்டு.
+~ Unnatha Yaesu Mannavarundu, Oayaa Inbamundu.
 
 ### v1
 சித்திரச் சீயோன் பெற்றிடச் செல்லும்
+~ Siththirach Seeyoan Pettridach Sellum
 சேனையின் கூட்டமதாய், எங்கள்
+~ Saenaiyin Koottamathaay, Enggal
 ஜீவனினதிபர் யேசு நம்மகிபர்
+~ Jeevaninathibar Yaesu Nammagibar
 சீயோன் பதி மனுவேல்.
+~ Seeyoan Pathi Manuvael.
 
 ### v2
 அன்பினால் அழைப்பார், ஆறுதல் சொல்வார்
+~ Anbinaal Azhaippaar, Aaruthal Solvaar
 அதிபதி யேசையர்-அங்கே
+~ Athibathi Yaesaiyar-anggae
 இன்பங்களுண்டு; யேசுவின் சமுகம்
+~ Inbanggalundu; Yaesuvin Samugam
 என்றென்றும் ஆறுதலே.
+~ Endrendrum Aaruthalae.
 
 ### v3
 கீதங்களோடு யேசுவைப் போற்றிக்
+~ Keethanggaloadu Yaesuvaip Poattrik
 கெம்பீரமாய் நடப்போம்; அங்கே
+~ Kembeeramaay Nadappoam; Anggae
 கிளர் ஒளியுள்ள பட்டண ராசன்
+~ Kilar Oliyulla Pattana Raasan
 கீதங்கள் நாம் அறைவோம். - உச்சித
+~ Keethanggal Naam Araivoam. - Ucchitha

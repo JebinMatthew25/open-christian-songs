@@ -19,20 +19,30 @@ sources:
 
 ### v1
 தேவ சுதன் பூவுலகோர் பாவம் ஒழிக்க-மனு
+~ Thaeva Suthan Poovulagoar Paavam Ozhikka-manu
 ஜென்மமாக வன்மையுள்ளோன் தன்மையாய் வந்தார்.
+~ Jenmamaaga Vanmaiyulloan Thanmaiyaay Vanthaar.
 
 ### v2
 வந்த பின் தன் தந்தையர்க் குகந்தபடியே-பர
+~ Vantha Pin Than Thanthaiyark Kuganthabadiyae-bara
 மண்டலன் பூ மண்டலத்தோர் தொண்டன்போல் ஆனார்.
+~ Mandalan Poo Mandalaththoar Thondanboal Aanaar.
 
 ### v3
 தொண்டனாகி, அண்டர் கோமான் விண்ட மறையே, பரி
+~ Thondanaagi, Andar Koamaan Vinda Maraiyae, Pari
 சுத்தம், மகா சத்யம், மிகு புத்திக்கும் ஊற்றே.
+~ Suththam, Magaa Sathyam, Migu Puththikkum Oottrae.
 
 ### v4
 புத்தி மிகு வித்தமறை யைத் துலக்கவே-பல
+~ Puththi Migu Viththamarai Yaith Thulakkavae-bala
 போதகன்மார் பூதலத்தின் மீதில் தெரிந்தார்.
+~ Poathaganmaar Poothalaththin Meethil Therinthaar.
 
 ### v5
 பூதலத்தில் வேதமறை ஓதி, நரர்க்குள்-அற்
+~ Poothalaththil Vaethamarai Oathi, Nararkkul-ar
 புதங்கள் செய்து சிதங்கள் ஓதிக் கதங்களை வென்றார்.
+~ Puthanggal Seythu Sithanggal Oathik Kathanggalai Vendraar.

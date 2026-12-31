@@ -19,36 +19,64 @@ sources:
 
 ### v1
 அருள் நிறைந்தவர்
+~ Arul Nirainthavar
 பூரண ரட்சகர்
+~ Poorana Ratsagar
 தேவரீரே
+~ Thaevareerae
 ஜெபத்தைக் கேட்கவும்
+~ Jebaththaik Kaetkavum
 பாவத்தை நீக்கவும்
+~ Paavaththai Neekkavum
 பரத்தில் சேர்க்கவும்
+~ Paraththil Saerkkavum
 வல்லவரே.
+~ Vallavarae.
 
 ### v2
 சோரும் என் நெஞ்சுக்கு
+~ Soarum En Nenjukku
 பேரருள் பொழிந்து
+~ Paerarul Pozhinthu
 பெலன் கொடும்.
+~ Pelan Kodum.
 ஆ! எனக்காகவே
+~ Aa! Enakkaagavae
 மரித்தீர், இயேசுவே;
+~ Mariththeer, Yaesuvae;
 என் அன்பின் ஸ்வாலையே
+~ En Anbin Svaalaiyae
 ஓங்கச் செய்யும்.
+~ Oanggach Seyyum.
 
 ### v3
 பூமியில் துக்கமும்
+~ Poomiyil Thukkamum
 சஞ்சலம் கஸ்தியும்
+~ Sanjalam Kasthiyum
 வருகினும்
+~ Varuginum
 இரவில் ஒளியும்
+~ Iravil Oliyum
 சலிப்பில் களிப்பும்
+~ Salippil Kalippum
 துன்பத்தில் இன்பமும்
+~ Thunbaththil Inbamum
 அளித்திடும்.
+~ Aliththidum.
 
 ### v4
 மரிக்கும் காலத்தில்
+~ Marikkum Kaalaththil
 கலக்கம் நேரிடில்,
+~ Kalakkam Naeridil,
 சகாயரே,
+~ Sagaayarae,
 என்னைக் கைதூக்கவும்
+~ Ennaik Kaithookkavum
 ஆறுதல் செய்யவும்
+~ Aaruthal Seyyavum
 மோட்சத்தில் சேர்க்கவும்
+~ Moatsaththil Saerkkavum
 வருவீரே
+~ Varuveerae

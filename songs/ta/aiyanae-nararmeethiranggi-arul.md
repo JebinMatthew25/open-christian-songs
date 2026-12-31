@@ -19,23 +19,34 @@ sources:
 
 ### c1
 ஐயனே, நரர்மீதிரங்கி அருள், ஐயனே,
+~ Aiyanae, Nararmeethiranggi Arul, Aiyanae,
 
 ### v1
 வையங் கெடுக்கப்பட்டு நொய்யு தனாதி! உன்தன்
+~ Vaiyang Kedukkappattu Noyyu Thanaathi! Unthan
 துய்ய ஆவியை விடுத்துய்யக் கிருபை புரியும். - ஐய
+~ Thuyya Aaviyai Viduththuyyak Kirubai Puriyum. - Aiya
 
 ### v2
 ஆதத்தின் மக்கள் எல்லாம் போதத் தவிக்கிறார்கள்;
+~ Aathaththin Makkal Ellaam Poathath Thavikkiraarkal;
 வேதத் துரைப் பிரகாரம் நீதத்துன் ஆவி தந்தாள். - ஐய
+~ Vaethath Thuraip Piragaaram Neethaththun Aavi Thanthaal. - Aiya
 
 ### v3
 மைந்தர் மடிந்து நர கந்தனில் வீழாதுன்றன்
+~ Mainthar Madinthu Nara Kanthanil Veezhaathundran
 மைந்தனின் ஆவியைத் தந் தெந்தவிதமும் காப்பாய். - ஐய
+~ Mainthanin Aaviyaith Than Thenthavithamum Kaappaay. - Aiya
 
 ### v4
 முந்து மனுடருக்குத் தந்த வாக்குத்தத்தத்துன்
+~ Munthu Manudarukkuth Thantha Vaakkuththaththaththun
 சிந்தை மகிழ்ந்தவர் நிர்ப் பந்தம் தவிர்க்கவேண்டும். - ஐய
+~ Sinthai Magizhnthavar Nirp Pantham Thavirkkavaendum. - Aiya
 
 ### v5
 ஆகாதவன் மடிந்து சாகா துயர் பிழைக்க,
+~ Aagaathavan Madinthu Saagaa Thuyar Pizhaikka,
 வாகாய் அருள் செயும் திரி யேகா; உமக்குத் தோத்ரம். - ஐய
+~ Vaagaay Arul Seyum Thiri Yaegaa; Umakkuth Thoathram. - Aiya

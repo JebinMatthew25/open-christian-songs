@@ -19,22 +19,38 @@ sources:
 
 ### v1
 ஆ யேசுவே நீர் எங்களை
+~ Aa Yaesuvae Neer Enggalai
 அன்பாகச் சேர்ந்துமதாவியை
+~ Anbaagach Saernthumathaaviyai
 நேயா அருள் அனுக்ரகத்தையும்
+~ Naeyaa Arul Anukragaththaiyum
 நிமலா தந்து காரும்.
+~ Nimalaa Thanthu Kaarum.
 பரந் தன்னில் நீர் பரிசுத்தர், மா
+~ Paran Thannil Neer Parisuththar, Maa
 பரிசுத்தர், மா பரிசுத்தரே,
+~ Parisuththar, Maa Parisuththarae,
 பரனே சேனைப்பரனே என்று
+~ Paranae Saenaipparanae Endru
 பகர்ந்தே பார்க்குமளவும்.
+~ Pagarnthae Paarkkumalavum.
 
 ### v2
 வாயும் மையே போற்றி எங்கள்
+~ Vaayum Maiyae Poattri Enggal
 மனம் நின் அன்பை ருசிக்க நற்ச
+~ Manam Nin Anbai Rusikka Narsa
 காயா விசுவாசந் தந்து
+~ Kaayaa Visuvaasan Thanthu
 காரும் எம்மைப் பாரும்.
+~ Kaarum Emmaip Paarum.
 
 ### v3
 மூவாட் களாய் ஒரு வஸ்துவாய்
+~ Moovaat Kalaay Oru Vasthuvaay
 மூலோகமும் ஆளும்பரா
+~ Mooloagamum Aalumbaraa
 தேவா தந்தை சுதனாவியே
+~ Thaevaa Thanthai Suthanaaviyae
 தினமுந்துதி உமக்கே.
+~ Thinamunthuthi Umakkae.

@@ -19,33 +19,54 @@ sources:
 
 ### c1
 வா, பாவீ, மலைத்து நில்லாதே, வா.
+~ Vaa, Paavee, Malaiththu Nillaathae, Vaa.
 
 ### v1
 என்னிடத்தில் ஒரு நன்மையுமில்லையென்
+~ Ennidaththil Oru Nanmaiyumillaiyen
 றெண்ணித் திகையாதே;
+~ Rennith Thigaiyaathae;
 உன்னிடத்தில் ஒன்றுமில்லை, அறிவேனே,
+~ Unnidaththil Ondrumillai, Arivaenae,
 உள்ளபடி வாவேன்.
+~ Ullabadi Vaavaen.
 
 ### v2
 உன்றனுக்காகவே நானேயடி பட்டேன்
+~ Undranukkaagavae Naanaeyadi Pattaen
 உன் பாவத்தைச் சுமந்தேன்;
+~ Un Paavaththaich Sumanthaen;
 சிந்திய என் திரு ரத்தத்தால் உன் பாவம்
+~ Sinthiya En Thiru Raththaththaal Un Paavam
 தீர்த்து விட்டேன், பாவி, வா.
+~ Theerththu Vittaen, Paavi, Vaa.
 
 ### v3
 கொடிய பாவத்தழலில் விழுந்து
+~ Kodiya Paavaththazhalil Vizhunthu
 குன்றிப் போனாயோ?
+~ Kundrip Poanaayoa?
 ஒடுங்கி வருந்தும் பாவிகள் தஞ்சம் நான்,
+~ Odunggi Varunthum Paavigal Thanjam Naan,
 ஒன்றுக்கும் அஞ்சாதே, வா.
+~ Ondrukkum Anjaathae, Vaa.
 
 ### v4
 விலக யாதொரு கதியில்லாதவன்
+~ Vilaga Yaathoru Kathiyillaathavan
 உலகை நம்பலாமோ?
+~ Ulagai Nambalaamoa?
 சிலுவை பாவிகளடைக்கலமல்லோ?
+~ Siluvai Paavigaladaikkalamalloa?
 சீக்கிரம் ஓடி வாவேன்.
+~ Seekkiram Oadi Vaavaen.
 
 ### v5
 என்னிடத்தில் வரும் பாவி யெவரையும்
+~ Ennidaththil Varum Paavi Yevaraiyum
 இகழ்ந்து தள்ளேனே;
+~ Igazhnthu Thallaenae;
 மன்னிய மேலோக வாழ்வை அருள்வேனே,
+~ Manniya Maeloaga Vaazhvai Arulvaenae,
 வாராயோ, பாவி? - வா
+~ Vaaraayoa, Paavi? - Vaa

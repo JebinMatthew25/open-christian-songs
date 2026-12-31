@@ -19,38 +19,62 @@ sources:
 
 ### c1
 அல்லேலூயா துதி, அல்லேலுயா ஜெயம்,
+~ Allaelooyaa Thuthi, Allaeluyaa Jeyam,
 வல்லத் திரியேகமகத்வ தேவற்கென்றும்.
+~ Vallath Thiriyaegamagathva Thaevarkendrum.
 
 ### p1
 சொல்லரும் சுத்த சுவிசேடந்தந்தவர்
+~ Sollarum Suththa Suvisaedanthanthavar
 தூயன் சகாயனுபாயானாம் நேயற்கு.
+~ Thooyan Sagaayanubaayaanaam Naeyarku.
 
 ### v1
 வானம் புவியும்படைத்த பிதாவுக்கும்
+~ Vaanam Puviyumbadaiththa Pithaavukkum
 மைந்தரை மீட்ட சுதனென்ற தேவற்கும்
+~ Maintharai Meetta Suthanendra Thaevarkum
 ஞானவிசேடம் வெளியிட்ட ஆவிக்கும்
+~ Gnaanavisaedam Veliyitta Aavikkum
 நம்மாலிந்நாளு மெந்நாளும் நற்றோத்திரம்
+~ Nammaalinnaalu Mennaalum Nattroaththiram
 
 ### v2
 வேதோபதேச அப்போஸ்தலன்மார்களை
+~ Vaethoabathaesa Appoasthalanmaarkalai
 மேதினியெங்கும் அனுப்பித்திருமறை
+~ Maethiniyenggum Anuppiththirumarai
 தீதறப்போதகஞ் செய்யவழி செய்த
+~ Theetharappoathagagn Seyyavazhi Seytha
 சிங்காரக்கர்த்தர்க்கு மங்காமகத்வர்க்கு.
+~ Singgaarakkarththarkku Manggaamagathvarkku.
 
 ### v3
 வாதைகள் மெத்த வதைத்துந் திருச்சபை
+~ Vaathaigal Meththa Vathaiththun Thirucchabai
 வாடாது மிக்க செழிப்பாய் வளர்ந்திட,
+~ Vaadaathu Mikka Sezhippaay Valarnthida,
 ஏதுங்குறைவறவே செய்த தேவனை
+~ Aethungguraivaravae Seytha Thaevanai
 ஏற்றித்துதிசெய்வம், போற்றிப் புகழ்செய்வம்
+~ Aettriththuthiseyvam, Poattrip Pugazhseyvam
 
 ### v4
 ஆகாதபேயின் அகோரத்தினாற் சபை
+~ Aagaathabaeyin Agoaraththinaadr Sabai
 யானதுள்வந்து புகுந்த பிழைகளை
+~ Yaanathulvanthu Puguntha Pizhaigalai
 வாகாக நீக்கவழி செய்த கர்த்தனை
+~ Vaagaaga Neekkavazhi Seytha Karththanai
 வந்தனை செய்வோம் நாம் சிந்தனையாகவே - அல்லே
+~ Vanthanai Seyvoam Naam Sinthanaiyaagavae - Allae
 
 ### v5
 வானாதி சேனைமகிழ்ந் திசைகள்பாட
+~ Vaanaathi Saenaimagizhn Thisaigalpaada
 மக்கட்குழாமும் களிப்புடனேசேர
+~ Makkatkuzhaamum Kalippudanaesaera
 ஈனப்பிசாசின் இடர்களெல்லாந்தீர,
+~ Eenappisaasin Idarkalellaantheera,
 ஏகன்தயைசெய்தார், வாகாய் அருள்பெய்தார். - அல்லே
+~ Aeganthayaiseythaar, Vaagaay Arulpeythaar. - Allae

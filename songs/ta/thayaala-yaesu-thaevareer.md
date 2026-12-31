@@ -17,30 +17,50 @@ sources:
 
 ### v1
 தயாள இயேசு தேவரீர்
+~ Thayaala Yaesu Thaevareer
 மாண்பாய்ப் பவனி போகிறீர்
+~ Maanbaayp Pavani Poagireer
 வெள்ளோலை தூவிக் கூட்டத்தார்
+~ Velloalai Thoovik Koottaththaar
 ஓசன்னா ஆர்ப்பரிக்கிறார்.
+~ Oasannaa Aarpparikkiraar.
 
 ### v2
 தாழ்வாய் மரிக்க, தேவரீர்
+~ Thaazhvaay Marikka, Thaevareer
 மாண்பாய்ப் பவனி போகிறீர்
+~ Maanbaayp Pavani Poagireer
 மரணம் வெல்லும் வீரரே
+~ Maranam Vellum Veerarae
 உம் வெற்றி தோன்றுகின்றதே.
+~ Um Vettri Thoandrugindrathae.
 
 ### v3
 விண்ணோர்கள் நோக்க தேவரீர்
+~ Vinnoarkal Noakka Thaevareer
 மாண்பாய்ப் பவனி போகிறீர்
+~ Maanbaayp Pavani Poagireer
 வியப்புற்றே அம்மோக்ஷத்தார்
+~ Viyapputtrae Ammoakshaththaar
 அடுக்கும் பலி பார்க்கிறார்.
+~ Adukkum Pali Paarkkiraar.
 
 ### v4
 வெம் போர் முடிக்க தேவரீர்
+~ Vem Poar Mudikka Thaevareer
 மாண்பாய்ப் பவனி போகிறீர்
+~ Maanbaayp Pavani Poagireer
 தம் ஆசனத்தில் ராயனார்
+~ Tham Aasanaththil Raayanaar
 சுதனை எதிர்பார்க்கிறார்.
+~ Suthanai Ethirpaarkkiraar.
 
 ### v5
 தாழ்வாய் மரிக்க தேவரீர்
+~ Thaazhvaay Marikka Thaevareer
 மாண்பாய்ப் பவனி போகிறீர்
+~ Maanbaayp Pavani Poagireer
 நோ தாங்கத் தலை சாயுமே!
+~ Noa Thaanggath Thalai Saayumae!
 பின் மேன்மை பெற்று ஆளுமே.
+~ Pin Maenmai Pettru Aalumae.

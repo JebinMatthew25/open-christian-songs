@@ -19,25 +19,40 @@ sources:
 
 ### c1
 ஐயா, உனதருள் புரி, அருமை மேசையா!
+~ Aiyaa, Unatharul Puri, Arumai Maesaiyaa!
 
 ### p1
 பொய்யா மருள்வினை, செய்யா துலகதில்
+~ Poyyaa Marulvinai, Seyyaa Thulagathil
 நையா தடிமைகொள், துய்யா, மெய்யா. - ஐயா
+~ Naiyaa Thadimaigol, Thuyyaa, Meyyaa. - Aiyaa
 
 ### v1
 ஆதா ரமும் நீ யலதார் திருப் பாதா,
+~ Aathaa Ramum Nee Yalathaar Thirup Paathaa,
 சாதா ரண வேத வினோத சங்கீதா,
+~ Saathaa Rana Vaetha Vinoatha Sanggeethaa,
 காதா ர வினவு, நீ தா எனின் குறை,
+~ Kaathaa Ra Vinavu, Nee Thaa Enin Kurai,
 தாதா, பர குரு நாதா, போதா! - ஐயா
+~ Thaathaa, Para Kuru Naathaa, Poathaa! - Aiyaa
 
 ### v2
 அந்தாதி, அனாதி, பிதா ஒரு மைந்தா;
+~ Anthaathi, Anaathi, Pithaa Oru Mainthaa;
 சிந்தா குலமே தவிர், நீடு சுகந்தா;
+~ Sinthaa Kulamae Thavir, Needu Suganthaa;
 உந்தா பரம் அருள் எந்தா, ஞானப்ர
+~ Unthaa Param Arul Enthaa, Gnaanapra
 பந்தா, வருசதா னந்தா நந்தா! - ஐயா
+~ Panthaa, Varusathaa Nanthaa Nanthaa! - Aiyaa
 
 ### v3
 ஈசா, நசராபுரி மேவிய வாசா,
+~ Eesaa, Nasaraaburi Maeviya Vaasaa,
 பூசா விதி மாமறை புகழுபதேசா,
+~ Poosaa Vithi Maamarai Pugazhubathaesaa,
 மாசா மிகு பவ நாசா, எருசலை
+~ Maasaa Migu Pava Naasaa, Erusalai
 ராசா, ஒரு சரு வேசா, நேசா. - ஐயா
+~ Raasaa, Oru Saru Vaesaa, Naesaa. - Aiyaa

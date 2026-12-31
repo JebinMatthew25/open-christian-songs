@@ -19,35 +19,56 @@ sources:
 
 ### c1
 தாகம் மிகுந்தவரே, அமர்ந்த
+~ Thaagam Migunthavarae, Amarntha
 தண்ணீரண்டை வாரும். -ஓ!
+~ Thanneerandai Vaarum. -Oa!
 
 ### v1
 ஏகன் நானுங்களையே அழைக்கும் என்தன்
+~ Aegan Naanunggalaiyae Azhaikkum Enthan
 இன்பவாக்குத்தத்தமே, நம்பி
+~ Inbavaakkuththaththamae, Nambi
 வேகமாக ஓடி வாருமெனதிடம்,
+~ Vaegamaaga Oadi Vaarumenathidam,
 வேண்டியதைத் தருவேன்.
+~ Vaendiyathaith Tharuvaen.
 
 ### v2
 காசுபணமது, அற்றுலகந்தன்னில் கஷ்டப்படுவோரே, விசு
+~ Kaasubanamathu, Attrulaganthannil Kashtappaduvoarae, Visu
 வாசமாய் என்னிடம் வந்து விலையின்றி
+~ Vaasamaay Ennidam Vanthu Vilaiyindri
 வாங்கியே சாப்பிடுமே.
+~ Vaanggiyae Saappidumae.
 
 ### v3
 பாரச்சுமையோடு பாரில் வருத்தங்கள்
+~ Paaracchumaiyoadu Paaril Varuththanggal
 பட்டு உழல்வோரே, வாரும்,
+~ Pattu Uzhalvoarae, Vaarum,
 
 ### v4
 நேரே, உமக்கிளைப்பாறுதலாவியை
+~ Naerae, Umakkilaippaaruthalaaviyai
 நேசமாய்த் தந்திடுவேன்.
+~ Naesamaayth Thanthiduvaen.
 
 ### v5
 அப்பமல்லாத பொருளையும் திருப்தி
+~ Appamallaatha Porulaiyum Thirupthi
 ஆகாத வஸ்துவையும், நம்பித்
+~ Aagaatha Vasthuvaiyum, Nambith
 தப்பிதமாய்ப் பிரயாசத்தையும் பணம்
+~ Thappithamaayp Pirayaasaththaiyum Panam
 தன்னையுமேன் கெடுப்பீர்?
+~ Thannaiyumaen Keduppeer?
 
 ### v6
 கர்த்தரைக் கண்டடையத்தக்க காலத்தில்
+~ Karththaraik Kandadaiyaththakka Kaalaththil
 கண்டிடுமே உடனே; உந்தன்
+~ Kandidumae Udanae; Unthan
 அத்தன் சமீபமாக இருக்கும் போதே
+~ Aththan Sameebamaaga Irukkum Poathae
 ஆவலாய்க் கூப்பிடுமே. - ஓ!
+~ Aavalaayk Kooppidumae. - Oa!

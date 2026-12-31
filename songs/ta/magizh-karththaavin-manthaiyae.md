@@ -19,30 +19,50 @@ sources:
 
 ### v1
 மகிழ், கர்த்தாவின் மந்தையே
+~ Magizh, Karththaavin Manthaiyae
 இதோ, கெம்பீரத்துடனே
+~ Ithoa, Kembeeraththudanae
 பரத்துக்குள் அதிபதி
+~ Paraththukkul Athibathi
 எழுந்து போனதால் துதி.
+~ Ezhunthu Poanathaal Thuthi.
 
 ### v2
 விண்ணோர் குழாம் மகிழ்ச்சியாய்
+~ Vinnoar Kuzhaam Magizhcchiyaay
 கொண்டாடி, மா வணக்கமாய்
+~ Kondaadi, Maa Vanakkamaay
 பணிந்து, இயேசு ஸ்வாமிக்கு
+~ Paninthu, Yaesu Svaamikku
 ஆராதனை செலுத்திற்று.
+~ Aaraathanai Seluththittru.
 
 ### v3
 கர்த்தாதி கர்த்தர் நமக்கு
+~ Karththaathi Karththar Namakku
 தலைவரானார் என்பது
+~ Thalaivaraanaar Enbathu
 பரத்தின் தூதருக்கெல்லாம்
+~ Paraththin Thootharukkellaam
 விசேஷித்த சந்தோஷமாம்.
+~ Visaeshiththa Santhoashamaam.
 
 ### v4
 ஆ, இயேசு தெய்வ மைந்தனே,
+~ Aa, Yaesu Theyva Mainthanae,
 கர்த்தா, பர்த்தா, முதல்வரே,
+~ Karththaa, Parththaa, Muthalvarae,
 அடியார் நெஞ்சு உமக்கு
+~ Adiyaar Nenju Umakku
 என்றும் ஆதீனம் ஆனது.
+~ Endrum Aatheenam Aanathu.
 
 ### v5
 விண்ணோரைப் போல் மண்ணோர்களே
+~ Vinnoaraip Poal Mannoarkalae
 நம் ஆண்டவரை என்றுமே
+~ Nam Aandavarai Endrumae
 அன்பாகக் கூடிப் பாடுங்கள்,
+~ Anbaagak Koodip Paadunggal,
 அவரின் மேன்மை கூறுங்கள்.
+~ Avarin Maenmai Koorunggal.

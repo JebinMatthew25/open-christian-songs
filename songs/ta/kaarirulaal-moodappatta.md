@@ -18,24 +18,42 @@ sources:
 
 ### v1
 காரிருளால் மூடப்பட்ட
+~ Kaarirulaal Moodappatta
 பர்வதங்கள் மேலே பார்
+~ Parvathanggal Maelae Paar
 வாக்குத்தத்தம் பண்ணப்பட்ட
+~ Vaakkuththaththam Pannappatta
 ஜோதி தோன்றச் செய்கிறார்
+~ Joathi Thoandrach Seykiraar
 அதற்காக
+~ Atharkaaga
 நெஞ்சமே, மகிழ்ச்சி கொள்.
+~ Nenjamae, Magizhcchi Kol.
 
 ### v2
 அதைத் தேசத்தார் எல்லாரும்
+~ Athaith Thaesaththaar Ellaarum
 காணச் செய்யும் கர்த்தரே
+~ Kaanach Seyyum Karththarae
 அந்தகாரமுள்ள யாரும்
+~ Anthagaaramulla Yaarum
 அதால் சீராவார்களே;
+~ Athaal Seeraavaarkalae;
 நீர் சகித்த
+~ Neer Sagiththa
 சாவின் பலன் அதுவே.
+~ Saavin Palan Athuvae.
 
 ### v3
 இப்போ லட்ச லட்சமான
+~ Ippoa Latsa Latsamaana
 பேர்கள் அருள் பெற்றது
+~ Paerkal Arul Pettrathu
 உம்முடைய உண்மையான
+~ Ummudaiya Unmaiyaana
 அன்பினாலே ஆயிற்று;
+~ Anbinaalae Aayittru;
 அதற்காக
+~ Atharkaaga
 உமக்கே மா ஸ்தோத்திரம்.
+~ Umakkae Maa Sthoaththiram.

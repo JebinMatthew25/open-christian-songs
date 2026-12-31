@@ -19,32 +19,56 @@ sources:
 
 ### v1
 இயேசுவே நீர்தாம்
+~ Yaesuvae Neerthaam
 ஜீவ நாள் எல்லாம்
+~ Jeeva Naal Ellaam
 மோட்சத்துக்கு சேருமட்டும்
+~ Moatsaththukku Saerumattum
 கைதந்தெங்களை நடத்தும்!
+~ Kaithanthenggalai Nadaththum!
 நீர் முன்னாலே போம்,
+~ Neer Munnaalae Poam,
 உம்மோடேகுவோம்.
+~ Ummoadaeguvoam.
 
 ### v2
 தீங்கு மிஞ்சினால்
+~ Theenggu Minjinaal
 எங்களை அன்பால்
+~ Enggalai Anbaal
 கலங்காதபடி காரும்
+~ Kalanggaathabadi Kaarum
 நிலை நிற்கும் வரம் தாரும்
+~ Nilai Nirkum Varam Thaarum
 இங்கே சிலுவை,
+~ Inggae Siluvai,
 அங்கே மகிமை.
+~ Anggae Magimai.
 
 ### v3
 சொந்த கிலேசமும்
+~ Sontha Kilaesamum
 நேசர் துன்பமும்
+~ Naesar Thunbamum
 நெஞ்சை வாதித்தால், அன்பாக
+~ Nenjai Vaathiththaal, Anbaaga
 பொறுமை அளிப்பீராக;
+~ Porumai Alippeeraaga;
 ஜீவ கிரீடத்தை
+~ Jeeva Kireedaththai
 நோக்க நீர் துணை.
+~ Noakka Neer Thunai.
 
 ### v4
 நீர் இவ்வுலகில்
+~ Neer Ivvulagil
 கஷ்ட வழியில்
+~ Kashta Vazhiyil
 எங்களை நடத்தினாலும்
+~ Enggalai Nadaththinaalum
 ஆதரியும்; நாங்கள் மாளும்
+~ Aathariyum; Naanggal Maalum
 போதும்மிடமே
+~ Poathummidamae
 சேரும், நேசரே.
+~ Saerum, Naesarae.

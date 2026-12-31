@@ -19,16 +19,24 @@ sources:
 
 ### c1
 மாசில்லாத் தேவ புத்திரன்
+~ Maasillaath Thaeva Puththiran
 மானிட னானார், ஜெய! ஜெய!
+~ Maanida Naanaar, Jeya! Jeya!
 
 ### v1
 ஆசீர் வாதமே! கன தேசார் நீதமே! ஒளிர்
+~ Aaseer Vaathamae! Kana Thaesaar Neethamae! Olir
 காசினி மீததி நேசப் பிரகாச விண் வாச கிருபாசன- மாசில்லாத்
+~ Kaasini Meethathi Naesap Piragaasa Vin Vaasa Kirubaasana- Maasillaath
 
 ### v2
 சத்திய வாசகர்-சதா-நித்திய தேசிகர்-வளர்
+~ Saththiya Vaasagar-sathaa-niththiya Thaesigar-valar
 பெத்லகேம் ஊர்தனிலே கரி சித்துக் கன்னியாஸ்திரி வித்தினில் - மாசில்லாத்
+~ Pethlagaem Oorthanilae Kari Siththuk Kanniyaasthiri Viththinil - Maasillaath
 
 ### v3
 அந்தரம் பூமியும்-அதி-சுந்தர நேமியும் - தினம்
+~ Antharam Poomiyum-athi-sunthara Naemiyum - Thinam
 ஐந்தொரு நாளினிலே தருமுந்தின மூன்றிலொன்றாகிய - மாசில்லாத்
+~ Ainthoru Naalinilae Tharumunthina Moondrilondraagiya - Maasillaath

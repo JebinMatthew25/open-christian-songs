@@ -18,31 +18,54 @@ sources:
 
 ### v1
 தேசத்தார்கள் யாரும் வந்து
+~ Thaesaththaarkal Yaarum Vanthu
 சுவிசேஷ வார்த்தையே
+~ Suvisaesha Vaarththaiyae
 கேட்டு உந்தன் ஜோதி கண்டு
+~ Kaettu Unthan Joathi Kandu
 சேவிப்பார்கள் என்றீரே
+~ Saevippaarkal Endreerae
 ஆ கர்த்தாவே
+~ Aa Karththaavae
 வாக்கை நிறைவேற்றுமே
+~ Vaakkai Niraivaettrumae
 
 ### v2
 வையகம் எல்லாம் மிகுந்த
+~ Vaiyagam Ellaam Miguntha
 புத்தியீனமுள்ளது
+~ Puththiyeenamullathu
 அதால் மாந்தர்க்குள் புகுந்த
+~ Athaal Maantharkkul Puguntha
 கேடு மா பலத்தது
+~ Kaedu Maa Palaththathu
 ஆ கர்த்தாவே
+~ Aa Karththaavae
 மாந்தரை இரட்சியும்
+~ Maantharai Iratsiyum
 
 ### v3
 உம்முடைய வார்த்தை சொல்ல
+~ Ummudaiya Vaarththai Solla
 போகும் போதகர்களை
+~ Poagum Poathagarkalai
 நீர் பலப்படுத்தி, நல்ல
+~ Neer Palappaduththi, Nalla
 பத்தி தந்து, நேசத்தை ஆவியாலே
+~ Paththi Thanthu, Naesaththai Aaviyaalae
 ஊழியர்க்கு ஈந்திடும்
+~ Oozhiyarkku Eenthidum
 
 ### v4
 வார்த்தை கேட்கும் ஊர் ஜனங்கள்
+~ Vaarththai Kaetkum Oor Jananggal
 உண்மையை உணரவும்
+~ Unmaiyai Unaravum
 அங்கங்குள்ள பொய் மதங்கள்
+~ Angganggulla Poy Mathanggal
 யாவும் நீங்கிப் போகவும்
+~ Yaavum Neenggip Poagavum
 தூய வல்ல
+~ Thooya Valla
 ஆவியைக் கடாட்சியும்
+~ Aaviyaik Kadaatsiyum

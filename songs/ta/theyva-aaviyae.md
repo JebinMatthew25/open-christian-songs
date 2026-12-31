@@ -18,32 +18,56 @@ sources:
 
 ### v1
 தெய்வ ஆவியே,
+~ Theyva Aaviyae,
 பூர்வ நாளிலே
+~ Poorva Naalilae
 பலபாஷை பேசும் நாவும்
+~ Palabaashai Paesum Naavum
 மேன்மையான வரம் யாவும்
+~ Maenmaiyaana Varam Yaavum
 உம்மால் வந்ததே,
+~ Ummaal Vanthathae,
 தெய்வ ஆவியே.
+~ Theyva Aaviyae.
 
 ### v2
 சத்திய ஆவியே,
+~ Saththiya Aaviyae,
 போதகர் நீரே;
+~ Poathagar Neerae;
 மீட்பர் அருமையைக் காட்டி,
+~ Meetpar Arumaiyaik Kaatti,
 அவர் சாயலாக மாற்றி
+~ Avar Saayalaaga Maattri
 என்னை ஆளுமே,
+~ Ennai Aalumae,
 சத்திய ஆவியே.
+~ Saththiya Aaviyae.
 
 ### v3
 ஜீவ ஊற்று நீர்,
+~ Jeeva Oottru Neer,
 என்னில் ஊறுவீர்,
+~ Ennil Ooruveer,
 சுத்தமற்ற ஸ்பாவம் நீக்க,
+~ Suththamattra Spaavam Neekka,
 ஆத்துமாவின் தாகம் தீர்க்க
+~ Aaththumaavin Thaagam Theerkka
 ஜீவ ஊற்று நீர்,
+~ Jeeva Oottru Neer,
 என்னில் ஊறுவீர்.
+~ Ennil Ooruveer.
 
 ### v4
 நேச ஆவியே,
+~ Naesa Aaviyae,
 எந்தன் நெஞ்சிலே
+~ Enthan Nenjilae
 ஐயம் நீங்க இச்சை மாள,
+~ Aiyam Neengga Icchai Maala,
 தெய்வ சமாதானம் ஆள,
+~ Theyva Samaathaanam Aala,
 வாசம் பண்ணுமே,
+~ Vaasam Pannumae,
 நேச ஆவியே.
+~ Naesa Aaviyae.

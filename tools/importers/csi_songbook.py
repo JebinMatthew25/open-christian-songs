@@ -73,8 +73,9 @@ CONS = {'க': 'k', 'ங': 'ng', 'ச': 's', 'ஞ': 'gn', 'ட': 'd', 'ண': 'n'
         'ஜ': 'j', 'ஷ': 'sh', 'ஸ': 's', 'ஹ': 'h'}
 
 
-def romanize(text):
-    """Tamil script -> English letters, in the spelling the mcruncher titles use (Thaevaa, Yaesu)."""
+def romanize(text, marks=False):
+    """Tamil script -> English letters, in the spelling the mcruncher songs use (Thaevaa, Yaesu).
+    marks: keep punctuation (for `~` lines), else letters only (for titles)."""
     out = []
     for word in text.split():
         syl = []  # (consonant or '', vowel or '')
@@ -99,16 +100,16 @@ def romanize(text):
             if v == '' and c in HARD and nxt == c: w += HARD[c]; continue
             r = CONS.get(c, c)
             if c == 'க': r = 'k' if k == 0 or v == '' or prev_dead and prev != 'ங' else 'g'
-            elif c == 'ச': r = 's' if k == 0 else 'ch' if prev == 'ச' and prev_dead else 'j' if prev == 'ஞ' else 's'
-            elif c == 'ட': r = 't' if prev_dead and prev not in 'ணன' else 'd'
-            elif c == 'ப': r = 'p' if k == 0 or prev_dead and prev not in 'மனண' else 'b'
+            elif c == 'ச': r = 's' if k == 0 else 'ch' if v == '' or prev == 'ச' and prev_dead else 'j' if prev == 'ஞ' else 's'
+            elif c == 'ட': r = 't' if v == '' or prev_dead and prev not in 'ணன' else 'd'
+            elif c == 'ப': r = 'p' if k == 0 or v == '' or prev_dead and prev not in 'மனண' else 'b'
             elif c == 'ற': r = 'tr' if prev_dead and prev == 'ற' else 'dr' if prev == 'ன' else 'r'
             elif c == 'ஞ' and nxt == 'ச' and v == '': r = 'n'
             elif c == 'ன' and nxt == 'ற' and v == '': r = 'n'
             elif c == 'ங' and v == '': r = 'ng'
             w += r + v
-        out.append(w[:1].upper() + w[1:])
-    return re.sub(r'[^A-Za-z ]+', '', ' '.join(out)).strip()
+        out.append(re.sub(r'[a-z]', lambda m: m.group().upper(), w, count=1))
+    return ' '.join(out) if marks else re.sub(r'[^A-Za-z ]+', '', ' '.join(out)).strip()
 
 
 def title_of(line):
@@ -264,11 +265,16 @@ def sections(words):
     return out
 
 
+def with_rom(lines):
+    """each lyric line followed by its `~` line in English letters."""
+    return [z for l in lines for z in (l, '~ ' + romanize(l, marks=True))]
+
+
 def verses(words):
     out = []; count = collections.Counter()
     for kind, lines in sections(words):
         count[kind] += 1
-        out.append(f'### {kind}{count[kind]}'); out += lines; out.append('')
+        out.append(f'### {kind}{count[kind]}'); out += with_rom(lines); out.append('')
     return '\n'.join(out)
 
 
@@ -291,7 +297,7 @@ def add_missing_verses(p, x, book, text):
     for i in missing:
         kind, lines = secs[i]
         nums[kind] = nums.get(kind, 0) + 1
-        add += [f'### {kind}{nums[kind]}', f'<!-- from {book}, as printed in the church app\'s list -->'] + lines + ['']
+        add += [f'### {kind}{nums[kind]}', f'<!-- from {book}, as printed in the church app\'s list -->'] + with_rom(lines) + ['']
         if tail: add += [f'### {tail.group(1)}', '']
     p.write_text(t.rstrip('\n') + '\n\n' + '\n'.join(add), encoding='utf-8')
     report['verses added from their copy to ours'].append(f'{book} {p.name}: their verses {[i + 1 for i in missing]}')

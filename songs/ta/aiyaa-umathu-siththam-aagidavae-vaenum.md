@@ -19,14 +19,20 @@ sources:
 
 ### c1
 ஐயா, உமது சித்தம் ஆகிடவே வேணும்,
+~ Aiyaa, Umathu Siththam Aagidavae Vaenum,
 
 ### p1
 மெய்யாய் எனது சித்தம் வெகுமோசமே காணும். ஐயா
+~ Meyyaay Enathu Siththam Vegumoasamae Kaanum. Aiyaa
 
 ### v1
 ஆடுபோல் வழிதப்பி அவனவன் வழியொப்பிக்
+~ Aaduboal Vazhithappi Avanavan Vazhiyoppik
 கேடடைந்தோர் பாவத்தைக் கிறிஸ்துமேல் சுமத்தினீர். - ஐயா
+~ Kaedadainthoar Paavaththaik Kiristhumael Sumaththineer. - Aiyaa
 
 ### v2
 ஜீவனோ, மரணமோ, செல்வமோ, வறுமையோ,
+~ Jeevanoa, Maranamoa, Selvamoa, Varumaiyoa,
 யாவிலெனை நிறுத்த தேவரீர் நினைக்கினும். - ஐயா
+~ Yaavilenai Niruththa Thaevareer Ninaikkinum. - Aiyaa

@@ -19,30 +19,54 @@ sources:
 
 ### v1
 இன்று கிறிஸ்து எழுந்தார்
+~ Indru Kiristhu Ezhunthaar
 அல்லேலூயா!
+~ Allaelooyaa!
 இன்று வெற்றி சிறந்தார்;
+~ Indru Vettri Siranthaar;
 அல்லேலூயா!
+~ Allaelooyaa!
 சிலுவை சுமந்தவர்
+~ Siluvai Sumanthavar
 அல்லேலூயா!
+~ Allaelooyaa!
 மோட்சத்தைத் திறந்தவர்
+~ Moatsaththaith Thiranthavar
 அல்லேலூயா!
+~ Allaelooyaa!
 
 ### v2
 ஸ்தோத்ரப் பாட்டுப் பாடுவோம்
+~ Sthoathrap Paattup Paaduvoam
 அல்லேலூயா!
+~ Allaelooyaa!
 விண்ணின் வேந்தைப் போற்றுவோம்
+~ Vinnin Vaenthaip Poattruvoam
 அல்லேலூயா!
+~ Allaelooyaa!
 அவர் தாழ்ந்துயர்ந்தாரே;
+~ Avar Thaazhnthuyarnthaarae;
 அல்லேலூயா!
+~ Allaelooyaa!
 மாந்தர் மீட்பர் ஆனாரே,
+~ Maanthar Meetpar Aanaarae,
 அல்லேலூயா!
+~ Allaelooyaa!
 
 ### v3
 பாடநுபவித்தவர்,
+~ Paadanubaviththavar,
 அல்லேலூயா!
+~ Allaelooyaa!
 ரட்சிப்புக்குக் காரணர்;
+~ Ratsippukkuk Kaaranar;
 அல்லேலூயா!
+~ Allaelooyaa!
 வானில் இப்போதாள்கிறார்;
+~ Vaanil Ippoathaalkiraar;
 அல்லேலூயா!
+~ Allaelooyaa!
 தூதர் பாட்டைக் கேட்கிறார்
+~ Thoothar Paattaik Kaetkiraar
 அல்லேலூயா!
+~ Allaelooyaa!

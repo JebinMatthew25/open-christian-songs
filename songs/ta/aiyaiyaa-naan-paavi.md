@@ -19,34 +19,56 @@ sources:
 
 ### c1
 ஐயையா, நான் பாவி, என்னை
+~ Aiyaiyaa, Naan Paavi, Ennai
 ஆளும் தயாபரனே!
+~ Aalum Thayaabaranae!
 
 ### v1
 பொய்யாம் உலக உல்லாசாத்தினால் மனம்
+~ Poyyaam Ulaga Ullaasaaththinaal Manam
 போனவழி நடந்தேன்; ஏ
+~ Poanavazhi Nadanthaen; Ae
 சையா, அபயம்! அபயம்! இரங்கும், மே
+~ Saiyaa, Abayam! Abayam! Iranggum, Mae
 சையா, என் தாதாவே.
+~ Saiyaa, En Thaathaavae.
 
 ### v2
 எத்தனை சூதுகள், எத்தனை வாதுகள்;
+~ Eththanai Soothugal, Eththanai Vaathugal;
 எத்தனை தீதுகளோ? என-து
+~ Eththanai Theethugaloa? Ena-thu
 அத்தனே! என் பிழை அத்தனையும் பொறுத்
+~ Aththanae! En Pizhai Aththanaiyum Poruth
 தாண்டருளும், கோவே.
+~ Thaandarulum, Koavae.
 
 ### v3
 வஞ்சகமோ, கரவோ, கபடோ, மாய்
+~ Vanjagamoa, Karavoa, Kabadoa, Maay
 மாலமோ, ரண்டகமோ? மனச்
+~ Maalamoa, Randagamoa? Manach
 சஞ்சலம் நீக்கி எனக்கருள் செய்யும்,
+~ Sanjalam Neekki Enakkarul Seyyum,
 சமஸ்த நன்மைக் கடலே.
+~ Samastha Nanmaik Kadalae.
 
 ### v4
 பொய்யும், புரட்டும், உருட்டும், திருட்டும்,
+~ Poyyum, Purattum, Uruttum, Thiruttum,
 பொறாமையும், ஆணவமும்-விட்
+~ Poraamaiyum, Aanavamum-vit
 டுய்யும்படி அருள் செய்யும், அனாதி ஓர்
+~ Duyyumbadi Arul Seyyum, Anaathi Oar
 ஏகதிரித்துவனே.
+~ Aegathiriththuvanae.
 உன்னை யாவற்றிலும் பார்க்கச் சிநேகித்
+~ Unnai Yaavattrilum Paarkkach Sinaegith
 துனதடியார்களையும், நான்
+~ Thunathadiyaarkalaiyum, Naan
 
 ### v5
 என்னைச் சிநேகிக்கிறாற்போல் சிநேகிக்க
+~ Ennaich Sinaegikkiraarpoal Sinaegikka
 ஏவும் பராபரனே - ஐயையா
+~ Aevum Paraabaranae - Aiyaiyaa

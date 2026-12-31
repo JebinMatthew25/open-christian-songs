@@ -2,7 +2,7 @@
 spec: 1
 id: OCS-02660
 title: ஓகோ! பாவத்தினைவிட் டோடாயோ?
-title_rom: Oagoa Paavaththinaivid Doadaayoa
+title_rom: Oagoa Paavaththinaivit Doadaayoa
 authors:
   - Y. Palmer
 books:
@@ -19,28 +19,42 @@ sources:
 
 ### c1
 ஓகோ! பாவத்தினைவிட் டோடாயோ?
+~ Oagoa! Paavaththinaivit Doadaayoa?
 உள்ளமே, யேசு அன்பை நாடாயோ?
+~ Ullamae, Yaesu Anbai Naadaayoa?
 
 ### v1
 மா கிருபையாக, ஏகன் அன்பாக
+~ Maa Kirubaiyaaga, Aegan Anbaaga
 வந்ததிலையோ பூவில் உனக்காக? - ஓகோ!
+~ Vanthathilaiyoa Poovil Unakkaaga? - Oagoa!
 
 ### v2
 நாற்பது நாளாய்த் தீப்பசிக் காளாய்
+~ Naarpathu Naalaayth Theeppasik Kaalaay
 நாதன் உன் பொருட்டிருந்தார், கேளாய்? - ஓகோ!
+~ Naathan Un Poruttirunthaar, Kaelaay? - Oagoa!
 
 ### v3
 யூதர்கள் வைய, வேதனை செய்ய,
+~ Yootharkal Vaiya, Vaethanai Seyya,
 உன் பவம் செய்த தவர் உளம் நைய. - ஓகோ!
+~ Un Pavam Seytha Thavar Ulam Naiya. - Oagoa!
 
 ### v4
 சிலுவையில் இறுக்க, உலகரும் நொறுக்கச்
+~ Siluvaiyil Irukka, Ulagarum Norukkach
 செய்த துன் பவம் மேசியா இறக்க. - ஓகோ!
+~ Seytha Thun Pavam Maesiyaa Irakka. - Oagoa!
 
 ### v5
 அலகை உன் மீது பல வகைத் தீது
+~ Alagai Un Meethu Pala Vagaith Theethu
 ஆவலுடன் செய்வதால் புவி மீது. - ஓகோ!
+~ Aavaludan Seyvathaal Puvi Meethu. - Oagoa!
 
 ### v6
 ஐயோ! என் மனமே, வையகம் வனமே;
+~ Aiyoa! En Manamae, Vaiyagam Vanamae;
 அழியா உலகில் அன்புற் றனுதினமே. - ஓகோ!
+~ Azhiyaa Ulagil Anbur Ranuthinamae. - Oagoa!

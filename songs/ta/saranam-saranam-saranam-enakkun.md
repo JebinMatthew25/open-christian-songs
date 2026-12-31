@@ -19,32 +19,52 @@ sources:
 
 ### c1
 சரணம், சரணம், சரணம் எனக்குன்
+~ Saranam, Saranam, Saranam Enakkun
 தயைபுரியும், என்பரனே.
+~ Thayaiburiyum, Enbaranae.
 
 ### p1
 மரணத்தின் பெலன் அழித்துயிர்த்த என்
+~ Maranaththin Pelan Azhiththuyirththa En
 மன்னா, ஓ சன்னா!
+~ Mannaa, Oa Sannaa!
 
 ### v1
 தரணிதனில் வந் தவதரித்த தற்
+~ Tharanithanil Van Thavathariththa Thar
 பரனே, எனக்காக-வலு
+~ Paranae, Enakkaaga-valu
 மரணம் அடைந்தும், உயிர்த்தெழுந்த தென்
+~ Maranam Adainthum, Uyirththezhuntha Then
 மகிமை, நித்திய பெருமை.
+~ Magimai, Niththiya Perumai.
 
 ### v2
 சுரர்கள் போற்றும் பரனே, உனக்குத்
+~ Surarkal Poattrum Paranae, Unakkuth
 துரோகியான எனக்கு-நீயே
+~ Thuroagiyaana Enakku-neeyae
 இரவு பகல் என் குறைவு நீக்க, உண்
+~ Iravu Pagal En Kuraivu Neekka, Un
 டேது நலம் என்மீது
+~ Daethu Nalam Enmeethu
 
 ### v3
 தப்பின ஆடதற் கொத்த அடியேனைத்
+~ Thappina Aadathar Koththa Adiyaenaith
 தானே வந்து தேட; உனக்
+~ Thaanae Vanthu Thaeda; Unak
 கெப்படிச் சித்தம் உண்டானதிவ் வற்பனுக்
+~ Keppadich Siththam Undaanathiv Varpanuk
 கற்புதமாம் முடி சூட. - சரணம்
+~ Karputhamaam Mudi Sooda. - Saranam
 
 ### v4
 எவ்வித நன்மைக்குங் காரணனே, உனை
+~ Evvitha Nanmaikkung Kaarananae, Unai
 ஏழை அடியேனே-பற்றி
+~ Aezhai Adiyaenae-battri
 இவ் வுலகத்தில் எவ்வேளையும் போற்றவே
+~ Iv Vulagaththil Evvaelaiyum Poattravae
 இரங்காய், எனக் கிரங்காய் - சரணம்
+~ Iranggaay, Enak Kiranggaay - Saranam

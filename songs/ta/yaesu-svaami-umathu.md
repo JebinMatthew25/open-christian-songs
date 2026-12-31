@@ -19,24 +19,42 @@ sources:
 
 ### v1
 இயேசு ஸ்வாமி, உமது
+~ Yaesu Svaami, Umathu
 வசனத்தின் பாலைத் தேட
+~ Vasanaththin Paalaith Thaeda
 வந்தோம்; எங்கள் மனது
+~ Vanthoam; Enggal Manathu
 மண்ணைவிட்டு உம்மைச் சேர
+~ Mannaivittu Ummaich Saera
 எங்கள் சிந்தையை நீர் முற்றும்
+~ Enggal Sinthaiyai Neer Muttrum
 தெய்வ சொல்லுக்குட்படுத்தும்.
+~ Theyva Sollukkutpaduththum.
 
 ### v2
 உமதாவி யெங்களில்
+~ Umathaavi Yenggalil
 அந்தகாரத்தை அறுத்து
+~ Anthagaaraththai Aruththu
 ஒளியை வீசிராகில்,
+~ Oliyai Veesiraagil,
 புத்திக் கண்ணெல்லாம் இருட்டு;
+~ Puththik Kannellaam Iruttu;
 சீர் உண்டாக்கும் நற்சிந்திப்பு
+~ Seer Undaakkum Narsinthippu
 உம்முடைய நடப்பிப்பு.
+~ Ummudaiya Nadappippu.
 
 ### v3
 மகிமையின் ஜோதியே,
+~ Magimaiyin Joathiyae,
 ஸ்வாமி, நாங்கள் மாயமற
+~ Svaami, Naanggal Maayamara
 பாடிக் கெஞ்சி, நெஞ்சிலே
+~ Paadik Kenji, Nenjilae
 வசனத்தைக் கேட்டுணர
+~ Vasanaththaik Kaettunara
 வாய் செவி மனமும் கண்ணும்
+~ Vaay Sevi Manamum Kannum
 திறவுண்டுபோகப் பண்ணும்.
+~ Thiravunduboagap Pannum.

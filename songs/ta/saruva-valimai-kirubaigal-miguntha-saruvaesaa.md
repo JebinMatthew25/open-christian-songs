@@ -19,12 +19,20 @@ sources:
 
 ### v1
 சருவ வலிமை கிருபைகள் மிகுந்த சருவேசா!
+~ Saruva Valimai Kirubaigal Miguntha Saruvaesaa!
 தரிசனம் பெறஉன் சன்னிதி புகுந்தேன்-திருவாசா
+~ Tharisanam Peraun Sannithi Pugunthaen-thiruvaasaa
 தூயசிந்தை உண்மையில் உனையே, தொழுதேத்த!
+~ Thooyasinthai Unmaiyil Unaiyae, Thozhuthaeththa!
 தூய ஆவி கொண்டெனை நிரப்பும் - ஜகதீசா!
+~ Thooya Aavi Kondenai Nirappum - Jagatheesaa!
 
 ### v2
 இருதயத்தைச் சிதற விடாமல் ஒருநேராய்
+~ Iruthayaththaich Sithara Vidaamal Orunaeraay
 இசைத்தமைத்துப் பரவசமாக்கும் - நசரேயா!
+~ Isaiththamaiththup Paravasamaakkum - Nasaraeyaa!
 அருளின் வாக்கைக் கருத்துடன் கேட்டு அகத்தேற்று
+~ Arulin Vaakkaik Karuththudan Kaettu Agaththaettru
 அறுபது நூறு முப்பதாய்ப் பெருக - அருளீசா!
+~ Arubathu Nooru Muppathaayp Peruga - Aruleesaa!

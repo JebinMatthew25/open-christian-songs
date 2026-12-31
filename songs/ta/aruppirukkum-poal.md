@@ -19,36 +19,64 @@ sources:
 
 ### v1
 அறுப்பிருக்கும் போல்
+~ Aruppirukkum Poal
 மகிழ்ந்து பாடுங்கள்;
+~ Magizhnthu Paadunggal;
 நம்மை ஆற்றும் நன்மை
+~ Nammai Aattrum Nanmai
 இம்முன்னணையிலே
+~ Immunnanaiyilae
 மா சூரியன் அத்தன்மை
+~ Maa Sooriyan Aththanmai
 விளங்கும் பிள்ளையே
+~ Vilanggum Pillaiyae
 ஆதியந்தமே.
+~ Aathiyanthamae.
 
 ### v2
 தெய்வீக பிள்ளையே
+~ Theyveega Pillaiyae
 அன்புள்ள இயேசுவே
+~ Anbulla Yaesuvae
 உம்மால் நான் களிக்க
+~ Ummaal Naan Kalikka
 என் நெஞ்சைத் தேற்றுமேன்
+~ En Nenjaith Thaettrumaen
 நீர் என்னை ஆதரிக்க
+~ Neer Ennai Aatharikka
 நான் உம்மை அண்டினேன்
+~ Naan Ummai Andinaen
 என்னைச் சேருமேன்.
+~ Ennaich Saerumaen.
 
 ### v3
 பிதாவின் தயவும்
+~ Pithaavin Thayavum
 குமாரன் பட்சமும்
+~ Kumaaran Patsamum
 பாவத்தைக் கழிக்கும்;
+~ Paavaththaik Kazhikkum;
 நாம் கெட்டோர், திக்கில்லார்
+~ Naam Kettoar, Thikkillaar
 ஆனால் எக்கதிக்கும்
+~ Aanaal Ekkathikkum
 வழியை ஸ்வாமியார்
+~ Vazhiyai Svaamiyaar
 உண்டு பண்ணினார்.
+~ Undu Panninaar.
 
 ### v4
 மெய்யாய் மகிழவே
+~ Meyyaay Magizhavae
 வாழ்வேது, மோட்சமே;
+~ Vaazhvaethu, Moatsamae;
 அங்கே வானோர் பாடும்
+~ Anggae Vaanoar Paadum
 சங்கீதம் இன்பமே,
+~ Sanggeetham Inbamae,
 ராஜாவின் ஊரில் ஆடும்
+~ Raajaavin Ooril Aadum
 மணிகள் ஓசையே
+~ Manigal Oasaiyae
 வா, வா, மோட்சமே.
+~ Vaa, Vaa, Moatsamae.

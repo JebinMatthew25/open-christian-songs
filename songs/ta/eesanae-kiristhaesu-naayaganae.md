@@ -19,23 +19,38 @@ sources:
 
 ### c1
 ஈசனே! கிறிஸ்தேசு நாயகனே! உன்றன்
+~ Eesanae! Kiristhaesu Naayaganae! Undran
 இராஜ்யம் வருவதாக!
+~ Iraajyam Varuvathaaga!
 ஈசனே! கிறிஸ்தேசு நாயகனே!
+~ Eesanae! Kiristhaesu Naayaganae!
 
 ### v1
 பாசமுறும் எழில் பரலோக ராஜியம் வருக!
+~ Paasamurum Ezhil Paraloaga Raajiyam Varuga!
 பாரில் நரர் உயர்தர வாழ்வு பெறுக!
+~ Paaril Narar Uyarthara Vaazhvu Peruga!
 நேச அன்பின் அருட்பிரகாச நெறிநேர் பெருக!
+~ Naesa Anbin Arutpiragaasa Nerinaer Peruga!
 நீச அநியாய இருள் தேசத்தில் நில்லாதொழிக!
+~ Neesa Aniyaaya Irul Thaesaththil Nillaathozhiga!
 
 ### v2
 நல்லறிவு என்னும் கலம் நாடும் சமத்துவ பலம்,
+~ Nallarivu Ennum Kalam Naadum Samaththuva Palam,
 வல்லமைக்குன்றாய்த் திகழும் வாய்மையாம் நலம்,
+~ Vallamaikkundraayth Thigazhum Vaaymaiyaam Nalam,
 எல்லோருமே யாம் ஓர்குலம் ஏகதாயின் சேயர் எனும்
+~ Elloarumae Yaam Oarkulam Aegathaayin Saeyar Enum
 பல்லவியைப் பாடும் உளம் கொள்ளுவதாக இந்நிலம்.
+~ Pallaviyaip Paadum Ulam Kolluvathaaga Innilam.
 
 ### v3
 அஞ்ஞானம் வேரோடழிய அலகையின் பேரொழிய,
+~ Agngnaanam Vaeroadazhiya Alagaiyin Paerozhiya,
 அத்தன் உனைப் பார் அறிய, ஆவிக்குரிய
+~ Aththan Unaip Paar Ariya, Aavikkuriya
 மெய்ஞ்ஞான அனலெரிய, விண்ணவா! நீயே பெரிய
+~ Meygngnaana Analeriya, Vinnavaa! Neeyae Periya
 வேந்தனாய் ஆட்சி புரிய வேண்டும் அருள்தா, நிறைய. - ஈச
+~ Vaenthanaay Aatsi Puriya Vaendum Arulthaa, Niraiya. - Eesa

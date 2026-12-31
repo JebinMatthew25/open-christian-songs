@@ -19,28 +19,42 @@ sources:
 
 ### c1
 மறவாதே, மனமே, தேவ சுதனை
+~ Maravaathae, Manamae, Thaeva Suthanai
 மறவாதே, மனமே, ஒருபொழுதும்
+~ Maravaathae, Manamae, Orubozhuthum
 
 ### v1
 திறமதாக உனைத் தேடிப் புவியில் வந்து,
+~ Thiramathaaga Unaith Thaedip Puviyil Vanthu,
 அறமதாகச் செய்த ஆதி சுதன் தயவை - மறவாதே
+~ Aramathaagach Seytha Aathi Suthan Thayavai - Maravaathae
 
 ### v2
 விண்ணின் வாழ்வும் அதன் மேன்மை அனைத்தும் விட்டு
+~ Vinnin Vaazhvum Athan Maenmai Anaiththum Vittu
 மண்ணில் ஏழையாக வந்த மானு வேலை - மறவாதே
+~ Mannil Aezhaiyaaga Vantha Maanu Vaelai - Maravaathae
 
 ### v3
 கெட்ட மாந்தர் பின்னும் கிருபை பெற்று வாழ,
+~ Ketta Maanthar Pinnum Kirubai Pettru Vaazha,
 மட்டில்லாத பரன் மானிடனான தயவை - மறவாதே
+~ Mattillaatha Paran Maanidanaana Thayavai - Maravaathae
 
 ### v4
 நீண்ட தீமை யாவும் நீக்கிச் சுகம் அளித்திவ்
+~ Neenda Theemai Yaavum Neekkich Sugam Aliththiv
 வாண்டு முழுதும் காத்த ஆண்டவனை எந்நாளும் - மறவாதே
+~ Vaandu Muzhuthum Kaaththa Aandavanai Ennaalum - Maravaathae
 
 ### v5
 நித்தம் நித்தம் செய்த நிந்தனை பாவங்கள்
+~ Niththam Niththam Seytha Ninthanai Paavanggal
 அத்தனையும் பொறுத்த அருமை ரட்சகனை - மறவாதே
+~ Aththanaiyum Poruththa Arumai Ratsaganai - Maravaathae
 
 ### v6
 வருடம், வருடம் தோறும் மாறாத் தமதிரக்கம்
+~ Varudam, Varudam Thoarum Maaraath Thamathirakkam
 பெருகப் பெருகச் செய்யும் பிதாவின் அனுக்ரகத்தை- மறவாதே
+~ Perugap Perugach Seyyum Pithaavin Anukragaththai- Maravaathae

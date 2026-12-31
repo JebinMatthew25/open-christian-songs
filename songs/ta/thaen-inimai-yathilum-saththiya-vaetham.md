@@ -19,32 +19,52 @@ sources:
 
 ### c1
 தேன் இனிமை யதிலும் சத்திய வேதம்
+~ Thaen Inimai Yathilum Saththiya Vaetham
 திவ்யமான மதுரம்.
+~ Thivyamaana Mathuram.
 
 ### p1
 ஞானமது நிறையும் வேதமதில் எனக்கு,
+~ Gnaanamathu Niraiyum Vaethamathil Enakku,
 நாதனே, அருள்ஆசை அனுதினம் ருசித்திட. - தேன்
+~ Naathanae, Arulaasai Anuthinam Rusiththida. - Thaen
 
 ### v1
 ஆரணம் அதி புனிதம் களங்கம் இல்
+~ Aaranam Athi Punitham Kalanggam Il
 லாத சுகிர்த அமுதம்;
+~ Laatha Sugirtha Amutham;
 பூரணமாய் அதைத் தான்உட்கொண்டே வரில்,
+~ Pooranamaay Athaith Thaanutkondae Varil,
 பொன்னுல கதற் கேற்ற தன்மை உண்டாக்குமே. - தேன்
+~ Ponnula Kathar Kaettra Thanmai Undaakkumae. - Thaen
 
 ### v2
 பாதைக்குரிய தீபம்; மெய் வேதம்
+~ Paathaikkuriya Theebam; Mey Vaetham
 பற்றிடில் மிகு லாபம்;
+~ Pattridil Migu Laabam;
 வாதை செய்திடும் பல சோதனைகளும் எதிர்
+~ Vaathai Seythidum Pala Soathanaigalum Ethir
 வரில் அனைத்தும் வெல்லத்தகும் படைக்கல மதே.
+~ Varil Anaiththum Vellaththagum Padaikkala Mathae.
 
 ### v3
 விண்ண தழிந்தாலும், அதோ டிந்த
+~ Vinna Thazhinthaalum, Athoa Dintha
 மேதினி ஒழிந்தாலும்,
+~ Maethini Ozhinthaalum,
 திண்ண மதாய் என்றும் சிறந்திலகும் ஜீவ
+~ Thinna Mathaay Endrum Siranthilagum Jeeva
 திருமறை எனில் தங்கிப் பலன் தர அனுக்ரதி
+~ Thirumarai Enil Thanggip Palan Thara Anukrathi
 எத்திசையிலுமுள்ள நரர் யாவரும்
+~ Eththisaiyilumulla Narar Yaavarum
 ஏகன் நின் அறிவு கொள்ள,
+~ Aegan Nin Arivu Kolla,
 
 ### v4
 சுத்த சுவிசேஷம் துலங்கிப்ர காசிக்கத்
+~ Suththa Suvisaesham Thulanggipra Kaasikkath
 தூய நல் ஆவியை யாவர்க்கும் ஈந்தருள். - தேன்
+~ Thooya Nal Aaviyai Yaavarkkum Eentharul. - Thaen

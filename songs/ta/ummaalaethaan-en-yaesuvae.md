@@ -18,24 +18,40 @@ sources:
 
 ### v1
 உம்மாலேதான் என் இயேசுவே,
+~ Ummaalaethaan En Yaesuvae,
 ரட்சிக்கப்படுவேன்;
+~ Ratsikkappaduvaen;
 உம்மாலேதான் பேரின்பத்தை
+~ Ummaalaethaan Paerinbaththai
 அடைந்து களிப்பேன்.
+~ Adainthu Kalippaen.
 
 ### v2
 இப்பந்தியில் நீர் ஈவது
+~ Ippanthiyil Neer Eevathu
 பரம அமிர்தம்;
+~ Parama Amirtham;
 இனி நான் பெற்றுக்கொள்வது
+~ Ini Naan Pettrukkolvathu
 அநந்த பாக்கியம்.
+~ Anantha Paakkiyam.
 
 ### v3
 இவ்வேழை அடியேனுக்கு
+~ Ivvaezhai Adiyaenukku
 சந்தோஷத்தைத் தந்தீர்
+~ Santhoashaththaith Thantheer
 இக்கட்டு வரும்பொழுது
+~ Ikkattu Varumbozhuthu
 நீர் என்னைத் தேற்றுவீர்.
+~ Neer Ennaith Thaettruveer.
 
 ### v4
 பூமியில் தங்கும் அளவும்
+~ Poomiyil Thanggum Alavum
 உம்மையே பற்றுவேன்;
+~ Ummaiyae Pattruvaen;
 எவ்வேளையும் எவ்விடமும்
+~ Evvaelaiyum Evvidamum
 நான் உம்மைப் போற்றுவேன்.
+~ Naan Ummaip Poattruvaen.

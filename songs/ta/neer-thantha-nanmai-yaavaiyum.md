@@ -19,36 +19,60 @@ sources:
 
 ### v1
 நீர் தந்த நன்மை யாவையும்
+~ Neer Thantha Nanmai Yaavaiyum
 நினைத்து, கர்த்தரே,
+~ Ninaiththu, Karththarae,
 மகிழ்ச்சியோடு என்றைக்கும்
+~ Magizhcchiyoadu Endraikkum
 நான் துதி செய்யவே.
+~ Naan Thuthi Seyyavae.
 
 ### v2
 குழந்தைப் பருவமுதல்
+~ Kuzhanthaip Paruvamuthal
 குறைவில்லாமலே
+~ Kuraivillaamalae
 எனக்களித்த நன்மைகள்
+~ Enakkaliththa Nanmaigal
 ஏராளமானதே.
+~ Aeraalamaanathae.
 
 ### v3
 என்னோடு வாலிபத்திலும்
+~ Ennoadu Vaalibaththilum
 இருந்தீர் தேவரீர்
+~ Iruntheer Thaevareer
 இக்கட்டுண்டான காலத்தும்
+~ Ikkattundaana Kaalaththum
 விழாமல் தங்கினீர்.
+~ Vizhaamal Thanggineer.
 
 ### v4
 அநேகமான தீமைகள்
+~ Anaegamaana Theemaigal
 அண்டாமல் தடுத்தீர்
+~ Andaamal Thaduththeer
 கைம்மாறில்லாத நன்மைகள்
+~ Kaimmaarillaatha Nanmaigal
 கர்த்தாவே பொழிந்தீர்.
+~ Karththaavae Pozhintheer.
 
 ### v5
 இம்மையில் என்றும் தாழ்மையாய்
+~ Immaiyil Endrum Thaazhmaiyaay
 தெய்வன்பை நினைப்பேன்;
+~ Theyvanbai Ninaippaen;
 மறுமையில் வணக்கமாய்
+~ Marumaiyil Vanakkamaay
 உம்மையே போற்றுவேன்.
+~ Ummaiyae Poattruvaen.
 
 ### v6
 புகழ்ச்சி, துதி, தோத்திரம்
+~ Pugazhcchi, Thuthi, Thoaththiram
 ஒன்றான உமக்கே
+~ Ondraana Umakkae
 இகத்திலும் பரத்திலும்
+~ Igaththilum Paraththilum
 எழும்பத் தகுமே.
+~ Ezhumbath Thagumae.

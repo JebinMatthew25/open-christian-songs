@@ -2,7 +2,7 @@
 spec: 1
 id: OCS-02626
 title: சொல்லரும் மெய்ஞ்ஞானரே, மேன்மைப்ரபுவே
-title_rom: Sollarum Meygngnaanarae Maenmaibrabuvae
+title_rom: Sollarum Meygngnaanarae Maenmaiprabuvae
 authors:
   - Vedhanayagam Sasthiriyar
 books:
@@ -19,26 +19,42 @@ sources:
 
 ### c1
 சொல்லரும் மெய்ஞ்ஞானரே, மேன்மைப்ரபுவே,
+~ Sollarum Meygngnaanarae, Maenmaiprabuvae,
 சுரூபத் தரூபக் கோனாரே. உரை
+~ Suroobath Tharoobak Koanaarae. Urai
 
 ### p1
 வல்லறஞ் சிறந்து மனுவானாரே, உயர்
+~ Vallaragn Siranthu Manuvaanaarae, Uyar
 இல்லறந் துறந்து குடிலானாரே, உரை - சொல்
+~ Illaran Thuranthu Kudilaanaarae, Urai - Sol
 
 ### v1
 மாடாயர் தேடும் வஸ்துபகாரி, மிகு
+~ Maadaayar Thaedum Vasthubagaari, Migu
 கேடாளர் நாடுங் கிறிஸ்து சற்காரி,
+~ Kaedaalar Naadung Kiristhu Sarkaari,
 வையகம் புரப்பதற்கு வந்தாரே, அருள்
+~ Vaiyagam Purappatharku Vanthaarae, Arul
 பெய்து நவமும் தவமுந் தந்தாரே, உரை - சொல்லரும்
+~ Peythu Navamum Thavamun Thanthaarae, Urai - Sollarum
 
 ### v2
 அச்சய சவுந்தர அசரீரி, அதி
+~ Acchaya Savunthara Asareeri, Athi
 உச்சித சுதந்தர அருள்வாரி,
+~ Ucchitha Suthanthara Arulvaari,
 ஐயா வல்லாவே, மாதேவா, ஓ!
+~ Aiyaa Vallaavae, Maathaevaa, Oa!
 துய்யா, நல்லாவே, ஏகோவா, உரை - சொல்லரும்
+~ Thuyyaa, Nallaavae, Aegoavaa, Urai - Sollarum
 
 ### v3
 பாவ வினை யாவைழுந் தீர்த்தாரே, உயர்
+~ Paava Vinai Yaavaizhun Theerththaarae, Uyar
 தேவ குலமாய் எமைச் சேர்த்தாரே;
+~ Thaeva Kulamaay Emaich Saerththaarae;
 பக்கிஷத்தால் முகம் பார்த்தாரே, பெரும்
+~ Pakkishaththaal Mugam Paarththaarae, Perum
 பொக்கிஷம் போல் எமைச் சேர்த்தாரே, உரை - சொல்லரும்
+~ Pokkisham Poal Emaich Saerththaarae, Urai - Sollarum

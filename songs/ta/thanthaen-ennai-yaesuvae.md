@@ -19,38 +19,62 @@ sources:
 
 ### c1
 தந்தேன் என்னை இயேசுவே,
+~ Thanthaen Ennai Yaesuvae,
 இந்த நேரமே உமக்கே.
+~ Intha Naeramae Umakkae.
 
 ### p1
 உந்தனுக்கே ஊழியஞ்செய்யத்
+~ Unthanukkae Oozhiyanjeyyath
 தந்தேன் என்னைத் தாங்கியருளும்!
+~ Thanthaen Ennaith Thaanggiyarulum!
 
 ### v1
 ஜீவ காலம் முழுதும்
+~ Jeeva Kaalam Muzhuthum
 தேவ பணி செய்திடுவேன்,
+~ Thaeva Pani Seythiduvaen,
 பூவில் கடும் போர் புரிகையில்
+~ Poovil Kadum Poar Purigaiyil
 காவும்! உந்தன் கரத்தினில் வைத்து.
+~ Kaavum! Unthan Karaththinil Vaiththu.
 
 ### v2
 உலகோர் என்னை நெருக்கிப்
+~ Ulagoar Ennai Nerukkip
 பலமாய் யுத்தம் செய்திடினும்,
+~ Palamaay Yuththam Seythidinum,
 நலமாய் சர்வ ஆயுதம் பூண்டு
+~ Nalamaay Sarva Aayutham Poondu
 நானிலத்தினில் நாதா, வெல்லுவேன்.
+~ Naanilaththinil Naathaa, Velluvaen.
 
 ### v3
 உந்தஞ் சித்தமே செய்வேன்,
+~ Unthagn Siththamae Seyvaen,
 என்றன் சித்தம் ஒழித்திடுவேன்,
+~ Endran Siththam Ozhiththiduvaen,
 எந்த இடம் எனக்குக் காட்டினும்,
+~ Entha Idam Enakkuk Kaattinum,
 இயேசுவே, அங்கே இதோ! போகிறேன்.
+~ Yaesuvae, Anggae Ithoa! Poagiraen.
 
 ### v4
 கஷ்டம் நஷ்டம் வந்தாலும்,
+~ Kashtam Nashtam Vanthaalum,
 துஷ்டர் கூடிச் சூழ்ந்திட்டாலும்,
+~ Thushtar Koodich Soozhnthittaalum,
 அஷ்டதிக்கும் ஆளும் தேவனே,
+~ Ashtathikkum Aalum Thaevanae,
 அடியேன் உம்மில் அமரச்செய்திடும்!
+~ Adiyaen Ummil Amaraccheythidum!
 
 ### v5
 ஒன்றுமில்லை நான் ஐயா!
+~ Ondrumillai Naan Aiyaa!
 உம்மாலன்றி ஒன்றும் செய்யேன்;
+~ Ummaalandri Ondrum Seyyaen;
 அன்று சீஷர்க்களித்த ஆவியால்
+~ Andru Seesharkkaliththa Aaviyaal
 இன்றே அடியேனை நிரப்பும்! - தந்
+~ Indrae Adiyaenai Nirappum! - Than

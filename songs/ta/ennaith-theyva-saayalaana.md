@@ -18,56 +18,98 @@ sources:
 
 ### v1
 என்னைத் தெய்வ சாயலான
+~ Ennaith Theyva Saayalaana
 சிஷ்டியாக்கிப் பின்பு நான்
+~ Sishtiyaakkip Pinbu Naan
 கெட்டபோதென் மீட்பரான
+~ Kettaboathen Meetparaana
 கர்த்தரே, நீர் நேசந்தான்
+~ Karththarae, Neer Naesanthaan
 நேசமே, நான் என்றைக்கும்
+~ Naesamae, Naan Endraikkum
 உம்முடையோனாகவும்.
+~ Ummudaiyoanaagavum.
 
 ### v2
 என்னை முன்னமே தெரிந்து,
+~ Ennai Munnamae Therinthu,
 காலம் நிறைவேறின
+~ Kaalam Niraivaerina
 போதென் ரூபையே அணிந்து
+~ Poathen Roobaiyae Aninthu
 நர ஜென்மமாகிய
+~ Nara Jenmamaagiya
 நேசமே, நான் என்றைக்கும்
+~ Naesamae, Naan Endraikkum
 உம்முடையோனாகவும்.
+~ Ummudaiyoanaagavum.
 
 ### v3
 எனக்காகப் பாடுபட்டு,
+~ Enakkaagap Paadubattu,
 நிந்தையுள்ளதாகிய
+~ Ninthaiyullathaagiya
 சாவால் பரமண்டலத்து
+~ Saavaal Paramandalaththu
 பாக்கியத்தைத் தேடின
+~ Paakkiyaththaith Thaedina
 நேசமே, நான் என்றைக்கும்
+~ Naesamae, Naan Endraikkum
 உம்முடையோனாகவும்.
+~ Ummudaiyoanaagavum.
 
 ### v4
 எனக்கொளியும் வழியும்
+~ Enakkoliyum Vazhiyum
 சத்தியமும் நித்திய
+~ Saththiyamum Niththiya
 ஜீவனும் பரகதியும்
+~ Jeevanum Paragathiyum
 சகலமுமாகிய
+~ Sagalamumaagiya
 நேசமே, நான் என்றைக்கும்
+~ Naesamae, Naan Endraikkum
 உம்முடையோனாகவும்.
+~ Ummudaiyoanaagavum.
 
 ### v5
 என் துர்ச்சிந்தையை அறுத்து,
+~ En Thurcchinthaiyai Aruththu,
 என்னை வென்று, என்னுட
+~ Ennai Vendru, Ennuda
 உள்ளத்தை யெல்லாம் இழுத்து,
+~ Ullaththai Yellaam Izhuththu,
 பரவசமாக்கின
+~ Paravasamaakkina
 நேசமே, நான் என்றைக்கும்
+~ Naesamae, Naan Endraikkum
 உம்முடையோனாகவும்.
+~ Ummudaiyoanaagavum.
 
 ### v6
 என்றும் என்னை உண்மையாக
+~ Endrum Ennai Unmaiyaaga
 நேசித்துப் பிதாவுட
+~ Naesiththup Pithaavuda
 பாரிசத்தில் எனக்காக
+~ Paarisaththil Enakkaaga
 வேண்டிக் கொண்டிருக்கிற
+~ Vaendik Kondirukkira
 நேசமே, நான் என்றைக்கும்
+~ Naesamae, Naan Endraikkum
 உம்முடையோனாகவும்.
+~ Ummudaiyoanaagavum.
 
 ### v7
 என்னை மண்குழியை விட்டு
+~ Ennai Mankuzhiyai Vittu
 எழச்சொல்லி, பரம
+~ Ezhaccholli, Parama
 ஜோதியால் அலங்கரித்து
+~ Joathiyaal Alanggariththu
 சேர்க்கச் சித்தமாகிய
+~ Saerkkach Siththamaagiya
 நேசமே, நான் என்றைக்கும்
+~ Naesamae, Naan Endraikkum
 உம்முடையோனாகவும்.
+~ Ummudaiyoanaagavum.

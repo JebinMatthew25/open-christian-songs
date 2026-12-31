@@ -19,40 +19,70 @@ sources:
 
 ### v1
 ஆ, இயேசுவே,
+~ Aa, Yaesuvae,
 புவியிலே
+~ Puviyilae
 இருந்திரக்கமாக
+~ Irunthirakkamaaga
 அடியாரை
+~ Adiyaarai
 அங்கும்மண்டை
+~ Anggummandai
 இழுத்துக்கொள்வீராக.
+~ Izhuththukkolveeraaga.
 
 ### v2
 இழும், இழும்,
+~ Izhum, Izhum,
 அடியார்க்கும்
+~ Adiyaarkkum
 பரகதி அளியும்;
+~ Paragathi Aliyum;
 அப்போதெல்லா
+~ Appoathellaa
 உபத்ரவ
+~ Ubathrava
 வருத்தமும் முடியும்.
+~ Varuththamum Mudiyum.
 
 ### v3
 நீர் எங்களை
+~ Neer Enggalai
 சேர்த்தும்மண்டை
+~ Saerththummandai
 போம் பாதையில் நடத்தும்;
+~ Poam Paathaiyil Nadaththum;
 அடியார் கால்
+~ Adiyaar Kaal
 தப்பாய்ப் போனால்
+~ Thappaayp Poanaal
 நீர் மோசத்தை அகற்றும்.
+~ Neer Moasaththai Agattrum.
 
 ### v4
 இவ்வுலகம்
+~ Ivvulagam
 ஆகா இடம்
+~ Aagaa Idam
 இழும்; அடியார் தேடும்
+~ Izhum; Adiyaar Thaedum
 இடம் பரம்;
+~ Idam Param;
 அங்கும்மிடம்
+~ Anggummidam
 நீர் கொண்ட பேரைச் சேரும்.
+~ Neer Konda Paeraich Saerum.
 
 ### v5
 நீர் ரட்சகர்,
+~ Neer Ratsagar,
 நீர் மீட்டவர்
+~ Neer Meettavar
 நீரே இம்மானுவேலும்,
+~ Neerae Immaanuvaelum,
 இரட்சியும்,
+~ Iratsiyum,
 இழும், இழும்;
+~ Izhum, Izhum;
 இவ்வேண்டுதலைக் கேளும்.
+~ Ivvaenduthalaik Kaelum.

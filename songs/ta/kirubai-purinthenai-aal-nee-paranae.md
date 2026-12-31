@@ -19,28 +19,42 @@ sources:
 
 ### c1
 கிருபை புரிந்தெனை ஆள்; நீ பரனே!
+~ Kirubai Purinthenai Aal; Nee Paranae!
 கிருபை புரிந்தெனை ஆள்; நிதம்
+~ Kirubai Purinthenai Aal; Nitham
 
 ### v1
 திரு அருள் நீடுமெய்ஞ்ஞான திரித்து,
+~ Thiru Arul Needumeygngnaana Thiriththu,
 வரில்நரனாகிய மா துவின் வித்து! - கிருபை
+~ Varilnaranaagiya Maa Thuvin Viththu! - Kirubai
 
 ### v2
 பண்ணின பாவமெலாம் அகல்வித்து,
+~ Pannina Paavamelaam Agalviththu,
 நிண்ணயமாய் மிகவுந் தயைவைத்து, - கிருபை
+~ Ninnayamaay Migavun Thayaivaiththu, - Kirubai
 
 ### v3
 தந்திரவான் கடியின் சிறைமீட்டு,
+~ Thanthiravaan Kadiyin Siraimeettu,
 எந்தை, மகிழ்ந்துன்றன் அன்புபாராட்டு. - கிருபை
+~ Enthai, Magizhnthundran Anbubaaraattu. - Kirubai
 
 ### v4
 தீமை உறும் பல ஆசையை நீக்கிச்
+~ Theemai Urum Pala Aasaiyai Neekkich
 சாமி! என்னை உமக்காலயம் ஆக்கி. - கிருபை
+~ Saami! Ennai Umakkaalayam Aakki. - Kirubai
 
 ### v5
 தொல்வினையால் வரும் சாபம் ஒழித்து,
+~ Tholvinaiyaal Varum Saabam Ozhiththu,
 நல் வினையே செய் திராணி அளித்து. - கிருபை
+~ Nal Vinaiyae Sey Thiraani Aliththu. - Kirubai
 
 ### v6
 அம்பரமீதுறை வானவர் போற்ற
+~ Ambarameethurai Vaanavar Poattra
 கெம்பீரமாய் விசுவாசிகள் ஏத்த. - கிருபை
+~ Kembeeramaay Visuvaasigal Aeththa. - Kirubai

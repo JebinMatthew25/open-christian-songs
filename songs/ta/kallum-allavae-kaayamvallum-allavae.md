@@ -19,46 +19,68 @@ sources:
 
 ### c1
 கல்லும் அல்லவே, காயம்-வல்லும் அல்லவே-இது
+~ Kallum Allavae, Kaayam-vallum Allavae-ithu
 
 ### p1
 வெள்ளி, பொன் விலைமதியா மேரும் அல்லவே.
+~ Velli, Pon Vilaimathiyaa Maerum Allavae.
 
 ### v1
 வல்லமை பேசாதே, நாளை வருவதறியாய், அதால்
+~ Vallamai Paesaathae, Naalai Varuvathariyaay, Athaal
 நல்ல வழி தேடி, தேவ நாமத்தைத் தியானி. - கல்
+~ Nalla Vazhi Thaedi, Thaeva Naamaththaith Thiyaani. - Kal
 
 ### v2
 சூரியன் கீழ்க் கண்டதெல்லாம் மாயை அல்லவோ? சாலமோன்
+~ Sooriyan Keezhk Kandathellaam Maayai Allavoa? Saalamoan
 பார் அறிய சொன்னதை நீ பார்த்தறியாயோ? - கல்
+~ Paar Ariya Sonnathai Nee Paarththariyaayoa? - Kal
 
 ### v3
 காற்றடித்த மேகம் புகைக்கொப்பதாகவே, இங்கே
+~ Kaattradiththa Maegam Pugaikkoppathaagavae, Inggae
 போற்றிய மனுடர் ஜீவன் போய் ஒழியுமே.
+~ Poattriya Manudar Jeevan Poay Ozhiyumae.
 
 ### v4
 வேகமாய் வடியும் ஆற்றுக் கொப்பதாகவே, மாய
+~ Vaegamaay Vadiyum Aattruk Koppathaagavae, Maaya
 தேக நரர் நாட்களும் சீக் கிரம் கழியுமே. - கல்
+~ Thaega Narar Naatkalum Seek Kiram Kazhiyumae. - Kal
 
 ### v5
 இராப் பகல், இருள், வெளிச்சம் மாறும் வண்ணமே, ஐயோ!
+~ Iraap Pagal, Irul, Veliccham Maarum Vannamae, Aiyoa!
 நராட்களின் மகிழ்ச்சிக்கு மா மாறுதல் உண்டே. - கல்
+~ Naraatkalin Magizhcchikku Maa Maaruthal Undae. - Kal
 
 ### v6
 பூவதும் உதிரும், பசும் புல்லும் வதங்கும். அது
+~ Poovathum Uthirum, Pasum Pullum Vathanggum. Athu
 போலவே நரர் உருவம் மாறி வதங்கும்.
+~ Poalavae Narar Uruvam Maari Vathanggum.
 
 ### v7
 மேலது கீழ், கீழதுமேல் ஆம் உருளைபோல், நரர்
+~ Maelathu Keezh, Keezhathumael Aam Urulaiboal, Narar
 மேன்மையும் வாழ்வும் கீழது மேலும் ஆகுமே. - கல்
+~ Maenmaiyum Vaazhvum Keezhathu Maelum Aagumae. - Kal
 
 ### v8
 நுண்ணிமை ஞானி என்றாலும் கீர்த்திபெற்றாலும், ஐயோ!
+~ Nunnimai Gnaani Endraalum Keerththibettraalum, Aiyoa!
 அன்னவன் மலையும் நேரம் யாவும் கலையும். - கல்
+~ Annavan Malaiyum Naeram Yaavum Kalaiyum. - Kal
 
 ### v9
 ஆசனம், துரைத்தனம், தத்துவங்கள் ஒழியும், அர
+~ Aasanam, Thuraiththanam, Thaththuvanggal Ozhiyum, Ara
 சாண்ட மன்னரும் ஒரு நாள் மாண்டொழிவாரே.
+~ Saanda Mannarum Oru Naal Maandozhivaarae.
 
 ### v10
 யாவும் ஓட்டமாகப் பாயும், யாவும் அழியும், மெய்த்
+~ Yaavum Oattamaagap Paayum, Yaavum Azhiyum, Meyth
 தேவபக்தி யே கெலிக்கும்: ஜீவன் நிலைக்கும். - கல்
+~ Thaevabakthi Yae Kelikkum: Jeevan Nilaikkum. - Kal

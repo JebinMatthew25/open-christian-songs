@@ -19,14 +19,22 @@ sources:
 
 ### v1
 உன்னதத்திற் பரற்கு மகிமை உலகிற் சமாதானம்
+~ Unnathaththir Pararku Magimai Ulagir Samaathaanam
 இந்நில மானிடர் மேல்பிரியம் இன்றென்றும் உண்டாக.
+~ Innila Maanidar Maelpiriyam Indrendrum Undaaga.
 
 ### v2
 வான பரன்மகிமை பவத்தால் மறைந்த தாயிருக்கப்
+~ Vaana Paranmagimai Pavaththaal Maraintha Thaayirukkap
 பானொளிபோற் சுதனார் பிறந்தார் பாவ இருள் நீக்க.
+~ Paanoliboar Suthanaar Piranthaar Paava Irul Neekka.
 
 ### v3
 பாவத்தினால் புவிக்கும் பார்க்கும் பலத்து நின்றயுத்தம்
+~ Paavaththinaal Puvikkum Paarkkum Palaththu Nindrayuththam
 தாவீதின் சிற்றூரில் பிறந்தோர் தக அமர்த்தினரே.
+~ Thaaveethin Sittrooril Piranthoar Thaga Amarththinarae.
 மானிடனாய்ப் பிறந்த சுதன்மேல் வைத்திடுங் கண்ணதற்கு
+~ Maanidanaayp Pirantha Suthanmael Vaiththidung Kannatharku
 ஈன மானிடர்மேல் பிரியம் இன்றே உண்டாயினதே.
+~ Eena Maanidarmael Piriyam Indrae Undaayinathae.

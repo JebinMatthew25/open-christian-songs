@@ -19,24 +19,38 @@ sources:
 
 ### c1
 சிந்தையுடன் தெய்வாலயந்தனில் சேர்வோம், திரி
+~ Sinthaiyudan Theyvaalayanthanil Saervoam, Thiri
 யேகரின் திருத்தாள் போற்றியே களிகூர்வோம்.
+~ Yaegarin Thiruththaal Poattriyae Kaligoorvoam.
 
 ### p1
 தெய்வநிறையுள்ள யேசு சீர்தெய்வாலயம்; அவர்
+~ Theyvaniraiyulla Yaesu Seertheyvaalayam; Avar
 செற்றலர் இடித்துமே சிறந்தவாலயம்; தமின்
+~ Settralar Idiththumae Siranthavaalayam; Thamin
 மெய்ப்பல னளித்து நம்மை மீட்குமாலயம்
+~ Meyppala Naliththu Nammai Meetkumaalayam
 
 ### v1
 கர்த்தனைப்பிடித்தோன் ஜீவ கற்றெய்வாலயம்; எந்தக்
+~ Karththanaippidiththoan Jeeva Kattreyvaalayam; Enthak
 காலமும் துதிமுழங்கும் கான வாலயம்; பரி
+~ Kaalamum Thuthimuzhanggum Kaana Vaalayam; Pari
 சுத்தமாய்த்தனையே காக்கும் துங்க வாலயம்
+~ Suththamaayththanaiyae Kaakkum Thungga Vaalayam
 
 ### v2
 திவ்யபக்தர் கூட்டமே சிங்காரவாலயம்; அது
+~ Thivyabakthar Koottamae Singgaaravaalayam; Athu
 தெய்வ ஆவி சிற்பி வேலை செய்யுமலாயம்; தீட்
+~ Theyva Aavi Sirpi Vaelai Seyyumalaayam; Theet
 டவ்வியம் பகைவிலக்கும் அன்பினாலயம். - சிந்
+~ Davviyam Pagaivilakkum Anbinaalayam. - Sin
 
 ### v3
 வானமே தேவாட்டுக்குட்டி வாழுமாலயம்; பக்தர்
+~ Vaanamae Thaevaattukkutti Vaazhumaalayam; Pakthar
 மகிமை ஜோதிமய மாகுமாலயம்; மெய்ஞ்
+~ Magimai Joathimaya Maagumaalayam; Meygn
 ஞானபாக்கியங்கள் பெய்யும் நாதராலாயம். - சிந்
+~ Gnaanabaakkiyanggal Peyyum Naatharaalaayam. - Sin

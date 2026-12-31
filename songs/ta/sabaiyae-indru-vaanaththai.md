@@ -19,42 +19,70 @@ sources:
 
 ### v1
 சபையே இன்று வானத்தை
+~ Sabaiyae Indru Vaanaththai
 திறந்து தமது
+~ Thiranthu Thamathu
 சுதனைத் தந்த கர்த்தரை
+~ Suthanaith Thantha Karththarai
 துதித்துக் கொண்டிரு.
+~ Thuthiththuk Kondiru.
 
 ### v2
 பிதாவுக்கொத்த இவரே
+~ Pithaavukkoththa Ivarae
 குழந்தை ஆயினார்
+~ Kuzhanthai Aayinaar
 திக்கற்று முன்னணையிலே
+~ Thikkattru Munnanaiyilae
 ஏழையாய்க் கிடந்தார்.
+~ Aezhaiyaayk Kidanthaar.
 
 ### v3
 தெய்வீக ஸ்பாவம் நம்மிலே
+~ Theyveega Spaavam Nammilae
 உண்டாக ஆண்டவர்
+~ Undaaga Aandavar
 நரரின் சுபாவமாய் இங்கே
+~ Nararin Subaavamaay Inggae
 வந்து பிறந்தனர்.
+~ Vanthu Piranthanar.
 
 ### v4
 சிறியோராக ஆண்டவர்
+~ Siriyoaraaga Aandavar
 பலத்தை மாற்றினார்;
+~ Palaththai Maattrinaar;
 பண்செய்வன் ரூபை சிஷ்டிகர்
+~ Panseyvan Roobai Sishtigar
 தாமே எடுக்கிறார்.
+~ Thaamae Edukkiraar.
 
 ### v5
 அவர் புவியில் பரம
+~ Avar Puviyil Parama
 இராஜ்ஜியத்தையே
+~ Iraajjiyaththaiyae
 உண்டாக்க வந்தோராகிய
+~ Undaakka Vanthoaraagiya
 தாவீதின் மைந்தனே.
+~ Thaaveethin Mainthanae.
 
 ### v6
 தாழ்ந்தார் அவர் உயர்ந்தோம் நாம்
+~ Thaazhnthaar Avar Uyarnthoam Naam
 இதென்ன அற்புதம்?
+~ Ithenna Arputham?
 இதுன்னத சிநேகம் ஆம்
+~ Ithunnatha Sinaegam Aam
 அன்பதின் பூரணம்.
+~ Anbathin Pooranam.
 
 ### v7
 திரும்பப் பரதீசுக்கு
+~ Thirumbap Paratheesukku
 வழி திறந்துபோம்
+~ Vazhi Thiranthuboam
 கேரூபின் காவல் நீங்கிற்று
+~ Kaeroobin Kaaval Neenggittru
 மகிழ்ந்து பாடுவோம்.
+~ Magizhnthu Paaduvoam.

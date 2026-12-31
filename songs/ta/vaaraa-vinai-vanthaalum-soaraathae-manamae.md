@@ -19,28 +19,42 @@ sources:
 
 ### c1
 வாரா வினை வந்தாலும் சோராதே மனமே;
+~ Vaaraa Vinai Vanthaalum Soaraathae Manamae;
 வல்ல கிறிஸ்துனக்கு நல்ல தாரகமே.
+~ Valla Kiristhunakku Nalla Thaaragamae.
 
 ### v1
 சூரன் சதித்துன் மீது வலை வீசினாலும்,
+~ Sooran Sathiththun Meethu Valai Veesinaalum,
 சோராதே, ஏசுபரன் தஞ்சம் விடாதே.
+~ Soaraathae, Aesubaran Thanjam Vidaathae.
 
 ### v2
 உலகம் எதிர்த்துனக்கு மலைவு செய்தாலும்,
+~ Ulagam Ethirththunakku Malaivu Seythaalum,
 உறுதிவிட்டயராதே, நெறி தவறாதே.
+~ Uruthivittayaraathae, Neri Thavaraathae.
 
 ### v3
 பெற்ற பிதாப்போல் உன் குற்றம் எண்ணாரே;
+~ Pettra Pithaappoal Un Kuttram Ennaarae;
 பிள்ளை ஆகில் அவர் தள்ளிவிடாரே.
+~ Pillai Aagil Avar Thallividaarae.
 
 ### v4
 தன் உயிர் ஈந்திட்ட உன் யேசுநாதர்
+~ Than Uyir Eenthitta Un Yaesunaathar
 தள்ளுவரோ? அன்பு கொள்ளவர் மீதே.
+~ Thalluvaroa? Anbu Kollavar Meethae.
 
 ### v5
 மரணம் உறுகின்ற தருணம் வந்தாலும்,
+~ Maranam Urugindra Tharunam Vanthaalum,
 மருள விழாதே, நல் அருளை விடாதே.
+~ Marula Vizhaathae, Nal Arulai Vidaathae.
 
 ### v6
 வையகமே உனக்குய்ய ஓர் நிலையோ?
+~ Vaiyagamae Unakkuyya Oar Nilaiyoa?
 வானவனை முற்றும் தான் அடைவாயே! - வாரா
+~ Vaanavanai Muttrum Thaan Adaivaayae! - Vaaraa

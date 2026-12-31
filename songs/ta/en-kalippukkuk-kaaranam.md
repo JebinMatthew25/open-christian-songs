@@ -19,24 +19,40 @@ sources:
 
 ### v1
 என் களிப்புக்குக் காரணம்,
+~ En Kalippukkuk Kaaranam,
 என் நல்ல நாதரே;
+~ En Nalla Naatharae;
 பகலில் நீர் என் மகிமை,
+~ Pagalil Neer En Magimai,
 ராவில் என் ஜோதியே.
+~ Raavil En Joathiyae.
 
 ### v2
 இருளிலே நீர் தோன்றினால்
+~ Irulilae Neer Thoandrinaal
 என் மனம் மகிழும்;
+~ En Manam Magizhum;
 நீர் விடிவெள்ளி, ஆனதால்
+~ Neer Vidivelli, Aanathaal
 என்னில் பிரகாசியும்.
+~ Ennil Piragaasiyum.
 
 ### v3
 இயேசுவைத் தந்த தயவு
+~ Yaesuvaith Thantha Thayavu
 என் செல்வமானதால்,
+~ En Selvamaanathaal,
 என் ஆத்துமா சந்தோஷித்து
+~ En Aaththumaa Santhoashiththu
 மகிழும் வாழ்வினால்.
+~ Magizhum Vaazhvinaal.
 
 ### v4
 நரகத்துக்கும் சாவுக்கும்
+~ Naragaththukkum Saavukkum
 அஞ்சாமல் இருப்பேன்;
+~ Anjaamal Iruppaen;
 தெய்வன்பும் விசுவாசமும்
+~ Theyvanbum Visuvaasamum
 கொண்டு நான் வெல்லுவேன்.
+~ Kondu Naan Velluvaen.

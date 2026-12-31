@@ -19,34 +19,56 @@ sources:
 
 ### c1
 ஏசு கிறிஸ்து நாதர்
+~ Aesu Kiristhu Naathar
 எல்லாருக்கும் ரட்சகர்.
+~ Ellaarukkum Ratsagar.
 
 ### v1
 மாசில்லாத மெய்த்தேவன்
+~ Maasillaatha Meyththaevan
 மானிடரூ புடையார்;
+~ Maanidaroo Pudaiyaar;
 யேசுகிறிஸ்துவென்ற
+~ Yaesugiristhuvendra
 இனிய நாமமுடையார்;
+~ Iniya Naamamudaiyaar;
 
 ### v2
 வம்பு நிறைந்த இந்த
+~ Vambu Niraintha Intha
 மானிட ஜாதிகள்மேல்
+~ Maanida Jaathigalmael
 அன்பு நிறைந்த கர்த்தர்
+~ Anbu Niraintha Karththar
 அதிக உருக்கமுள்ளோர்;
+~ Athiga Urukkamulloar;
 
 ### v3
 பாவத்தில் கோபம் வைப்பார்!
+~ Paavaththil Koabam Vaippaar!
 பாவிமேல் கோபம் வையார்,
+~ Paavimael Koabam Vaiyaar,
 ஆவலாய் நம்பும் பாவிக்
+~ Aavalaay Nambum Paavik
 கடைக்கலம் ஆக நிற்பார்;
+~ Kadaikkalam Aaga Nirpaar;
 
 ### v4
 தன்னுயிர் தன்னை விட்டுச்
+~ Thannuyir Thannai Vittuch
 சருவ லோகத்திலுள்ள
+~ Saruva Loagaththilulla
 மன்னுயிர்களை மீட்க
+~ Mannuyirkalai Meetka
 மரித்தே உயிர்த்த கர்த்தர்;
+~ Mariththae Uyirththa Karththar;
 
 ### v5
 அந்தர வானத்திலும்
+~ Anthara Vaanaththilum
 அகிலாண்ட கோடியிலும்
+~ Agilaanda Koadiyilum
 எந்தெந்த லோகத்திலும்
+~ Enthentha Loagaththilum
 இவரிவரே ரட்சகர். - ஏசு
+~ Ivarivarae Ratsagar. - Aesu

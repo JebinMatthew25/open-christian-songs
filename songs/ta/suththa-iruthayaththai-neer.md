@@ -19,18 +19,30 @@ sources:
 
 ### v1
 சுத்த இருதயத்தை நீர்,
+~ Suththa Iruthayaththai Neer,
 கர்த்தாவே, என்னில் சிஷ்டியும்,
+~ Karththaavae, Ennil Sishtiyum,
 திட ஆவியை, தேவரீர்,
+~ Thida Aaviyai, Thaevareer,
 என் உள்ளத்தில் புதுப்பியும்.
+~ En Ullaththil Puthuppiyum.
 
 ### v2
 ஆ, உம்முடைய முகத்தை
+~ Aa, Ummudaiya Mugaththai
 விட்டென்னை நீர் தள்ளாமலும்,
+~ Vittennai Neer Thallaamalum,
 என்னிடத்தில் தெய்வாவியை
+~ Ennidaththil Theyvaaviyai
 பேர்த்தெடுக்காமலுமிரும்.
+~ Paerththedukkaamalumirum.
 
 ### v3
 மீண்டும் உமதிரட்சிப்பின்
+~ Meendum Umathiratsippin
 சந்தோஷத்தைத் தந்தருளும்;
+~ Santhoashaththaith Thantharulum;
 இனிப் புதிய ஆவியின்
+~ Inip Puthiya Aaviyin
 உற்சாகம் என்னைத் தாங்கவும்.
+~ Ursaagam Ennaith Thaanggavum.

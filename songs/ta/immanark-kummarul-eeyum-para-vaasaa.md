@@ -19,28 +19,42 @@ sources:
 
 ### c1
 இம்மணர்க் கும்மருள் ஈயும், பர வாசா!
+~ Immanark Kummarul Eeyum, Para Vaasaa!
 ஏசுக் கிறிஸ்தையா, ஓ! சருவேசா!
+~ Aesuk Kiristhaiyaa, Oa! Saruvaesaa!
 
 ### v1
 செம்மையும் நன்மையும் செல்வமும் தாரும்,
+~ Semmaiyum Nanmaiyum Selvamum Thaarum,
 தேவரீர் இவ்விரு பேரையும் காரும்.
+~ Thaevareer Ivviru Paeraiyum Kaarum.
 
 ### v2
 ஆதாமோ டேவையை அன்றமைத்தீரே,
+~ Aathaamoa Daevaiyai Andramaiththeerae,
 அவ்விதமாக நீர் இன்றும் செய்வீரே.
+~ Avvithamaaga Neer Indrum Seyveerae.
 
 ### v3
 அன்பன் ஈசாக்கு ரெபேக்காட் கிரங்கி,
+~ Anban Eesaakku Rebaekkaat Kiranggi,
 ஆபிரகாமுடன் சாராளைக் காத்தீர்.
+~ Aabiragaamudan Saaraalaik Kaaththeer.
 
 ### v4
 உந் தயை பெற்றிவர் ஓங்கிப் பெருகவும்,
+~ Un Thayai Pettrivar Oanggip Perugavum,
 ஒருவர்க் கொருவர் நல்லன்பில் நிலைக்கவும்.
+~ Oruvark Koruvar Nallanbil Nilaikkavum.
 
 ### v5
 தாழ்மை பொறுமைகள், சற்குண மேன்மைகள்
+~ Thaazhmai Porumaigal, Sarkuna Maenmaigal
 தந்தும தாவியைக் கொண்டு காத்தாளுமேன்.
+~ Thanthuma Thaaviyaik Kondu Kaaththaalumaen.
 
 ### v6
 இயேசுகிறிஸ்துவை நேசித்து வாழவும்,
+~ Yaesugiristhuvai Naesiththu Vaazhavum,
 இன்ப விசுவாச வீட்டார் என்றாகவும். - இம்
+~ Inba Visuvaasa Veettaar Endraagavum. - Im

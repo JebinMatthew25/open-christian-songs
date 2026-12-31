@@ -19,28 +19,46 @@ sources:
 
 ### c1
 இயேசு நான் நிற்குங் கன்மலையே! மற்ற
+~ Yaesu Naan Nirkung Kanmalaiyae! Mattra
 எந்த ஆதாரமும் வெறும் மணல் தரையே.
+~ Entha Aathaaramum Verum Manal Tharaiyae.
 
 ### v1
 இயேசுவின் நாமத்தின் மேலே-என்றன்
+~ Yaesuvin Naamaththin Maelae-endran
 எல்லா நம்பிக்கையும் வைத்தேன் அன்பாலே;
+~ Ellaa Nambikkaiyum Vaiththaen Anbaalae;
 நேசனையுங் கூட நம்பேன், நான்
+~ Naesanaiyung Kooda Nambaen, Naan
 இயேசு நாமத்தின் மேல் முழுதுமே சார்வேன்.
+~ Yaesu Naamaththin Mael Muzhuthumae Saarvaen.
 
 ### v2
 இருள் அவர் அருள் முகம் மறைக்க, நான்
+~ Irul Avar Arul Mugam Maraikka, Naan
 உறுதியாய் அவர் மாறாக் கிருபையில் நிலைப்பேன்;
+~ Uruthiyaay Avar Maaraak Kirubaiyil Nilaippaen;
 உரமாகக் கடும்புயல் வீச, சற்றும்
+~ Uramaagak Kadumbuyal Veesa, Sattrum
 உலையாத எனது நங்கூரமாம் அவரே.
+~ Ulaiyaatha Enathu Nanggooramaam Avarae.
 
 ### v3
 பெரு வெள்ளம், பிரவாகம் வரினும்- அவர்
+~ Peru Vellam, Piravaagam Varinum- Avar
 பிரதிக்னை, ஆணை, இரத்தம் என் காவல்;
+~ Pirathiknai, Aanai, Iraththam En Kaaval;
 இருதயத்தின் நிலை அசைய-அப்போ
+~ Iruthayaththin Nilai Asaiya-appoa
 யேசுவே என் முழு நம்பிக்கையாமே.
+~ Yaesuvae En Muzhu Nambikkaiyaamae.
 
 ### v4
 சோதியாய் அவர் வரும்போது-நான்
+~ Soathiyaay Avar Varumboathu-naan
 சுத்தனாய்த் தரிசித்தே அவரைப் போலாவேன்;
+~ Suththanaayth Tharisiththae Avaraip Poalaavaen;
 நீதியாம் ஆடை தரிப்பேன், சதா
+~ Neethiyaam Aadai Tharippaen, Sathaa
 நித்திய காலமாய் ஆளுகை செய்வேன். - இயேசு
+~ Niththiya Kaalamaay Aalugai Seyvaen. - Yaesu

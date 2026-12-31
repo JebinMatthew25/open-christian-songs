@@ -19,24 +19,40 @@ sources:
 
 ### v1
 ஆ இயேசுவே, நான் பூமியில்
+~ Aa Yaesuvae, Naan Poomiyil
 உயர்த்தப்பட்டிருக்கையில்
+~ Uyarththappattirukkaiyil
 எல்லாரையும் என் பக்கமே
+~ Ellaaraiyum En Pakkamae
 இழுத்துக்கொள்வேன் என்றீரே.
+~ Izhuththukkolvaen Endreerae.
 
 ### v2
 அவ்வாறென்னை இழுக்கையில்,
+~ Avvaarennai Izhukkaiyil,
 என் ஆசை கெட்ட லோகத்தில்
+~ En Aasai Ketta Loagaththil
 செல்லாமல்; பாவத்தை விடும்,
+~ Sellaamal; Paavaththai Vidum,
 அநந்த நன்மைக்குட்படும்.
+~ Anantha Nanmaikkutpadum.
 
 ### v3
 தராதலத்தில் உம்முடன்
+~ Tharaathalaththil Ummudan
 உபத்திரவப்படாதவன்
+~ Ubaththiravappadaathavan
 உம்மோடு விண்ணில் வாழ்ந்திரான்;
+~ Ummoadu Vinnil Vaazhnthiraan;
 சகிப்பவன் சந்தோஷிப்பான்.
+~ Sagippavan Santhoashippaan.
 
 ### v4
 பிதாவின் வீட்டில் தேவரீர்
+~ Pithaavin Veettil Thaevareer
 ஸ்தலம் ஆயத்தம் செய்கிறீர்;
+~ Sthalam Aayaththam Seykireer;
 அங்கே வசிக்கும் தூயவர்
+~ Anggae Vasikkum Thooyavar
 இக்கட்டும் நோவும் அற்றவர்.
+~ Ikkattum Noavum Attravar.

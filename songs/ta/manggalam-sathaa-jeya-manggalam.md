@@ -19,16 +19,24 @@ sources:
 
 ### c1
 மங்களம் சதா - ஜெய - மங்களம் வேதா!
+~ Manggalam Sathaa - Jeya - Manggalam Vaethaa!
 எங்கள் துங்கமங்களர்க்கு - மங்களம் சதா.
+~ Enggal Thunggamanggalarkku - Manggalam Sathaa.
 
 ### v1
 அணைத்துக்காத்தவா, - உல - கனைத்தும் படைத்தவா;
+~ Anaiththukkaaththavaa, - Ula - Kanaiththum Padaiththavaa;
 இணையில்லாப் பிதாவுமக்கு மங்களம் சதா. - மங்களம்
+~ Inaiyillaap Pithaavumakku Manggalam Sathaa. - Manggalam
 
 ### v2
 யேசுநாயகா, - எம் - நேசநாயகா!
+~ Yaesunaayagaa, - Em - Naesanaayagaa!
 மாசில்லாத சுதனுமக்கு மங்களம் சதா.
+~ Maasillaatha Suthanumakku Manggalam Sathaa.
 
 ### v3
 ஞானவாரியே, - திரு - வானமாரியே!
+~ Gnaanavaariyae, - Thiru - Vaanamaariyae!
 ஆனந்தசுத்தாவியுமக்கு மங்களம் சதா. - மங்களம்
+~ Aananthasuththaaviyumakku Manggalam Sathaa. - Manggalam

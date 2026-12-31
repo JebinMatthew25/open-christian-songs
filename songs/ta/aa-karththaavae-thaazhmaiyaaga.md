@@ -19,23 +19,40 @@ sources:
 
 ### v1
 ஆ கர்த்தாவே, தாழ்மையாக
+~ Aa Karththaavae, Thaazhmaiyaaga
 திருப்பாதத்தண்டையே
+~ Thiruppaathaththandaiyae
 தெண்டனிட ஆவலாக
+~ Thendanida Aavalaaga
 வந்தேன், நல்ல இயேசுவே;
+~ Vanthaen, Nalla Yaesuvae;
 உம்மை தேடி
+~ Ummai Thaedi
 தரிசிக்கவே வந்தேன்.
+~ Tharisikkavae Vanthaen.
 
 ### v2
 வல்ல கர்த்தாவினுடைய
+~ Valla Karththaavinudaiya
 தூய ஆட்டுக்குட்டியே,
+~ Thooya Aattukkuttiyae,
 நீரே என்றும் என்னுடைய
+~ Neerae Endrum Ennudaiya
 ஞான மணவாளனே;
+~ Gnaana Manavaalanae;
 உம்மை தேடி
+~ Ummai Thaedi
 தரிசிக்கவே வந்தேன்.
+~ Tharisikkavae Vanthaen.
 
 ### v3
 என் பிரார்த்தனையைக் கேளும்,
+~ En Piraarththanaiyaik Kaelum,
 அத்தியந்த பணிவாய்
+~ Aththiyantha Panivaay
 கெஞ்சும் என்னை ஏற்றுக் கொள்ளும்
+~ Kenjum Ennai Aettruk Kollum
 உம்முடைய பிள்ளையாய்
+~ Ummudaiya Pillaiyaay
 உம்மை தேடி தரிசிக்கவே வந்தேன்
+~ Ummai Thaedi Tharisikkavae Vanthaen

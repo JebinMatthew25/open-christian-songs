@@ -19,27 +19,48 @@ sources:
 
 ### v1
 மாசற்ற ஆட்டுக்குட்டி,
+~ Maasattra Aattukkutti,
 நீர் சிலுவையில் தொங்கி,
+~ Neer Siluvaiyil Thonggi,
 கடன் யாவும் செலுத்தி,
+~ Kadan Yaavum Seluththi,
 இரக்கத்தாலோ பொங்கி,
+~ Irakkaththaaloa Ponggi,
 பொல்லாப்பைச் சாதாய் வென்றீர்
+~ Pollaappaich Saathaay Vendreer
 பொல்லாருக்காகச் சென்றீர்.
+~ Pollaarukkaagach Sendreer.
 அடியார் மேல் இரங்கம்,
+~ Adiyaar Mael Iranggam,
 
 ### v2
 மாசற்ற ஆட்டுக்குட்டி,
+~ Maasattra Aattukkutti,
 நீர் சிலுவையில் தொங்கி,
+~ Neer Siluvaiyil Thonggi,
 கடன் யாவும் செலுத்தி,
+~ Kadan Yaavum Seluththi,
 இரக்கத்தாலோ பொங்கி,
+~ Irakkaththaaloa Ponggi,
 பொல்லாப்பைச் சாதாய் வென்றீர்
+~ Pollaappaich Saathaay Vendreer
 பொல்லாருக்காகச் சென்றீர்.
+~ Pollaarukkaagach Sendreer.
 அடியார் மேல் இரங்கம்,
+~ Adiyaar Mael Iranggam,
 
 ### v3
 மாசற்ற ஆட்டுக்குட்டி,
+~ Maasattra Aattukkutti,
 நீர் சிலுவையில் தொங்கி,
+~ Neer Siluvaiyil Thonggi,
 கடன் யாவும் செலுத்தி,
+~ Kadan Yaavum Seluththi,
 இரக்கத்தாலோ பொங்கி,
+~ Irakkaththaaloa Ponggi,
 பொல்லாப்பைச் சாதாய் வென்றீர்
+~ Pollaappaich Saathaay Vendreer
 பொல்லாருக்காகச் சென்றீர்.
+~ Pollaarukkaagach Sendreer.
 நீர் சமாதானந் தாரும்.
+~ Neer Samaathaanan Thaarum.

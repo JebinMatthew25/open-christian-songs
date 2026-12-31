@@ -19,36 +19,58 @@ sources:
 
 ### c1
 விலைமதியா ரத்தத்தாலே
+~ Vilaimathiyaa Raththaththaalae
 மீட்கப்பட்டீரே.
+~ Meetkappatteerae.
 
 ### v1
 உலையும் பொன் வெள்ளி
+~ Ulaiyum Pon Velli
 உலோகத்தாலல்ல, ரீ-ரீ-ரீ-ரீ
+~ Uloagaththaalalla, Ree-ree-ree-ree
 சிலுவையி லேசுபரன்-வலத்
+~ Siluvaiyi Laesubaran-valath
 திருவிலாவில் வடியும்.
+~ Thiruvilaavil Vadiyum.
 
 ### v2
 நீருமக் குரிமை
+~ Neerumak Kurimai
 சினைப்பதுமலையே, ரீ-ரீ-ரீ-ரீ
+~ Sinaippathumalaiyae, Ree-ree-ree-ree
 சீர்மண மகனுடைமை, நீவிர்
+~ Seermana Maganudaimai, Neevir
 சிந்திப்பது கடமை.
+~ Sinthippathu Kadamai.
 
 ### v3
 ஆகங்கள் அவர்க்கு
+~ Aaganggal Avarkku
 ஆலய மலவோ? ரீ-ரீ-ரீ-ர
+~ Aalaya Malavoa? Ree-ree-ree-ra
 மோகஇச்சைக ளணுகாதிருத்தல்
+~ Moagaicchaiga Lanugaathiruththal
 முக்கியமென்றறியீர்.
+~ Mukkiyamendrariyeer.
 
 ### v4
 ஆவியுந் தேவன்
+~ Aaviyun Thaevan
 அகமதுதானே; ரீ-ரீ-ரீ-ர்
+~ Agamathuthaanae; Ree-ree-ree-r
 
 ### v5
 தேவதுதிக ளதிலே-எழச்
+~ Thaevathuthiga Lathilae-ezhach
 செய்வீர் தினமு மிகவே.
+~ Seyveer Thinamu Migavae.
 
 ### v6
 மனமது அவர்க்கு
+~ Manamathu Avarkku
 மாத்திரம் சொந்தம், ரீ-ரீ-ரீ-ரீ
+~ Maaththiram Sontham, Ree-ree-ree-ree
 பிளமுறு கேடறிவு-அதைப்
+~ Pilamuru Kaedarivu-athaip
 பின் தொடர்வது இழிவு. - விலை
+~ Pin Thodarvathu Izhivu. - Vilai

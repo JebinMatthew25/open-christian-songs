@@ -19,32 +19,52 @@ sources:
 
 ### c1
 வையகந்தனை நடுத்தீர்க்க இயேசு
+~ Vaiyaganthanai Naduththeerkka Yaesu
 வல்லவர் வருகிறார் திருமறைக்கேற்க!
+~ Vallavar Varugiraar Thirumaraikkaerka!
 
 ### p1
 பொய்யுலகோர்களின் கண்களும் பார்க்க,
+~ Poyyulagoarkalin Kankalum Paarkka,
 பொற்பதிதனிற் பரன் சேயரைச் சேர்க்க.
+~ Porpathithanidr Paran Saeyaraich Saerkka.
 
 ### v1
 வானங்கள் மடமடப்போ டொழிந்திடவே,
+~ Vaananggal Madamadappoa Dozhinthidavae,
 மாகிதலம் அதிர்ச்சியாய்த் தானடுங்கிடவே;
+~ Maagithalam Athircchiyaayth Thaanadunggidavae;
 பானுவுன் மதி? யுடு அனைத்தும் மங்கிடவே,
+~ Paanuvun Mathi? Yudu Anaiththum Manggidavae,
 பஞ்சபூதியங்களுந் தானழிந்திடவே.
+~ Panjaboothiyanggalun Thaanazhinthidavae.
 
 ### v2
 முக்கிய தூதனெக்காளமே தொனிக்க,
+~ Mukkiya Thoothanekkaalamae Thonikka,
 முதல் மரித்தோரெல்லாந் தாமெழுந்திருக்க,
+~ Muthal Mariththoarellaan Thaamezhunthirukka,
 ஆக்கணமுயிருள்ளோர் மறு உருத்தரிக்க,
+~ Aakkanamuyirulloar Maru Uruththarikka,
 ஆண்டவர் வருகிறார், பக்தர்கள் களிக்க.
+~ Aandavar Varugiraar, Paktharkal Kalikka.
 
 ### v3
 யாவரின் சிந்தை செய்கையும் வெளிப்படற்-கு
+~ Yaavarin Sinthai Seykaiyum Velippadar-gu
 இரண்டு புத்தகங்களுந் திறந்தவரவர்க்குப்
+~ Irandu Puththaganggalun Thiranthavaravarkkup
 பூவுலகினிலவர் நடந்து வந்ததற்குப்
+~ Poovulaginilavar Nadanthu Vanthatharkup
 புண்ணியனளவுடன் பலளளிப்பதற்கு.
+~ Punniyanalavudan Palalalippatharku.
 
 ### v4
 அடைக்கலன் யேசுவை அறிந்தவர் நாமம்,
+~ Adaikkalan Yaesuvai Arinthavar Naamam,
 அழிந்திடாதவர்களின் வாழ்வது க்ஷேமம்;
+~ Azhinthidaathavarkalin Vaazhvathu Kshaemam;
 படைத்திடுவாயிந்தக் கணமுனை, க்ஷாமம்
+~ Padaiththiduvaayinthak Kanamunai, Kshaamam
 பற்றிடக் கூடுமே திடுக்கெனவே, நம். - வைய
+~ Pattridak Koodumae Thidukkenavae, Nam. - Vaiya

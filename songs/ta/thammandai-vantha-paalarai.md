@@ -18,18 +18,30 @@ sources:
 
 ### v1
 தம்மண்டை வந்த பாலரை
+~ Thammandai Vantha Paalarai
 ஆசீர்வதித்த ரட்சகர்,
+~ Aaseervathiththa Ratsagar,
 இப்போதும் சிறுவர்களை
+~ Ippoathum Siruvarkalai
 அணைக்கத் தயையுள்ளவர்.
+~ Anaikkath Thayaiyullavar.
 
 ### v2
 குழந்தைகளுக்காகவும்
+~ Kuzhanthaigalukkaagavum
 மரித்துயிர்த்த ஆண்டவர்
+~ Mariththuyirththa Aandavar
 சிறந்த நன்மை வரமும்
+~ Sirantha Nanmai Varamum
 தரக் காருணியமுள்ளவர்.
+~ Tharak Kaaruniyamullavar.
 
 ### v3
 ஆ, இயேசுவே, இப்பிள்ளையை
+~ Aa, Yaesuvae, Ippillaiyai
 அணைத்து ஏந்தியருளும்
+~ Anaiththu Aenthiyarulum
 அளவில்லாசீர்வாதத்தை
+~ Alavillaaseervaathaththai
 அன்பாகத் தந்திரட்சியும்.
+~ Anbaagath Thanthiratsiyum.

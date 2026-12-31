@@ -19,28 +19,42 @@ sources:
 
 ### c1
 விசுவாசத்தால் நீதிமான் பிழைப்பான்; மெய்
+~ Visuvaasaththaal Neethimaan Pizhaippaan; Mey
 விசுவாசமுள்ளவன் தான் தழைப்பான்.
+~ Visuvaasamullavan Thaan Thazhaippaan.
 
 ### v1
 நிசமாக நாம் பாவத்தினில் பிறந்தோர்; முழு
+~ Nisamaaga Naam Paavaththinil Piranthoar; Muzhu
 விஷமான பாவத்தினால் இறந்தோர்.
+~ Vishamaana Paavaththinaal Iranthoar.
 
 ### v2
 உய்யும் வகையறியோம்; பெலனேயில்லை; நரர்
+~ Uyyum Vagaiyariyoam; Pelanaeyillai; Narar
 செய்யும் கிரியைகளில் நலனேயில்லை.
+~ Seyyum Kiriyaigalil Nalanaeyillai.
 
 ### v3
 பாவக் கடனொழிக்கப் பலமே யற்றோம்; எச்
+~ Paavak Kadanozhikkap Palamae Yattroam; Ech
 சாபம் அழிவினுக்கும் தகைமை யுற்றோம்.
+~ Saabam Azhivinukkum Thagaimai Yuttroam.
 
 ### v4
 தேவன் கிருபையொன்றே நமைப் பார்க்கும்; அவர்
+~ Thaevan Kirubaiyondrae Namaip Paarkkum; Avar
 மாவன்பே பாவிகளின் கடன் தீர்க்கும்.
+~ Maavanbae Paavigalin Kadan Theerkkum.
 
 ### v5
 நீதிமானைக் குற்றஞ்சாட்ட யாராலேயாகும்? அவன்
+~ Neethimaanaik Kuttranjaatta Yaaraalaeyaagum? Avan
 பாதகம் பழிமரணம், யாவுமே போகும். - விசு
+~ Paathagam Pazhimaranam, Yaavumae Poagum. - Visu
 
 ### v6
 தேவனின் பிள்ளை நானென்றே அவன் துள்ளுவான்; தீய
+~ Thaevanin Pillai Naanendrae Avan Thulluvaan; Theeya
 பாவ வழிதனைப் பகைத்தே தள்ளுவான். - விசு
+~ Paava Vazhithanaip Pagaiththae Thalluvaan. - Visu

@@ -19,20 +19,30 @@ sources:
 
 ### c1
 மங்களம்! ஜெயமங்களம்! மகத்துவற்கு
+~ Manggalam! Jeyamanggalam! Magaththuvarku
 மங்களம்! ஜெயமங்களம்!
+~ Manggalam! Jeyamanggalam!
 
 ### v1
 எங்கும் ஒன்றாகவே இருந்திக பரங்களும்
+~ Enggum Ondraagavae Irunthiga Paranggalum
 பங்கம் இலாமலே படைத்த பிதாவுக்கும். - மங்களம்
+~ Panggam Ilaamalae Padaiththa Pithaavukkum. - Manggalam
 
 ### v2
 நல்ல கதியை மாந்தர் நலமதுடன் அடையத்
+~ Nalla Kathiyai Maanthar Nalamathudan Adaiyath
 தொல் உலகை ரட்சிக்கும் சுதன் ஏசுநாதர்க்கும் - மங்களம்
+~ Thol Ulagai Ratsikkum Suthan Aesunaatharkkum - Manggalam
 
 ### v3
 சுத்தரித்து நரர் சுக உலகம் அடையப்
+~ Suththariththu Narar Suga Ulagam Adaiyap
 பக்தர்களாக்கும் பரிசுத்த ஆவிக்கும். - மங்களம்
+~ Paktharkalaakkum Parisuththa Aavikkum. - Manggalam
 
 ### v4
 இம்முறை முத்தொழில் இயற்றி உலகனைத்தும்
+~ Immurai Muththozhil Yattri Ulaganaiththum
 செம்மையுடன் நடத்தும் திரியேக தேவனுக்கு. - மங்களம்
+~ Semmaiyudan Nadaththum Thiriyaega Thaevanukku. - Manggalam
