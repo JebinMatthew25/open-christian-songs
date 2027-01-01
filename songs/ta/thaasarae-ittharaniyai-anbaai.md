@@ -1,7 +1,7 @@
 ---
 spec: 1
 id: OCS-01494
-title: தாசரே இத்ததரணியை அன்பாய்
+title: தாசரே இத்தரணியை அன்பாய்
 title_rom: Thaasarae Ittharaniyai Anbaai
 aka:
   - தாரணியை யேசுவுக்குச் சொந்தமாக்குவோம்

@@ -1,7 +1,7 @@
 ---
 spec: 1
 id: OCS-01115
-title: Lo He Come With Clouds Descending
+title: Lo, He Comes with Clouds Descending
 authors:
   - Charles Wesley
 sources:
@@ -9,7 +9,7 @@ sources:
 ---
 
 ### v1
-Lo, He comes with coulds descending,
+Lo, He comes with clouds descending,
 Once for favoured sinners slain;
 Thousand thousand saints attending
 Swell the triumph of His train:

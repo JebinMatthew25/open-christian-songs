@@ -1,7 +1,7 @@
 ---
 spec: 1
 id: OCS-01836
-title: நெருக்கடி வேலைளில் பதிலளித்து
+title: நெருக்கடி வேளையில் பதிலளித்து
 title_rom: Nerukkadi Vaelaiyil Pathilalithu
 authors:
   - Fr. S. J. Berchmans

@@ -1,9 +1,8 @@
 ---
 spec: 1
 id: OCS-02433
-title: தேவ எக்காளம் முழங்கிடுமே
-aka:
-  - Sthoaththira Pali Seluththi
+title: ஸ்தோத்திர பலி செலுத்தி
+title_rom: Sthoaththira Pali Seluththi
 authors:
   - Sarah Navaroji
 youtube:

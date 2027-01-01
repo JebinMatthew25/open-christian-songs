@@ -3,13 +3,17 @@ spec: 1
 id: OCS-01530
 title: நீரின்றி வாழ்வேது இறைவா
 title_rom: Neerindri Vaazhvaethu Iraivaa
+authors:
+  - Gladys Charles
 books:
   - Seyalveerar Geethanggal / 225
 rights: copyrighted
 notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
+  - Another copy (mcruncher:1327) has "உம் இல்லத்தில் வாழும் ஒரு நாளே போதும்" (இல்லத்தில், not உள்ளத்தில்).
 sources:
   - mcruncher:1530
+  - mcruncher:1327
 artists:
   - FMPB
 ---

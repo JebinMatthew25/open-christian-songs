@@ -1,7 +1,7 @@
 ---
 spec: 1
 id: OCS-00984
-title: Holy Sprit
+title: Holy Spirit, Thou Art Welcome
 sources:
   - mcruncher:984
 ---

@@ -9,7 +9,7 @@ sources:
 ---
 
 ### v1
-When I survey the wonderous Cross,
+When I survey the wondrous Cross,
 On which the Prince of glory died,
 My richest gain I count but loss,
 And pour contempt on all my pride.

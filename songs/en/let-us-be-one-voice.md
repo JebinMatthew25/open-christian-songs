@@ -2,10 +2,14 @@
 spec: 1
 id: OCS-02281
 title: (Let Us Be)One Voice
+aka:
+  - Father we ask of you
 authors:
   - Robert Gay
 sources:
   - mcruncher:2281
+  - mcruncher:9
+
 ---
 
 ### v1
