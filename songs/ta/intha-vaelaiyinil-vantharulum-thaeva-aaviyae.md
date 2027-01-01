@@ -11,6 +11,7 @@ books:
   - Kristhava Keerthanaigal / 113
 topics:
   - keerthanaigal
+  - holy-spirit
 tune: நாதநாமக்கிரியை, சாபு தாளம்
 glossary:
   - அந்தணர் = அடியவர்

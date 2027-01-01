@@ -11,6 +11,7 @@ books:
   - Kristhava Keerthanaigal / 150
 topics:
   - keerthanaigal
+  - invitation
 tune: ஹரிகாம்போதி, ஆதி தாளம்
 glossary:
   - பரகதி = மோட்சம்

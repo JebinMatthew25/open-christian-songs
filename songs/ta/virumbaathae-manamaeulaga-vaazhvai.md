@@ -11,6 +11,7 @@ books:
   - Kristhava Keerthanaigal / 354
 topics:
   - keerthanaigal
+  - death
 tune: காம்போதி, சாபு தாளம்
 glossary:
   - அட்டதிக்கிலும் = எட்டுதிசை

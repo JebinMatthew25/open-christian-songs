@@ -11,6 +11,7 @@ books:
   - Kristhava Keerthanaigal / 368
 topics:
   - keerthanaigal
+  - suffering
 tune: சங்கராபரணம், ஆதி தாளம்
 glossary:
   - வாலரும் = இளைஞர்

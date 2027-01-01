@@ -9,6 +9,7 @@ books:
   - Kristhava Keerthanaigal / 251
 topics:
   - keerthanaigal
+  - christian-living
 tune: கமாஸ், ஆதிதாளம்
 glossary:
   - பொழிவு = தற்புகழ்ச்சி

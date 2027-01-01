@@ -11,6 +11,7 @@ books:
   - Kristhava Keerthanaigal / 61
 topics:
   - keerthanaigal
+  - passion-week
 tune: இந்துஸ்தானி, அடதாளம்
 rights: public_domain
 notes:

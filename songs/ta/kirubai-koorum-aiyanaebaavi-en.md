@@ -11,6 +11,7 @@ books:
   - Kristhava Keerthanaigal / 173
 topics:
   - keerthanaigal
+  - repentance
 tune: மோகனம், ஆதிதாளம்
 glossary:
   - திரணம் = அற்பம்

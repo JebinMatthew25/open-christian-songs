@@ -11,6 +11,7 @@ books:
   - Kristhava Keerthanaigal / 304
 topics:
   - keerthanaigal
+  - confirmation
 tune: யமுனாகல்யாணி, ஆதிதாளம்
 glossary:
   - சமர் = போர்

@@ -11,6 +11,7 @@ books:
   - Kristhava Keerthanaigal / 274
 topics:
   - keerthanaigal
+  - offering
 tune: பியாகு, ஆதி தாளம்
 glossary:
   - ஆதுலர்க் = வறியவர்

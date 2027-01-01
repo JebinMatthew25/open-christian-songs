@@ -10,6 +10,10 @@ books:
   - Kristhava Keerthanaigal / 216
 topics:
   - keerthanaigal
+  - coming-to-christ
+notes:
+  - Kristhava Keerthanaigal 216 was number 245 in older editions.
+tune: ஹரிகாம்போதி, ஆதி தாளம்
 sources:
   - mcruncher:1561
 ---

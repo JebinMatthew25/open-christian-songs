@@ -18,6 +18,7 @@ rights: public_domain
 notes:
   - "Public domain: Gnanamani Iyer died 1922 (death year likely; author matched by name, please verify). Source: https://tamil.wiki/wiki/சி.பி._ஞானமணி"
   - The wording Kristhava Keerthanaigal prints. more than 4 wording differences (v1 'விசுவாசித்த வர்களுக்கு' vs 'வாசித்த பேர்களுக்குக்', v4 'நமை / அண்டிடும்பேய் பயந்தோடு', v5 'பட்சமுள்ள') plus punctuation throughout
+  - Kristhava Keerthanaigal 94 was number 73 in older editions.
 sources:
   - Kristhava Keerthanaigal e-book, song 94 (https://archive.org/details/tamil-christian-ebook-07_202302)
 ---

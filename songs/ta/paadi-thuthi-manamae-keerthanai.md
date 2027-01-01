@@ -15,6 +15,7 @@ rights: public_domain
 notes:
   - "Writer வே. சாஸ்திரியார் (Vedhanayagam Sasthiriyar), as printed at the end of the song in Kristhava Keerthanaigal (https://archive.org/details/tamil-christian-ebook-07_202302). Public domain: died 1864 (year from the church app's list; please verify)."
   - The wording Kristhava Keerthanaigal prints. 4+ wording differences (செப்பின, ஜனமான, யூதரைத் தள்ளித், புறசாதியாம்)
+  - Kristhava Keerthanaigal 18 was number 279 in older editions.
 sources:
   - Kristhava Keerthanaigal e-book, song 18 (https://archive.org/details/tamil-christian-ebook-07_202302)
 ---

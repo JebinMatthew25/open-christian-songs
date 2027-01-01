@@ -11,6 +11,7 @@ books:
   - Kristhava Keerthanaigal / 386
 topics:
   - keerthanaigal
+  - easter
 tune: பியாகு, ஆதி தாளம்
 glossary:
   - அலகையை = பிசாசை

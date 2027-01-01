@@ -11,6 +11,7 @@ books:
   - Kristhava Keerthanaigal / 202
 topics:
   - keerthanaigal
+  - coming-to-christ
 tune: சங்கராபரணம், ஆதிதாளம்
 rights: public_domain
 notes:

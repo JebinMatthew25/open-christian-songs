@@ -9,6 +9,7 @@ books:
   - Kristhava Keerthanaigal / 62
 topics:
   - keerthanaigal
+  - passion-week
 tune: கேதாரகௌளம், ஆதிதாளம்
 glossary:
   - துய்யத்தை = பரிசுத்தத்தை

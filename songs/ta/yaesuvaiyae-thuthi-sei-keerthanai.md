@@ -20,6 +20,7 @@ rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (death year stated). Source: https://en.wikipedia.org/wiki/Tamil_Christian_keerthanai"
   - "The wording Kristhava Keerthanaigal prints. 4+ wording differences: ஏசு for இயேசு, the extra phrase கிறிஸ் தேசுவையே, தரையுந் for நரையுந், தந்தன் for the first நந்தன், யாவும் for யாவு."
+  - Kristhava Keerthanaigal 80 was number 56 in older editions.
 sources:
   - Kristhava Keerthanaigal e-book, song 80 (https://archive.org/details/tamil-christian-ebook-07_202302)
 ---

@@ -23,6 +23,7 @@ rights: public_domain
 notes:
   - The wording Kristhava Keerthanaigal prints. many wording differences from the printed text (தம்பமே, தவிது குமர, தரிசனம், பாதுகா காலமே-உன, அவதிகள்)
   - "Writer வேதநாயகம் சாஸ்திரியார் (Vedhanayagam Sasthiriyar), as printed at the end of the song in Kristhava Keerthanaigal 196 (https://archive.org/details/tamil-christian-ebook-07_202302). Public domain: died 1864 (source: https://en.wikipedia.org/wiki/Vedanayagam_Sastriar)."
+  - Kristhava Keerthanaigal 196 was number 247 in older editions.
 sources:
   - Kristhava Keerthanaigal e-book, song 196 (https://archive.org/details/tamil-christian-ebook-07_202302)
 ---

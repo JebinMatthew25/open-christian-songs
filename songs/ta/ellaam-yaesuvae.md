@@ -8,6 +8,10 @@ books:
   - Kristhava Keerthanaigal / 225
 topics:
   - keerthanaigal
+  - consecration
+notes:
+  - Kristhava Keerthanaigal 225 was number 212 in older editions.
+tune: சங்கராபரணம், ஆதி தாளம்
 sources:
   - mcruncher:1570
 ---

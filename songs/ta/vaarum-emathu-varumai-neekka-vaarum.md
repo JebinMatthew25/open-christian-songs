@@ -11,6 +11,7 @@ books:
   - Kristhava Keerthanaigal / 367
 topics:
   - keerthanaigal
+  - suffering
 tune: மணிரங்கு, ரூபக தாளம்
 glossary:
   - பாரில் = பூமியில்

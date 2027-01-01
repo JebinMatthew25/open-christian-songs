@@ -11,6 +11,7 @@ books:
   - Kristhava Keerthanaigal / 212
 topics:
   - keerthanaigal
+  - coming-to-christ
 tune: புன்னாகவராளி, சாபுதாளம்
 glossary:
   - தேசுறும் = ஒளி

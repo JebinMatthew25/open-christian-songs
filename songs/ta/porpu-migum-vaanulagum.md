@@ -11,6 +11,7 @@ books:
   - Kristhava Keerthanaigal / 48
 topics:
   - keerthanaigal
+  - passion-week
 tune: நீலாம்புரி, ரூபகதாளம்
 glossary:
   - பொற்பு = அழகு

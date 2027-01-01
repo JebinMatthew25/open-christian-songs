@@ -18,6 +18,7 @@ glossary:
 rights: unknown
 notes:
   - The wording Kristhava Keerthanaigal prints. several small wording differences (ஒன்றேனும், உந்தம் x2, அன்பினால், எதும்); the fixes list covers them all
+  - Kristhava Keerthanaigal 185 was number 202 in older editions.
 sources:
   - Kristhava Keerthanaigal e-book, song 185 (https://archive.org/details/tamil-christian-ebook-07_202302)
 ---

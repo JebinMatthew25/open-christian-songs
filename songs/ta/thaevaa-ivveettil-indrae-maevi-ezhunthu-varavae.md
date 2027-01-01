@@ -11,6 +11,7 @@ books:
   - Kristhava Keerthanaigal / 370
 topics:
   - keerthanaigal
+  - house-dedication
 tune: சங்கராபரணம், ஆதி தாளம்
 glossary:
   - தாதா = தந்தை

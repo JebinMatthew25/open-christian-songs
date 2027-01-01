@@ -11,6 +11,8 @@ books:
   - Kristhava Keerthanaigal / 381
 topics:
   - keerthanaigal
+  - church
+  - blessing
 tune: குரஞ்சி, ஆதி தாளம்
 glossary:
   - சோருட = தூதருடைய

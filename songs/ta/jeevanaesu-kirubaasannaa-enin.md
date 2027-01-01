@@ -11,6 +11,7 @@ books:
   - Kristhava Keerthanaigal / 180
 topics:
   - keerthanaigal
+  - repentance
 tune: கமாஸ், சாபு தாளம்
 glossary:
   - காவில் = ஏதேன்
