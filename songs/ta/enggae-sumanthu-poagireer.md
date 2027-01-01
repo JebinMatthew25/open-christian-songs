@@ -4,14 +4,14 @@ id: OCS-01534
 title: எங்கே சுமந்து போகிறீர்
 title_rom: Enggae Sumanthu Poagireer
 authors:
-  - Aesuthaasan Annaaviyaar
+  - Yesudasan Annaviyar
 books:
   - Kristhava Keerthanaigal / 60
 topics:
   - passion-week
 tune: புன்னாகவராளி, ஆதிதாளம்
 notes:
-  - Writer ஏசுதாசன் அண்ணாவியார் (Aesuthaasan Annaaviyaar), as printed at the end of the song in Kristhava Keerthanaigal 60 (https://archive.org/details/tamil-christian-ebook-07_202302). Death year not known.
+  - Writer ஏசுதாசன் அண்ணாவியார் (Yesudasan Annaviyar), as printed at the end of the song in Kristhava Keerthanaigal 60 (https://archive.org/details/tamil-christian-ebook-07_202302). Death year not known.
 rights: unknown
 sources:
   - mcruncher:1534

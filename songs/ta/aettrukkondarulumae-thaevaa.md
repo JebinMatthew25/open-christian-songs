@@ -6,7 +6,7 @@ title_rom: Aettrukkondarulumae Thaevaa
 aka:
   - ஜெபத்தை ஏற்றுக்கொண்டருளும்
 authors:
-  - Arulaantham
+  - Arulaanantham
 books:
   - Kristhava Keerthanaigal / 241
 topics:
@@ -17,7 +17,7 @@ glossary:
   - மருவும் = வாசனை
 rights: unknown
 notes:
-  - Writer அருளாந்தம் (Arulaantham), as printed at the end of the song in Kristhava Keerthanaigal 241 (https://archive.org/details/tamil-christian-ebook-07_202302). When the writer died is not known, so rights are unknown.
+  - Writer அருளாந்தம் (Arulaanantham), as printed at the end of the song in Kristhava Keerthanaigal 241 (https://archive.org/details/tamil-christian-ebook-07_202302). When the writer died is not known, so rights are unknown.
   - Kristhava Keerthanaigal 241 was number 238 in older editions.
 sources:
   - Kristhava Keerthanaigal e-book, song 241 (https://archive.org/details/tamil-christian-ebook-07_202302)

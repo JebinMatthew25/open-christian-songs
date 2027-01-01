@@ -5,7 +5,7 @@ title: விந்தை கிறிஸ்தேசு ராசா
 title_rom: Vinthai Kiristhaesu Raasaa
 variant_of: OCS-02519
 authors:
-  - V. Santhiagu
+  - V. Santhiyagu
 aka:
   - உன்தன் சிலுவை என் மேன்மை
 books:

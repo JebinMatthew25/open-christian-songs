@@ -4,7 +4,7 @@ id: OCS-02462
 title: ஆர் இவர் ஆராரோ
 title_rom: Aar Ivar Aaraaroa
 authors:
-  - V. Masilamani Iyer
+  - V. Maasilaamani
 books:
   - Geethangalum Keerthanaigalum / 107
   - Kristhava Keerthanaigal / 34

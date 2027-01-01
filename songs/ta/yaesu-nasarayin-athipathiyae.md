@@ -6,7 +6,7 @@ title_rom: Yaesu Nasarayin Athipathiyae
 aka:
   - யேசு நசரையின் அதிபதியே
 authors:
-  - Savarimuthu Ubathiyayar
+  - Savarimuththu Ubaaththiyaar
 books:
   - Geethangalum Keerthanaigalum / 202
   - Kristhava Keerthanaigal / 95

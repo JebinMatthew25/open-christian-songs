@@ -6,7 +6,7 @@ title_rom: Unnathap Paraman Dalanggalil Vasikkum
 aka:
   - கர்த்தருடைய ஜெபம்
 authors:
-  - Savarimuththu Ubaaththiyaayar
+  - Savarimuththu Ubaaththiyaar
 books:
   - Kristhava Keerthanaigal / 400
 topics:
@@ -15,7 +15,7 @@ topics:
 tune: ஹரிகாம்போதி, ஏகதாளம்
 rights: unknown
 notes:
-  - Writer சவரிமுத்து உபாத்தியாயர் (Savarimuththu Ubaaththiyaayar), as printed at the end of the song in Kristhava Keerthanaigal 400 (https://archive.org/details/tamil-christian-ebook-07_202302). When the writer died is not known, so rights are unknown.
+  - Writer சவரிமுத்து உபாத்தியாயர் (Savarimuththu Ubaaththiyaar), as printed at the end of the song in Kristhava Keerthanaigal 400 (https://archive.org/details/tamil-christian-ebook-07_202302). When the writer died is not known, so rights are unknown.
   - Kristhava Keerthanaigal 400 was number 317 in older editions.
 sources:
   - Kristhava Keerthanaigal e-book, song 400 (https://archive.org/details/tamil-christian-ebook-07_202302)

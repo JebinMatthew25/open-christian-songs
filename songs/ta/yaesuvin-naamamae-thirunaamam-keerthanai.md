@@ -5,7 +5,7 @@ title: இயேசுவின் நாமமே திருநாமம்
 title_rom: Yaesuvin Naamamae Thirunaamam
 variant_of: OCS-01329
 authors:
-  - Gnanamani Iyer
+  - C. P. Gnanamani
 books:
   - Kristhava Keerthanaigal / 94
 topics:

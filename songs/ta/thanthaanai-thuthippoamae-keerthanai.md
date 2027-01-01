@@ -5,7 +5,7 @@ title: தந்தானைத் துதிப்போமே
 title_rom: Thanthaanaith Thuthippoamae
 variant_of: OCS-02280
 authors:
-  - V. Masilamani Iyer
+  - V. Maasilaamani
 books:
   - Kristhava Keerthanaigal / 286
 topics:

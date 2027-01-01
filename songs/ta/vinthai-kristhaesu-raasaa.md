@@ -6,7 +6,7 @@ title_rom: Vinthai Kristhaesu Raasaa
 aka:
   - உன்தன் சிலுவை என் மேன்மை
 authors:
-  - V. Santhiagu
+  - V. Santhiyagu
 books:
   - Geethangalum Keerthanaigalum / 493
 topics:

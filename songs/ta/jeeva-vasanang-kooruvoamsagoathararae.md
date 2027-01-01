@@ -6,7 +6,7 @@ title_rom: Jeeva Vasanang Kooruvoamsagoathararae
 aka:
   - ஜீவ வசனம் கூறுவோம்
 authors:
-  - M. Vedamanickam
+  - M. Vedhamaanikkam
 books:
   - Kristhava Keerthanaigal / 270
 topics:
@@ -15,7 +15,7 @@ topics:
 tune: மோகனம், ஆதிதாளம்
 rights: public_domain
 notes:
-  - "Writer மா. வேதமாணிக்கம் (M. Vedamanickam), as printed at the end of the song in Kristhava Keerthanaigal 270 (https://archive.org/details/tamil-christian-ebook-07_202302). Public domain: died 1917 (source: https://www.kurugu.in/2026/08/gnanachandra-johnson-baptism-The-Origin-and-Growth-of-Christian-Tamil-Lyrics-A-Historical-perspective.html, as ம. வேதமாணிக்கம்; the book prints மா., taken as the same writer)."
+  - "Writer மா. வேதமாணிக்கம் (M. Vedhamaanikkam), as printed at the end of the song in Kristhava Keerthanaigal 270 (https://archive.org/details/tamil-christian-ebook-07_202302). Public domain: died 1917 (source: https://www.kurugu.in/2026/08/gnanachandra-johnson-baptism-The-Origin-and-Growth-of-Christian-Tamil-Lyrics-A-Historical-perspective.html, as ம. வேதமாணிக்கம்; the book prints மா., taken as the same writer)."
   - Kristhava Keerthanaigal 270 was number 304 in older editions.
 sources:
   - Kristhava Keerthanaigal e-book, song 270 (https://archive.org/details/tamil-christian-ebook-07_202302)

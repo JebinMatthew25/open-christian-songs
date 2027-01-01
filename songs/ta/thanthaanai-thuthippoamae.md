@@ -4,7 +4,7 @@ id: OCS-02280
 title: தந்தானைத் துதிப்போமே
 title_rom: Thanthaanai Thuthippoamae
 authors:
-  - V. Masilamani Iyer
+  - V. Maasilaamani
 books:
   - TAC Song Book / 232
   - Geethangalum Keerthanaigalum / 213

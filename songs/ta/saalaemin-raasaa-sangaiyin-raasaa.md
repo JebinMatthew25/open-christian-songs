@@ -6,7 +6,7 @@ title_rom: Saalaemin Raasaa Sangaiyin Raasaa
 aka:
   - சடுதி வாருமேன்
 authors:
-  - Arulanantham
+  - Arulaanantham
 books:
   - Geethangalum Keerthanaigalum / 84
   - Kristhava Keerthanaigal / 72

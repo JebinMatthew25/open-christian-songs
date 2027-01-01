@@ -6,7 +6,7 @@ title_rom: Vanthanam Vanthanamae Thaeva Thunthumi
 aka:
   - வந்தனம் வந்தனமே
 authors:
-  - V. Masilamani Iyer
+  - V. Maasilaamani
 books:
   - Geethangalum Keerthanaigalum / 18
   - Kristhava Keerthanaigal / 11

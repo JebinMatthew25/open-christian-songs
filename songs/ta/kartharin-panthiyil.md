@@ -4,7 +4,7 @@ id: OCS-01574
 title: கர்த்தரின் பந்தியில் வா
 title_rom: Kartharin Panthiyil
 authors:
-  - Mariyan Ubathesiyar
+  - Mariyaan Upadhesiyaar
 books:
   - Geethangalum Keerthanaigalum / 251
   - Kristhava Keerthanaigal / 306

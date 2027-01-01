@@ -6,7 +6,7 @@ title_rom: Seermigu Vaan Puvi
 aka:
   - சீர்மிகு வான்புவி தேவா
 authors:
-  - V. Masilamani Iyer
+  - V. Maasilaamani
 books:
   - Geethangalum Keerthanaigalum / 14
   - Kristhava Keerthanaigal / 6

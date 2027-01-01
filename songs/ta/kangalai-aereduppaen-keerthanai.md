@@ -5,7 +5,7 @@ title: கண்களை ஏறெடுப்பேன்
 title_rom: Kankalai Aereduppaen
 variant_of: OCS-01573
 authors:
-  - Aiyathurai Pagavathar
+  - T. Aiyaathurai Bhaagavathar
 aka:
   - கண்கணை ஏறெடுப்பேன்
 books:

@@ -6,7 +6,7 @@ title_rom: Saruva Logaathibaa Namaskaaram
 aka:
   - சருவ லோகாதிபா
 authors:
-  - M. Vedhamanikkam
+  - M. Vedhamaanikkam
 books:
   - TAC Song Book / 134
   - Seyalveerar Geethanggal / 442

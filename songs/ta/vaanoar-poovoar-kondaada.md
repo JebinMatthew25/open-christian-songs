@@ -6,7 +6,7 @@ title_rom: Vaanoar Poovoar Kondaada
 aka:
   - உயிர்த்த காட்சி
 authors:
-  - G. S. Vedanayagam
+  - G. S. Vedhanayagam
 books:
   - Kristhava Keerthanaigal / 386
 topics:
@@ -17,7 +17,7 @@ glossary:
   - அலகையை = பிசாசை
 rights: public_domain
 notes:
-  - "Writer ஜி.எஸ். வேதநாயகம் (G. S. Vedanayagam), as printed at the end of the song in Kristhava Keerthanaigal 386 (https://archive.org/details/tamil-christian-ebook-07_202302). Public domain: died 1932 (source: https://tamil.wiki/wiki/ஜி.எஸ்._வேதநாயகர்)."
+  - "Writer ஜி.எஸ். வேதநாயகம் (G. S. Vedhanayagam), as printed at the end of the song in Kristhava Keerthanaigal 386 (https://archive.org/details/tamil-christian-ebook-07_202302). Public domain: died 1932 (source: https://tamil.wiki/wiki/ஜி.எஸ்._வேதநாயகர்)."
   - Kristhava Keerthanaigal 386 was number 383 in older editions.
 sources:
   - Kristhava Keerthanaigal e-book, song 386 (https://archive.org/details/tamil-christian-ebook-07_202302)

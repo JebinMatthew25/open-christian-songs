@@ -6,7 +6,7 @@ title_rom: Kangalai Aereduppaen
 aka:
   - கண்கணை ஏறெடுப்பேன்
 authors:
-  - Aiyathurai Pagavathar
+  - T. Aiyaathurai Bhaagavathar
 books:
   - Geethangalum Keerthanaigalum / 22
 topics:

@@ -6,7 +6,7 @@ title_rom: Sunthara Parama Thaeva Mainthan
 aka:
   - தேவ மைந்தனுக்கு நித்திய கீர்த்தனம்
 authors:
-  - Mariyan Ubathesiyar
+  - Mariyaan Upadhesiyaar
 books:
   - Geethangalum Keerthanaigalum / 203
   - Kristhava Keerthanaigal / 98

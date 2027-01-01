@@ -4,7 +4,7 @@ id: OCS-02468
 title: எழுந்தார் இறைவன்
 title_rom: Ezhunthaar Iraivan
 authors:
-  - S. Paramanantham Iyer
+  - S. Paramaanandham
 books:
   - Geethangalum Keerthanaigalum / 178
   - Kristhava Keerthanaigal / 68

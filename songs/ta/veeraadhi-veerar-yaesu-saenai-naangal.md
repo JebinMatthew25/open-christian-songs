@@ -6,7 +6,7 @@ title_rom: Veeraadhi Veerar Yaesu Saenai Naangal
 aka:
   - யேசு சேனை நாங்கள்
 authors:
-  - S. Seemon
+  - S. Seemoan
 books:
   - Geethangalum Keerthanaigalum / 272
   - Kristhava Keerthanaigal / 272

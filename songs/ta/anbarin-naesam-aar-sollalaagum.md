@@ -4,7 +4,7 @@ id: OCS-02504
 title: அன்பரின் நேசம் ஆர் சொல்லலாகும்
 title_rom: Anbarin Naesam Aar Sollalaagum
 authors:
-  - S. Paramanantham Iyer
+  - S. Paramaanandham
 books:
   - Geethangalum Keerthanaigalum / 253
   - Kristhava Keerthanaigal / 311

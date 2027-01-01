@@ -6,7 +6,7 @@ title_rom: Paktharudan Paaduvaen Parama Sabai
 aka:
   - பக்தருடன் பாடுவேன்
 authors:
-  - Yesudasan Savarirayan
+  - Savarirayan Jesudason
 books:
   - Geethangalum Keerthanaigalum / 355
   - Kristhava Keerthanaigal / 328
@@ -18,6 +18,10 @@ glossary:
   - தமியன் = தனித்தவன்
 youtube:
   - https://www.youtube.com/watch?v=voEl06AubkU
+copyright: Dr. Savarirayan Jesudason (1882-1969)
+rights: copyrighted
+notes:
+  - The writer, Dr. Savarirayan Jesudason (1882-1969), died in 1969, so the words are in copyright in India until the end of 2029. They are included, credited, because the song is printed in church songbooks and sung freely in churches; the rights holders can ask for it to be changed or removed (TAKEDOWN.md).
 sources:
   - mcruncher:2476
 ---

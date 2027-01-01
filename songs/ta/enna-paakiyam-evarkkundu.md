@@ -6,7 +6,7 @@ title_rom: Enna Paakiyam Evarkkundu
 aka:
   - என்ன பாக்கியம்
 authors:
-  - Gabriel Ubathesiyaar
+  - Gaabiriyael Upadhesiyaar
 books:
   - Geethangalum Keerthanaigalum / 111
   - Kristhava Keerthanaigal / 38
