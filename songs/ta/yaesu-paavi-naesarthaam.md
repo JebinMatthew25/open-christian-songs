@@ -14,6 +14,8 @@ notes:
   - "Public domain: printed without a writer's name in the old Gnaanappaattu hymn books of 1861 and 1898 (per the church app's list)."
   - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
   - "Paamaalai heads it: \"Jesus nimmt die Sunder an / Bavarian 100\" (the original hymn, then its tune), metre 7, 8, 7, 8, 7, 7."
+  - Paamaalai 332 prints "தாறார், அது நிச்சயம்;" where we have "ஈவார், அது நிச்சயம்;".
+  - Paamaalai 332 prints "சாவு ஆதாயமுமாம்;" where we have "சாவிப்போ தாதாயமாம்;".
 sources:
   - csi-devakottai-church-app:P332
 ---

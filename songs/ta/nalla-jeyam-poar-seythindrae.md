@@ -3,8 +3,6 @@ spec: 1
 id: OCS-02829
 title: நல்ல ஜெயம், போர் செய்தின்றே
 title_rom: Nalla Jeyam Poar Seythindrae
-books:
-  - Paamaalai / 129
 topics:
   - hymns
   - easter

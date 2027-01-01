@@ -14,6 +14,10 @@ notes:
   - "Public domain: printed without a writer's name in the old Gnaanappaattu hymn books of 1861 and 1898 (per the church app's list)."
   - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
   - "Paamaalai heads it: \"Sei Lob und Ehr dem hochsten Gut / Bavarian 47\" (the original hymn, then its tune), metre 8, 7, 8, 7, 8, 8, 7."
+  - Paamaalai 11 prints "யாவற்றையும் நன்றாகச்" where we have "அனைத்தையும் நன்றாகச்".
+  - Paamaalai 11 prints "சேனைத் திரள்கள் போற்றுது;" where we have "சேனையும் போற்றுகின்றது;".
+  - Paamaalai 11 prints "கர்த்தா கர்த்தாவே ஆண்டவர்;" where we have "கர்த்தர் கர்த்தாவே ஆண்டவர்,".
+  - Paamaalai 11 prints "யாவற்றையும் நன்றாக்கினார்;" where we have "அனைத்தையும் நன்றாக்கினார்.".
 sources:
   - csi-devakottai-church-app:P11
 ---

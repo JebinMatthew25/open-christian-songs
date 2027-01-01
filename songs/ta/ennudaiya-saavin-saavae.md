@@ -14,6 +14,10 @@ notes:
   - "Public domain: printed without a writer's name in the old Gnaanappaattu hymn books of 1861 and 1898 (per the church app's list)."
   - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
   - "Paamaalai heads it: \"Jesus meines Lebens Leben / Bavarian 97\" (the original hymn, then its tune), metre 8, 7, 8, 7, 8, 8, 7, 7."
+  - Paamaalai 105 prints "என் உயிரின் ஜீவனே," where we have "என் உயிரின் உயிரே,".
+  - Paamaalai 105 prints "தெய்வ கோபத் தீயிலே" where we have "தேவ கோபத் தீயிலே".
+  - Paamaalai 105 prints "பாய்ந்து, மா அவஸ்தையாக" where we have "பாய்ந்து, மா அவதியாகப்".
+  - Paamaalai 105 prints "ஜீவன் போகுமளவாக" where we have "உயிர் போகுமளவாகப்".
 sources:
   - csi-devakottai-church-app:P105
 ---
@@ -145,8 +149,8 @@ sources:
 ~ Yaesuvae, Sanggeerththanam.
 
 ### v8
-இயேசுவே நிர் சாந்தமாக
-~ Yaesuvae Nir Saanthamaaga
+இயேசுவே, நீர் சாந்தமாக
+~ Yaesuvae, Neer Saanthamaaga
 உள்ளேயும் புறம்பேயும்
 ~ Ullaeyum Purambaeyum
 உயிர் போகுமளவாகப்

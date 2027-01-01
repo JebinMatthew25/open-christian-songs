@@ -37,8 +37,8 @@ artists:
 ~ Angae vellai angi tharithu-kolvaen
 
 ### v4
-என்னை சுத்தமாகக் காருமே இயேசுவே
-~ Ennai suththamaaga kaarumae Yaesuvae
+என்னைச் சுத்தமாகக் காருமே இயேசுவே
+~ Ennaich Suththamaagak Kaarumae Yaesuvae
 தினம் வழி காட்டும் தெய்வ ஆவியே
 ~ Thinam vazhli kaatum theiva aaviyae
 

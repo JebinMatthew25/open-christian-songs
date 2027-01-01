@@ -59,8 +59,8 @@ sources:
 ~ Neer Ennai Umathaadaay
 அறியும் மேய்ப்பரே;
 ~ Ariyum Maeypparae;
-முன் ஜீவன் ஊறும் ஆறாய்
-~ Mun Jeevan Oorum Aaraay
+உம் ஜீவன் ஊறும் ஆறாய்
+~ Um Jeevan Oorum Aaraay
 என் தாகம் தீர்த்தீரே;
 ~ En Thaagam Theerththeerae;
 நீர் என்னைப் போதிப்பிக்க

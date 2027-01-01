@@ -63,8 +63,8 @@ sources:
 ~ Neer Paadubadumunnae
 பாடினார் யூதரும்
 ~ Paadinaar Yootharum
-உயர்த்தப்பட்ட உம்மை
-~ Uyarththappatta Ummai
+உயர்த்தப்பட்ட உம்மைத்
+~ Uyarththappatta Ummaith
 துதிப்போம் நாங்களும்.
 ~ Thuthippoam Naanggalum.
 

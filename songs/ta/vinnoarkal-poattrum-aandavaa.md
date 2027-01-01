@@ -3,8 +3,6 @@ spec: 1
 id: OCS-02854
 title: விண்ணோர்கள் போற்றும் ஆண்டவா
 title_rom: Vinnoarkal Poattrum Aandavaa
-books:
-  - Paamaalai / 256
 topics:
   - hymns
   - god-the-father
@@ -83,7 +81,7 @@ sources:
 ~ Maeloaga Niththiya Paakkiyaththai
 நான் பெற்று வாழுவேன்;
 ~ Naan Pettru Vaazhuvaen;
-உம் திவ்விய இன்ப முகத்தை
-~ Um Thivviya Inba Mugaththai
+உம் திவ்விய இன்ப முகத்தைக்
+~ Um Thivviya Inba Mugaththaik
 கண்ணுற்றுப் பூரிப்பேன்.
 ~ Kannuttrup Poorippaen.

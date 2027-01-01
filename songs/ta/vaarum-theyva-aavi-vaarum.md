@@ -14,6 +14,8 @@ notes:
   - "Public domain: printed without a writer's name in the old Gnaanappaattu hymn books of 1861 and 1898 (per the church app's list)."
   - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
   - "Paamaalai heads it: \"Komm O komm du Geist des Lebens / Sp S 19, Bavarian 62; 155\" (the original hymn, then its tune), metre 8, 7, 8, 7, 7, 7."
+  - Paamaalai 278 prints "உம்முடைய வெளிச்சமும்" where we have "உம்முடன் வெளிச்சமும்".
+  - Paamaalai 278 prints "எங்கள் நெஞ்சில் நல்ல புத்தி" where we have "எங்கள் நெஞ்சிலே நற்புத்தி".
 sources:
   - csi-devakottai-church-app:P278
 ---

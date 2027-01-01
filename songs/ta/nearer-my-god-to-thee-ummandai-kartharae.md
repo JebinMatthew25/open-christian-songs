@@ -22,7 +22,7 @@ sources:
 
 ### v1
 உம்மண்டை, கர்த்தரே, நான் சேரட்டும்;
-~ E’en though it be a cross that raiseth me,
+~ Ummandai, Karththarae, Naan Saerattum;
 சிலுவை சுமந்து நடப்பினும்,
 என் ஆவல் என்றுமே, உம்மண்டை, கர்த்தரே, நான் சேர்வதே
 

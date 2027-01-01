@@ -87,3 +87,59 @@ sources:
 ~ Athai Nenjilae
 வைப்பேன், இயேசுவே.
 ~ Vaippaen, Yaesuvae.
+
+### v6
+உம்மால் சாந்தமும்
+~ Ummaal Saanthamum
+மனத்தாழ்மையும்
+~ Manaththaazhmaiyum
+என்னிலே உண்டாவதாக;
+~ Ennilae Undaavathaaga;
+கோபமும் இடும்புஞ் சாக,
+~ Koabamum Idumbugn Saaga,
+உம்மை என்றைக்கும்
+~ Ummai Endraikkum
+நான் பின்பற்றவும்.
+~ Naan Pinbattravum.
+
+### v7
+லோக வாழ்வுக்கு
+~ Loaga Vaazhvukku
+சாயும் எனது
+~ Saayum Enathu
+மனத்தை நீர் சீர்திருத்தும்;
+~ Manaththai Neer Seerthiruththum;
+நீர் என் வாழ்வும் நீர் என் முத்தும்,
+~ Neer En Vaazhvum Neer En Muththum,
+லோகம் கேட்டுக்கு
+~ Loagam Kaettukku
+நேராய்ப் போகுது.
+~ Naeraayp Poaguthu.
+
+### v8
+கொந்தளிப்பிலே
+~ Konthalippilae
+காரும், கர்த்தரே;
+~ Kaarum, Karththarae;
+படகை அலைகள் மோதி
+~ Padagai Alaigal Moathi
+மூடும்போது, புது ஜோதி
+~ Moodumboathu, Puthu Joathi
+காணக் கையையே
+~ Kaanak Kaiyaiyae
+நீட்டும், கர்த்தரே.
+~ Neettum, Karththarae.
+
+### v9
+ஆஸ்தி ஜீவனும்
+~ Aasthi Jeevanum
+சகலத்தையும்
+~ Sagalaththaiyum
+உமக்காக நான் வெறுக்க,
+~ Umakkaaga Naan Verukka,
+தைரியம் உண்டாயிருக்க,
+~ Thairiyam Undaayirukka,
+என்னை மிகவும்
+~ Ennai Migavum
+நீர் திடத்தவும்.
+~ Neer Thidaththavum.

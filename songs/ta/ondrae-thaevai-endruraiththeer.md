@@ -14,6 +14,7 @@ notes:
   - "Public domain: printed without a writer's name in the old Gnaanappaattu hymn books of 1861 and 1898 (per the church app's list)."
   - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
   - "Paamaalai heads it: \"Mins is noth sch Herr dies Eixe / Bavarian 43\" (the original hymn, then its tune), metre 8, 7, 8, 7, 12, 12, 11, 11."
+  - Paamaalai 341 prints "என் ஆத்துமமே, உன் இக்கட்டுக்கு சாவும்" where we have "என் ஆத்துமமே, உன் இக்கட்டில் உவாவும்".
 sources:
   - csi-devakottai-church-app:P341
 ---
@@ -23,8 +24,9 @@ sources:
 ~ Ondrae Thaevai Endruraiththeer
 ஸ்வாமி, அதை நாடுவேன்;
 ~ Svaami, Athai Naaduvaen;
-என்னை உம்மண்டைக் கழைத்தீர்,
-~ Ennai Ummandaik Kazhaiththeer,
+என்னை உம்மண்டைக்கழைத்தீர்,
+மாங்கையை அரோசிப்பேன்;
+~ Ennai Ummandaikkazhaiththeer, Maanggaiyai Aroasippaen;
 நான் உலகை எத்தனை தழுவினாலும்,
 ~ Naan Ulagai Eththanai Thazhuvinaalum,
 பலதிலே மெத்த உழன்றுற்றாலும்
@@ -167,8 +169,8 @@ sources:
 ~ En Nenjai Nirappittru;
 நல்ல மேய்ச்சலின் தித்திப்பு
 ~ Nalla Maeycchalin Thiththippu
-என்னைத் திருப்தி யாக்கிற்று.
-~ Ennaith Thirupthi Yaakkittru.
+என்னைத் திருப்தியாக்கிற்று.
+~ Ennaith Thirupthiyaakkittru.
 உம்மோடே நான் ஐக்கியமாய் ஆறுதலுக்கும்
 ~ Ummoadae Naan Aikkiyamaay Aaruthalukkum
 நான் பக்தியில் உம்மைக் கண்ணோக்குவதற்கும்

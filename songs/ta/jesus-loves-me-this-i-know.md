@@ -48,28 +48,28 @@ sources:
 ### c2
 
 ### v3
-எந்தன் மீட்பர் இயேசுவே
-தாங்குவார் என் அருகே
+பெலவீனம் நோவிலும்
+~ Belaveenam noavilum
+என்றும் என்னை நேசிக்கும்
+~ Endrum ennai naesikkum
 
 ### o3
-நேசனாய் நான் மரித்தால்
-மோட்சம் சேர்ப்பார் அன்பினால்
+இயேசு தாங்கித் தேற்றுவார்
+~ Yaesu thaangi thaettruvaar
+பாதுகாக்க வருவார்
+~ Paathukaakka varuvaar
 
 ### c1
 
 ### c2
 
 ### v4
-பெலவீனம் நோவிலும்
-~ Belaveenam noavilum
-என்றும் என்னை நேசிக்கும்
-~ Endrum ennai naesikkum
+எந்தன் மீட்பர் இயேசுவே
+தாங்குவார் என் அருகே
 
 ### o4
-இயேசு தாங்கித் தேற்றுவார்
-~ Yaesu thaangi thaettruvaar
-பாதுகாக்க வருவார்
-~ Paathukaakka varuvaar
+நேசனாய் நான் மரித்தால்
+மோட்சம் சேர்ப்பார் அன்பினால்
 
 ### c1
 

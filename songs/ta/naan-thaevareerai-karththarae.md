@@ -3,8 +3,6 @@ spec: 1
 id: OCS-02853
 title: நான் தேவரீரை, கர்த்தரே
 title_rom: Naan Thaevareerai Karththarae
-books:
-  - Paamaalai / 255
 topics:
   - hymns
   - god-the-father

@@ -14,6 +14,8 @@ notes:
   - "Public domain: printed without a writer's name in the old Gnaanappaattu hymn books of 1861 and 1898 (per the church app's list)."
   - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
   - "Paamaalai heads it: \"Jesu meine Freude / Bavarian\" (the original hymn, then its tune), metre 6, 6, 5, 6, 6, 5, 7, 8, 6."
+  - Paamaalai 259 prints "உம்மை நோக்குது." where we have "ஏங்குகின்றது.".
+  - Paamaalai 259 prints "வாழ்வு குமிழிக்கும்" where we have "வாழ்வோர் குமிழிக்கும்".
 sources:
   - csi-devakottai-church-app:P259
 ---

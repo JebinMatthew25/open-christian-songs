@@ -13,6 +13,7 @@ tune: St. Anne (11, 11, 11, 11)
 notes:
   - Tamil translation of "O God, Our Help in Ages Past" (OCS-02577); the translator and the rights of this translation are unknown.
   - "Paamaalai heads it: \"O God our help in ages past / St. Anne\" (the original hymn, then its tune), metre 11, 11, 11, 11."
+  - Paamaalai 253 prints "இக்காட்டில் நற் சகாயராய்" where we have "இக்கட்டில் நற் சகாயராய்".
 sources:
   - mcruncher:2244
 ---

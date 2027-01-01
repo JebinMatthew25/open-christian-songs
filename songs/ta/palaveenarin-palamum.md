@@ -53,8 +53,8 @@ sources:
 ~ Kaayappattup Poana Naan
 உம்மண்டைக்கு வாஞ்சையாலே
 ~ Ummandaikku Vaanjaiyaalae
-ஓடிச்சேருமுன்னேதான்
-~ Oadicchaerumunnaethaan
+ஓடிச் சேருமுன்னேதான்
+~ Oadich Saerumunnaethaan
 பேய் தன் கூட்டத்துடனேயும்
 ~ Paey Than Koottaththudanaeyum
 என்னில் மீளவும் அம்பெய்யும்

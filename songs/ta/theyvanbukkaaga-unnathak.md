@@ -14,6 +14,8 @@ notes:
   - "Public domain: printed without a writer's name in the old Gnaanappaattu hymn books of 1861 and 1898 (per the church app's list)."
   - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
   - "Paamaalai heads it: \"Allein Gott in der Hoh sei Ehr / Bavarian 8\" (the original hymn, then its tune), metre 8, 7, 8, 7, 8, 8, 7."
+  - Paamaalai 141 prints "அருள் மகா திரட்சி;" where we have "அது மகா திரட்சி".
+  - Paamaalai 141 prints "மானிடர்மேல் பிரியமும்" where we have "நரர்கள் மேல் பிரியமும்".
 sources:
   - csi-devakottai-church-app:P141
 ---
@@ -23,8 +25,8 @@ sources:
 ~ Theyvanbukkaaga Unnathak
 கர்த்தாவுக்குப் புகழ்ச்சி;
 ~ Karththaavukkup Pugazhcchi;
-ஏன், பாவக்கேட்டை நீக்கின
-~ Aen, Paavakkaettai Neekkina
+என் பாவக்கேட்டை நீக்கின
+~ En Paavakkaettai Neekkina
 அது மகா திரட்சி
 ~ Athu Magaa Thiratsi
 மெய்ச் சமாதானம் என்றைக்கும்
@@ -71,12 +73,12 @@ sources:
 ~ Meyyaagath Thaettrum Unnatha
 தெய்வாவி, நீர் அன்பாக
 ~ Theyvaavi, Neer Anbaaga
-இறங்கி, கிறிஸ்து தாமுற்றணியில்
-~ Iranggi, Kiristhu Thaamuttraniyil
+இறங்கி, கிறிஸ்து தம்முட
+~ Iranggi, Kiristhu Thammuda
 சாவால் பிரியமாக
 ~ Saavaal Piriyamaaga
-மீட்டோரைச் சாத்தான் கண்
-~ Meettoaraich Saaththaan Kan
+மீட்டோரைச் சாத்தான் கண்ணியில்
+~ Meettoaraich Saaththaan Kanniyil
 விழாதே காத்து, துன்பத்தில்
 ~ Vizhaathae Kaaththu, Thunbaththil
 ஜெயிக்கப்பண்ணும், ஆமேன்.

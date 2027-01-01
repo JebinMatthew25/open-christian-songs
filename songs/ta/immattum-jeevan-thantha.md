@@ -63,8 +63,8 @@ sources:
 ~ Thinamum Navamaana
 அன்பாய் நீர் செய்ததான
 ~ Anbaay Neer Seythathaana
-அநுக்ரகத்துக்காக
-~ Anukragaththukkaaga
+அநுக்ரகத்துக்காகத்
+~ Anukragaththukkaagath
 துதி உண்டாவதாக.
 ~ Thuthi Undaavathaaga.
 

@@ -47,8 +47,8 @@ sources:
 ~ Pithaavai Ivarae
 ஒப்புரவாக்கினார்,
 ~ Oppuravaakkinaar,
-இவர்நிமித்தமே
-~ Ivarnimiththamae
+இவர் நிமித்தமே
+~ Ivar Nimiththamae
 பிதா இரங்கினார்.
 ~ Pithaa Irangginaar.
 
@@ -65,8 +65,8 @@ sources:
 ~ Un Suya Puththiyai
 நீ பின்பற்றாதே போ,
 ~ Nee Pinbattraathae Poa,
-வழிகாட்டுபவர்
-~ Vazhigaattubavar
+வழியைக் காட்டுபவர்
+~ Vazhiyaik Kaattubavar
 தெய்வாவி அல்லவோ.
 ~ Theyvaavi Allavoa.
 
@@ -77,8 +77,8 @@ sources:
 ~ Anaegap Paavaththaalae
 திகைத்திருக்கிற
 ~ Thigaiththirukkira
-நான் வேட்டைக் காரராலே
-~ Naan Vaettaik Kaararaalae
+நான் வேட்டைக்காரராலே
+~ Naan Vaettaikkaararaalae
 துரத்தப்பட்டதாம்
 ~ Thuraththappattathaam
 மான் போல் தவிக்கிறேன்;

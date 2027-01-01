@@ -26,8 +26,8 @@ sources:
 ~ Thammil Vaazhnthu Jeevikka,
 என்றும் தம்மோடிருக்க
 ~ Endrum Thammoadirukka
-ஆசைப்பட்டோர் உங்களை
-~ Aasaippattoar Unggalai
+ஆசைப்பட்டோர் உங்களைப்
+~ Aasaippattoar Unggalaip
 பார்த்து, “என் சிநேகத்தை
 ~ Paarththu, “En Sinaegaththai
 தள்ளிவிட்டு நிற்பதார்?

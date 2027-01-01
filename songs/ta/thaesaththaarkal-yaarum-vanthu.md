@@ -13,6 +13,7 @@ notes:
   - "Public domain: printed without a writer's name in the old Gnaanappaattu hymn books of 1861 and 1898 (per the church app's list)."
   - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
   - "Paamaalai heads it: \"St. Thomas\" (original hymn or tune), metre 8, 7, 8, 7, 4, 7."
+  - Paamaalai 211 prints "வாக்கை நிறைவேற்றுமேன்." where we have "வாக்கை நிறைவேற்றுமே".
 sources:
   - csi-devakottai-church-app:P211
 ---
@@ -52,8 +53,8 @@ sources:
 ~ Poagum Poathagarkalai
 நீர் பலப்படுத்தி, நல்ல
 ~ Neer Palappaduththi, Nalla
-பத்தி தந்து, நேசத்தை ஆவியாலே
-~ Paththi Thanthu, Naesaththai Aaviyaalae
+புத்தி தந்து, நேசத்தை ஆவியாலே
+~ Puththi Thanthu, Naesaththai Aaviyaalae
 ஊழியர்க்கு ஈந்திடும்
 ~ Oozhiyarkku Eenthidum
 

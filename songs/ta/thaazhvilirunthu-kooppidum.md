@@ -3,8 +3,6 @@ spec: 1
 id: OCS-02865
 title: தாழ்விலிருந்து கூப்பிடும்
 title_rom: Thaazhvilirunthu Kooppidum
-books:
-  - Paamaalai / 289
 topics:
   - hymns
   - repentance

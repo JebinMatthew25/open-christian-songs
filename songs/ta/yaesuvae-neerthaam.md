@@ -23,8 +23,8 @@ sources:
 ~ Yaesuvae Neerthaam
 ஜீவ நாள் எல்லாம்
 ~ Jeeva Naal Ellaam
-மோட்சத்துக்கு சேருமட்டும்
-~ Moatsaththukku Saerumattum
+மோட்சத்துக்குச் சேருமட்டும்
+~ Moatsaththukkuch Saerumattum
 கைதந்தெங்களை நடத்தும்!
 ~ Kaithanthenggalai Nadaththum!
 நீர் முன்னாலே போம்,

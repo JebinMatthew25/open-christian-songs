@@ -10,6 +10,8 @@ topics:
 tune: St. Alphege, Matrimony (7, 6, 7, 6)
 notes:
   - "Paamaalai heads it: \"The Voice that breathed o'er Eden / St. Alphege, Matrimony\" (the original hymn, then its tune), metre 7, 6, 7, 6."
+  - Paamaalai 216 prints "கொடுத்த பிதாவே," where we have "அளித்த தந்தையே".
+  - Paamaalai 216 prints "இவர் இரு கையும்" where we have "இவர் இருவரையும்".
 sources:
   - mcruncher:1880
 ---
@@ -39,8 +41,8 @@ sources:
 ~ Mummurai vaazhthundaam
 
 ### v3
-ஆதாமுக்கு ஏவாளை
-~ Aathaamukku aevaalai
+ஆதாமுக்கு ஏவாளைக்
+~ Aathaamukku Aevaalaik
 அளித்த தந்தையே
 ~ Alitha thanthaiyae
 
@@ -73,3 +75,23 @@ sources:
 ~ Sabaiyaam manaiyaalai
 ஜோடிக்கும் ஆவியே
 ~ Joadikkum aaviyae
+
+### v6
+நீரும் இந்நேரம் வந்து
+~ Neerum Innaeram Vanthu
+இவ்விரு பேரையும்
+~ Ivviru Paeraiyum
+இணைத்து, அன்பாய் வாழ்த்தி
+~ Inaiththu, Anbaay Vaazhththi
+மெய்பாக்கியம் ஈந்திடும்.
+~ Meypaakkiyam Eenthidum.
+
+### v7
+கிறிஸ்துவின் பாரியோடே
+~ Kiristhuvin Paariyoadae
+எழும்பும் வரைக்கும்
+~ Ezhumbum Varaikkum
+எத்தீங்கில் நின்றும் காத்து,
+~ Eththeenggil Nindrum Kaaththu,
+பேர் வாழ்வு ஈந்திடும்.
+~ Paer Vaazhvu Eenthidum.

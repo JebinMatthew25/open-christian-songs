@@ -14,6 +14,8 @@ notes:
   - "Public domain: printed without a writer's name in the old Gnaanappaattu hymn books of 1861 and 1898 (per the church app's list)."
   - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
   - "Paamaalai heads it: \"Zeuch uns nach dir so laufen wir / Bavarian 2\" (the original hymn, then its tune), metre 4, 4, 7 D."
+  - Paamaalai 133 prints "ஆகா தலம்," where we have "ஆகா இடம்".
+  - Paamaalai 133 prints "தலம் பரம்;" where we have "இடம் பரம்;".
 sources:
   - csi-devakottai-church-app:P133
 ---

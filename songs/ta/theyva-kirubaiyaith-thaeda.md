@@ -14,6 +14,9 @@ notes:
   - "Public domain: printed without a writer's name in the old Gnaanappaattu hymn books of 1861 and 1898 (per the church app's list)."
   - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
   - "Paamaalai heads it: \"Ringe recht wenn Gottes Gnade / St. Oswald. Bavarian 147\" (the original hymn, then its tune), metre 8, 7, 8, 7."
+  - Paamaalai 383 prints "ஜீவ வழியோ நெருக்கம்," where we have "ஜீவனின் வழி நெருக்கம்,".
+  - Paamaalai 383 prints "மோசங்கள் இருக்குமே;" where we have "மோசங்கள் பல உண்டு;".
+  - Paamaalai 383 prints "உன் ரட்சிப்பைக் காப்பாயே." where we have "உன் ரட்சிப்பைக் காத்திடு.".
 sources:
   - csi-devakottai-church-app:P383
 ---

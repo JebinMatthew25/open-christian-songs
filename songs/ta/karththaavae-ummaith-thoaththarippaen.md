@@ -14,6 +14,8 @@ notes:
   - "Public domain: printed without a writer's name in the old Gnaanappaattu hymn books of 1861 and 1898 (per the church app's list)."
   - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
   - "Paamaalai heads it: \"Dir Dir Jehovah will ich singen / Bavarian 40\" (the original hymn, then its tune), metre 9, 10, 9, 10, 10, 10.."
+  - Paamaalai 371 prints "இத்தயவை என்மேலே வைப்பீர்," where we have "இத்தயவை என் மேலே வையும்,".
+  - Paamaalai 371 prints "அப்போது நேர்த்தியாய் இசையும்," where we have "அப்போது இன்பமாய் இசையும்,".
 sources:
   - csi-devakottai-church-app:P371
 ---
@@ -85,8 +87,8 @@ sources:
 ~ Naan Umakkaerka Vaendinatharkae
 என் பரம பிதாவாம் தேவரீர்,
 ~ En Parama Pithaavaam Thaevareer,
-" ஆம், செய்வோம்," என்றுத்தாரஞ் சொல்லுவீர்.
-~ " Aam, Seyvoam," Endruththaaragn Solluveer.
+"ஆம், செய்வோம்," என்றுத்தாரஞ் சொல்லுவீர்.
+~ "Aam, Seyvoam," Endruththaaragn Solluveer.
 
 ### v6
 நான் அவர் ஏவக்கேட்கும் யாவும்

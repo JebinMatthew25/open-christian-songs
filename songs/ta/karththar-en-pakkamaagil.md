@@ -45,8 +45,8 @@ sources:
 ~ Athaalae Pakthar Yaarum
 திடன் கொள்வார்களே
 ~ Thidan Kolvaarkalae
-நான் ஏழை பலவீனன்
-~ Naan Aezhai Palaveenan
+நான் ஏழைப் பலவீனன்
+~ Naan Aezhaip Palaveenan
 வியாதிப்பட்டோனே
 ~ Viyaathippattoanae
 அவரில் சொஸ்தம் ஜீவன்

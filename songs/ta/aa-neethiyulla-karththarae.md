@@ -3,8 +3,6 @@ spec: 1
 id: OCS-02850
 title: ஆ, நீதியுள்ள கர்த்தரே
 title_rom: Aa Neethiyulla Karththarae
-books:
-  - Paamaalai / 231
 topics:
   - hymns
   - drought-famine

@@ -3,8 +3,6 @@ spec: 1
 id: OCS-02820
 title: என் மனமே
 title_rom: En Manamae
-books:
-  - Paamaalai / 104
 topics:
   - hymns
   - passion-week

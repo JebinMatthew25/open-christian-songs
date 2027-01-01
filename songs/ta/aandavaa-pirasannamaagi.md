@@ -83,8 +83,8 @@ artists:
 ~ Yaesuvae! kadaatchiiyum
 
 ### o4
-பெந்தே கொஸ்தின் திவ்விய ஈவை
-~ Penthe kosthin thivviya eevai
+பெந்தே கோஸ்தின் திவ்விய ஈவை
+~ Penthae Koasthin Thivviya Eevai
 தந்து ஆசீர்வதியும்
 ~ Thanthu aasirvathiyum
 

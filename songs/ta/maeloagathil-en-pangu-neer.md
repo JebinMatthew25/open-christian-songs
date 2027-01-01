@@ -17,9 +17,9 @@ sources:
 
 ### v1
 மேலோகத்தில் என் பங்கு நீர் கிறிஸ்துவே! கிறிஸ்துவே!
-~ Maeloegathil en pangu neer Yaesuvae!Kiristhuvae!
+~ Maeloagaththil en pangu neer Kiristhuvae! Kiristhuvae!
 மேலான நன்மை தேவரீர் கிறிஸ்துவே! கிறிஸ்துவே!
-~ Maelaana namai thaevareer Kiristhuvae! Kiristhuvae!
+~ Maelaana nanmai thaevareer Kiristhuvae! Kiristhuvae!
 
 ### o1
 நீர் பாரில் ரத்தம் சிந்தினீர் பேரன்பைக் காட்டி மரித்தீர்
@@ -46,8 +46,8 @@ sources:
 ~ Seeraaga kaathu aaluveer Kiristhuvae! Kiristhuvae!
 
 ### o3
-பொன் வெள்ளி ஆஸ்தி போயினும் துன்புற்று பாடுபடினும்
-~ Pon velli aasthi poayinum thunbutru paadu-padinum
+பொன் வெள்ளி ஆஸ்தி போயினும் துன்புற்றுப் பாடுபடினும்
+~ Pon Velli Aasthi Poayinum Thunbuttrup Paadubadinum
 என் விசுவாசம் நிலைக்கும் கிறிஸ்துவே! கிறிஸ்துவே!
 ~ En visuvaasam nilaikkum Kiristhuvae! Kiristhuvae!
 

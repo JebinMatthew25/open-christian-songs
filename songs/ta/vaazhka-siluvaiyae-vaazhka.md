@@ -53,8 +53,8 @@ sources:
 ~ Siluvai Sumanthoaraaga
 அவரைப் பின்பற்றுவோம்;
 ~ Avaraip Pinbattruvoam;
-தீரங்கொண்டு வீரராக
-~ Theeranggondu Veeraraaga
+தீரங்கொண்டு வீரராகத்
+~ Theeranggondu Veeraraagath
 துன்பம் நிந்தை சகிப்போம்.
 ~ Thunbam Ninthai Sagippoam.
 

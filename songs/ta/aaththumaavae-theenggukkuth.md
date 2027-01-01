@@ -14,6 +14,11 @@ notes:
   - "Public domain: printed without a writer's name in the old Gnaanappaattu hymn books of 1861 and 1898 (per the church app's list)."
   - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
   - "Paamaalai heads it: \"Mache dich mein Geist bereit / Bavarian 154\" (the original hymn, then its tune), metre 7, 6, 7, 6, 3, 3, 6, 6."
+  - Paamaalai 378 prints "அப்புறம் பிசாசினி" where we have "என்றாலும் பிசாசினி".
+  - Paamaalai 378 prints "சுய நெஞ்சும் துரோகியே," where we have "சுய நெஞ்சுத் த்ரோகியே,".
+  - Paamaalai 378 prints "யோசித்து," where we have "மெத்தவும்,".
+  - Paamaalai 378 prints "உப்புது;" where we have "சீர் கெடும்;".
+  - Paamaalai 378 prints "தெய்வ மைந்தன் நாமத்தில்" where we have "தேவ மைந்தன் நாமத்தில்".
 sources:
   - csi-devakottai-church-app:P378
 ---

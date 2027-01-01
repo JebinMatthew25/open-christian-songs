@@ -3,8 +3,6 @@ spec: 1
 id: OCS-02823
 title: மரிக்குங் கிறிஸ்தின் ஆவியும்
 title_rom: Marikkung Kiristhin Aaviyum
-books:
-  - Paamaalai / 109
 topics:
   - hymns
   - passion-week

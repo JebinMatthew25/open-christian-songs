@@ -20,8 +20,8 @@ sources:
 ### v1
 மா வாதைப்பட்ட இயேசுவே
 ~ Maa Vaathaippatta Yaesuvae
-அன்பின் சொருபம் நீர்
-~ Anbin Sorubam Neer
+அன்பின் சொரூபம் நீர்
+~ Anbin Soroobam Neer
 நிறைந்த உந்தன் அன்பிலே
 ~ Niraintha Unthan Anbilae
 நான் மூழ்க அருள்வீர்
@@ -58,8 +58,8 @@ sources:
 ~ Unarththak Kadaveer
 
 ### v5
-தூராசை நீங்கத்தக்கதாய்
-~ Thooraasai Neenggaththakkathaay
+துராசை நீங்கத்தக்கதாய்
+~ Thuraasai Neenggaththakkathaay
 தெய்வன்பை ஊற்றிடும்
 ~ Theyvanbai Oottridum
 கற்போன்ற நெஞ்சை மெழுகாய்

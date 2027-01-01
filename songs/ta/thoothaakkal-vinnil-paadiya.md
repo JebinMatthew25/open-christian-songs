@@ -14,6 +14,8 @@ notes:
   - "Public domain: printed without a writer's name in the old Gnaanappaattu hymn books of 1861 and 1898 (per the church app's list)."
   - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
   - "Paamaalai heads it: \"Nun danket all und bringet Ehr / Bavarian 126\" (the original hymn, then its tune), metre C.M.."
+  - Paamaalai 389 prints "மா செயல்களைச் செய்கிற" where we have "மா செய்கைகளைச் செய்கிற".
+  - Paamaalai 389 prints "நாம் சாகுமட்டுக்கும், கர்த்தா" where we have "நாம் சாகுமட்டுக்கும் கர்த்தர்".
 sources:
   - csi-devakottai-church-app:P389
 ---
@@ -49,20 +51,20 @@ sources:
 ~ Karaththaal Neekkinaar
 
 ### v4
-நாம் செய்திருக்கும் பாவத்தை
-~ Naam Seythirukkum Paavaththai
+நாம் செய்திருக்கும் பாவத்தைப்
+~ Naam Seythirukkum Paavaththaip
 பாராதிருக்கிறார்
 ~ Paaraathirukkiraar
-தெய்வீக ஆக்கினைகள் அன்பாய்
-~ Theyveega Aakkinaigal Anbaay
+தெய்வீக ஆக்கினைகளை அன்பாய்
+~ Theyveega Aakkinaigalai Anbaay
 அகற்றினார்
 ~ Agattrinaar
 
 ### v5
 இனியும் நாம் மகிழ்ச்சியாய்
 ~ Iniyum Naam Magizhcchiyaay
-இருக்க சகல
-~ Irukka Sagala
+இருக்கச் சகல
+~ Irukkach Sagala
 தீங்கையும் அவர் தயவாய்
 ~ Theenggaiyum Avar Thayavaay
 விலக்கியருள

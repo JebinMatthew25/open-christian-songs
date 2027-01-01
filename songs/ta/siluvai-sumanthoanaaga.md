@@ -12,6 +12,8 @@ youtube:
   - https://www.youtube.com/watch?v=y7Bmrq42F14
 notes:
   - "Paamaalai heads it: \"Jesus I my cross have taken\" (original hymn or tune), metre 8, 7, 8, 7 D.."
+  - Paamaalai 311 prints "இயேசு உம்மைப் பற்றுவேன்;" where we have "இயேசு உம்மைப் பின்பற்றுவேன்".
+  - Paamaalai 311 prints "உம்மை வெல்ல மீட்பர் என்று" where we have "உம்மை வல்ல மீட்பர் என்று".
 sources:
   - mcruncher:2060
 ---
@@ -67,8 +69,8 @@ sources:
 ~ Ini maenmai tharuveer
 
 ### o3
-உமதன்பு என்னைத் தேற்ற
-~ Umathanbu ennai thaettra
+உமதன்பு என்னைத் தேற்றத்
+~ Umathanbu Ennaith Thaettrath
 துக்கம் பயமில்லையே
 ~ Thukkam payamillaiyae
 நாதா உம் பிரசன்னம் நீங்க
