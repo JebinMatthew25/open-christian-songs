@@ -3,6 +3,7 @@ spec: 1
 id: OCS-03163
 title: யுத்தம் செய்வோம், வாரும்
 title_rom: Yuththam Seyvoam Vaarum
+translation_of: OCS-01141
 books:
   - Paamaalai / 384
 topics:

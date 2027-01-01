@@ -3,6 +3,7 @@ spec: 1
 id: OCS-02819
 title: என் அருள் நாதா இயேசுவே
 title_rom: En Arul Naathaa Yaesuvae
+translation_of: OCS-01307
 books:
   - Paamaalai / 103
 topics:

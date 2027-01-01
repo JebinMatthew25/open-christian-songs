@@ -3,6 +3,7 @@ spec: 1
 id: OCS-02937
 title: என்னோடிரும், மா நேச கர்த்தரே
 title_rom: Ennoadirum Maa Naesa Karththarae
+translation_of: OCS-01142
 books:
   - Paamaalai / 36
 topics:

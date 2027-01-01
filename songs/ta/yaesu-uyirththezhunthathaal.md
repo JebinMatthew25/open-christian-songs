@@ -3,6 +3,7 @@ spec: 1
 id: OCS-02827
 title: இயேசு உயிர்த்தெழுந்ததால்
 title_rom: Yaesu Uyirththezhunthathaal
+translation_of: OCS-01102
 books:
   - Paamaalai / 125
 topics:

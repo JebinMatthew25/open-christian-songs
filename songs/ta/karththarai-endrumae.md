@@ -3,6 +3,7 @@ spec: 1
 id: OCS-03161
 title: கர்த்தரை என்றுமே
 title_rom: Karththarai Endrumae
+translation_of: OCS-01081
 books:
   - Paamaalai / 380
 topics:

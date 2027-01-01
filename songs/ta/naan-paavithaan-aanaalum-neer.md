@@ -3,6 +3,7 @@ spec: 1
 id: OCS-03113
 title: நான் பாவிதான், – ஆனாலும் நீர்
 title_rom: Naan Paavithaan  Aanaalum Neer
+translation_of: OCS-01109
 books:
   - Paamaalai / 292
 topics:

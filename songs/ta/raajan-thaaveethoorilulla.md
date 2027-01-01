@@ -3,6 +3,7 @@ spec: 1
 id: OCS-02809
 title: ராஜன் தாவீதூரிலுள்ள
 title_rom: Raajan Thaaveethoorilulla
+translation_of: OCS-01140
 books:
   - Paamaalai / 73
 topics:

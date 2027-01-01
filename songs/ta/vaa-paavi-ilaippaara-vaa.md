@@ -3,6 +3,7 @@ spec: 1
 id: OCS-03109
 title: "\"வா, பாவி, இளைப்பாற வா"
 title_rom: Vaa Paavi Ilaippaara Vaa
+translation_of: OCS-01091
 books:
   - Paamaalai / 284
 topics:

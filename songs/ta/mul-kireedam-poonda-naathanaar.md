@@ -3,6 +3,7 @@ spec: 1
 id: OCS-03099
 title: முள் கிரீடம் பூண்ட நாதனார்
 title_rom: Mul Kireedam Poonda Naathanaar
+translation_of: OCS-01288
 books:
   - Paamaalai / 270
 topics:

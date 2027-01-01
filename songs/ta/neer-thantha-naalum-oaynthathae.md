@@ -3,6 +3,7 @@ spec: 1
 id: OCS-02939
 title: நீர் தந்த நாளும் ஓய்ந்ததே
 title_rom: Neer Thantha Naalum Oaynthathae
+translation_of: OCS-01285
 books:
   - Paamaalai / 38
 topics:

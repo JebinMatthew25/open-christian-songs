@@ -3,6 +3,7 @@ spec: 1
 id: OCS-03095
 title: என் மேய்ப்பர் இயேசு கிறிஸ்துதான்
 title_rom: En Maeyppar Yaesu Kiristhuthaan
+translation_of: OCS-01289
 books:
   - Paamaalai / 262
 topics:

@@ -3,6 +3,7 @@ spec: 1
 id: OCS-03157
 title: நிரப்பும் என்னைத் துதியால்
 title_rom: Nirappum Ennaith Thuthiyaal
+translation_of: OCS-01059
 books:
   - Paamaalai / 374
 topics:

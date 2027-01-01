@@ -3,6 +3,7 @@ spec: 1
 id: OCS-02924
 title: கர்த்தாவே மாந்தர் தந்தையே
 title_rom: Karththaavae Maanthar Thanthaiyae
+translation_of: OCS-01056
 books:
   - Paamaalai / 20
 topics:

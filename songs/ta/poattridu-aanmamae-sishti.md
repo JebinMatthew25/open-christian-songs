@@ -3,6 +3,7 @@ spec: 1
 id: OCS-02918
 title: போற்றிடு ஆன்மமே சிஷ்டி
 title_rom: Poattridu Aanmamae Sishti
+translation_of: OCS-01274
 books:
   - Paamaalai / 10
 topics:

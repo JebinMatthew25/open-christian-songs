@@ -3,6 +3,7 @@ spec: 1
 id: OCS-02919
 title: முன்னோரின் தெய்வமாம்
 title_rom: Munnoarin Theyvamaam
+translation_of: OCS-01287
 books:
   - Paamaalai / 12
 topics:

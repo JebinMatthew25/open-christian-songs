@@ -3,6 +3,7 @@ spec: 1
 id: OCS-03057
 title: கர்த்தர் தம் கிரியை செய்கிறார்
 title_rom: Karththar Tham Kiriyai Seykiraar
+translation_of: OCS-01068
 books:
   - Paamaalai / 205
 topics:

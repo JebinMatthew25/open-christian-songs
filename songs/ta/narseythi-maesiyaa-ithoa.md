@@ -3,6 +3,7 @@ spec: 1
 id: OCS-02950
 title: நற்செய்தி! மேசியா இதோ!
 title_rom: Narseythi Maesiyaa Ithoa
+translation_of: OCS-01076
 books:
   - Paamaalai / 51
 topics:

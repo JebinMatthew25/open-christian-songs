@@ -3,6 +3,7 @@ spec: 1
 id: OCS-03061
 title: பகலோன் கதிர்போலுமே
 title_rom: Pagaloan Kathirpoalumae
+translation_of: OCS-01104
 books:
   - Paamaalai / 212
 topics:

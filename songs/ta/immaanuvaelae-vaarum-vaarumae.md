@@ -3,6 +3,7 @@ spec: 1
 id: OCS-02947
 title: இம்மானுவேலே வாரும், வாருமே
 title_rom: Immaanuvaelae Vaarum Vaarumae
+translation_of: OCS-01132
 books:
   - Paamaalai / 46
 topics:

@@ -3,6 +3,7 @@ spec: 1
 id: OCS-02926
 title: தொழுவோம் பரனை தூயச் சிறப்புடன்
 title_rom: Thozhuvoam Paranai Thooyach Sirappudan
+translation_of: OCS-01269
 books:
   - Paamaalai / 23
 topics:

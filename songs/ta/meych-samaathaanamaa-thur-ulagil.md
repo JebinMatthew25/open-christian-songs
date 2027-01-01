@@ -3,6 +3,7 @@ spec: 1
 id: OCS-03148
 title: மெய்ச் சமாதானமா துர் உலகில்?
 title_rom: Meych Samaathaanamaa Thur Ulagil
+translation_of: OCS-01271
 books:
   - Paamaalai / 358
 topics:

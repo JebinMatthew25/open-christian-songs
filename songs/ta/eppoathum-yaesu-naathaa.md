@@ -3,6 +3,7 @@ spec: 1
 id: OCS-03040
 title: எப்போதும், இயேசு நாதா
 title_rom: Eppoathum Yaesu Naathaa
+translation_of: OCS-01137
 books:
   - Paamaalai / 183
 topics:

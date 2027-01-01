@@ -3,6 +3,7 @@ spec: 1
 id: OCS-03096
 title: நல் மீட்பர் இயேசு நாமமே
 title_rom: Nal Meetpar Yaesu Naamamae
+translation_of: OCS-01088
 books:
   - Paamaalai / 264
 topics:

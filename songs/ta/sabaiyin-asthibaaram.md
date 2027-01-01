@@ -3,6 +3,7 @@ spec: 1
 id: OCS-03032
 title: சபையின் அஸ்திபாரம்
 title_rom: Sabaiyin Asthibaaram
+translation_of: OCS-01284
 books:
   - Paamaalai / 172
 topics:

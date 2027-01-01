@@ -3,6 +3,7 @@ spec: 1
 id: OCS-03085
 title: நேர்த்தியானதனைத்தும்
 title_rom: Naerththiyaanathanaiththum
+translation_of: OCS-01147
 books:
   - Paamaalai / 243
 topics:

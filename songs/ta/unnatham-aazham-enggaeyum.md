@@ -3,6 +3,7 @@ spec: 1
 id: OCS-02914
 title: உன்னதம், ஆழம், எங்கேயும்
 title_rom: Unnatham Aazham Enggaeyum
+translation_of: OCS-01275
 books:
   - Paamaalai / 3
 topics:

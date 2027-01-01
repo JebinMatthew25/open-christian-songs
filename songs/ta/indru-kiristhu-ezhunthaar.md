@@ -3,6 +3,7 @@ spec: 1
 id: OCS-02828
 title: இன்று கிறிஸ்து எழுந்தார்
 title_rom: Indru Kiristhu Ezhunthaar
+translation_of: OCS-01101
 books:
   - Paamaalai / 126
 topics:

@@ -3,6 +3,7 @@ spec: 1
 id: OCS-03149
 title: அன்பே விடாமல் சேர்த்துக் கொண்டீர்
 title_rom: Anbae Vidaamal Saerththuk Kondeer
+translation_of: OCS-01139
 books:
   - Paamaalai / 359
 topics:

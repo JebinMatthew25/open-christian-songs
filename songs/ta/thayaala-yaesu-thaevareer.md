@@ -3,6 +3,7 @@ spec: 1
 id: OCS-02815
 title: தயாள இயேசு தேவரீர்
 title_rom: Thayaala Yaesu Thaevareer
+translation_of: OCS-01277
 books:
   - Paamaalai / 94
 topics:

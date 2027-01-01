@@ -3,6 +3,7 @@ spec: 1
 id: OCS-02961
 title: "'மெய் பக்தரே', நீர் விழித்தெழும்பும்"
 title_rom: Mey Paktharae Neer Vizhiththezhumbum
+translation_of: OCS-01047
 books:
   - Paamaalai / 71
 topics:

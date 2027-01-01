@@ -3,6 +3,7 @@ spec: 1
 id: OCS-03147
 title: தெய்வ சமாதான
 title_rom: Theyva Samaathaana
+translation_of: OCS-01114
 books:
   - Paamaalai / 357
 topics:

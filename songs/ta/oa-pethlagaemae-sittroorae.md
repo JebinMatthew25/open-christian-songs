@@ -3,6 +3,7 @@ spec: 1
 id: OCS-02955
 title: ஓ பெத்லகேமே சிற்றூரே
 title_rom: Oa Pethlagaemae Sittroorae
+translation_of: OCS-01138
 books:
   - Paamaalai / 60
 topics:

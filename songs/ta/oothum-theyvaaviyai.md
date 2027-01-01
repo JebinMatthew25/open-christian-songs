@@ -3,6 +3,7 @@ spec: 1
 id: OCS-03102
 title: ஊதும், தெய்வாவியை
 title_rom: Oothum Theyvaaviyai
+translation_of: OCS-01046
 books:
   - Paamaalai / 274
 topics:

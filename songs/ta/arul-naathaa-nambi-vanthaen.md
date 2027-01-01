@@ -3,6 +3,7 @@ spec: 1
 id: OCS-03133
 title: அருள் நாதா நம்பி வந்தேன்
 title_rom: Arul Naathaa Nambi Vanthaen
+translation_of: OCS-01089
 books:
   - Paamaalai / 329
 topics:

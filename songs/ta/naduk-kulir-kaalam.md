@@ -3,6 +3,7 @@ spec: 1
 id: OCS-02957
 title: நடுக் குளிர் காலம்
 title_rom: Naduk Kulir Kaalam
+translation_of: OCS-01095
 books:
   - Paamaalai / 65
 topics:

@@ -3,6 +3,7 @@ spec: 1
 id: OCS-02969
 title: ஆ! மேசியாவே வாரும்
 title_rom: Aa Maesiyaavae Vaarum
+translation_of: OCS-01074
 books:
   - Paamaalai / 84
 topics:

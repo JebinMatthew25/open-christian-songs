@@ -3,6 +3,7 @@ spec: 1
 id: OCS-03029
 title: விஸ்வாசத்தோடு சாட்சி பகர்ந்தே
 title_rom: Visvaasaththoadu Saatsi Pagarnthae
+translation_of: OCS-01060
 books:
   - Paamaalai / 167
 topics:

@@ -3,6 +3,7 @@ spec: 1
 id: OCS-03156
 title: எந்தன் ஆத்ம நேசரே
 title_rom: Enthan Aathma Naesarae
+translation_of: OCS-01103
 books:
   - Paamaalai / 370
 topics:

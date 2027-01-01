@@ -3,6 +3,7 @@ spec: 1
 id: OCS-03035
 title: ஆதியில் இருளை
 title_rom: Aathiyil Irulai
+translation_of: OCS-01298
 books:
   - Paamaalai / 175
 topics:

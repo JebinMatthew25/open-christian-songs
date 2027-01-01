@@ -3,6 +3,7 @@ spec: 1
 id: OCS-03132
 title: வாழ்நாளில் யாது நேரிட்டும்
 title_rom: Vaazhnaalil Yaathu Naerittum
+translation_of: OCS-01299
 books:
   - Paamaalai / 327
 topics:

@@ -3,6 +3,7 @@ spec: 1
 id: OCS-03119
 title: எந்தன் ஜீவன், இயேசுவே
 title_rom: Enthan Jeevan Yaesuvae
+translation_of: OCS-01283
 books:
   - Paamaalai / 302
 topics:

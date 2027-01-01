@@ -3,6 +3,7 @@ spec: 1
 id: OCS-03092
 title: களிப்புடன் கூடுவோம்
 title_rom: Kalippudan Kooduvoam
+translation_of: OCS-01113
 books:
   - Paamaalai / 254
 topics:

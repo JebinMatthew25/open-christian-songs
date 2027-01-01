@@ -3,6 +3,7 @@ spec: 1
 id: OCS-03073
 title: வயல் உழுது தூவி
 title_rom: Vayal Uzhuthu Thoovi
+translation_of: OCS-01302
 books:
   - Paamaalai / 227
 topics:

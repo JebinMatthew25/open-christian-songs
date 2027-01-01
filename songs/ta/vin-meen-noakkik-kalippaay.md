@@ -3,6 +3,7 @@ spec: 1
 id: OCS-02972
 title: விண் மீன் நோக்கிக் களிப்பாய்
 title_rom: Vin Meen Noakkik Kalippaay
+translation_of: OCS-02266
 books:
   - Paamaalai / 87
 topics:

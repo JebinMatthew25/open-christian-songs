@@ -3,6 +3,7 @@ spec: 1
 id: OCS-03091
 title: என்றென்றும் ஜீவிப்போர் அதரிசனர்
 title_rom: Endrendrum Jeevippoar Atharisanar
+translation_of: OCS-01093
 books:
   - Paamaalai / 252
 topics:

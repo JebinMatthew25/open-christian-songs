@@ -3,6 +3,7 @@ spec: 1
 id: OCS-01435
 title: பூலோகத்தாரே யாவரும்
 title_rom: Poologatharae Yaavarum
+translation_of: OCS-01145
 books:
   - Paamaalai / 9
 topics:

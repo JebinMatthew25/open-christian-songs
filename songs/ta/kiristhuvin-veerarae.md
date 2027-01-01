@@ -3,6 +3,7 @@ spec: 1
 id: OCS-03088
 title: கிறிஸ்துவின் வீரரே
 title_rom: Kiristhuvin Veerarae
+translation_of: OCS-01282
 books:
   - Paamaalai / 247
 topics:
