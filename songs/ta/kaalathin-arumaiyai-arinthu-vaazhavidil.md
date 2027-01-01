@@ -5,6 +5,8 @@ title: காலத்தின் அருமையை அறிந்து �
 title_rom: Kaalathin Arumaiyai Arinthu Vaazhavidil
 aka:
   - என் காலம் உமது கரத்திலிருக்கிறது
+authors:
+  - S. Paramaanandham
 books:
   - Geethangalum Keerthanaigalum / 424
   - Kristhava Keerthanaigal / 129
@@ -13,8 +15,11 @@ topics:
   - invitation
 glossary:
   - தாவாத = அழியாத
+notes:
+  - "Writer அருள்திரு. சா. பரமானந்தம் (S. Paramaanandham), as printed at the end of the song in Kristhava Keerthanaigal 129 (https://archive.org/details/tamil-christian-ebook-07_202302). Public domain: died 1960 (source: research)."
 youtube:
   - https://www.youtube.com/watch?v=dg4llrSErpM
+rights: public_domain
 sources:
   - mcruncher:2472
 ---

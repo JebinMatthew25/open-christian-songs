@@ -4,10 +4,10 @@ id: OCS-03189
 title: நம்பி வந்தேனே மேசியா
 title_rom: Nambi Vanthaenae Maesiyaa
 variant_of: OCS-01535
-authors:
-  - V. Santhiyagu
 aka:
   - நம்பி வந்தேன்
+authors:
+  - Vedhanayagam Sasthiriyar
 books:
   - Kristhava Keerthanaigal / 196
 topics:
@@ -21,8 +21,8 @@ glossary:
   - காலமே = காலங்கள் தோறும்
 rights: public_domain
 notes:
-  - "Writer அருள்திரு. வே. சந்தியாகு (V. Santhiyagu), as printed at the end of the song in Kristhava Keerthanaigal (https://archive.org/details/tamil-christian-ebook-07_202302). Public domain: died 1929 (year from the church app's list; please verify)."
   - The wording Kristhava Keerthanaigal prints. many wording differences from the printed text (தம்பமே, தவிது குமர, தரிசனம், பாதுகா காலமே-உன, அவதிகள்)
+  - "Writer வேதநாயகம் சாஸ்திரியார் (Vedhanayagam Sasthiriyar), as printed at the end of the song in Kristhava Keerthanaigal 196 (https://archive.org/details/tamil-christian-ebook-07_202302). Public domain: died 1864 (source: https://en.wikipedia.org/wiki/Vedanayagam_Sastriar)."
 sources:
   - Kristhava Keerthanaigal e-book, song 196 (https://archive.org/details/tamil-christian-ebook-07_202302)
 ---

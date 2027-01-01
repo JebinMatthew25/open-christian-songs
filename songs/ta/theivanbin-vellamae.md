@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02219
 title: தெய்வன்பின் வெள்ளமே
 title_rom: Theivanbin Vellamae
+authors:
+  - Savariyaan Aesuthaasan
 books:
   - Seyalveerar Geethanggal / 238
   - Kristhava Keerthanaigal / 8
@@ -12,8 +14,11 @@ glossary:
   - செய்ய = சிவந்த
   - சோர = தீய
   - புந்தி = புத்தி
+notes:
+  - Writer சவரியான் ஏசுதாசன் (Savariyaan Aesuthaasan), as printed at the end of the song in Kristhava Keerthanaigal 8 (https://archive.org/details/tamil-christian-ebook-07_202302). Death year not known.
 youtube:
   - https://www.youtube.com/watch?v=UjKej7LghGM
+rights: unknown
 sources:
   - mcruncher:2219
 ---

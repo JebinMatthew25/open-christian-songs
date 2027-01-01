@@ -5,8 +5,6 @@ title: விசுவாசியின் காதில் பட
 title_rom: Visuvaasiyin Kaathil Pada
 aka:
   - யேசுவென்ற நாமம் இனிப்பாகுது
-authors:
-  - S. Paramaanandham
 books:
   - Geethangalum Keerthanaigalum / 423
   - Kristhava Keerthanaigal / 128
@@ -15,10 +13,10 @@ topics:
   - invitation
 glossary:
   - முசிப்பாறுதல் = களைப்பு
-rights: public_domain
+rights: unknown
 notes:
   - Kristhava Keerthanaigal 128 was number 207 in older editions.
-  - "Writer அருள்திரு. சா. பரமானந்தம் (S. Paramaanandham), as printed at the end of the song in Kristhava Keerthanaigal (https://archive.org/details/tamil-christian-ebook-07_202302). Public domain: died 1960 (year from the church app's list; please verify)."
+  - Kristhava Keerthanaigal 128 ends it with "பாளையங்கோட்டைப் பாடல்" (a Palayamkottai song) instead of a writer.
 tune: சூரியகாந்தம், ரூபக தாளம்
 youtube:
   - https://www.youtube.com/watch?v=l1RRgJu0RDg

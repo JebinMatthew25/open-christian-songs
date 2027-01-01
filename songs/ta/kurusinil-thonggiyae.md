@@ -4,16 +4,18 @@ id: OCS-02467
 title: குருசினில் தொங்கியே
 title_rom: Kurusinil Thonggiyae
 authors:
-  - P. Mikaavael
+  - S. S. Aesadiyaan
 books:
   - Geethangalum Keerthanaigalum / 155
   - Kristhava Keerthanaigal / 64
 topics:
   - keerthanaigal
   - passion-week
+rights: unknown
 notes:
   - Kristhava Keerthanaigal 64 was number 107 in older editions.
   - Writer பா. மிகாவேல் (P. Mikaavael), as printed at the end of the song in Kristhava Keerthanaigal (https://archive.org/details/tamil-christian-ebook-07_202302).
+  - Writer சு.ச. ஏசடியான் (S. S. Aesadiyaan), as printed at the end of the song in Kristhava Keerthanaigal 64 (https://archive.org/details/tamil-christian-ebook-07_202302). Death year not known.
 tune: சங்கராபரணம்
 youtube:
   - https://www.youtube.com/watch?v=lYuC5SHp67o

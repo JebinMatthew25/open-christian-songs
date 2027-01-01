@@ -5,12 +5,17 @@ title: தேவனே நான் உமதண்டையில்
 title_rom: Thaevanae Naan Umathandaiyil
 aka:
   - தேவனே நான் உமதண்டையில் சேர்வதே
+authors:
+  - V. Santhiyagu
 books:
   - Kristhava Keerthanaigal / 198
 topics:
   - coming-to-christ
 glossary:
   - கோவே = அரசனே
+notes:
+  - "Writer அருள்திரு. வே. சந்தியாகு (V. Santhiyagu), as printed at the end of the song in Kristhava Keerthanaigal 198 (https://archive.org/details/tamil-christian-ebook-07_202302). Public domain: died 1929 (source: the church app's list)."
+rights: public_domain
 sources:
   - mcruncher:1475
 ---

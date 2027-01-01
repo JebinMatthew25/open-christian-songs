@@ -6,7 +6,7 @@ title_rom: Nambi Vanthaenae Maesiyaa
 aka:
   - நம்பி வந்தேன்
 authors:
-  - V. Santhiyagu
+  - Vedhanayagam Sasthiriyar
 books:
   - Geethangalum Keerthanaigalum / 495
 topics:
@@ -20,7 +20,7 @@ glossary:
 rights: public_domain
 notes:
   - Kristhava Keerthanaigal 196 was number 247 in older editions.
-  - "Writer அருள்திரு. வே. சந்தியாகு (V. Santhiyagu), as printed at the end of the song in Kristhava Keerthanaigal (https://archive.org/details/tamil-christian-ebook-07_202302). Public domain: died 1929 (year from the church app's list; please verify)."
+  - "Writer வேதநாயகம் சாஸ்திரியார் (Vedhanayagam Sasthiriyar), as printed at the end of the song in Kristhava Keerthanaigal 196 (https://archive.org/details/tamil-christian-ebook-07_202302). Public domain: died 1864 (source: https://en.wikipedia.org/wiki/Vedanayagam_Sastriar)."
 tune: செஞ்சுருட்டி, ஆதி தாளம்
 sources:
   - mcruncher:1535

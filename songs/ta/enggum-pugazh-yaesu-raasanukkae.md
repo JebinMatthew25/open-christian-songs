@@ -3,14 +3,19 @@ spec: 1
 id: OCS-02475
 title: எங்கும் புகழ் யேசு ராசனுக்கே
 title_rom: Enggum Pugazh Yaesu Raasanukkae
+authors:
+  - L. Ponnusaami
 books:
   - Geethangalum Keerthanaigalum / 388
   - Kristhava Keerthanaigal / 397
 topics:
   - keerthanaigal
   - youth
+notes:
+  - Writer ல. பொன்னுசுவாமி (L. Ponnusaami), as printed at the end of the song in Kristhava Keerthanaigal 397 (https://archive.org/details/tamil-christian-ebook-07_202302). Death year not known.
 youtube:
   - https://www.youtube.com/watch?v=-kZiUvXlkmo
+rights: unknown
 sources:
   - mcruncher:2475
 ---

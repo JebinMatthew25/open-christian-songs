@@ -3,11 +3,16 @@ spec: 1
 id: OCS-01495
 title: ஓசன்னா பாடுவோம்
 title_rom: Oasannaa Paaduvoam
+authors:
+  - Y. Palmer
 books:
   - Kristhava Keerthanaigal / 43
 topics:
   - life-of-jesus
   - palm-sunday
+notes:
+  - "Writer யோ. பால்மர் (Y. Palmer), as printed at the end of the song in Kristhava Keerthanaigal 43 (https://archive.org/details/tamil-christian-ebook-07_202302). Public domain: died 1883 (source: research)."
+rights: public_domain
 sources:
   - mcruncher:1495
 ---

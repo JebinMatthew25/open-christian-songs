@@ -4,7 +4,7 @@ id: OCS-01489
 title: ஆமென் அல்லேலூயா
 title_rom: Amen Allaelooyaa
 authors:
-  - S. Paramaanandham
+  - Vedhanayagam Sasthiriyar
 books:
   - Geethangalum Keerthanaigalum / 177
   - Kristhava Keerthanaigal / 67
@@ -17,7 +17,7 @@ glossary:
 rights: public_domain
 notes:
   - Kristhava Keerthanaigal 67 was number 114 in older editions.
-  - "Writer அருள்திரு. சா. பரமானந்தம் (S. Paramaanandham), as printed at the end of the song in Kristhava Keerthanaigal (https://archive.org/details/tamil-christian-ebook-07_202302). Public domain: died 1960 (year from the church app's list; please verify)."
+  - "Writer வேதநாயகம் சாஸ்திரியார் (Vedhanayagam Sasthiriyar), as printed at the end of the song in Kristhava Keerthanaigal 67 (https://archive.org/details/tamil-christian-ebook-07_202302). Public domain: died 1864 (source: https://en.wikipedia.org/wiki/Vedanayagam_Sastriar)."
 tune: சங்கராபரணம் திஸ்ர, ஏக தாளம்
 sources:
   - mcruncher:1489

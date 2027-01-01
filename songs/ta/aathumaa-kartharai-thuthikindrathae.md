@@ -6,7 +6,7 @@ title_rom: Aathumaa Kartharai Thuthikindrathae
 aka:
   - கன்னிமரியாளின் கீதம்
 authors:
-  - Gnanamani Iyer
+  - C. D. Gnanamani
 books:
   - Geethangalum Keerthanaigalum / 116
   - Kristhava Keerthanaigal / 319
@@ -20,6 +20,7 @@ youtube:
 rights: public_domain
 notes:
   - "Public domain: Gnanamani Iyer died 1922 (death year likely; author matched by name, please verify). Source: https://tamil.wiki/wiki/சி.பி._ஞானமணி"
+  - "Writer ச.த. ஞானமணி (C. D. Gnanamani), as printed at the end of the song in Kristhava Keerthanaigal 319 (https://archive.org/details/tamil-christian-ebook-07_202302). Public domain: died 1953 (source: research (likely))."
 sources:
   - mcruncher:2466
 ---

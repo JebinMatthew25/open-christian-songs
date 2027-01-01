@@ -5,6 +5,8 @@ title: சத்தாய் நிஷ்களமாய்
 title_rom: Saththaai Nishkalamaai
 aka:
   - உன்னையல்லாமல் எனக்கார் துணை
+authors:
+  - H. A. Krishna Pillai
 books:
   - Geethangalum Keerthanaigalum / 10
   - Kristhava Keerthanaigal / 1
@@ -32,8 +34,11 @@ glossary:
   - துப்பார் = தூய
   - மறைந்தீட்டிய = மறைந்துசெய்த-அந்தரங்க
   - நடுநாளெனைத் = நியாயத்தீர்ப்பு
+notes:
+  - "Writer எ.ஆ. கிருட்டிணன் (H. A. Krishna Pillai), as printed at the end of the song in Kristhava Keerthanaigal 1 (https://archive.org/details/tamil-christian-ebook-07_202302). Public domain: died 1900 (source: https://en.wikipedia.org/wiki/Henry_Alfred_Krishnapillai)."
 youtube:
   - https://www.youtube.com/watch?v=uknGrLQhWO0
+rights: public_domain
 sources:
   - mcruncher:2444
 ---

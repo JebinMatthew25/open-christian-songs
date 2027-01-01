@@ -18,9 +18,11 @@ glossary:
   - உத்தரித்தே = சகித்து
   - நேமியாம் = கடல்
   - உபாயமாய் = விரைவாய்
+rights: public_domain
 notes:
   - Kristhava Keerthanaigal 125 was number 206 in older editions.
   - Writer அருள்திரு. ஆ. சவரிமுத்து (A. Savarimuthu Poadhagar), as printed at the end of the song in Kristhava Keerthanaigal (https://archive.org/details/tamil-christian-ebook-07_202302).
+  - "Writer அருள்திரு. ஆ. சவரிமுத்து (A. Savarimuthu Poadhagar), as printed at the end of the song in Kristhava Keerthanaigal 125 (https://archive.org/details/tamil-christian-ebook-07_202302). Public domain: died 1936 (likely; identified as Rev. Arulappan Savarimuthu, 1886-1936)."
 tune: ஹரிகாம்போதி, ஆதி தாளம்
 youtube:
   - https://www.youtube.com/watch?v=x9hzx6q29to

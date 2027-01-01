@@ -6,7 +6,7 @@ title_rom: Paatham Ondrae Vaendum
 aka:
   - உன் பாதம் ஒன்றே வேண்டும்
 authors:
-  - Vedhanayagam Bhaagavathar
+  - S. S. Aeraemiyaa
 books:
   - Geethangalum Keerthanaigalum / 497
   - Kristhava Keerthanaigal / 201
@@ -17,9 +17,11 @@ glossary:
   - செய்ய = சிவந்த
   - வாரிதி = கடல்
   - பிர = பிரசாதம்-கிருபை
+rights: unknown
 notes:
   - Kristhava Keerthanaigal 201 was number 261 in older editions.
   - Writer வேதநாயகம் பாகவதர் (Vedhanayagam Bhaagavathar), as printed at the end of the song in Kristhava Keerthanaigal (https://archive.org/details/tamil-christian-ebook-07_202302).
+  - Writer சு.ச. ஏரேமியா (S. S. Aeraemiyaa), as printed at the end of the song in Kristhava Keerthanaigal 201 (https://archive.org/details/tamil-christian-ebook-07_202302). Death year not known.
 tune: உசேனி, ரூபக தாளம்
 sources:
   - mcruncher:1552

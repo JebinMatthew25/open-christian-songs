@@ -5,6 +5,8 @@ title: கண்டேனென் கண்குளிர
 title_rom: Kandaenen Kankulira
 aka:
   - கர்த்தனைக் கண்டேன்
+authors:
+  - Abraham Pandithar
 books:
   - Geethangalum Keerthanaigalum / 110
   - Kristhava Keerthanaigal / 37
@@ -14,8 +16,11 @@ topics:
 glossary:
   - கோமானைக் = அரசனை
   - வந்த = விரும்பி
+notes:
+  - "Writer மு. ஆபிரகாம் பண்டிதர் (Abraham Pandithar), as printed at the end of the song in Kristhava Keerthanaigal 37 (https://archive.org/details/tamil-christian-ebook-07_202302). Public domain: died 1919 (source: research)."
 youtube:
   - https://www.youtube.com/watch?v=ibRdSWppL4E
+rights: public_domain
 sources:
   - mcruncher:2464
 ---

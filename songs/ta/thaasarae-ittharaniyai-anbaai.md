@@ -5,12 +5,17 @@ title: தாசரே இத்ததரணியை அன்பாய்
 title_rom: Thaasarae Ittharaniyai Anbaai
 aka:
   - தாரணியை யேசுவுக்குச் சொந்தமாக்குவோம்
+authors:
+  - V. Santhiyagu
 books:
   - Geethangalum Keerthanaigalum / 268
   - Kristhava Keerthanaigal / 267
 topics:
   - keerthanaigal
   - missions
+notes:
+  - "Writer அருள்திரு. வே. சந்தியாகு (V. Santhiyagu), as printed at the end of the song in Kristhava Keerthanaigal 267 (https://archive.org/details/tamil-christian-ebook-07_202302). Public domain: died 1929 (source: the church app's list)."
+rights: public_domain
 sources:
   - mcruncher:1494
 ---

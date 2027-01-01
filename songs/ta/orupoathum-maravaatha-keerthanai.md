@@ -4,10 +4,10 @@ id: OCS-03191
 title: ஒருபோதும் மறவாத உண்மை
 title_rom: Oruboathum Maravaatha Unmai
 variant_of: OCS-02439
-authors:
-  - Sarah Navaroji
 aka:
   - உனக்கென்ன குறை மகனே?
+authors:
+  - S. Muththusaami
 books:
   - Kristhava Keerthanaigal / 341
 topics:
@@ -15,6 +15,7 @@ topics:
 rights: unknown
 notes:
   - "The wording Kristhava Keerthanaigal prints. Full printed text: more than 4 places differ (mostly typing errors in ours) and the book's section layout differs."
+  - Writer ச. முத்துசாமி (S. Muththusaami), as printed at the end of the song in Kristhava Keerthanaigal 341 (https://archive.org/details/tamil-christian-ebook-07_202302). Death year not known.
 sources:
   - Kristhava Keerthanaigal e-book, song 341 (https://archive.org/details/tamil-christian-ebook-07_202302)
 ---

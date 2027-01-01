@@ -3,10 +3,15 @@ spec: 1
 id: OCS-01538
 title: உருகாயோ நெஞ்சமே
 title_rom: Urugaayoa Nenjamae
+authors:
+  - Sathiyavaasagam Pandithar
 books:
   - Kristhava Keerthanaigal / 59
 topics:
   - passion-week
+notes:
+  - Writer சத்தியவாசகம் பண்டிதர் (Sathiyavaasagam Pandithar), as printed at the end of the song in Kristhava Keerthanaigal 59 (https://archive.org/details/tamil-christian-ebook-07_202302). Death year not known.
+rights: unknown
 sources:
   - mcruncher:1538
 ---

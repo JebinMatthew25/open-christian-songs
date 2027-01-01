@@ -6,7 +6,7 @@ title_rom: Aananthamae Jeyaa Jeyaa
 aka:
   - அனைவரும் பாடிடுவோம்
 authors:
-  - S. Paramaanandham
+  - V. Maasilaamani
 books:
   - Geethangalum Keerthanaigalum / 393
   - Kristhava Keerthanaigal / 359
@@ -18,7 +18,7 @@ glossary:
 rights: public_domain
 notes:
   - Kristhava Keerthanaigal 359 was number 322 in older editions.
-  - "Writer அருள்திரு. சா. பரமானந்தம் (S. Paramaanandham), as printed at the end of the song in Kristhava Keerthanaigal (https://archive.org/details/tamil-christian-ebook-07_202302). Public domain: died 1960 (year from the church app's list; please verify)."
+  - "Writer அருள்திரு. வே. மாசிலாமணி (V. Maasilaamani), as printed at the end of the song in Kristhava Keerthanaigal 359 (https://archive.org/details/tamil-christian-ebook-07_202302). Public domain: died 1932 (source: research)."
 tune: பிலகரி
 youtube:
   - https://www.youtube.com/watch?v=-xFjyYNpQw0

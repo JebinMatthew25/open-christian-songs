@@ -3,12 +3,17 @@ spec: 1
 id: OCS-01493
 title: எந்நாளுமே துதிப்பாய்
 title_rom: Ennaalumae Thuthippaai
+authors:
+  - S. Paramaanandham
 books:
   - Geethangalum Keerthanaigalum / 394
   - Kristhava Keerthanaigal / 360
 topics:
   - keerthanaigal
   - anniversary
+notes:
+  - "Writer அருள்திரு. சா. பரமானந்தம் (S. Paramaanandham), as printed at the end of the song in Kristhava Keerthanaigal 360 (https://archive.org/details/tamil-christian-ebook-07_202302). Public domain: died 1960 (source: research)."
+rights: public_domain
 sources:
   - mcruncher:1493
 ---

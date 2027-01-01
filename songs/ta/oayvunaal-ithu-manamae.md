@@ -3,8 +3,6 @@ spec: 1
 id: OCS-02769
 title: ஓய்வுநாள் இது, மனமே
 title_rom: Oayvunaal Ithu Manamae
-authors:
-  - S. Muththusaami
 books:
   - Kristhava Keerthanaigal / 340
 topics:

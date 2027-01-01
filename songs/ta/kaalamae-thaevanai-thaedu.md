@@ -4,7 +4,7 @@ id: OCS-01737
 title: காலமே தேவனைத் தேடு
 title_rom: Kaalamae Thaevanai Thaedu
 authors:
-  - N. Samuel Iyer
+  - Gnanamani Iyer
 books:
   - Seyalveerar Geethanggal / 9
   - Kristhava Keerthanaigal / 329
@@ -16,7 +16,7 @@ youtube:
 rights: public_domain
 notes:
   - Kristhava Keerthanaigal 329 was number 15 in older editions.
-  - "Writer அருள்திரு. ஞா. சாமுவேல் (N. Samuel Iyer), as printed at the end of the song in Kristhava Keerthanaigal (https://archive.org/details/tamil-christian-ebook-07_202302). Public domain: died 1927 (year from the church app's list; please verify). The FMPB copyright covers their recording, not these words."
+  - "Writer அருள்திரு. ச.பே. ஞானமணி (Gnanamani Iyer), as printed at the end of the song in Kristhava Keerthanaigal 329 (https://archive.org/details/tamil-christian-ebook-07_202302). Public domain: died 1922 (source: https://tamil.wiki/wiki/சி.பி._ஞானமணி)."
 sources:
   - mcruncher:1737
 artists:
