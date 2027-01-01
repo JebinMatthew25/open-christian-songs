@@ -21,9 +21,10 @@ format is in [SPEC.md](SPEC.md); how to send a change is in [CONTRIBUTING.md](CO
 - When adding a book's songs that we don't have: a writer who died by 1965 ->
   `public_domain` (the printed name must match the known writer exactly, initials
   included); no writer printed, or a writer whose death year we can't find -> `unknown`,
-  with the writer credited as printed. Only a writer known to have died after 1965 keeps
-  the words out: the song is listed (number, first line, writer) in
-  `rights/<book>-listed.md` until the year it becomes public domain.
+  with the writer credited as printed. A writer known to have died after 1965 ->
+  `copyrighted`, with a `copyright` line and a note saying until when; a songbook hymn
+  sung freely in churches is still included, credited, and the rights holders can ask for
+  a change or removal.
 - A recording's copyright is not the words' copyright: a ministry that recorded an old
   hymn does not make its words copyrighted.
 - Anyone who holds the rights to a song can ask for it to be credited, linked or removed
