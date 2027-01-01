@@ -12,6 +12,7 @@ rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
   - "Paamaalai heads it: \"Wells\" (original hymn or tune), metre L.M.."
+  - The Paamaalai notes that hymns 284, 359 are also suitable.
 sources:
   - Paamaalai e-book, hymn 75 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---

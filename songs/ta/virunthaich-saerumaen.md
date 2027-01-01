@@ -13,6 +13,7 @@ rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
   - "Paamaalai heads it: \"Come for the feast is spread / SS 287\" (the original hymn, then its tune), metre 6, 4, 6, 4, 6, 6, 6, 4."
+  - The Paamaalai notes that hymns 112, 262, 263, 266 II, 272, 280, 284, 287, 329, 343, 349 are also suitable.
 sources:
   - Paamaalai e-book, hymn 198 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---

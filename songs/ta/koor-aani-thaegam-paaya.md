@@ -8,11 +8,13 @@ books:
 topics:
   - hymns
   - cross
+scripture: Luke 23:34
 tune: St. Margaret (7, 6, 7, 6)
 rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
   - "Paamaalai heads it: \"Forgive them O My Father / St. Margaret\" (the original hymn, then its tune), metre 7, 6, 7, 6."
+  - "The first of the seven words from the cross. The Paamaalai prints above it: \"பிதாவே, இவர்களுக்கு மன்னியும், தாங்கள் செய்கிறது இன்னதென்று அறியாதிருக்கிறார்களே.\""
 sources:
   - Paamaalai e-book, hymn 115 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---

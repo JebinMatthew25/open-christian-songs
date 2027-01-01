@@ -13,6 +13,7 @@ rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
   - "Paamaalai heads it: \"Creation (Haydn) / Warrington\" (the original hymn, then its tune), metre L.M.."
+  - The Paamaalai notes that hymns 84, 171-173 are also suitable.
 sources:
   - Paamaalai e-book, hymn 214 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---

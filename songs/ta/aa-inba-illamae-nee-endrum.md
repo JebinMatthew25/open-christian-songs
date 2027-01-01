@@ -12,6 +12,7 @@ rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
   - "Paamaalai heads it: \"Lobe den Herren\" (original hymn or tune), metre 14, 14, 4, 7, 8."
+  - The Paamaalai notes that hymns 315, 318, 320, 324, 326 are also suitable.
 sources:
   - Paamaalai e-book, hymn 230 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---

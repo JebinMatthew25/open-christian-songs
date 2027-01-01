@@ -16,6 +16,7 @@ notes:
   - "Paamaalai heads it: \"Nun danket all und bringet Ehr / Bavarian 126\" (the original hymn, then its tune), metre C.M.."
   - Paamaalai 389 prints "மா செயல்களைச் செய்கிற" where we have "மா செய்கைகளைச் செய்கிற".
   - Paamaalai 389 prints "நாம் சாகுமட்டுக்கும், கர்த்தா" where we have "நாம் சாகுமட்டுக்கும் கர்த்தர்".
+  - The Paamaalai notes that hymns 1-6, 10-12, 374 are also suitable.
 sources:
   - csi-devakottai-church-app:P389
 ---

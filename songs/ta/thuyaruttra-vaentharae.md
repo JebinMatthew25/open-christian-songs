@@ -8,11 +8,13 @@ books:
 topics:
   - hymns
   - cross
+scripture: Matthew 27:46
 tune: Gethsemane. Redhead 76 (7, 7, 7, 7, 7, 7)
 rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
   - "Paamaalai heads it: \"Throned upon the awful Trce / Gethsemane. Redhead 76\" (the original hymn, then its tune), metre 7, 7, 7, 7, 7, 7."
+  - "The fourth of the seven words from the cross. The Paamaalai prints above it: \"என் கடவுளே, என் கடவுளே; ஏன் என்னைக் கைவிட்டீர்?\""
 sources:
   - Paamaalai e-book, hymn 118 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---

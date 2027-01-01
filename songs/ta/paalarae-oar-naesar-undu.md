@@ -13,6 +13,7 @@ rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
   - "Paamaalai heads it: \"There's Friend for little children / In Memoriam\" (the original hymn, then its tune), metre 8, 6, 7, 8, 7, 6, 7, 6.."
+  - The Paamaalai notes that hymns 68, 73, 76, 346 are also suitable.
 sources:
   - Paamaalai e-book, hymn 245 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---

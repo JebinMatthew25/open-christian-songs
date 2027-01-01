@@ -13,6 +13,7 @@ rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
   - "Paamaalai heads it: \"I bind unto myself today / St. Patrick\" (the original hymn, then its tune), metre D.L.M.."
+  - The Paamaalai notes that hymns 172, 277, 300, 302, 385 are also suitable.
 sources:
   - Paamaalai e-book, hymn 202 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---

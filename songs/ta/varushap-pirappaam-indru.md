@@ -14,6 +14,7 @@ notes:
   - "Public domain: printed without a writer's name in the old Gnaanappaattu hymn books of 1861 and 1898 (per the church app's list)."
   - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
   - "Paamaalai heads it: \"Hilf Herr Jesu lass gelingen / Deerhurst. Bavarlan 171\" (the original hymn, then its tune), metre 8, 7, 8, 7 D."
+  - The Paamaalai notes that hymns 315, 318, 320, 321, 323-326 are also suitable.
 sources:
   - csi-devakottai-church-app:P81
 ---

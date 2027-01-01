@@ -13,6 +13,7 @@ rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
   - "Paamaalai heads it: \"The Son of Man from Jordan rose / Irish\" (the original hymn, then its tune), metre C.M.."
+  - The Paamaalai notes that hymns 183, 299-301 are also suitable.
 sources:
   - Paamaalai e-book, hymn 181 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---

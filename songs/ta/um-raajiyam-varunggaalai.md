@@ -1,18 +1,20 @@
 ---
 spec: 1
 id: OCS-02989
-title: "'உம் ராஜியம் வருங்காலை"
+title: உம் ராஜியம் வருங்காலை
 title_rom: Um Raajiyam Varunggaalai
 books:
   - Paamaalai / 116
 topics:
   - hymns
   - cross
+scripture: Luke 23:43
 tune: Ellers. Finlandia (10, 10, 10, 10)
 rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
   - "Paamaalai heads it: \"Lord when Thy Kingdom comes remember me / Ellers. Finlandia\" (the original hymn, then its tune), metre 10, 10, 10, 10."
+  - "The second of the seven words from the cross. The Paamaalai prints above it: \"இன்றைக்கு நீ என்னுடனே கூடப் பரதீஸிலிருப்பாய் என்று மெய்யாகவே உனக்குச் சொல்லுகிறேன்.\""
 sources:
   - Paamaalai e-book, hymn 116 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---

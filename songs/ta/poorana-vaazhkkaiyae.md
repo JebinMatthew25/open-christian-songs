@@ -8,11 +8,13 @@ books:
 topics:
   - hymns
   - cross
+scripture: John 19:30
 tune: Aber (S.M.)
 rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
   - "Paamaalai heads it: \"O perfect Life of Love / Aber\" (the original hymn, then its tune), metre S.M.."
+  - "The sixth of the seven words from the cross. The Paamaalai prints above it: \"முடிந்தது\""
 sources:
   - Paamaalai e-book, hymn 120 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---

@@ -14,6 +14,7 @@ notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
   - "Paamaalai heads it: \"Lord Thy word abideth / Ravenshaw\" (the original hymn, then its tune), metre 6, 6, 6, 6."
   - Paamaalai 177 prints "கற்றுணர்,ந்து", a misprint; we have "கற்றுணர்ந்து".
+  - The Paamaalai notes that hymns 305 are also suitable.
 sources:
   - Paamaalai e-book, hymn 177 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---

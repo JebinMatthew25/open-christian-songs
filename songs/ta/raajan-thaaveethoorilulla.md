@@ -14,6 +14,7 @@ notes:
   - "Public domain: printed without a writer's name in a prayer book printed in 1942 (per the church app's list)."
   - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
   - "Paamaalai heads it: \"Once in royal David's city / Irby\" (the original hymn, then its tune), metre 8, 7, 8, 7, 7, 7."
+  - The Paamaalai notes that hymns 244 are also suitable.
 sources:
   - csi-devakottai-church-app:P73
 ---

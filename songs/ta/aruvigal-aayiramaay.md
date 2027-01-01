@@ -8,11 +8,13 @@ books:
 topics:
   - hymns
   - cross
+scripture: John 19:28
 tune: Assisi. Misericordia (8, 8, 8, 6)
 rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
   - "Paamaalai heads it: \"His are teh thousand sparkling rills / Assisi. Misericordia\" (the original hymn, then its tune), metre 8, 8, 8, 6."
+  - "The fifth of the seven words from the cross. The Paamaalai prints above it: \"தாகமாயிருக்கிறேன்.\""
 sources:
   - Paamaalai e-book, hymn 119 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---

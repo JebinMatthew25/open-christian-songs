@@ -13,6 +13,7 @@ rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
   - "Paamaalai heads it: \"Just as I am Thine own to be / Hesperus. Abends\" (the original hymn, then its tune), metre L.M.."
+  - "The Paamaalai notes: \"(குறிப்பு: இப்பா முழுவதிலும் நான்காம் அடியை, \"நாதா வந்தேன்\" என நான்கு அசையாக மட்டும் அமைத்து, Songs of Praise 583 இன் இராகமாகப் பாடலாம்)\"."
 sources:
   - Paamaalai e-book, hymn 182 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---

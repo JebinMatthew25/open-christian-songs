@@ -63,6 +63,11 @@ version that book prints. A second translation printed in the same book is a var
 - `topics`: from the book's contents, each section mapped to a topic in
   `tools/importers/book_sections.yaml`.
 - `authors`: as the book prints them at the end of the song, in English letters.
+- Lines the book prints with a hymn that are not sung are not lyrics, but are kept:
+  a Bible verse printed above it gives `scripture` (the reference) and a note with the
+  words as printed (e.g. the seven words from the cross, Paamaalai 115–121); notes such as
+  "(252-254, 256 பாக்களும் பொருத்தமானவை)" become `The Paamaalai notes that hymns 252-254,
+  256 are also suitable.`; a singing instruction is copied into a note as printed.
 
 ## 6. English-letter (`~`) lines
 

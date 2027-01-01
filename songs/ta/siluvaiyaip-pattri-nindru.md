@@ -8,11 +8,13 @@ books:
 topics:
   - hymns
   - cross
+scripture: John 19:26-27
 tune: Stabat Mater (8, 8, 7 D)
 rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
   - "Paamaalai heads it: \"At the Cross Her station keeping Stabat Mater / Stabat Mater\" (the original hymn, then its tune), metre 8, 8, 7 D."
+  - "The third of the seven words from the cross. The Paamaalai prints above it: \"அம்மா, அதோ, உன் மகன்... அதோ, உன் தாய்.\""
 sources:
   - Paamaalai e-book, hymn 117 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---

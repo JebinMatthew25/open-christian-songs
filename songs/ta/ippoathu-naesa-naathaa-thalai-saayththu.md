@@ -8,11 +8,14 @@ books:
 topics:
   - hymns
   - cross
+scripture: Luke 23:46
 tune: Commendatio (11, 10, 11, 10)
 rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
   - "Paamaalai heads it: \"And now beloved Lord Thy Soul resigning / Commendatio\" (the original hymn, then its tune), metre 11, 10, 11, 10."
+  - "The seventh of the seven words from the cross. The Paamaalai prints above it: \"பிதாவே, உம்முடைய கைகளில் என் ஆவியை ஒப்புவிக்கிறேன்.\""
+  - The Paamaalai notes that hymns 272, 281, 290, 312, 314, 330, 331, 333, 349, 408-410 are also suitable.
 sources:
   - Paamaalai e-book, hymn 121 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---
