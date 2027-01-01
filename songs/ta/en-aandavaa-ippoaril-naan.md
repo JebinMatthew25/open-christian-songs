@@ -19,8 +19,8 @@ sources:
 ### v1
 என் ஆண்டவா, இப்போரில் நான்
 ~ En Aandavaa, Ippoaril Naan
-விழாது இம் பிரசன்னத்தால்
-~ Vizhaathu Im Pirasannaththaal
+விழாது உம் பிரசன்னத்தால்
+~ Vizhaathu Um Pirasannaththaal
 நெருங்கி என்னைத் தாங்கிடும்,
 ~ Nerunggi Ennaith Thaanggidum,
 நேராய் நடத்தும் உம் அன்பால்.

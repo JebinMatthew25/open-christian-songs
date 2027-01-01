@@ -38,8 +38,8 @@ sources:
 ~ Thanthaar Sagaayamae.
 
 ### v3
-சன்மார்க்கர் ஸ்தலம் சூந்துமே
-~ Sanmaarkkar Sthalam Soonthumae
+சன்மார்க்கர் ஸ்தலம் சூழ்ந்துமே
+~ Sanmaarkkar Sthalam Soozhnthumae
 விண் சேனை காத்திடும்;
 ~ Vin Saenai Kaaththidum;
 கர்த்தாவைச் சாரும் யாவர்க்கும்
