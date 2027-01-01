@@ -73,8 +73,8 @@ sources:
 ~ Thukkam payamillaiyae
 நாதா உம் பிரசன்னம் நீங்க
 ~ Naathaa um pirasannam neengga
-இன்ப மெல்லாம் துன்பமே
-~ Inba mellaam thunbamae
+இன்பமெல்லாம் துன்பமே
+~ Inbamellaam Thunbamae
 
 ### v4
 நெஞ்சமே உன் மேன்மை எண்ணு

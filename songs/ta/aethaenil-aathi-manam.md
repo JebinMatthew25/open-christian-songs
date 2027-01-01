@@ -59,12 +59,12 @@ sources:
 ### o4
 இவர் இருவரையும்
 ~ Ivar iruvaraiyum
-இணக்க வாருமே
-~ Inaikka vaarumae
+இணைக்க வாருமே
+~ Inaikka Vaarumae
 
 ### v5
-மெய்மண வாளனான
-~ Meimana vaalanaana
+மெய் மணவாளனான
+~ Mey Manavaalanaana
 தெய்வ குமாரர்க்கே
 ~ Theiva kumaararkkae
 

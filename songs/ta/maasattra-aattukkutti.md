@@ -27,12 +27,12 @@ sources:
 ~ Kadan Yaavum Seluththi,
 இரக்கத்தாலோ பொங்கி,
 ~ Irakkaththaaloa Ponggi,
-பொல்லாப்பைச் சாதாய் வென்றீர்
-~ Pollaappaich Saathaay Vendreer
+பொல்லாப்பைச் சாவால் வென்றீர்
+~ Pollaappaich Saavaal Vendreer
 பொல்லாருக்காகச் சென்றீர்.
 ~ Pollaarukkaagach Sendreer.
-அடியார் மேல் இரங்கம்,
-~ Adiyaar Mael Iranggam,
+அடியார் மேல் இரங்கும்,
+~ Adiyaar Mael Iranggum,
 
 ### v2
 மாசற்ற ஆட்டுக்குட்டி,
@@ -43,12 +43,12 @@ sources:
 ~ Kadan Yaavum Seluththi,
 இரக்கத்தாலோ பொங்கி,
 ~ Irakkaththaaloa Ponggi,
-பொல்லாப்பைச் சாதாய் வென்றீர்
-~ Pollaappaich Saathaay Vendreer
+பொல்லாப்பைச் சாவால் வென்றீர்
+~ Pollaappaich Saavaal Vendreer
 பொல்லாருக்காகச் சென்றீர்.
 ~ Pollaarukkaagach Sendreer.
-அடியார் மேல் இரங்கம்,
-~ Adiyaar Mael Iranggam,
+அடியார் மேல் இரங்கும்,
+~ Adiyaar Mael Iranggum,
 
 ### v3
 மாசற்ற ஆட்டுக்குட்டி,
@@ -59,8 +59,8 @@ sources:
 ~ Kadan Yaavum Seluththi,
 இரக்கத்தாலோ பொங்கி,
 ~ Irakkaththaaloa Ponggi,
-பொல்லாப்பைச் சாதாய் வென்றீர்
-~ Pollaappaich Saathaay Vendreer
+பொல்லாப்பைச் சாவால் வென்றீர்
+~ Pollaappaich Saavaal Vendreer
 பொல்லாருக்காகச் சென்றீர்.
 ~ Pollaarukkaagach Sendreer.
 நீர் சமாதானந் தாரும்.

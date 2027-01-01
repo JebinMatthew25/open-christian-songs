@@ -39,8 +39,8 @@ sources:
 ~ Aaraathanai Seluththittru.
 
 ### v3
-கர்த்தாதி கர்த்தர் நமக்கு
-~ Karththaathi Karththar Namakku
+கர்த்தாதி கர்த்தர் நமக்குத்
+~ Karththaathi Karththar Namakkuth
 தலைவரானார் என்பது
 ~ Thalaivaraanaar Enbathu
 பரத்தின் தூதருக்கெல்லாம்

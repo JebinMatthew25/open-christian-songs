@@ -67,8 +67,8 @@ sources:
 ~ Karththaavukkup Pugazhcchi.
 
 ### v4
-ஆ, கேளும் என்றென் துன்பத்தில்
-~ Aa, Kaelum Endren Thunbaththil
+ஆ, கேளும் என்றன் துன்பத்தில்
+~ Aa, Kaelum Endran Thunbaththil
 கர்த்தாவைக் கெஞ்சிவந்தேன்
 ~ Karththaavaik Kenjivanthaen
 அப்போ நான் ஏற்றவேளையில்

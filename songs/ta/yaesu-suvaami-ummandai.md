@@ -41,8 +41,8 @@ sources:
 ~ Piravaavittaal, Avan
 மோட்சத்தில் எவ்விதத்தாலும்
 ~ Moatsaththil Evvithaththaalum
-உட்ப்ரவேசிக்கலாகாது
-~ Utpravaesikkalaagaathu
+உட்பிரவேசிக்கலாகாது
+~ Utpiravaesikkalaagaathu
 என்றுரைத்ததுந் தப்பாது.
 ~ Endruraiththathun Thappaathu.
 

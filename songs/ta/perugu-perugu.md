@@ -115,8 +115,8 @@ sources:
 ~ Aegip Poa, Aegip Poa.
 
 ### v7
-தொய்யாதே, தெய்யாதே,
-~ Thoyyaathae, Theyyaathae,
+தொய்யாதே, தொய்யாதே,
+~ Thoyyaathae, Thoyyaathae,
 சீயோனே, உன் சீரைக் கா;
 ~ Seeyoanae, Un Seeraik Kaa;
 வெதுவெதுப்பாயிராதே,

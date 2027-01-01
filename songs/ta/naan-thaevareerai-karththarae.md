@@ -103,8 +103,8 @@ sources:
 ~ Paavigalaana Enggalaich
 சுறுக்காய் தண்டியீர்,
 ~ Surukkaay Thandiyeer,
-உம்முமையோரின் பாவத்தை
-~ Ummumaiyoarin Paavaththai
+உம்முடையோரின் பாவத்தை
+~ Ummudaiyoarin Paavaththai
 அன்பாய் மன்னிக்கிறீர்.
 ~ Anbaay Mannikkireer.
 

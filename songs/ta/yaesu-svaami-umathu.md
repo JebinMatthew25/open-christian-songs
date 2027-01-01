@@ -37,8 +37,8 @@ sources:
 ~ Umathaavi Yenggalil
 அந்தகாரத்தை அறுத்து
 ~ Anthagaaraththai Aruththu
-ஒளியை வீசிராகில்,
-~ Oliyai Veesiraagil,
+ஒளியை வீசாராகில்,
+~ Oliyai Veesaaraagil,
 புத்திக் கண்ணெல்லாம் இருட்டு;
 ~ Puththik Kannellaam Iruttu;
 சீர் உண்டாக்கும் நற்சிந்திப்பு

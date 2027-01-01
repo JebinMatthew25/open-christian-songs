@@ -83,8 +83,8 @@ sources:
 ~ Nandraaga Arivaar,
 நாம் தூளும் மண்ணுமென்று
 ~ Naam Thoolum Mannumendru
-நினைத்திருக்கிறார்’
-~ Ninaiththirukkiraar’
+நினைத்திருக்கிறார்
+~ Ninaiththirukkiraar
 நாம் புல்லைப்போல் வளர்ந்து
 ~ Naam Pullaippoal Valarnthu
 பூப்போலே பூக்கிறோம்

@@ -103,5 +103,5 @@ sources:
 ~ Neer Anantham, Aathiyantham
 பரிசுத்தம்
 ~ Parisuththam
-பரிசுத்தம்பரிசுத்தம்
-~ Parisuththambarisuththam
+பரிசுத்தம், பரிசுத்தம்
+~ Parisuththam, Parisuththam

@@ -45,8 +45,8 @@ sources:
 ~ Iruntheer Thaevareer
 இக்கட்டுண்டான காலத்தும்
 ~ Ikkattundaana Kaalaththum
-விழாமல் தங்கினீர்.
-~ Vizhaamal Thanggineer.
+விழாமல் தாங்கினீர்.
+~ Vizhaamal Thaanggineer.
 
 ### v4
 அநேகமான தீமைகள்

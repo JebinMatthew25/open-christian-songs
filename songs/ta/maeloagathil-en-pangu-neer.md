@@ -54,8 +54,8 @@ sources:
 ### v4
 தீயோன் விரோதம் செய்யினும் கிறிஸ்துவே! கிறிஸ்துவே!
 ~ Theeyoan viroatham seiyinum Kiristhuvae! Kiristhuvae!
-ஓயாமல் போராடினும் கிறிஸ்துவே! கிறிஸ்துவே!
-~ Oayaamal poaraadinum Kiristhuvae! Kiristhuvae!
+ஓயாமலே போராடினும் கிறிஸ்துவே! கிறிஸ்துவே!
+~ Oayaamalae Poaraadinum Kiristhuvae! Kiristhuvae!
 
 ### o4
 அம்மூர்க்கம் கண்டு அஞ்சிடேன் உம்மாலே வெற்றி சிறப்பேன்

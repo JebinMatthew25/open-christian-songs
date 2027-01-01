@@ -50,8 +50,8 @@ sources:
 ~ Mariththunggalai Meettaen,”
 என்று கூறி நிற்கிறார்
 ~ Endru Koori Nirkiraar
-”திரும்புங்கள்,” என்கிறார்.
-~ ”Thirumbunggal,” Enkiraar.
+“திரும்புங்கள்,” என்கிறார்.
+~ “Thirumbunggal,” Enkiraar.
 
 ### v3
 உங்களை நேசிப்பவர்

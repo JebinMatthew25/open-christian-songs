@@ -87,8 +87,8 @@ sources:
 ~ Neer Saththiyam; Naan Ummaiyae
 தெரிந்துகொண்டிருப்பேன்;
 ~ Therinthugondiruppaen;
-மாறா மெய்ப் பொருள் நீரே,
-~ Maaraa Meyp Porul Neerae,
+மாறாத மெய்ப் பொருள் நீரே,
+~ Maaraatha Meyp Porul Neerae,
 வீண் மாய்கையை வெறுப்பேன்;
 ~ Veen Maaykaiyai Veruppaen;
 உம்மாலே பாக்கியம் வரும்;
@@ -123,8 +123,8 @@ sources:
 ~ Naan Poam Vanaantharanggalil
 என் உள்ளம் உம்மை நாடும்;
 ~ En Ullam Ummai Naadum;
-பிதாவின் ஈவாய் மன்னாவே,
-~ Pithaavin Eevaay Mannaavae,
+பிதாவின் ஈவாம் மன்னாவே,
+~ Pithaavin Eevaam Mannaavae,
 நீர் என்னைப் பாவ இச்சைக்கே
 ~ Neer Ennaip Paava Icchaikkae
 விலக்கிக் காத்துக்கொள்ளும்.

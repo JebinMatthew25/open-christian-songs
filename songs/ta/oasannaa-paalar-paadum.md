@@ -61,8 +61,8 @@ sources:
 ### v5
 நீர் பாடுபடுமுன்னே
 ~ Neer Paadubadumunnae
-பாடினார் தூதரும்
-~ Paadinaar Thootharum
+பாடினார் யூதரும்
+~ Paadinaar Yootharum
 உயர்த்தப்பட்ட உம்மை
 ~ Uyarththappatta Ummai
 துதிப்போம் நாங்களும்.

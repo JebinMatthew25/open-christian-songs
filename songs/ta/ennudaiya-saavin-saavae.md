@@ -41,8 +41,8 @@ sources:
 ~ Kaettin Sanggiligalukku
 என்னை நீங்கலாக்கவே,
 ~ Ennai Neenggalaakkavae,
-உம்மைத்தீயோர்துஷ்டத்துக்கு
-~ Ummaiththeeyoarthushtaththukku
+உம்மைத் தீயோர் துஷ்டத்துக்கு
+~ Ummaith Theeyoar Thushtaththukku
 நீரே, தேவமைந்தனே,
 ~ Neerae, Thaevamainthanae,
 சூறையிட்ட கள்ளனாகக்

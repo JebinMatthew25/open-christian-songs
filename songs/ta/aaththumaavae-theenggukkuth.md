@@ -173,8 +173,8 @@ sources:
 ~ Poorana Anbaagach
 சகல
 ~ Sagala
-நில்வர
-~ Nilvara
+நல்வர
+~ Nalvara
 ஈவையும் அளிப்பார்,
 ~ Eevaiyum Alippaar,
 நித்தமும் ரட்சிப்பார்.

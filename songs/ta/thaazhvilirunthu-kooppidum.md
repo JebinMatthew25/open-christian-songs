@@ -85,8 +85,8 @@ sources:
 ### v5
 என் பாவம் பெரிதாகிலும்
 ~ En Paavam Perithaagilum
-தெய்வன் பதிகமாமே;
-~ Theyvan Pathigamaamae;
+தெய்வன்பதிகமாமே;
+~ Theyvanbathigamaamae;
 கேடெத்தனை பெருகியும்;
 ~ Kaedeththanai Perugiyum;
 மீட்பதற்கும் பெரிதே,

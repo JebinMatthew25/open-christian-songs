@@ -27,8 +27,8 @@ sources:
 ~ Thendanida Aavalaaga
 வந்தேன், நல்ல இயேசுவே;
 ~ Vanthaen, Nalla Yaesuvae;
-உம்மை தேடி
-~ Ummai Thaedi
+உம்மைத் தேடி
+~ Ummaith Thaedi
 தரிசிக்கவே வந்தேன்.
 ~ Tharisikkavae Vanthaen.
 
@@ -41,8 +41,8 @@ sources:
 ~ Neerae Endrum Ennudaiya
 ஞான மணவாளனே;
 ~ Gnaana Manavaalanae;
-உம்மை தேடி
-~ Ummai Thaedi
+உம்மைத் தேடி
+~ Ummaith Thaedi
 தரிசிக்கவே வந்தேன்.
 ~ Tharisikkavae Vanthaen.
 
@@ -55,5 +55,5 @@ sources:
 ~ Kenjum Ennai Aettruk Kollum
 உம்முடைய பிள்ளையாய்
 ~ Ummudaiya Pillaiyaay
-உம்மை தேடி தரிசிக்கவே வந்தேன்
-~ Ummai Thaedi Tharisikkavae Vanthaen
+உம்மைத் தேடி தரிசிக்கவே வந்தேன்
+~ Ummaith Thaedi Tharisikkavae Vanthaen

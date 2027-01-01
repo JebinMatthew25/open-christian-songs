@@ -35,8 +35,8 @@ sources:
 ### v2
 ஆ! என் குரூர பாவத்தால்
 ~ Aa! En Kuroora Paavaththaal
-மிகுந்த துக்கம் அடைந்தேன்’
-~ Miguntha Thukkam Adainthaen’
+மிகுந்த துக்கம் அடைந்தேன்,
+~ Miguntha Thukkam Adainthaen,
 ஆ ஸ்வாமி, துயரத்தினால்
 ~ Aa Svaami, Thuyaraththinaal
 நிறைந்த ஏழை அடியேன்,

@@ -35,8 +35,8 @@ sources:
 ~ Aa, Avarae,
 மரத்திலே
 ~ Maraththilae
-அறையப் பட்டிறந்தார்
-~ Araiyap Pattiranthaar
+அறையப்பட்டிறந்தார்
+~ Araiyappattiranthaar
 கர்த்தர் தாமே பாவியின்,
 ~ Karththar Thaamae Paaviyin,
 சாபத்தைச் சுமந்தார்.

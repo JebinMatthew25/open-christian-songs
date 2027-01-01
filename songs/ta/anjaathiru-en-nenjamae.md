@@ -37,10 +37,10 @@ sources:
 ~ Thaaveethum Yoabum Yoasaeppum
 அநேக நீதிமான்களும்
 ~ Anaega Neethimaankalum
-உன்னிலும் வெகுவாய்.
-~ Unnilum Veguvaay.
-கசதி அடைந்தும், பக்தியில்
-~ Kasathi Adainthum, Pakthiyil
+உன்னிலும் வெகுவாய்
+~ Unnilum Veguvaay
+கஸ்தி அடைந்தும், பக்தியில்
+~ Kasthi Adainthum, Pakthiyil
 வேரூன்றி ஏற்ற வேளையில்
 ~ Vaeroondri Aettra Vaelaiyil
 வாழ்ந்தார்கள் பூர்த்தியாய்.
@@ -49,12 +49,12 @@ sources:
 ### v3
 கருத்தாய் தெய்வ தயவை
 ~ Karuththaay Theyva Thayavai
-எப்போ தும் நம்பும் பிள்ளையை
-~ Eppoa Thum Nambum Pillaiyai
+எப்போதும் நம்பும் பிள்ளையை
+~ Eppoathum Nambum Pillaiyai
 சகாயர் மறவார்;
 ~ Sagaayar Maravaar;
-மேயபக்தி உன்னில் வேர்கொண்டால்
-~ Maeyabakthi Unnil Vaerkondaal
+மெய்பக்தி உன்னில் வேர்கொண்டால்
+~ Meypakthi Unnil Vaerkondaal
 இரக்கமான கரத்தால்
 ~ Irakkamaana Karaththaal
 அணைத்து பாலிப்பார்.

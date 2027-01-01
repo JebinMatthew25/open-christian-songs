@@ -133,7 +133,7 @@ sources:
 ~ Naan Ulagilae
 நிந்தையும் நிஷ்டூரமும்
 ~ Ninthaiyum Nishtooramum
-உத்தரித்தும், இயேசுதாவே
-~ Uththariththum, Yaesuthaavae
+உத்தரித்தும், இயேசுதாமே
+~ Uththariththum, Yaesuthaamae
 என் மகிழ்ச்சியாமே.
 ~ En Magizhcchiyaamae.

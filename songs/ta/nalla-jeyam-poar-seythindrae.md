@@ -22,8 +22,8 @@ sources:
 ~ Nalla Jeyam, Poar Seythindrae
 வரும் மகாராஜாவுக்கே;
 ~ Varum Magaaraajaavukkae;
-அவரைச் சேர்ந்தோர்யாவரும்
-~ Avaraich Saernthoaryaavarum
+அவரைச் சேர்ந்தோர் யாவரும்
+~ Avaraich Saernthoar Yaavarum
 இந்த ஜெயத்தைப் பாடவும்.
 ~ Intha Jeyaththaip Paadavum.
 நல்ல ஜெயம், நல்ல ஜெயம், முடிவில்லாப்
@@ -60,8 +60,8 @@ sources:
 ~ Poorippumaam, Allaelooyaa.
 
 ### v4
-மா சாந்த ஆட்டிக்குட்டியாய்
-~ Maa Saantha Aattikkuttiyaay
+மா சாந்த ஆட்டுக்குட்டியாய்
+~ Maa Saantha Aattukkuttiyaay
 இருந்தோர் வல்ல சிங்கமாய்
 ~ Irunthoar Valla Singgamaay
 வந்தார், பகைஞருடைய
