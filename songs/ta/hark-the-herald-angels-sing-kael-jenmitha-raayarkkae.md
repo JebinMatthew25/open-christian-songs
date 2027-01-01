@@ -19,53 +19,76 @@ sources:
 
 ### v1
 கேள் ஜென்மித்த ராயர்க்கே
+~ Kael Jenmiththa Raayarkkae
 விண்ணில் துத்தியம் ஏறுதே
+~ Vinnil Thuththiyam Aeruthae
 அவர் பாவ நாசகர்
+~ Avar Paava Naasagar
 
 ### o1
 சமாதான காரணர்
+~ Samaathaana Kaaranar
 மண்ணோர் யாரும் எழுந்து
+~ Mannoar Yaarum Ezhunthu
 விண்ணோர் போல் கெம்பீரித்து
-~ With angelic hosts proclaim:
+~ Vinnoar Poal Kembeeriththu
 
 ### o2
 பெத்லேகேமில் கூடுங்கள்
+~ Pethlaegaemil Koodunggal
 ஜென்ம செய்தி கூறுங்கள்
+~ Jenma Seythi Koorunggal
 
 ### c1
 கேள் ஜென்மித்த ராயர்க்கே
+~ Kael Jenmiththa Raayarkkae
 விண்ணில் துத்தியம் ஏறுதே
+~ Vinnil Thuththiyam Aeruthae
 
 ### v2
 வானோர் போற்றும் கிறிஸ்துவே
+~ Vaanoar Poattrum Kiristhuvae
 லோகம் ஆளும் நாதரே
+~ Loagam Aalum Naatharae
 ஏற்ற காலம் தோன்றினீர்
+~ Aettra Kaalam Thoandrineer
 
 ### o3
 கன்னியிடம் பிறந்தீர்
+~ Kanniyidam Pirantheer
 வாழ்க நர தெய்வமே
-~ Hail the incarnate Deity
+~ Vaazhka Nara Theyvamae
 அருள் அவதாரமே
+~ Arul Avathaaramae
 
 ### o4
 நீர் இம்மானுவேல் அன்பாய்
-~ Jesus, our Emmanuel
+~ Neer Immaanuvael Anbaay
 பாரில் வந்தீர் மாந்தனாய்
+~ Paaril Vantheer Maanthanaay
 
 ### c1
 
 ### v3
 வாழ்க சாந்த பிரபுவே
+~ Vaazhka Saantha Pirabuvae
 வாழ்க நீதி சூரியனே
+~ Vaazhka Neethi Sooriyanae
 மீட்பராக வந்தவர்
+~ Meetparaaga Vanthavar
 
 ### o5
 ஒளி ஜீவன் தந்தவர்
+~ Oli Jeevan Thanthavar
 மகிமையை வெறுத்து
+~ Magimaiyai Veruththu
 ஏழைக்கோலம் எடுத்து
+~ Aezhaikkoalam Eduththu
 
 ### o6
 சாவை வெல்லப் பிறந்தீர்
+~ Saavai Vellap Pirantheer
 மறு ஜென்மம் அளித்தீர்
+~ Maru Jenmam Aliththeer
 
 ### c1

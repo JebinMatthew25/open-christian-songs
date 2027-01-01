@@ -18,6 +18,7 @@ notes:
   - Paamaalai 105 prints "தெய்வ கோபத் தீயிலே" where we have "தேவ கோபத் தீயிலே".
   - Paamaalai 105 prints "பாய்ந்து, மா அவஸ்தையாக" where we have "பாய்ந்து, மா அவதியாகப்".
   - Paamaalai 105 prints "ஜீவன் போகுமளவாக" where we have "உயிர் போகுமளவாகப்".
+  - Paamaalai 105 prints "நிர் சாந்தமாக", as here; "நீர்" is probably meant.
 sources:
   - csi-devakottai-church-app:P105
 ---
@@ -149,8 +150,8 @@ sources:
 ~ Yaesuvae, Sanggeerththanam.
 
 ### v8
-இயேசுவே, நீர் சாந்தமாக
-~ Yaesuvae, Neer Saanthamaaga
+இயேசுவே, நிர் சாந்தமாக
+~ Yaesuvae, Nir Saanthamaaga
 உள்ளேயும் புறம்பேயும்
 ~ Ullaeyum Purambaeyum
 உயிர் போகுமளவாகப்
