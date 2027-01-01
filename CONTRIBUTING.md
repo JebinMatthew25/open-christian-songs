@@ -19,6 +19,7 @@ Checks run on every pull request. To check your changes yourself: `python -m too
 - Write `=` meaning lines in your own words; do not copy published translations.
 - Fill in `rights` only if you know it; otherwise leave it out (it means `unknown`).
 - Do not add a song listed in `withdrawn.txt`.
+- Bringing in or checking songs from a songbook: follow [EDITING.md](EDITING.md).
 
 By contributing you agree that your own additions (metadata, romanizations, meanings,
 corrections) are dedicated to the public domain under CC0 1.0, as described in

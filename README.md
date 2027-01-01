@@ -42,7 +42,8 @@ Details: [NOTICE.md](NOTICE.md).
 ## Add or fix a song
 
 Open an issue with the **Add or fix a song** form, or edit a file and open a pull request.
-See [CONTRIBUTING.md](CONTRIBUTING.md) and the format in [SPEC.md](SPEC.md).
+See [CONTRIBUTING.md](CONTRIBUTING.md), the format in [SPEC.md](SPEC.md), and how songs are
+checked against their songbooks in [EDITING.md](EDITING.md).
 
 ## Use the songs in an app
 
@@ -59,6 +60,7 @@ Apps using it: [Christian Songs for KOReader](https://github.com/JebinMatthew25/
 ```
 songs/          the songs, one file per song, by language
 SPEC.md         the song file format
+EDITING.md      how songs are taken from songbooks and checked
 search-rules/   how spellings are matched in search, per language
 rights/         sourced evidence behind each song's rights field
 withdrawn.txt   songs removed after a takedown request
