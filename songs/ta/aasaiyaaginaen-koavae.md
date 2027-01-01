@@ -11,6 +11,13 @@ topics:
   - keerthanaigal
   - coming-to-christ
 tune: யமுணாகல்யாணி, ரூபக தாளம்
+glossary:
+  - தட்சகா = தாங்குவோனே
+  - பர்த்தா = கணவன்
+  - தாதா = தந்தை
+  - தாரகம் = புகலிடம்
+  - பதம் = பாதம்-திருவடி
+  - யோவா = யெகோவா
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."
@@ -31,25 +38,25 @@ sources:
 ~ Yaesugiristhu Maasaththuvaththu Ratsagaa, Orae Thatsagaa! - Aasai
 
 ### v1
-வேதா, ஞானப் பர்த்தா, என்-தாதா, நீயே கர்த்தா;
+வேதா, ஞானப் பர்த்தா,-என்-தாதா, நீயே கர்த்தா;
 ~ Vaethaa, Gnaanap Parththaa, En-thaathaa, Neeyae Karththaa;
 மா தாரகம் நீ என்றே, பரமானந்தா, சச்சிதானந்தா. - ஆசை
 ~ Maa Thaaragam Nee Endrae, Paramaananthaa, Sacchithaananthaa. - Aasai
 
 ### v2
-கானான் நாட்டுக் கரசே, உயர்-வான் நாட்டார் தொழும் சிரசே,
+கானான் நாட்டுக் கரசே,-உயர்-வான் நாட்டார் தொழும் சிரசே,
 ~ Kaanaan Naattuk Karasae, Uyar-vaan Naattaar Thozhum Sirasae,
 நானாட்ட முடன் தேடித், தேடி நாடிப், பதம் பாடி. - ஆசை
 ~ Naanaatta Mudan Thaedith, Thaedi Naadip, Patham Paadi. - Aasai
 
 ### v3
-வீணாய் காலம் கழித்தேன்; சற்றும்-தோணாமல் நின்று விழித்தேன்
+வீணாய் காலம் கழித்தேன்;-சற்றும்-தோணாமல் நின்று விழித்தேன்
 ~ Veenaay Kaalam Kazhiththaen; Sattrum-thoanaamal Nindru Vizhiththaen
 காணா தாட்டைத் தேடிச் சுமந்த கருத்தே, எனைத் திருத்தே. - ஆசை
 ~ Kaanaa Thaattaith Thaedich Sumantha Karuththae, Enaith Thiruththae. - Aasai
 
 ### v4
-வந்தனம், வந்தனம், யோவா! நீ-சந்ததம் சந்ததம் கா, வா,
+வந்தனம், வந்தனம், யோவா!-நீ-சந்ததம் சந்ததம் கா, வா,
 ~ Vanthanam, Vanthanam, Yoavaa! Nee-santhatham Santhatham Kaa, Vaa,
 விந்தையாய் உனைப் பணிந்தேன், சத்ய வேதா, யேசு நாதா! - ஆசை
 ~ Vinthaiyaay Unaip Paninthaen, Sathya Vaethaa, Yaesu Naathaa! - Aasai

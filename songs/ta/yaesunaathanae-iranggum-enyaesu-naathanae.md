@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02667
 title: யேசுநாதனே! இரங்கும் என்-யேசு நாதனே!
 title_rom: Yaesunaathanae Iranggum Enyaesu Naathanae
+aka:
+  - யேசுநாதனே, இரங்கும்
 authors:
   - Vedhanayagam Sasthiriyar
 books:
@@ -10,6 +12,8 @@ books:
 topics:
   - keerthanaigal
   - repentance
+glossary:
+  - பிரலாபம் = குறைகூறி புலம்புதல்
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."
@@ -19,7 +23,7 @@ sources:
 ---
 
 ### c1
-யேசுநாதனே! இரங்கும் என்-யேசு நாதனே!
+யேசுநாதனே!-இரங்கும் என்-யேசு நாதனே!
 ~ Yaesunaathanae! Iranggum En-yaesu Naathanae!
 
 ### p1
@@ -31,8 +35,8 @@ sources:
 ~ Aaval Aaginaen, Magaa Piralaabam Moozhkinaen;
 ஆயா! ஆயா! தூயா! ரட்சியும்;
 ~ Aayaa! Aayaa! Thooyaa! Ratsiyum;
-ஆபத்தினால் பரிதபித்து நிற்கிறேன்.
-~ Aabaththinaal Parithabiththu Nirkiraen.
+ஆபத்தினால் பரிதபித்து நிற்கிறேன். - யேசு
+~ Aabaththinaal Parithabiththu Nirkiraen. - Yaesu
 
 ### v1
 அருமைரட்சகனே! உனை அல்லாமல் ஆதரவார்? ஐயா!
@@ -75,7 +79,7 @@ sources:
 ~ Ennai Ratsippa Thunkadan Allavoa?
 இறையே! நிறையே! பொறையே!
 ~ Iraiyae! Niraiyae! Poraiyae!
-ஏதம் இல்லானே! அடியாரைத்-தீது சொல்லானே!
+ஏதம் இல்லானே!-அடியாரைத்-தீது சொல்லானே!
 ~ Aetham Illaanae! Adiyaaraith-theethu Sollaanae!
 ஏகா! வாகா! ஆகா! இரட்சியும்;
 ~ Aegaa! Vaagaa! Aagaa! Iratsiyum;

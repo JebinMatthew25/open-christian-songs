@@ -11,6 +11,13 @@ topics:
   - keerthanaigal
   - repentance
 tune: முகாரி, சாபு தாளம்
+glossary:
+  - காதியான் = முன்னவன்
+  - அத்தமும் = செல்வமும்
+  - முழபத்தமே = முழு அபத்தமே
+  - வெள்ளனாயினும் = வெண்ணிறத்தவன்
+  - கொற்றவா = அரசனே
+  - தஞ்சல் = அஞ்சாதே என்று
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."
@@ -23,7 +30,7 @@ sources:
 ### c1
 ஆரும் துணை இல்லையே, எனக்
 ~ Aarum Thunai Illaiyae, Enak
-காதியான் திருப்பாலா; உன்தன்
+காதியான் திருப்பாலா;-உன்தன்
 ~ Kaathiyaan Thiruppaalaa; Unthan
 ஐந்து காயத்தின் அடைக்கலம் கொடுத்
 ~ Ainthu Kaayaththin Adaikkalam Koduth

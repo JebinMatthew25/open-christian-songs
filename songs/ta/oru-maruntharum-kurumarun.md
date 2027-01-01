@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02644
 title: ஒரு மருந்தரும் குருமருந்
 title_rom: Oru Maruntharum Kurumarun
+aka:
+  - அரும் குருமருந்தே
 authors:
   - Y. Palmer
 books:
@@ -11,6 +13,8 @@ topics:
   - keerthanaigal
   - invitation
 tune: மோகனம், ஆதி தாளம்
+glossary:
+  - மானா = மகிமையுள்ள
 rights: public_domain
 notes:
   - "Public domain: Y. Palmer died 1883 (per the church app's list; please verify)."
@@ -33,8 +37,8 @@ sources:
 ~ Aathiyittranaay Mulaiththa Marunthu,
 வரும் வினைகளை மாற்றும் மருந்து
 ~ Varum Vinaigalai Maattrum Marunthu
-வறுமையுள்ளோர்க்கே வாய்த்த மருந்து.
-~ Varumaiyulloarkkae Vaayththa Marunthu.
+வறுமையுள்ளோர்க்கே வாய்த்த மருந்து. - ஒரு
+~ Varumaiyulloarkkae Vaayththa Marunthu. - Oru
 
 ### v1
 சிங்கார வனத்தில் செழித்த மருந்து,
@@ -43,8 +47,8 @@ sources:
 ~ Jeevatharu Meethil Padarntha Marunthu,
 மங்கை ஏவை பவம் மாற்றும் மருந்து
 ~ Manggai Aevai Pavam Maattrum Marunthu
-வல்ல சர்ப்ப விஷம் மாய்த்த மருந்து.
-~ Valla Sarppa Visham Maayththa Marunthu.
+வல்ல சர்ப்ப விஷம் மாய்த்த மருந்து. - ஒரு
+~ Valla Sarppa Visham Maayththa Marunthu. - Oru
 
 ### v2
 மோசே முதல் முன்னோர் காணா மருந்து,
@@ -53,8 +57,8 @@ sources:
 ~ Moatsa Magimaiyaik Kaattum Marunthu,
 தேசத்தோர் பிணியைத் தீர்த்த மருந்து,
 ~ Thaesaththoar Piniyaith Theerththa Marunthu,
-தீர்க்கத் தரிசிகள் செப்பிய மருந்து.
-~ Theerkkath Tharisigal Seppiya Marunthu.
+தீர்க்கத் தரிசிகள் செப்பிய மருந்து. - ஒரு
+~ Theerkkath Tharisigal Seppiya Marunthu. - Oru
 
 ### v3
 தீராத குஷ்டத்தைத் தீர்த்த மருந்து,
@@ -63,8 +67,8 @@ sources:
 ~ Sevidu, Kurudoomai Thindra Marunthu,
 மானா திரித்துவ மான மருந்து,
 ~ Maanaa Thiriththuva Maana Marunthu,
-மனுவாய் உலகினில் வந்த மருந்து.
-~ Manuvaay Ulaginil Vantha Marunthu.
+மனுவாய் உலகினில் வந்த மருந்து. - ஒரு
+~ Manuvaay Ulaginil Vantha Marunthu. - Oru
 
 ### v4
 செத்தோரை உயிரோ டெழுப்பும் மருந்து,

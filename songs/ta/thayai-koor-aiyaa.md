@@ -11,11 +11,21 @@ topics:
   - keerthanaigal
   - salvation
 tune: சங்கராபரணம், ஆதி தாளம்
+glossary:
+  - நரேந்திரா = அரசனே-மனித குமாரன்
+  - உவந்து = விரும்பி
+  - வளமை = மேன்மை
+  - னூடு = நடு
+  - தராதலமேவி = பூமியிடம் வந்து
+  - சாங்கமதாய் = முழுவதும்
+  - ஈங்கிசையாய் = உபத்திரவமுள்ளதாய்- பாடு ஏற்றவறாய்
+  - பாரிசமே = பக்கம்
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."
   - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
   - Kristhava Keerthanaigal 156 was number 84 in older editions.
+  - Kristhava Keerthanaigal 156 prints "தராதலமேவி வா, பாவி' எனக் கூவி,", a misprint; we have "தராதலமேவி வா, பாவி எனக் கூவி,".
 sources:
   - csi-devakottai-church-app:K156
 ---
@@ -35,8 +45,8 @@ sources:
 ~ Seeraa, Theeraa, Athigaaraa, Thirukkumaara,
 சேயர்கள் பணிவிடை மேவிய நேச வி
 ~ Saeyarkal Panividai Maeviya Naesa Vi
-லாச க்ருபாசன யேசு நரேந்திரா!
-~ Laasa Krubaasana Yaesu Naraenthiraa!
+லாச க்ருபாசன யேசு நரேந்திரா! - தயை
+~ Laasa Krubaasana Yaesu Naraenthiraa! - Thayai
 வானத்திலிருந்து வந்து, ஞானத் துரு உவந்து,
 ~ Vaanaththilirunthu Vanthu, Gnaanath Thuru Uvanthu,
 வளமை கொண்டு, கிருபை விண்டு, குடில் கண்டு,
@@ -53,8 +63,8 @@ sources:
 ~ Tharaathalamaevi Vaa, Paavi Enak Koovi,
 சாங்கமதாய் அருள் ஓங்கி, மகா பெரு
 ~ Saanggamathaay Arul Oanggi, Magaa Peru
-ஈங்கிசையாய் உயிர் நீங்கினதாலே நீ.
-~ Eenggisaiyaay Uyir Neengginathaalae Nee.
+ஈங்கிசையாய் உயிர் நீங்கினதாலே நீ. - தயை
+~ Eenggisaiyaay Uyir Neengginathaalae Nee. - Thayai
 
 ### v3
 தேவ ரட்சிப்பனைத்தும் பாவிகட்காய் விளைத்தும்,

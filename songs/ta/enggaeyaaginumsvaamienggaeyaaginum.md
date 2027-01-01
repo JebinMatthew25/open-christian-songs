@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02655
 title: எங்கேயாகினும்-ஸ்வாமி-எங்கேயாகினும்
 title_rom: Enggaeyaaginumsvaamienggaeyaaginum
+aka:
+  - எங்கேயாகினும் ஸ்வாமி
 authors:
   - Vedhanayagam Sasthiriyar
 books:
@@ -21,7 +23,7 @@ sources:
 ### c1
 எங்கேயாகினும்-ஸ்வாமி-எங்கேயாகினும்,
 ~ Enggaeyaaginum-svaami-enggaeyaaginum,
-அங்கே யேசுவே, உம்மை- அடியேன் பின்செல்லுவேன்.
+அங்கே யேசுவே,-உம்மை-அடியேன் பின்செல்லுவேன்.
 ~ Anggae Yaesuvae, Ummai- Adiyaen Pinselluvaen.
 
 ### v1

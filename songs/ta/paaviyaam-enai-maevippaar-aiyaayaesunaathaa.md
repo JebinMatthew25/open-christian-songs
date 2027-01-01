@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02669
 title: பாவியாம் எனை மேவிப்பார், ஐயா-யேசுநாதா
 title_rom: Paaviyaam Enai Maevippaar Aiyaayaesunaathaa
+aka:
+  - பாவியாம் எனை மேவிப்பார்
 authors:
   - Y. Palmer
 books:
@@ -11,6 +13,9 @@ topics:
   - keerthanaigal
   - repentance
 tune: உசேனி, ரூபக தாளம்
+glossary:
+  - மாசு = குற்றம்
+  - அலகை = பேய்
 rights: public_domain
 notes:
   - "Public domain: Y. Palmer died 1883 (per the church app's list; please verify)."
@@ -27,43 +32,43 @@ sources:
 ~ Patsamaaga En Paavan Theer Aiyaa.
 
 ### v2
-தேவத்ரோகி பாவி நான் அன்றோ, யேசுநாதா, ஸ்வாமி,
+தேவத்ரோகி பாவி நான் அன்றோ,-யேசுநாதா, ஸ்வாமி,
 ~ Thaevathroagi Paavi Naan Androa, Yaesunaathaa, Svaami,
 சீர்பதம் துணையன்றி வேறுண்டோ?
 ~ Seerpatham Thunaiyandri Vaerundoa?
 
 ### v3
-தீவினையுறு சாவு மேவிற்றே, யேசுநாதா, ஸ்வாமி;
+தீவினையுறு சாவு மேவிற்றே,-யேசுநாதா, ஸ்வாமி;
 ~ Theevinaiyuru Saavu Maevittrae, Yaesunaathaa, Svaami;
 சித்தம் வைத்திரட்சித்தாள் ஏழையே.
 ~ Siththam Vaiththiratsiththaal Aezhaiyae.
 
 ### v4
-சஞ்சல மிகுந்தஞ்சல் ஆயினேன், யேசுநாதா, ஸ்வாமி;
+சஞ்சல மிகுந்தஞ்சல் ஆயினேன்,-யேசுநாதா, ஸ்வாமி;
 ~ Sanjala Migunthanjal Aayinaen, Yaesunaathaa, Svaami;
 தங்கும் உனை விட்டெங்கே ஏகுவேன்?
 ~ Thanggum Unai Vittenggae Aeguvaen?
 
 ### v5
-மனது, வாக்கு, வினைகளில் எல்லாம், யேசுநாதா, ஸ்வாமி;
+மனது, வாக்கு, வினைகளில் எல்லாம்,-யேசுநாதா, ஸ்வாமி;
 ~ Manathu, Vaakku, Vinaigalil Ellaam, Yaesunaathaa, Svaami;
 மாசுளோனாய்க் கூசினேன், ஐயா.
 ~ Maasuloanaayk Koosinaen, Aiyaa.
 
 ### v6
-என்தன் நீதி ஓர் கந்தை அல்லவோ, யேசுநாதா, ஸ்வாமி;
+என்தன் நீதி ஓர் கந்தை அல்லவோ,-யேசுநாதா, ஸ்வாமி;
 ~ Enthan Neethi Oar Kanthai Allavoa, Yaesunaathaa, Svaami;
 என்செய்வேனே? மறு தஞ்சம் இல்லையே.
 ~ Enseyvaenae? Maru Thanjam Illaiyae.
 
 ### v7
-அலகையோடெனை உலகம் ஏய்க்குமே, யேசுநாதா, ஸ்வாமி;
+அலகையோடெனை உலகம் ஏய்க்குமே,-யேசுநாதா, ஸ்வாமி;
 ~ Alagaiyoadenai Ulagam Aeykkumae, Yaesunaathaa, Svaami;
 ஆதரவில்லை, பாதுகா, ஐயா.
 ~ Aatharavillai, Paathugaa, Aiyaa.
 
 ### v8
-மன்னுயிர்க் கெனத் தன்னுயிர் விட்ட, யேசுநாதா, ஸ்வாமி;
+மன்னுயிர்க் கெனத் தன்னுயிர் விட்ட,-யேசுநாதா, ஸ்வாமி;
 ~ Mannuyirk Kenath Thannuyir Vitta, Yaesunaathaa, Svaami;
 வந்தெனது நிர்ப்பந்தம் பார், ஐயா.
 ~ Vanthenathu Nirppantham Paar, Aiyaa.

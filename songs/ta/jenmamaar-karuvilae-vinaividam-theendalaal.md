@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02662
 title: ஜென்மமார் கருவிலே வினைவிடம் தீண்டலால்
 title_rom: Jenmamaar Karuvilae Vinaividam Theendalaal
+aka:
+  - நன்மையேனுஞ்செயத் திறனிலேன்
 authors:
   - H. A. Krishna Pillai
 books:
@@ -10,6 +12,15 @@ books:
 topics:
   - keerthanaigal
   - salvation
+glossary:
+  - வினைவிடம் = விஷம்
+  - நவையினேன் = குற்றமுள்ளேன்
+  - கதழ்விடப் = கோபிக்கும் விஷமுள்ள
+  - பாந்தளில் = பாம்பைப்போல
+  - தினைகுவேன் = அழுவேன்
+  - கோரணிக் = பாசாங்கு
+  - மாரணக் = மரண
+  - பதகரும் = சண்டாளரும்
 rights: public_domain
 notes:
   - "Public domain: H. A. Krishna Pillai died 1900 (per the church app's list; please verify)."

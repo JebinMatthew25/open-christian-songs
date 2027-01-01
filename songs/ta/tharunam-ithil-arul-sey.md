@@ -11,6 +11,11 @@ topics:
   - keerthanaigal
   - repentance
 tune: ஆனந்தபைரவி, ரூபக தாளம்
+glossary:
+  - உரமே = வலிமை
+  - தலகைத் = அலகை-பேயை
+  - புலமீ = உலகம்
+  - துன்னிப் = நினைத்து
 rights: public_domain
 notes:
   - "Public domain: Y. Palmer died 1883 (per the church app's list; please verify)."

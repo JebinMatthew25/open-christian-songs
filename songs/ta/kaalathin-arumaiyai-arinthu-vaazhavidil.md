@@ -3,12 +3,16 @@ spec: 1
 id: OCS-02472
 title: காலத்தின் அருமையை அறிந்து வாழாவிடில்
 title_rom: Kaalathin Arumaiyai Arinthu Vaazhavidil
+aka:
+  - என் காலம் உமது கரத்திலிருக்கிறது
 books:
   - Geethangalum Keerthanaigalum / 424
   - Kristhava Keerthanaigal / 129
 topics:
   - keerthanaigal
   - invitation
+glossary:
+  - தாவாத = அழியாத
 youtube:
   - https://www.youtube.com/watch?v=dg4llrSErpM
 sources:

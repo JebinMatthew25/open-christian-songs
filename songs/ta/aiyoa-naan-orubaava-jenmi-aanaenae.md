@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02668
 title: ஐயோ, நான் ஒருபாவ ஜென்மி ஆனேனே!
 title_rom: Aiyoa Naan Orubaava Jenmi Aanaenae
+aka:
+  - நான் ஒரு பாவ ஜென்மி
 authors:
   - Y. Palmer
 books:
@@ -11,6 +13,13 @@ topics:
   - keerthanaigal
   - repentance
 tune: நீலாம்புரி, ஆதி தாளம்
+glossary:
+  - உய்யும்படி = பிழைக்கும்படி
+  - சுசி = தூய்மை
+  - மங்கு = வாடிய
+  - அலகை = பேய்
+  - இகலுற் = பகைகொண்டு
+  - கன்ம = தீவினை
 rights: public_domain
 notes:
   - "Public domain: Y. Palmer died 1883 (per the church app's list; please verify)."
@@ -23,17 +32,17 @@ sources:
 ### v1
 ஐயோ, நான் ஒருபாவ ஜென்மி ஆனேனே!
 ~ Aiyoa, Naan Orubaava Jenmi Aanaenae!
-ஆண்டு ரட்சித் தருள்வாய், -மனுவேலனே!
+ஆண்டு ரட்சித் தருள்வாய்,-மனுவேலனே!
 ~ Aandu Ratsith Tharulvaay, -Manuvaelanae!
 உய்யும்படி, தெய்வமே உன்னை அல்லால் எனக்கோர்
 ~ Uyyumbadi, Theyvamae Unnai Allaal Enakkoar
-ஒதுக்கிட முண்டோ வேறே? மனுவேலனே!
+ஒதுக்கிட முண்டோ வேறே?- மனுவேலனே!
 ~ Othukkida Mundoa Vaerae? Manuvaelanae!
 
 ### v2
 நல் வரமாய்ப் பெற்ற நீதி, சுசி, பாக்கியம்
 ~ Nal Varamaayp Pettra Neethi, Susi, Paakkiyam
-ஞானம் எலாம் இழந்து, மனுவேலனே!
+ஞானம் எலாம் இழந்து,-மனுவேலனே!
 ~ Gnaanam Elaam Izhanthu, Manuvaelanae!
 
 ### v3
@@ -45,19 +54,19 @@ sources:
 ### v4
 மாட்சி உறும் சிங்கார வனமாம் என துளத்தை
 ~ Maatsi Urum Singgaara Vanamaam Ena Thulaththai
-மங்கு கடாக்கி னேனே, -மனுவேலனே!
+மங்கு கடாக்கி னேனே,-மனுவேலனே!
 ~ Manggu Kadaakki Naenae, -Manuvaelanae!
 
 ### v5
 ஆட்சி கொளும் உன் சுத்த ஆலயமாம் என் நெஞ்சை
 ~ Aatsi Kolum Un Suththa Aalayamaam En Nenjai
-அலகைசக் கிடம் ஆக்கினேன், - மனுவேலனே!
-~ Alagaisak Kidam Aakkinaen, - Manuvaelanae!
+அலகைக் கிடம் ஆக்கினேன், - மனுவேலனே!
+~ Alagaik Kidam Aakkinaen, - Manuvaelanae!
 
 ### v6
 உன்னை முழுப் பெலத்தால் நேசியாமலே நெஞ்சம்
 ~ Unnai Muzhup Pelaththaal Naesiyaamalae Nenjam
-உரங் கொண்ட பாவி ஆனேன்; மனுவேலனே!
+உரங் கொண்ட பாவி ஆனேன்;-மனுவேலனே!
 ~ Urang Konda Paavi Aanaen; Manuvaelanae!
 
 ### v7
@@ -69,7 +78,7 @@ sources:
 ### v8
 துப்புர வாம் சுத்தக் கண்ணனே, உன் முன் இன்னும்
 ~ Thuppura Vaam Suththak Kannanae, Un Mun Innum
-துணிகர மாய் நடந்து, மனுவேலனே!
+துணிகர மாய் நடந்து,-மனுவேலனே!
 ~ Thunigara Maay Nadanthu, Manuvaelanae!
 
 ### v9

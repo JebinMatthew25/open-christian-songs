@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02477
 title: ஐயையா நான் ஒரு மா பாவி
 title_rom: Aiyaiyaa Naan Oru Maa Paavi
+aka:
+  - என்னை ஆண்டு நடத்துவீர்
 authors:
   - P. Davethu Iyer
 books:
@@ -11,6 +13,9 @@ books:
 topics:
   - keerthanaigal
   - holy-spirit
+glossary:
+  - வாகான = அழகான-ஒழுங்கான
+  - பத்தியின் = பக்தி
 notes:
   - Kristhava Keerthanaigal 122 was number 132 in older editions.
 tune: சயிந்தவி, ஆதி தாளம்

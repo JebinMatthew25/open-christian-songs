@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02650
 title: மலையாதே, நெஞ்சமே, இப்படி நம்மை
 title_rom: Malaiyaathae Nenjamae Ippadi Nammai
+aka:
+  - மலையாதே நெஞ்சமே
 authors:
   - Vedhanayagam Sasthiriyar
 books:
@@ -16,12 +18,13 @@ notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."
   - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
   - Kristhava Keerthanaigal 136 was number 44 in older editions.
+  - Kristhava Keerthanaigal 136 prints "குருத்தாய் இரு; உரித்தாய் இரு;", a misprint; we have "கருத்தாய் இரு; உரித்தாய் இரு;".
 sources:
   - csi-devakottai-church-app:K136
 ---
 
 ### c1
-மலையாதே, நெஞ்சமே, இப்படி நம்மை
+மலையாதே, நெஞ்சமே,-இப்படி நம்மை
 ~ Malaiyaathae, Nenjamae, Ippadi Nammai
 வகுத்தவனே தஞ்சமே.
 ~ Vaguththavanae Thanjamae.
@@ -31,15 +34,15 @@ sources:
 ~ Alaiyaatharul Manthra Kalaiyaagama Sunthra
 அருத்தப் பண் கருத்தர்க்கென்
 ~ Aruththap Pan Karuththarkken
-றுரித்தல் கொண் டிருத்திக்கொள்.
-~ Ruriththal Kon Diruththikkol.
+றுரித்தல் கொண் டிருத்திக்கொள். - மலை
+~ Ruriththal Kon Diruththikkol. - Malai
 
 ### v1
-கருத்தர் கட்டுவதல்லோ வீடு, நரர்
+கருத்தர் கட்டுவதல்லோ வீடு,-நரர்
 ~ Karuththar Kattuvathalloa Veedu, Narar
 கட்டும் கிரியைகள் வீண் பாடு,
 ~ Kattum Kiriyaigal Veen Paadu,
-வருத்தப்படுவதென்ன கேடு? பேயின்
+வருத்தப்படுவதென்ன கேடு?-பேயின்
 ~ Varuththappaduvathenna Kaedu? Paeyin
 மயக்கமெல்லாம் விட்டுப்போடு;
 ~ Mayakkamellaam Vittuppoadu;
@@ -47,11 +50,11 @@ sources:
 ~ Thariththirath Thiral Ikkattu Peruththa Kavalaippattuch
 சலியாதிரு, நலியாதிரு
 ~ Saliyaathiru, Naliyaathiru
-தந்தையார் சுதன் வந்த நாள் இது.
-~ Thanthaiyaar Suthan Vantha Naal Ithu.
+தந்தையார் சுதன் வந்த நாள் இது. - மலை
+~ Thanthaiyaar Suthan Vantha Naal Ithu. - Malai
 
 ### v2
-எண்ணத்தினால் என்னகூடும்? தெய்வம்
+எண்ணத்தினால் என்னகூடும்?-தெய்வம்
 ~ Ennaththinaal Ennagoodum? Theyvam
 இட்டதல்லோ வந்து நீடும்;
 ~ Ittathalloa Vanthu Needum;
@@ -67,11 +70,11 @@ sources:
 ~ Kuruththaraanavar Oruththarae Thunai. - Malai
 
 ### v3
-என்ன கவலைப்பட்டும் நஷ்டமே, கிறிஸ்
+என்ன கவலைப்பட்டும் நஷ்டமே,-கிறிஸ்
 ~ Enna Kavalaippattum Nashtamae, Kiris
 தேசு பிறந்ததுன் அதிஷ்டமே;
 ~ Thaesu Piranthathun Athishtamae;
-உன்னதன் பண்ணின திட்டமே, உனக்
+உன்னதன் பண்ணின திட்டமே,-உனக்
 ~ Unnathan Pannina Thittamae, Unak
 கொழுங்கு ப்ரமாணத்தின் சட்டமே;
 ~ Kozhunggu Pramaanaththin Sattamae;

@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02680
 title: தந்தை சருவேஸ்பரனே, உந்தன் மகன் யேசுவுக்காய்
 title_rom: Thanthai Saruvaesparanae Unthan Magan Yaesuvukkaay
+aka:
+  - எந்தன் முகம் பார்த்திரங்குவாயே
 authors:
   - Vedhanayagam Sasthiriyar
 books:
@@ -11,6 +13,12 @@ topics:
   - keerthanaigal
   - repentance
 tune: உசேனி, ரூபக தாளம்
+glossary:
+  - அந்தமதிலா = முடிவில்லா
+  - அகாரி = கடவுள்
+  - வாரி = கடவுள்
+  - விற்பன = அறிவுக்களஞ்சியம்
+  - க்ருபாலா = கிருபையளிப்பவனே
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."

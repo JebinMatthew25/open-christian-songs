@@ -3,15 +3,19 @@ spec: 1
 id: OCS-02519
 title: விந்தை கிறிஸ்தேசு ராசா
 title_rom: Vinthai Kristhaesu Raasaa
+aka:
+  - உன்தன் சிலுவை என் மேன்மை
 authors:
   - V. Santhiagu
 books:
   - Geethangalum Keerthanaigalum / 493
-  - Kristhava Keerthanaigal / 192
 topics:
   - keerthanaigal
   - praise
   - coming-to-christ
+glossary:
+  - சுந்தர = அழகு
+  - துங்க = தூய
 sources:
   - mcruncher:2519
 ---

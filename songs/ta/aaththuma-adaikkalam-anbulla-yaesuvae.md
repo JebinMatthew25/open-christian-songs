@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02720
 title: ஆத்தும அடைக்கலம் அன்புள்ள யேசுவே
 title_rom: Aaththuma Adaikkalam Anbulla Yaesuvae
+aka:
+  - ஆத்தும அடைக்கலம்
 authors:
   - A. Vedhakkan
 books:
@@ -11,6 +13,9 @@ topics:
   - keerthanaigal
   - faith
 tune: நாதநாமக்ரியை. ஆதி தாளம்.
+glossary:
+  - துய்யதாய் = தூய்மை
+  - ஓவா = ஓயாத
 rights: public_domain
 notes:
   - "Public domain: A. Vedhakkan died 1892 (per the church app's list; please verify)."

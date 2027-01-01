@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02692
 title: ஆரிடத்தில் ஏகுவோம்? எம் ஆண்டவனே
 title_rom: Aaridaththil Aeguvoam Em Aandavanae
+aka:
+  - ஆரிடத்தினில் ஏகுவோம்?
 authors:
   - Y. Palmer
 books:
@@ -11,6 +13,9 @@ topics:
   - keerthanaigal
   - coming-to-christ
 tune: சாவேரி, சாபு தாளம்
+glossary:
+  - நேரார் = நன்னெறி
+  - தெற்றாய் = நிச்சயமாய்
 rights: public_domain
 notes:
   - "Public domain: Y. Palmer died 1883 (per the church app's list; please verify)."
@@ -21,7 +26,7 @@ sources:
 ---
 
 ### c1
-ஆரிடத்தில் ஏகுவோம்? எம் ஆண்டவனே,
+ஆரிடத்தில் ஏகுவோம்?-எம் ஆண்டவனே,
 ~ Aaridaththil Aeguvoam? Em Aandavanae,
 ஆரிடத்தில் ஏகுவோம்?
 ~ Aaridaththil Aeguvoam?
@@ -29,8 +34,8 @@ sources:
 ### p1
 ஆரிடத்தில் ஏகுவோம்? சோராநித்திய ஜீவ
 ~ Aaridaththil Aeguvoam? Soaraaniththiya Jeeva
-நேரார் வசனங்கள் உம்சாரில் இருக்க, இனி.
-~ Naeraar Vasananggal Umsaaril Irukka, Ini.
+நேரார் வசனங்கள் உம்சாரில் இருக்க, இனி. - ஆரி
+~ Naeraar Vasananggal Umsaaril Irukka, Ini. - Aari
 
 ### v1
 பாவிகளாம் எங்களுக்கு-உமையல்லாது
@@ -49,8 +54,8 @@ sources:
 ~ Poavathillai, Paramanae,
 ஞானோபதேச குருவான உம்மை அண்டின
 ~ Gnaanoabathaesa Kuruvaana Ummai Andina
-ஈனர் இனிதுற்ற உமது-தானமதைப் பிரிந்து.
-~ Eenar Inithuttra Umathu-thaanamathaip Pirinthu.
+ஈனர் இனிதுற்ற உமது-தானமதைப் பிரிந்து. - ஆரி
+~ Eenar Inithuttra Umathu-thaanamathaip Pirinthu. - Aari
 
 ### v3
 உற்றார் சிநேகர் யாரையும்-எம் வீடுவாசல்

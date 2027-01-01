@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02691
 title: சித்தம் கலங்காதே, பிள்ளையே
 title_rom: Siththam Kalanggaathae Pillaiyae
+aka:
+  - சித்தம் கலங்காதே
 authors:
   - N. Samuel Iyer
 books:
@@ -10,6 +12,9 @@ books:
 topics:
   - keerthanaigal
   - coming-to-christ
+glossary:
+  - அத்தனே = இறைவன்
+  - சாட்டு = சமர்ப்பி
 rights: public_domain
 notes:
   - "Public domain: N. Samuel Iyer died 1927 (per the church app's list; please verify)."
@@ -31,8 +36,8 @@ sources:
 ~ Kuvalaiyellaam Nee Yoattu,
 அத்தனே உந்தனை மீட்டு
 ~ Aththanae Unthanai Meettu
-அரவணைப்பார் நீ சாட்டு.
-~ Aravanaippaar Nee Saattu.
+அரவணைப்பார் நீ சாட்டு. - சித்தம்
+~ Aravanaippaar Nee Saattu. - Siththam
 
 ### v2
 மெய்யானுக்குன் குறை சொல்லு,
@@ -41,8 +46,8 @@ sources:
 ~ Vaendiyathadainthu Kollu,
 துய்யனிடம் நீ செல்லு,
 ~ Thuyyanidam Nee Sellu,
-துர் ஆசாபாசங்கள் வெல்லு.
-~ Thur Aasaabaasanggal Vellu.
+துர் ஆசாபாசங்கள் வெல்லு. - சித்தம்
+~ Thur Aasaabaasanggal Vellu. - Siththam
 
 ### v3
 எங்கே நானேகுவே னென்று
@@ -51,8 +56,8 @@ sources:
 ~ Aenggith Thavikkaathae Nindru,
 துங்க னெல்லாத்தையும் வென்று
 ~ Thungga Nellaaththaiyum Vendru
-சுகமளிப் பாரோ வென்று.
-~ Sugamalip Paaroa Vendru.
+சுகமளிப் பாரோ வென்று. - சித்தம்
+~ Sugamalip Paaroa Vendru. - Siththam
 
 ### v4
 பரலோக வாழ்வை நாடு,

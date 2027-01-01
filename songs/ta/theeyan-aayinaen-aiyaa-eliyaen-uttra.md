@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02666
 title: தீயன் ஆயினேன், ஐயா; எளியேன் உற்ற
 title_rom: Theeyan Aayinaen Aiyaa Eliyaen Uttra
+aka:
+  - தீயன் ஆயினேன்
 authors:
   - Y. Palmer
 books:
@@ -11,6 +13,9 @@ topics:
   - keerthanaigal
   - repentance
 tune: முகாரி, ஆதி தாளம்
+glossary:
+  - அச்சயா = கடவுளே
+  - போதம் = அறிவு
 rights: public_domain
 notes:
   - "Public domain: Y. Palmer died 1883 (per the church app's list; please verify)."
@@ -37,8 +42,8 @@ sources:
 ~ Naeyamudanae Urusagaayanaay Emakkendringgu
 நிச்சயித்தெழுந்த எங்கள்
 ~ Nicchayiththezhuntha Enggal
-அச்சயா திருக்குமாரா.
-~ Acchayaa Thirukkumaaraa.
+அச்சயா திருக்குமாரா. - தீயன்
+~ Acchayaa Thirukkumaaraa. - Theeyan
 
 ### v1
 நன்மை செய்யவே நான் நினைத்தாலும், என்
@@ -51,8 +56,8 @@ sources:
 ~ Anna Aruvaruppaamae;
 எத்தனை ஆனாலும் உன்தன்
 ~ Eththanai Aanaalum Unthan
-சித்தம் வைத்தனுக்கிரகிப்பாய்.
-~ Siththam Vaiththanukkiragippaay.
+சித்தம் வைத்தனுக்கிரகிப்பாய். - தீயன்
+~ Siththam Vaiththanukkiragippaay. - Theeyan
 
 ### v2
 பாவம் மீறி என் ஆவி தள்ளாடி நற்
@@ -65,8 +70,8 @@ sources:
 ~ Saavin Vazhiyae Thodarnthu
 அக்கிரமச் செய்கைகளில்
 ~ Akkiramach Seykaigalil
-சிக்கினேன்; ஐயோ, உன் தஞ்சம்!
-~ Sikkinaen; Aiyoa, Un Thanjam!
+சிக்கினேன்; ஐயோ, உன் தஞ்சம்! - தீயன்
+~ Sikkinaen; Aiyoa, Un Thanjam! - Theeyan
 
 ### v3
 தீது செய்பவன் தேவன் முன்னே உத்ர

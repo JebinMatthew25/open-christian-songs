@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02704
 title: ஆரணத் திரித்துவமே, எமை
 title_rom: Aaranath Thiriththuvamae Emai
+aka:
+  - எமை ஆண்டருள்
 authors:
   - Vedhanayagam Sasthiriyar
 books:
@@ -11,6 +13,10 @@ topics:
   - keerthanaigal
   - coming-to-christ
 tune: பியாகடை, ரூபக தாளம்
+glossary:
+  - ஆரணத் = ஆரணம்-வேதம்
+  - பத்ததி = ஒழுங்கு
+  - பக்ஷமே = இரக்கம்
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."
@@ -21,7 +27,7 @@ sources:
 ---
 
 ### c1
-ஆரணத் திரித்துவமே, எமை
+ஆரணத் திரித்துவமே,-எமை
 ~ Aaranath Thiriththuvamae, Emai
 ஆண்டருள், மகத்துவமே.
 ~ Aandarul, Magaththuvamae.
@@ -35,11 +41,11 @@ sources:
 ~ Poatha Krubaiyaa Paththathi Neethich Sudarae, Niththiya - Aarana
 
 ### v1
-அன்றன்றை அப்பத்தைத் தாரும்; எங்கள்
+அன்றன்றை அப்பத்தைத் தாரும்;-எங்கள்
 ~ Andrandrai Appaththaith Thaarum; Enggal
 ஆபத் தனைத்தையும் தீரும்;
 ~ Aabath Thanaiththaiyum Theerum;
-இன்றும் என்றெங்களைச் சேரும்; திரு
+இன்றும் என்றெங்களைச் சேரும்;-திரு
 ~ Indrum Endrenggalaich Saerum; Thiru
 இரக்கத்தால் முகம் பாரும்;
 ~ Irakkaththaal Mugam Paarum;
@@ -49,15 +55,15 @@ sources:
 ~ Nambaraa, Karunaambaraa,
 ஞானத் தனு மானத்தொளிர்
 ~ Gnaanath Thanu Maanaththolir
-மேன்மை திவ்விய பானத்தருள்.
-~ Maenmai Thivviya Paanaththarul.
+மேன்மை திவ்விய பானத்தருள். - ஆரண
+~ Maenmai Thivviya Paanaththarul. - Aarana
 
 ### v2
-மூவர் ஒன்றான யெகோவா, உயர்
+மூவர் ஒன்றான யெகோவா,-உயர்
 ~ Moovar Ondraana Yegoavaa, Uyar
 முக்ய கிருபையின் தேவா,
 ~ Mukya Kirubaiyin Thaevaa,
-மேவி அடியாரைத் தேவா, பல
+மேவி அடியாரைத் தேவா,-பல
 ~ Maevi Adiyaaraith Thaevaa, Pala
 வெவ்வினையினின்றும் கா, வா;
 ~ Vevvinaiyinindrum Kaa, Vaa;

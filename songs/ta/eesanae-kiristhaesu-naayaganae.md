@@ -10,6 +10,9 @@ books:
 topics:
   - keerthanaigal
   - coming-to-christ
+glossary:
+  - அலகை = பேய்
+  - அத்தன் = இறைவன்
 rights: public_domain
 notes:
   - "Public domain: T. A. Gnaanaabharanam Pandithar died 1955 (per the church app's list; please verify)."
@@ -33,8 +36,8 @@ sources:
 ~ Paaril Narar Uyarthara Vaazhvu Peruga!
 நேச அன்பின் அருட்பிரகாச நெறிநேர் பெருக!
 ~ Naesa Anbin Arutpiragaasa Nerinaer Peruga!
-நீச அநியாய இருள் தேசத்தில் நில்லாதொழிக!
-~ Neesa Aniyaaya Irul Thaesaththil Nillaathozhiga!
+நீச அநியாய இருள் தேசத்தில் நில்லாதொழிக! - ஈச
+~ Neesa Aniyaaya Irul Thaesaththil Nillaathozhiga! - Eesa
 
 ### v2
 நல்லறிவு என்னும் கலம் நாடும் சமத்துவ பலம்,
@@ -43,8 +46,8 @@ sources:
 ~ Vallamaikkundraayth Thigazhum Vaaymaiyaam Nalam,
 எல்லோருமே யாம் ஓர்குலம் ஏகதாயின் சேயர் எனும்
 ~ Elloarumae Yaam Oarkulam Aegathaayin Saeyar Enum
-பல்லவியைப் பாடும் உளம் கொள்ளுவதாக இந்நிலம்.
-~ Pallaviyaip Paadum Ulam Kolluvathaaga Innilam.
+பல்லவியைப் பாடும் உளம் கொள்ளுவதாக இந்நிலம். - ஈச
+~ Pallaviyaip Paadum Ulam Kolluvathaaga Innilam. - Eesa
 
 ### v3
 அஞ்ஞானம் வேரோடழிய அலகையின் பேரொழிய,

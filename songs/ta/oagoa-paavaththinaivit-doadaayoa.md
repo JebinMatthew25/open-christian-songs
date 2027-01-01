@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02660
 title: ஓகோ! பாவத்தினைவிட் டோடாயோ?
 title_rom: Oagoa Paavaththinaivit Doadaayoa
+aka:
+  - பாவத்தினை விட்டோடாயோ?
 authors:
   - Y. Palmer
 books:
@@ -11,6 +13,10 @@ topics:
   - keerthanaigal
   - invitation
 tune: ஹரிகாம்போதி, ஆதி தாளம்
+glossary:
+  - வைய = ஏச
+  - நைய = வருத்த
+  - அலகை = பேய்-பிசாசு
 rights: public_domain
 notes:
   - "Public domain: Y. Palmer died 1883 (per the church app's list; please verify)."

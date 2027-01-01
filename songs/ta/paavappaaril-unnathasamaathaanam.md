@@ -41,14 +41,14 @@ sources:
 ### v3
 உறவர், நம் முற்றநேசர் புறமொதுங்கினும் யேசு
 ~ Uravar, Nam Muttranaesar Puramothungginum Yaesu
-உறங்காது யாவரையும் உரமாய் அரவணைப்பார்.
-~ Uranggaathu Yaavaraiyum Uramaay Aravanaippaar.
+உறங்காது யாவரையும் உரமாய் அரவணைப்பார். - பாவப்
+~ Uranggaathu Yaavaraiyum Uramaay Aravanaippaar. - Paavap
 
 ### v4
 வருங்காலான வைகளும் மரணகாலவிருளும்
 ~ Varunggaalaana Vaigalum Maranagaalavirulum
-அறவே நம் யேசுவேந்தர் அருளுவர் சமாதானம்
-~ Aravae Nam Yaesuvaenthar Aruluvar Samaathaanam
+அறவே நம் யேசுவேந்தர் அருளுவர் சமாதானம் - பாவப்
+~ Aravae Nam Yaesuvaenthar Aruluvar Samaathaanam - Paavap
 
 ### v5
 பரமானந்தமே ஓங்கும், தரணித்துன்பமும் நீங்கும்,

@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02661
 title: நீயுனக்குச் சொந்தமல்லவே; மீட்கப்பட்ட பாவி
 title_rom: Neeyunakkuch Sonthamallavae Meetkappatta Paavi
+aka:
+  - நீ உனக்குச் சொந்தமல்லவே
 authors:
   - Dhaevasagaayam Upaaththiyaayar
 books:
@@ -11,6 +13,9 @@ topics:
   - keerthanaigal
   - invitation
 tune: கமாஸ், ரூபக தாளம்
+glossary:
+  - பரிசத்தால் = கிரயம்
+  - காயமும் = காயம்-உடல்
 rights: public_domain
 notes:
   - "Public domain: Dhaevasagaayam Upaaththiyaayar died 1900 (per the church app's list; please verify)."
@@ -29,8 +34,8 @@ sources:
 ### p1
 நீயுனக்குச் சொந்தமல்லவே,
 ~ Neeyunakkuch Sonthamallavae,
-நிமலன் கிறிஸ்து நாதர்க்கே சொந்தம்.
-~ Nimalan Kiristhu Naatharkkae Sontham.
+நிமலன் கிறிஸ்து நாதர்க்கே சொந்தம். - நீ
+~ Nimalan Kiristhu Naatharkkae Sontham. - Nee
 
 ### v1
 சிலுவைமரத்தில் தொங்கி மரித்தாரே; திருரத்தம், ரத்தம்
@@ -39,8 +44,8 @@ sources:
 ~ Thiru Vilaavil Vadiyuthu, Paarae;
 வலிய பரிசத்தால் கொண்டாரே;
 ~ Valiya Parisaththaal Kondaarae;
-வான மகிமை யுனக்கீவாரே.
-~ Vaana Magimai Yunakkeevaarae.
+வான மகிமை யுனக்கீவாரே. - நீ
+~ Vaana Magimai Yunakkeevaarae. - Nee
 
 ### v2
 இந்த நன்றியை மறந்துபோனாயோ? யேசுவைவிட்டு
@@ -49,8 +54,8 @@ sources:
 ~ Enggaeyaagilum Marainthu Thirivaayoa?
 சந்ததமுனதிதயங் காயமும்,
 ~ Santhathamunathithayang Kaayamum,
-சாமி கிறிஸ்தினுடையதல்லவோ?
-~ Saami Kiristhinudaiyathallavoa?
+சாமி கிறிஸ்தினுடையதல்லவோ? - நீ
+~ Saami Kiristhinudaiyathallavoa? - Nee
 
 ### v3
 பழைய பாவத்தாசை வருகுதோ? பசாசின்மேலே

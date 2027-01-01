@@ -8,10 +8,12 @@ authors:
 books:
   - TAC Song Book / 199
   - Geethangalum Keerthanaigalum / 491
-  - Kristhava Keerthanaigal / 185
 topics:
   - keerthanaigal
   - repentance
+glossary:
+  - துய்யன் = தூயவர்
+  - சோரி = இரத்தம்
 notes:
   - Kristhava Keerthanaigal 185 was number 202 in older editions.
 tune: முகாரி, சாபு தாளம்

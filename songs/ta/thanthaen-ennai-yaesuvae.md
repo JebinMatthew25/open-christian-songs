@@ -10,6 +10,8 @@ books:
 topics:
   - keerthanaigal
   - consecration
+glossary:
+  - அஷ்டதிக்கும் = எட்டுத் திசைகள்
 rights: public_domain
 notes:
   - "Public domain: V. Santhiyagu died 1929 (per the church app's list; please verify)."
@@ -27,8 +29,8 @@ sources:
 ### p1
 உந்தனுக்கே ஊழியஞ்செய்யத்
 ~ Unthanukkae Oozhiyanjeyyath
-தந்தேன் என்னைத் தாங்கியருளும்!
-~ Thanthaen Ennaith Thaanggiyarulum!
+தந்தேன் என்னைத் தாங்கியருளும்! - தந்
+~ Thanthaen Ennaith Thaanggiyarulum! - Than
 
 ### v1
 ஜீவ காலம் முழுதும்
@@ -37,8 +39,8 @@ sources:
 ~ Thaeva Pani Seythiduvaen,
 பூவில் கடும் போர் புரிகையில்
 ~ Poovil Kadum Poar Purigaiyil
-காவும்! உந்தன் கரத்தினில் வைத்து.
-~ Kaavum! Unthan Karaththinil Vaiththu.
+காவும்! உந்தன் கரத்தினில் வைத்து. - தந்
+~ Kaavum! Unthan Karaththinil Vaiththu. - Than
 
 ### v2
 உலகோர் என்னை நெருக்கிப்
@@ -47,8 +49,8 @@ sources:
 ~ Palamaay Yuththam Seythidinum,
 நலமாய் சர்வ ஆயுதம் பூண்டு
 ~ Nalamaay Sarva Aayutham Poondu
-நானிலத்தினில் நாதா, வெல்லுவேன்.
-~ Naanilaththinil Naathaa, Velluvaen.
+நானிலத்தினில் நாதா, வெல்லுவேன். - தந்
+~ Naanilaththinil Naathaa, Velluvaen. - Than
 
 ### v3
 உந்தஞ் சித்தமே செய்வேன்,
@@ -57,8 +59,8 @@ sources:
 ~ Endran Siththam Ozhiththiduvaen,
 எந்த இடம் எனக்குக் காட்டினும்,
 ~ Entha Idam Enakkuk Kaattinum,
-இயேசுவே, அங்கே இதோ! போகிறேன்.
-~ Yaesuvae, Anggae Ithoa! Poagiraen.
+இயேசுவே, அங்கே இதோ! போகிறேன். - தந்
+~ Yaesuvae, Anggae Ithoa! Poagiraen. - Than
 
 ### v4
 கஷ்டம் நஷ்டம் வந்தாலும்,
@@ -67,8 +69,8 @@ sources:
 ~ Thushtar Koodich Soozhnthittaalum,
 அஷ்டதிக்கும் ஆளும் தேவனே,
 ~ Ashtathikkum Aalum Thaevanae,
-அடியேன் உம்மில் அமரச்செய்திடும்!
-~ Adiyaen Ummil Amaraccheythidum!
+அடியேன் உம்மில் அமரச்செய்திடும்! - தந்
+~ Adiyaen Ummil Amaraccheythidum! - Than
 
 ### v5
 ஒன்றுமில்லை நான் ஐயா!

@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02701
 title: நல்வழி, மெய், ஜீவன் எனும் நாம தேயனே
 title_rom: Nalvazhi Mey Jeevan Enum Naama Thaeyanae
+aka:
+  - நல்வழி, மெய், ஜீவன்
 authors:
   - Y. Palmer
 books:
@@ -11,6 +13,12 @@ topics:
   - keerthanaigal
   - coming-to-christ
 tune: புன்னாகவராளி, சாபு தாளம்
+glossary:
+  - நாம = பெயருடையவர்
+  - ஓர்ந்தேன் = ஆராய்ந்தேன்
+  - முடவியல் = ஊனம்
+  - அடமது = பிடிவாதம்
+  - மாற = ஓட
 rights: public_domain
 notes:
   - "Public domain: Y. Palmer died 1883 (per the church app's list; please verify)."
@@ -21,7 +29,7 @@ sources:
 ---
 
 ### c1
-நல்வழி, மெய், ஜீவன் எனும் நாம தேயனே, உனை
+நல்வழி, மெய், ஜீவன் எனும் நாம தேயனே,-உனை
 ~ Nalvazhi, Mey, Jeevan Enum Naama Thaeyanae, Unai
 நம்பினேன், ஏழைக்கிரங்கி ஆள், என் நாயனே.
 ~ Nambinaen, Aezhaikkiranggi Aal, En Naayanae.
@@ -37,11 +45,11 @@ sources:
 ~ Karunai Meyth Thaathaa, Urimaiyullem Yaesunaathaa! - Nal
 
 ### v1
-சத்தியத்தையே போதிக்கும் சத்தியம் நீயே; அந்த
+சத்தியத்தையே போதிக்கும் சத்தியம் நீயே;-அந்த
 ~ Saththiyaththaiyae Poathikkum Saththiyam Neeyae; Antha
 சத்தியத்தில் நான் நடக்கச் சக்தி ஈவாயே;
 ~ Saththiyaththil Naan Nadakkach Sakthi Eevaayae;
-சுத்தமறையாம் சுவிசே ஷத்தை ஈந்தாயே; அதின்
+சுத்தமறையாம் சுவிசே ஷத்தை ஈந்தாயே;-அதின்
 ~ Suththamaraiyaam Suvisae Shaththai Eenthaayae; Athin
 சுத்தாங்க மெய்ம்மை உணர்த்து வித்தருள்வாயே;
 ~ Suththaangga Meymmai Unarththu Viththarulvaayae;
@@ -55,7 +63,7 @@ sources:
 ~ Seththa Piraethamboal Seyal Attravan Naanae-nalla
 ஜீவனைக் கொடுக்கும் நித்ய ஜீவன் நீ தானே;
 ~ Jeevanaik Kodukkum Nithya Jeevan Nee Thaanae;
-முத்தி நெறி காட்டும் மார்க்கம், சுத்த நல் தேனே, அதின்
+முத்தி நெறி காட்டும் மார்க்கம், சுத்த நல் தேனே,-அதின்
 ~ Muththi Neri Kaattum Maarkkam, Suththa Nal Thaenae, Athin
 மூலம் நான் உயிர்க்க உனதாவி ஈ, கோனே;
 ~ Moolam Naan Uyirkka Unathaavi Ee, Koanae;

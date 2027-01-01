@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02648
 title: எப்படியும் பாவிகளை ஒப்புரவாக்கிக்கொள்வதற்கு
 title_rom: Eppadiyum Paavigalai Oppuravaakkikkolvatharku
+aka:
+  - பாவிகளை ஒப்புரவாக்கிக்கொள்வதற்கு உதித்தார்
 authors:
   - Vedhanayagam Sasthiriyar
 books:
@@ -11,6 +13,8 @@ topics:
   - keerthanaigal
   - invitation
 tune: காம்போதி, ஆதி தாளம்
+glossary:
+  - அச்சயன் = கடவுள்-தூயவர்
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."
@@ -29,8 +33,8 @@ sources:
 ### p1
 மெய்ப்பரம் புவியும் தந்த தற்பரன் அனாதி பிதா
 ~ Meypparam Puviyum Thantha Tharparan Anaathi Pithaa
-நற்புதல்வனான ஏசு நாத கிருபாகரனார்.
-~ Narputhalvanaana Aesu Naatha Kirubaagaranaar.
+நற்புதல்வனான ஏசு நாத கிருபாகரனார். - எப்
+~ Narputhalvanaana Aesu Naatha Kirubaagaranaar. - Ep
 
 ### v1
 மட்டில்லாப் பொருள் அனைத்தும் திட்டமாகவே படைத்து

@@ -10,6 +10,8 @@ books:
 topics:
   - keerthanaigal
   - salvation
+glossary:
+  - மலையா = வருந்தாது
 rights: public_domain
 notes:
   - "Public domain: S. Paramaanandham died 1960 (per the church app's list; please verify)."
@@ -51,5 +53,5 @@ sources:
 ### v5
 உலையில் மெழுகு போல் உருகுதென் நெஞ்சம்,
 ~ Ulaiyil Mezhugu Poal Uruguthen Nenjam,
-மலையா துன் திருவடி வணங்கினேன் தஞ்சம். - திரு
+மலையாதுன் திருவடி வணங்கினேன் தஞ்சம். - திரு
 ~ Malaiyaa Thun Thiruvadi Vanangginaen Thanjam. - Thiru

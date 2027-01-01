@@ -11,6 +11,10 @@ topics:
   - keerthanaigal
   - repentance
 tune: செஞ்சுருட்டி, ஆதி தாளம்
+glossary:
+  - யோவா = இறைவா
+  - சர்ப்பனை = வஞ்சகம்
+  - அனந்தனந்தம் = அளவற்ற
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."
@@ -27,8 +31,8 @@ sources:
 ~ Vinaitheer, Aiyaa, Vinaitheer, Aiyaa.
 
 ### p1
-கோவாய் உலகில் வந்த யோவா, சச்சிதானந்தா!
-~ Koavaay Ulagil Vantha Yoavaa, Sacchithaananthaa!
+கோவாய் உலகில் வந்த யோவா, சச்சிதானந்தா! - தேவா
+~ Koavaay Ulagil Vantha Yoavaa, Sacchithaananthaa! - Thaevaa
 
 ### v1
 மேவிய தயை நிரம்பி, ஆவலுடனே விரும்பி,

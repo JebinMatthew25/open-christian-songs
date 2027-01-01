@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02694
 title: கள்ளமுறுங் கடையேனுங் கடைத்தேறப் பெருங்கருணை
 title_rom: Kallamurung Kadaiyaenung Kadaiththaerap Perunggarunai
+aka:
+  - சிலுவைமிசைக் கண்டேனே
 authors:
   - H. A. Krishna Pillai
 books:
@@ -10,6 +12,22 @@ books:
 topics:
   - keerthanaigal
   - coming-to-christ
+glossary:
+  - விமலலோ சனநிதியை = பரிசுத்த கண்ணின் செல்வப் பெருக்கை
+  - உலவாத = ஒழியாத
+  - படிசாய்த்த = பூமி சாயச் செய்த
+  - வதைந்திழி = வருத்தப்பட்டு
+  - குருதியுக = சிந்த
+  - மூதலகை = பழைய பிசாசின்
+  - டேத்தரிய = துதிக்கமுடியாத
+  - தனுவெடுத்துத் = சரீரமடைந்து
+  - களருளத்தை = உவர் நிலமாகிய மனதை
+  - வளமலிதண் = செழிப்பு மிகுந்த
+  - காயொளியில் = எரியுமொளிபோன்ற
+  - பாயொளிகொள் = பரவுமொளிகொண்ட
+  - பணிக்கருஞ் = சொல்லுதற்கரிய
+  - நித்திலத்தைத் = முத்தை
+  - சேயொளிகொள் = மிக்க ஒளியைக்கொண்ட
 rights: public_domain
 notes:
   - "Public domain: H. A. Krishna Pillai died 1900 (per the church app's list; please verify)."

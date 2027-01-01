@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02715
 title: சிந்தனைப் படாதே, நெஞ்சமே, உனை ரட்சித்த
 title_rom: Sinthanaip Padaathae Nenjamae Unai Ratsiththa
+aka:
+  - சிந்தனைப்படாதே நெஞ்சமே
 authors:
   - Vedhanayagam Sasthiriyar
 books:
@@ -11,6 +13,11 @@ topics:
   - keerthanaigal
   - faith
 tune: துஜாவந்தி, ஆதி தாளம்
+glossary:
+  - புந்தியில் = புத்தி
+  - சோங்கில் = படகில்
+  - துத்தியத் = புகழ்
+  - தத்தி = குதித்து-தடுமாறி
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."
@@ -21,7 +28,7 @@ sources:
 ---
 
 ### c1
-சிந்தனைப் படாதே, நெஞ்சமே, உனை ரட்சித்த
+சிந்தனைப் படாதே, நெஞ்சமே,-உனை ரட்சித்த
 ~ Sinthanaip Padaathae, Nenjamae, Unai Ratsiththa
 தேவ சுதன் இருக்கிறார்.
 ~ Thaeva Suthan Irukkiraar.
@@ -39,7 +46,7 @@ sources:
 ~ Rum Tharaiyi Laevizhaathen Ruththaman Uraiththirukka,
 புந்தியில் விசாரமுடன் போக்கிடம் அற்றவர் போல,
 ~ Punthiyil Visaaramudan Poakkidam Attravar Poala,
-சந்தேகத்தினால் உழன்று, தவித்துத் தவித்து நின்று. சிந்
+சந்தேகத்தினால் உழன்று, தவித்துத் தவித்து நின்று. - சிந்
 ~ Santhaegaththinaal Uzhandru, Thaviththuth Thaviththu Nindru. Sin
 
 ### v2

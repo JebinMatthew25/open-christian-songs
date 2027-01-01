@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02526
 title: இயேசு ராசா எனை ஆளும் நேசா
 title_rom: Yaesu Raasaa Enai Aalum Naesaa
+aka:
+  - யேசு ராசா எனை ஆளும்
 authors:
   - Vedhanayagam Sasthiriyar
 books:
@@ -12,6 +14,8 @@ topics:
   - praise
   - coming-to-christ
 tune: தேரடி, ரூபக தாளம்
+glossary:
+  - வந்தாள் = உவப்புடன் ஆள்
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (death year stated). Source: https://en.wikipedia.org/wiki/Tamil_Christian_keerthanai"
@@ -21,13 +25,13 @@ sources:
 ---
 
 ### c1
-இயேசு ராசா, - எனை-ஆளும் நேசா!
-~ Yaesu raasaa, - enai-aalum naesaa!
+யேசு ராசா,-எனை-ஆளும் நேசா!
+~ Yaesu Raasaa,-enai-aalum Naesaa!
 
 ### v1
 மாசிலா மணி ஆன முச்சுடர்
 ~ Maasilaa mani aana muchudar
-மேசியா அரசே - மனு
+மேசியா அரசே,-மனு
 ~ Maesiyaa arasae - manu
 வேலே, மாமறை நூலே, தேவ செங்
 ~ Vaelae maamarai noolae, Thaeva seng
@@ -37,9 +41,9 @@ sources:
 ### c1
 
 ### v2
-தாவீ தரசன் மைந்தா - நின்
+தாவீ தரசன் மைந்தா,-நின்
 ~ Thaavee tharasan maintha - nin
-சரணம், சரணம், எந்தா! - சதா
+சரணம், சரணம், எந்தா!-சதா
 ~ Saranam, saranam, enthaa! - Sadhaa
 னந்தா வா னந்தா, உ
 ~ Nanthaa vaa nanthaa, vu
@@ -49,9 +53,9 @@ sources:
 ### c1
 
 ### v3
-ஐயா, என் மனம் ஆற்றி, - உன
+ஐயா, என் மனம் ஆற்றி,-உன
 ~ Aiyaa en manam aatri - una
-தடிமை என்றெனைத் தேற்றிக், - குண
+தடிமை என்றெனைத் தேற்றிக்,-குண
 ~ Thadimai endrenai thaettri - Guna
 மாக்கி, வினை நீக்கிக், கை
 ~ Maakki, vinai neekki, kai
@@ -61,9 +65,9 @@ sources:
 ### c1
 
 ### v4
-சுத்த திரித்துவ வஸ்துவே, - சுவி
+சுத்த திரித்துவ வஸ்துவே,-சுவி
 ~ Suththa thiruthuva vasthuvae suvi
-சேட மகத்துவ கிறிஸ்துவே, - பரி
+சேட மகத்துவ கிறிஸ்துவே,-பரி
 ~ Saeda magathuva kiristhuvae - Pari
 சுத்தனே, கரி சித்தெனை இ
 ~ Suththanae kari siththenai
@@ -73,9 +77,9 @@ sources:
 ### c1
 
 ### v5
-மங்களம் ஈசாவே, - வளம் மிகும்
+மங்களம் ஈசாவே,-வளம் மிகும்
 ~ Mangalam eesaavae - valam migum
-சங்கையின் ராசாவே, - நரர்
+சங்கையின் ராசாவே,-நரர்
 ~ Sangaiyin raasaavae - narar
 வாழ்வே, மன் னாவே, மெய்த்
 ~ Vaazhvae, man naavae, meith

@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02646
 title: வான இராச்சியம் வந் ததோ கோகோ!
 title_rom: Vaana Iraacchiyam Van Thathoa Koagoa
+aka:
+  - வான ராச்சியம் வந்தது
 authors:
   - Vedhanayagam Sasthiriyar
 books:
@@ -11,6 +13,15 @@ topics:
   - keerthanaigal
   - invitation
 tune: பைரவி, சாபு தாளம்
+glossary:
+  - சூட்சி = உபாயம்
+  - பரம்பர = பரலோக
+  - கருணாம்பரர் = கடவுள்
+  - மாதிரந்தனில் = பூமியில்
+  - வாய்மையில் = வலிமையில்
+  - அரூபியாலும் = தூயஆவியாலும்
+  - தருகாத் = தராத
+  - கேயத்தில் = வீட்டில்
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."

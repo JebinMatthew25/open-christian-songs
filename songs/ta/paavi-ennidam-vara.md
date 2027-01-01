@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02656
 title: பாவி, என்னிடம் வர
 title_rom: Paavi Ennidam Vara
+aka:
+  - என்னிடம் வர மனதில்லையா?
 authors:
   - V. Maasilaamani
 books:

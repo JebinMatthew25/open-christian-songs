@@ -3,6 +3,8 @@ spec: 1
 id: OCS-01571
 title: என் மீட்பர் உயிரோடிருக்கையிலே
 title_rom: En Meetpar Uyiroadirukkayilae
+aka:
+  - எனக்கென்ன குறைவுண்டு?
 authors:
   - N. Samuel Iyer
 books:
@@ -12,6 +14,9 @@ topics:
   - keerthanaigal
   - coming-to-christ
 tune: பியாக், ஆதி தாளம்
+glossary:
+  - மித்திரனே = நண்பன்
+  - அம்பரந் = வானுலகம்
 rights: public_domain
 notes:
   - "Public domain: N. Samuel Iyer died 1927 (death year likely; author matched by name, please verify). Source: https://tamil.wiki/wiki/ஞா._சாமுவேல்"
@@ -23,7 +28,7 @@ sources:
 ### c1
 என் மீட்பர் உயிரோடிருக்கையிலே எனக்
 ~ En meetpar uyiroatirukkaiyilae enak
-கென்ன குறைவுண்டு? நீ சொல், மனமே
+கென்ன குறைவுண்டு? நீ சொல், மனமே.
 ~ Kenna kutraivuntu? nee chol, manamae
 
 ### v1
@@ -33,15 +38,15 @@ sources:
 ~ Ennoatirukkavae ezhunthirunthoar;
 
 ### o1
-விண்ணுல குயர்ந்தோர், உன்னதஞ்சிறந்தோர்,
+விண்ணுல குயர்ந்தோர், உன்னதஞ் சிறந்தோர்,
 ~ Vinnula kuyarnthoar, unnathanjchiranthoar,
-மித்திரனே சுகபத்திர மருளும்
+மித்திரனே, சுகபத்திர மருளும்.
 ~ Miththiranae sukapaththira marulum
 
 ### c1
 
 ### v2
-பாபமோ, மரணமோ, நரகமோ,பேயோ
+பாபமோ, மரணமோ, நரகமோ, பேயோ,
 ~ Paapamoa, maranamoa, narakamoa,paeyoa,
 பயந்து நடுங்கிட ஜெயஞ் சிறந்தோர்,
 ~ Payanthu natungkita jeyanj chiranthoar,
@@ -49,13 +54,13 @@ sources:
 ### o2
 சாபமே தீர்த்தோர் சற்குருநாதன்;
 ~ Saapamae theerththoar satrkurunaathan;
-சஞ்சலமினியேன்? நெஞ்சமே, மகிழாய்
+சஞ்சலமினியேன்? நெஞ்சமே, மகிழாய்.
 ~ Sanjsalaminiyaen? nenjsamae, makizhaay
 
 ### c1
 
 ### v3
-ஆசி செய்திடுவார், அருள்மிக அளிப்பார்,
+ஆசிசெய்திடுவார், அருள்மிக அளிப்பார்,
 ~ Aachi cheythituvaar, arulmika alippaar,
 அம்பரந் தனிலெனக்காய் ஜெபிப்பார்;
 ~ Amparan thanilenakkaay jepippaar;
@@ -63,7 +68,7 @@ sources:
 ### o3
 மோசமே மறைப்பார், முன்னமே நடப்பார்;
 ~ Moasamae matraippaar, munnamae natappaar;
-மோட்சவழி சத்யம் வாசல் உயிரெனும்
+மோட்சவழி சத்யம் வாசல் உயிரெனும்.
 ~ Moatsavazhi sathyam vaasal uyirenum
 
 ### c1

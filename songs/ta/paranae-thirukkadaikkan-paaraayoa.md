@@ -11,6 +11,8 @@ topics:
   - keerthanaigal
   - repentance
 tune: ஹரிகாம்போதி, ஆதி தாளம்
+glossary:
+  - முனியாமல் = கோபிக்காமல்
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."
@@ -21,31 +23,31 @@ sources:
 ---
 
 ### c1
-பரனே, திருக்கடைக்கண் பாராயோ? என்றன்
+பரனே, திருக்கடைக்கண் பாராயோ?-என்றன்
 ~ Paranae, Thirukkadaikkan Paaraayoa? Endran
 பாவத்துயர் அனைத்தும் தீராயோ?
 ~ Paavaththuyar Anaiththum Theeraayoa?
 
 ### v1
-திறம் இலாத எனை முனியாமல், - யான்
+திறம் இலாத எனை முனியாமல்,-யான்
 ~ Thiram Ilaatha Enai Muniyaamal, - Yaan
 செய்த குற்றம் ஒன்றும் நினையாமல். - பரனே
 ~ Seytha Kuttram Ondrum Ninaiyaamal. - Paranae
 
 ### v2
-மாய வலையில் பட்டுச் சிக்காமல், லோக
+மாய வலையில் பட்டுச் சிக்காமல்,-லோக
 ~ Maaya Valaiyil Pattuch Sikkaamal, Loaga
 வாழ்வில் மயங்கி மனம் புக்காமல். - பரனே
 ~ Vaazhvil Mayanggi Manam Pukkaamal. - Paranae
 
 ### v3
-அடியேனுக் கருள் செய் இப்போது, உன
+அடியேனுக் கருள் செய் இப்போது,-உன
 ~ Adiyaenuk Karul Sey Ippoathu, Una
 தடிமைக் குன்னை அன்றிக் கதி ஏது? - பரனே
 ~ Thadimaik Kunnai Andrik Kathi Aethu? - Paranae
 
 ### v4
-வஞ்சகக் கவலை கெடுத் தோட்டாயோ? என்றன்
+வஞ்சகக் கவலை கெடுத் தோட்டாயோ?-என்றன்
 ~ Vanjagak Kavalai Keduth Thoattaayoa? Endran
 மனது களிக்க வர மாட்டாயோ? - பரனே
 ~ Manathu Kalikka Vara Maattaayoa? - Paranae

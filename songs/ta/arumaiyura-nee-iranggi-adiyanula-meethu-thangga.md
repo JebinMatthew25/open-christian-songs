@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02711
 title: அருமையுற நீ இறங்கி அடியனுள மீது தங்க
 title_rom: Arumaiyura Nee Iranggi Adiyanula Meethu Thangga
+aka:
+  - உதவு நதியாக வந்த பெருமானே
 authors:
   - V. Santhiyagu
 books:
@@ -10,6 +12,9 @@ books:
 topics:
   - keerthanaigal
   - consecration
+glossary:
+  - நிரந்து = நிறைந்து
+  - உனதசுனையாய்ச் = உயர்ந்த மலையூற்றாய்
 rights: public_domain
 notes:
   - "Public domain: V. Santhiyagu died 1929 (per the church app's list; please verify)."
@@ -33,7 +38,7 @@ sources:
 ~ Thiviya Varamaaga Vanthu-enathaagum;
 தினமுமெழிலாயிலங்கி எனதகமுமே கனிந்து
 ~ Thinamumezhilaayilanggi Enathagamumae Kaninthu
-சிறுமை செயும் நான் மறைந்து-பறந்தோடி.
+சிறுமை செயும் 'நான்' மறைந்து-பறந்தோடி.
 ~ Sirumai Seyum Naan Marainthu-baranthoadi.
 
 ### v2

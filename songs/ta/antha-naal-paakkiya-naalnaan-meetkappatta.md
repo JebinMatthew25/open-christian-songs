@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02653
 title: அந்த நாள் பாக்கிய நாள்-நான் மீட்கப்பட்ட
 title_rom: Antha Naal Paakkiya Naalnaan Meetkappatta
+aka:
+  - அந்த நாள் பாக்கிய நாள்
 authors:
   - V. Santhiyagu
 books:
@@ -14,6 +16,7 @@ rights: public_domain
 notes:
   - "Public domain: V. Santhiyagu died 1929 (per the church app's list; please verify)."
   - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
+  - Kristhava Keerthanaigal 140 prints "அன்றே எனக்குப் பேதித்தார்,-அவர் வழியில்", a misprint; we have "அன்றே எனக்குப் போதித்தார், அவர் வழியில்".
 sources:
   - csi-devakottai-church-app:K140
 ---
@@ -51,7 +54,7 @@ sources:
 ~ Intha Uruthibanni Iniya Aikkiyam Pettraen. - Antha
 
 ### v3
-ஆறுதல்களால் நிறைந்தேன், அளவில்லாத
+ஆறுதல்களால் நிறைந்தேன்,-அளவில்லாத
 ~ Aaruthalkalaal Nirainthaen, Alavillaatha
 ஆசிகளினால் மகிழ்ந்தேன்;
 ~ Aasigalinaal Magizhnthaen;
@@ -61,7 +64,7 @@ sources:
 ~ Maaraatha Yaesuvinil Magimaiyaayth Thanggap Pettraen. - Antha
 
 ### v4
-அந்நாளில் வாக்குப் பண்ணினேன், உறுதியாக
+அந்நாளில் வாக்குப் பண்ணினேன்,-உறுதியாக
 ~ Annaalil Vaakkup Panninaen, Uruthiyaaga
 எந்நாளும் நான் புதுப்பிப்பேன்;
 ~ Ennaalum Naan Puthuppippaen;

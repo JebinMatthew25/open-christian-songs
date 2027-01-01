@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02686
 title: யேசுவே, கிரு பாசனப்பதியே
 title_rom: Yaesuvae Kiru Paasanappathiyae
+aka:
+  - இழிஞன் எனை மீட்டருள்
 authors:
   - Y. Palmer
 books:
@@ -11,6 +13,11 @@ topics:
   - keerthanaigal
   - repentance
 tune: காம்போதி, ஆதி தாளம்
+glossary:
+  - காய = உடல்
+  - கன்மி = செய்கையுள்ளோன்-பாவி
+  - தீரமுள்ள = வல்லமையுள்ள
+  - நண்ணி = விரும்பி
 rights: public_domain
 notes:
   - "Public domain: Y. Palmer died 1883 (per the church app's list; please verify)."

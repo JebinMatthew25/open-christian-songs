@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02688
 title: கிருபை புரிந்தெனை ஆள்; நீ பரனே!
 title_rom: Kirubai Purinthenai Aal Nee Paranae
+aka:
+  - கிருபை புரிந்தெனை ஆள்
 authors:
   - Madhuranaayagam Upadhesiyaar
 books:
@@ -10,6 +12,10 @@ books:
 topics:
   - keerthanaigal
   - repentance
+glossary:
+  - நிண்ணயமாய் = திட்டமாய்
+  - கடி = பேய்
+  - அம்பர = வானுலகு
 rights: public_domain
 notes:
   - "Public domain: Madhuranaayagam Upadhesiyaar died 1918 (per the church app's list; please verify)."
@@ -19,9 +25,9 @@ sources:
 ---
 
 ### c1
-கிருபை புரிந்தெனை ஆள்; நீ பரனே!
+கிருபை புரிந்தெனை ஆள்;-நீ பரனே!
 ~ Kirubai Purinthenai Aal; Nee Paranae!
-கிருபை புரிந்தெனை ஆள்; நிதம்
+கிருபை புரிந்தெனை ஆள்;-நிதம்
 ~ Kirubai Purinthenai Aal; Nitham
 
 ### v1

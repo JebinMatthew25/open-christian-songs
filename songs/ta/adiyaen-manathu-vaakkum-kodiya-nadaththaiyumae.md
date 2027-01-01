@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02705
 title: அடியேன் மனது வாக்கும் கொடிய நடத்தையுமே
 title_rom: Adiyaen Manathu Vaakkum Kodiya Nadaththaiyumae
+aka:
+  - ஆவியால் சீர்படுத்தும்
 authors:
   - Devavaram Munshi
 books:

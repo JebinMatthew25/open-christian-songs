@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02658
 title: சீர் அடை தருணம் இதறி மனமே
 title_rom: Seer Adai Tharunam Ithari Manamae
+aka:
+  - சீரடை தருணம் இதறி
 authors:
   - Y. Palmer
 books:
@@ -11,6 +13,9 @@ topics:
   - keerthanaigal
   - invitation
 tune: கமாஸ்
+glossary:
+  - அலகையும் = பேய்
+  - புடவியில் = பூமி
 rights: public_domain
 notes:
   - "Public domain: Y. Palmer died 1883 (per the church app's list; please verify)."
@@ -29,23 +34,23 @@ sources:
 ~ Seer Adai; Tharunam Ithari, Manamae;
 
 ### p1
-பார் உடலொடு வலுபோர் இடும் அலகை யும்-(ரீ)
+பார் உடலொடு வலுபோர் இடும் அலகையும்-(ரீ)
 ~ Paar Udalodu Valuboar Idum Alagai Yum-(ree)
 ஆரவாரம் எடுத் தழிக்கும் உனை கணத்தில். - சீர்
 ~ Aaravaaram Eduth Thazhikkum Unai Kanaththil. - Seer
 
 ### v1
-நொடியதில் அழிவடை புடவியில் நணுகுதல் நலமோ, பேதாய்?
+நொடியதில் அழிவடை புடவியில் நணுகுதல் நலமோ,-பேதாய்?
 ~ Nodiyathil Azhivadai Pudaviyil Nanuguthal Nalamoa, Paethaay?
 நோய் துயர் உறும்இது மேலுல கிற்கிணை பங்கோ?
 ~ Noay Thuyar Urumithu Maelula Kirkinai Panggoa?
-கடினப்படுத்து வலு மறம் அது நிலை அற-(ர)
-~ Kadinappaduththu Valu Maram Athu Nilai Ara-(ra)
-காதலோடு நல் வேத நெறி தொடர்ந்து.
-~ Kaathaloadu Nal Vaetha Neri Thodarnthu.
+கடினப்படுத்து வலு மறம் அது நிலை அற-(ரீ)
+~ Kadinappaduththu Valu Maram Athu Nilai Ara-(ree)
+காதலோடு நல் வேத நெறி தொடர்ந்து. - சீர்
+~ Kaathaloadu Nal Vaetha Neri Thodarnthu. - Seer
 
 ### v2
-பொருள் அதில் உறு விருப்பதி சிதைவுளதென அறியாய்? ஓகோ
+பொருள் அதில் உறு விருப்பதி சிதைவுளதென அறியாய்?-ஓகோ
 ~ Porul Athil Uru Viruppathi Sithaivulathena Ariyaay? Oagoa
 போர் இடு பல பல தீதுகளுக் கது வேரே;
 ~ Poar Idu Pala Pala Theethugaluk Kathu Vaerae;

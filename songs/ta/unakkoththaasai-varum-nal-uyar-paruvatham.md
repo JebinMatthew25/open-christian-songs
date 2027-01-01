@@ -3,12 +3,16 @@ spec: 1
 id: OCS-02713
 title: உனக்கொத்தாசை வரும் நல் உயர் பருவதம்
 title_rom: Unakkoththaasai Varum Nal Uyar Paruvatham
+aka:
+  - நல் உயர் பருவதம் இதோ
 books:
   - Kristhava Keerthanaigal / 227
 topics:
   - keerthanaigal
   - faith
 tune: பிலஹரி, ரூபக தாளம்
+glossary:
+  - திரையும் = கடல்
 rights: unknown
 notes:
   - From a Palayamkottai song (per the church app's list).
@@ -19,12 +23,12 @@ sources:
 ---
 
 ### c1
-உனக்கொத்தாசை வரும் நல் உயர் பருவதம், இதோ!
+உனக்கொத்தாசை வரும் நல் உயர் பருவதம்,-இதோ!
 ~ Unakkoththaasai Varum Nal Uyar Paruvatham, Ithoa!
 
 ### p1
-தினமும் மனது நொந்து சிந்தை கலங்குவோனே.
-~ Thinamum Manathu Nonthu Sinthai Kalangguvoanae.
+தினமும் மனது நொந்து சிந்தை கலங்குவோனே. - உன
+~ Thinamum Manathu Nonthu Sinthai Kalangguvoanae. - Una
 
 ### v1
 வானம் புவி திரையும் வகுத்த நன்மைப் பிதாவின்
@@ -41,26 +45,26 @@ sources:
 ### v3
 கர்த்தருனைக் காப்பவராம், கரமதில் சேர்ப்பவராம்;
 ~ Karththarunaik Kaappavaraam, Karamathil Saerppavaraam;
-நித்தியம் உன்றனுக்கு நிழலாயிருப்பவராம்.
-~ Niththiyam Undranukku Nizhalaayiruppavaraam.
+நித்தியம் உன்றனுக்கு நிழலாயிருப்பவராம். - உன
+~ Niththiyam Undranukku Nizhalaayiruppavaraam. - Una
 
 ### v4
 பகலில் வெயிலெனிலும், இரவில் நிலவெனிலும்,
 ~ Pagalil Veyilenilum, Iravil Nilavenilum,
-இகல் தருவதுமில்லை, இன்னல் செய்வதுமில்லை.
-~ Igal Tharuvathumillai, Innal Seyvathumillai.
+இகல் தருவதுமில்லை, இன்னல் செய்வதுமில்லை. - உன
+~ Igal Tharuvathumillai, Innal Seyvathumillai. - Una
 
 ### v5
 தீங்கு தொடராதுன்னை, தீமை படராதுன்மேல்;
 ~ Theenggu Thodaraathunnai, Theemai Padaraathunmael;
-தாங்குவார் தூதர் கோடி, தாளிடறாதபடி.
-~ Thaangguvaar Thoothar Koadi, Thaalidaraathabadi.
+தாங்குவார் தூதர் கோடி, தாளிடறாதபடி. - உன
+~ Thaangguvaar Thoothar Koadi, Thaalidaraathabadi. - Una
 
 ### v6
 போக்கும் ஆசீர்வாதமாம், வரத்தும் ஆசீர்வாதமாம்;
 ~ Poakkum Aaseervaathamaam, Varaththum Aaseervaathamaam;
-காக்கைக் குஞ்சுகள் முதல் கதறி நம்பிவிடுமே.
-~ Kaakkaik Kunjugal Muthal Kathari Nambividumae.
+காக்கைக் குஞ்சுகள் முதல் கதறி நம்பிவிடுமே. - உன
+~ Kaakkaik Kunjugal Muthal Kathari Nambividumae. - Una
 
 ### v7
 துன்ப துயரத்திலும் துக்க சமயத்திலும்,

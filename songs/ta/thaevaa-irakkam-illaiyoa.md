@@ -11,6 +11,10 @@ topics:
   - keerthanaigal
   - repentance
 tune: செஞ்சுருட்டி, ஆதி தாளம்
+glossary:
+  - பரப்ரம = பரம்பொருள்
+  - சங்கதங்களை = நட்புகளை
+  - வங்கிஷ = வம்சம்
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."
@@ -21,7 +25,7 @@ sources:
 ---
 
 ### c1
-தேவா, இரக்கம் இல்லையோ? இயேசு
+தேவா, இரக்கம் இல்லையோ?-இயேசு
 ~ Thaevaa, Irakkam Illaiyoa? Yaesu
 தேவா, இரக்கம் இல்லையோ?
 ~ Thaevaa, Irakkam Illaiyoa?
@@ -29,13 +33,13 @@ sources:
 ### p1
 ஜீவா, பரப்ரம ஏ கோவா, திரித்துவத்தின்
 ~ Jeevaa, Paraprama Ae Koavaa, Thiriththuvaththin
-மூவாள் ஒன்றாக வந்த தாவீதின் மைந்தன், ஒரே - தேவா
+மூவாள் ஒன்றாக வந்த தாவீதின் மைந்தன், ஒரே -தேவா
 ~ Moovaal Ondraaga Vantha Thaaveethin Mainthan, Orae - Thaevaa
 
 ### v1
-எல்லாம் அறிந்த பொருளே, எங்கள்
+எல்லாம் அறிந்த பொருளே,-எங்கள்
 ~ Ellaam Arintha Porulae, Enggal
-இல்லாமை நீக்கும் அருளே, கொடும்
+இல்லாமை நீக்கும் அருளே,-கொடும்
 ~ Illaamai Neekkum Arulae, Kodum
 பொல்லா மனதுடைய கல்லான பாவிகளைக்
 ~ Pollaa Manathudaiya Kallaana Paavigalaik
@@ -43,9 +47,9 @@ sources:
 ~ Kollaa Tharul Puriyum Nallaayan Yaesu Naathaa! - Thaevaa
 
 ### v2
-எங்கும் நிறைந்த ஜோதியே, ஏழைப்
+எங்கும் நிறைந்த ஜோதியே,-ஏழைப்
 ~ Enggum Niraintha Joathiyae, Aezhaip
-பங்கில் உறைந்த நீதியே, எங்கள்
+பங்கில் உறைந்த நீதியே,-எங்கள்
 ~ Panggil Uraintha Neethiyae, Enggal
 சங்கடமான பாவ சங்கதங்களை நீக்கும்
 ~ Sanggadamaana Paava Sanggathanggalai Neekkum
@@ -53,9 +57,9 @@ sources:
 ~ Thungga Isravaelin Vanggisha Kreedaabathi! - Thaevaa
 
 ### v3
-வேதாந்த வேத முடிவே, ஜெக
+வேதாந்த வேத முடிவே,-ஜெக
 ~ Vaethaantha Vaetha Mudivae, Jega
-ஆதாரம் ஆன வடிவே, ஐயா,
+ஆதாரம் ஆன வடிவே,-ஐயா,
 ~ Aathaaram Aana Vadivae, Aiyaa,
 தாதாவும் எமைப் பெற்ற மாதாவும் நீயே; யேசு
 ~ Thaathaavum Emaip Pettra Maathaavum Neeyae; Yaesu

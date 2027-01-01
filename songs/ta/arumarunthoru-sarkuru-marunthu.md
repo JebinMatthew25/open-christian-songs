@@ -10,6 +10,9 @@ books:
 topics:
   - keerthanaigal
   - invitation
+glossary:
+  - அவனியோர் = உலகோர்
+  - உலவாத = நீங்காத
 rights: public_domain
 notes:
   - "Public domain: T. Aiyaathurai Bhaagavathar died 1948 (per the church app's list; please verify)."

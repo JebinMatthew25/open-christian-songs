@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02663
 title: பாதகன் என் வினைதீர், ஐயா, கிருபாகரா
 title_rom: Paathagan En Vinaitheer Aiyaa Kirubaagaraa
+aka:
+  - பாதகன் என் வினைதீர்
 authors:
   - Y. Palmer
 books:
@@ -11,6 +13,8 @@ topics:
   - keerthanaigal
   - salvation
 tune: ஆனந்த பைரவி, ஆதி தாளம்
+glossary:
+  - சேண் = உயர்ந்த
 rights: public_domain
 notes:
   - "Public domain: Y. Palmer died 1883 (per the church app's list; please verify)."
@@ -37,7 +41,7 @@ sources:
 ~ Punniyanae, Yaesu Thaevaa. - Paathagan
 
 ### v1
-வந்துறும் எப்பாவிகளையும்- அங்கீகரிக்கும்
+வந்துறும் எப்பாவிகளையும்-அங்கீகரிக்கும்
 ~ Vanthurum Eppaavigalaiyum- Anggeegarikkum
 மாசில்லாத யேசு நாதனே,
 ~ Maasillaatha Yaesu Naathanae,

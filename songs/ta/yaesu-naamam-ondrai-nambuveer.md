@@ -13,8 +13,15 @@ topics:
   - hymns
   - keerthanaigal
   - invitation
+glossary:
+  - பார்த்திபன் = அரசன்
+  - நேத்திரம் = கண்மணி
+  - நேமியின் = பூமியின்
+  - சேணுலகுக் = வானலோகத்திற்கு
+  - மாமுகில் = மேகம்
 notes:
   - Kristhava Keerthanaigal 131 was number 152 in older editions.
+  - Kristhava Keerthanaigal 131 prints "பார்த்திபன் தவீது குல", a misprint; we have "பார்த்திபன் தாவீது குல".
 tune: கமாஸ், ஆதி தாளம்
 youtube:
   - https://www.youtube.com/watch?v=-NPV7NQiqzI
@@ -23,16 +30,16 @@ sources:
 ---
 
 ### c1
-இயேசு நாமம் ஒன்றை நம்புவீர்
-~ Yaesu Naamam ondrai nambuveer,
-பூலோகத்தாரே
+யேசு நாமம் ஒன்றை நம்புவீர்,
+~ Yaesu Naamam Ondrai Nambuveer,
+பூலோகத்தாரே.
 ~ Pooloagathaarae
 
 ### v1
-இயேசு நாமம் ஒன்றை நம்பும்
-~ Yaesu naamam ondrai nambum
-இரட்சண்யத்துக் கிதுவே ஸ்தம்பம்
-~ Ratchanyathuk kithuvae sthambam
+யேசு நாமம் ஒன்றை நம்பும்;
+~ Yaesu Naamam Ondrai Nambum;
+ரட்சண்யத்துக் கிதுவே ஸ்தம்பம்;
+~ Ratsanyaththuk Kithuvae Sthambam;
 
 ### o1
 பேசும் வேறே நாமமெல்லாம்
@@ -45,14 +52,14 @@ sources:
 ### v2
 பார்த்திபன் தாவீது குல
 ~ Paarthiban thaaveethu kula
-கோத்திரக் கன்னிமரிபால்
+கோத்திரக் கன்னிமரிபால்,
 ~ Koathira kanni maripaal
 
 ### o2
 நேத்திரம் போலே உதித்து
 ~ Naethiram poalae uthithu
-நேமியின் ரட்சகனாக
-~ Naemiyin ratchaganaaga
+நேமியின் ரட்சகனான, - யேசு
+~ Naemiyin Ratsaganaana, - Yaesu
 
 ### c1
 
@@ -79,21 +86,21 @@ sources:
 ### o4
 ஜீவன் விட்டுயிர்த்தெழுந்து
 ~ Jeevan vittuyir thezhunthu
-சேணுலகுக் கேறிச்சென்று
-~ Saenulagu kaerich sendru
+சேணுலகுக் கேறிச் சென்ற, - யேசு
+~ Saenulaguk Kaerich Sendra, - Yaesu
 
 ### c1
 
 ### v5
-விண்டலத்தவர்கள் சூழ
+விண்டலத்தவர்கள் சூழ,
 ~ Vindala thavargal soozha
-வெருண்டலகை பதறி வீழ
+வெருண்டலகை பதறி வீழ;
 ~ Verundalagai pathari veezha
 
 ### o5
 மண்டலத்தைத் தீர்வை செய்ய
 ~ Mandalathai theervai seiya
-மாமுகில் மீதேறிவரும்
-~ Maamugil meethaeri varum
+மாமுகில் மீதேறி வரும், - யேசு
+~ Maamugil Meethaeri Varum, - Yaesu
 
 ### c1

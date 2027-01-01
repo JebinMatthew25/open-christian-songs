@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02684
 title: என் ஐயா, தினம் உனை நம்பி நான்
 title_rom: En Aiyaa Thinam Unai Nambi Naan
+aka:
+  - என் கலி நீங்கும்படி நல்பாங்கு பரியாயோ?
 authors:
   - Mariyaan Upadhesiyaar
 books:
@@ -11,6 +13,8 @@ topics:
   - keerthanaigal
   - repentance
 tune: முகாரி, ஆதி தாளம்
+glossary:
+  - கோதும் = குற்றமும்
 rights: public_domain
 notes:
   - "Public domain: Mariyaan Upadhesiyaar died 1908 (per the church app's list; please verify)."
@@ -23,7 +27,7 @@ sources:
 ### c1
 என் ஐயா, தினம் உனை நம்பி நான்
 ~ En Aiyaa, Thinam Unai Nambi Naan
-இருப்ப தறியாயோ? மன
+இருப்ப தறியாயோ?-மன
 ~ Iruppa Thariyaayoa? Mana
 தேங்கும் என் கலி நீங்கும் படி நல்
 ~ Thaenggum En Kali Neenggum Padi Nal
@@ -41,7 +45,7 @@ sources:
 ### v1
 குற்றத்தால் உனைக்கிட்ட என் மனம்
 ~ Kuttraththaal Unaikkitta En Manam
-கூசி நாணுதே; என்தன்
+கூசி நாணுதே;-என்தன்
 ~ Koosi Naanuthae; Enthan
 கோதும் நான் செய்த தீதும் மனதில்
 ~ Koathum Naan Seytha Theethum Manathil
@@ -53,13 +57,13 @@ sources:
 ~ Soozhak Kaanuthae;
 சுருதி மொழி உறுதி தனைக்
 ~ Suruthi Mozhi Uruthi Thanaik
-கருதி வந்தேன்; பொறுதி அருள்!
-~ Karuthi Vanthaen; Poruthi Arul!
+கருதி வந்தேன்; பொறுதி அருள்! - என்
+~ Karuthi Vanthaen; Poruthi Arul! - En
 
 ### v2
 உன்னை அல்லாமல் பின்னை வேறெனக்
 ~ Unnai Allaamal Pinnai Vaerenak
-குதவி இல்லையே; என
+குதவி இல்லையே;-என
 ~ Kuthavi Illaiyae; Ena
 துற்ற ஜனமும் சுற்றத் தோர்களும்
 ~ Thuttra Janamum Suttrath Thoarkalum
@@ -71,13 +75,13 @@ sources:
 ~ Periya Thollaiyae;
 பேசும் விசு வாசம் வளர்
 ~ Paesum Visu Vaasam Valar
-நேசக் கதிர் வீச அருள்!
-~ Naesak Kathir Veesa Arul!
+நேசக் கதிர் வீச அருள்! - என்
+~ Naesak Kathir Veesa Arul! - En
 
 ### v3
 அத்தனே, உன்றன் ரத்தத்தால் எனை
 ~ Aththanae, Undran Raththaththaal Enai
-ஆற்றித் தேற்றையா, தேவ
+ஆற்றித் தேற்றையா,-தேவ
 ~ Aattrith Thaettraiyaa, Thaeva
 ஆவியாகிய ஈவெனும் உன
 ~ Aaviyaagiya Eevenum Una

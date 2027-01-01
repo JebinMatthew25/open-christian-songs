@@ -3,14 +3,20 @@ spec: 1
 id: OCS-01535
 title: நம்பி வந்தேனே மேசியா
 title_rom: Nambi Vanthaenae Maesiyaa
+aka:
+  - நம்பி வந்தேன்
 authors:
   - V. Santhiyagu
 books:
   - Geethangalum Keerthanaigalum / 495
-  - Kristhava Keerthanaigal / 196
 topics:
   - keerthanaigal
   - coming-to-christ
+glossary:
+  - தம்பமே = பற்றுக்கோடு
+  - கோவியே = கோபம் உள்ளவன்
+  - ஓலோலமே = ஒலி (வார்த்தையானவர்)
+  - காலமே = காலங்கள் தோறும்
 rights: public_domain
 notes:
   - Kristhava Keerthanaigal 196 was number 247 in older editions.

@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02473
 title: விசுவாசியின் காதில் பட
 title_rom: Visuvaasiyin Kaathil Pada
+aka:
+  - யேசுவென்ற நாமம் இனிப்பாகுது
 authors:
   - S. Paramaanandham
 books:
@@ -11,6 +13,8 @@ books:
 topics:
   - keerthanaigal
   - invitation
+glossary:
+  - முசிப்பாறுதல் = களைப்பு
 rights: public_domain
 notes:
   - Kristhava Keerthanaigal 128 was number 207 in older editions.

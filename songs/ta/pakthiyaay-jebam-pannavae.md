@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02707
 title: பக்தியாய் ஜெபம் பண்ணவே
 title_rom: Pakthiyaay Jebam Pannavae
+aka:
+  - நல்சித்தம் ஈந்திடும் இயேசுவே
 authors:
   - H. A. Krishna Pillai
 books:
@@ -10,6 +12,8 @@ books:
 topics:
   - keerthanaigal
   - coming-to-christ
+glossary:
+  - குய்யும் = பிழைக்கும்
 rights: public_domain
 notes:
   - "Public domain: H. A. Krishna Pillai died 1900 (per the church app's list; please verify)."

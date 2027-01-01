@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02693
 title: நின் பாதம் துணை அல்லால்
 title_rom: Nin Paatham Thunai Allaal
+aka:
+  - வேறொரு துணை இல்லை
 authors:
   - Vedhanayagam Sasthiriyar
 books:
@@ -11,17 +13,21 @@ topics:
   - keerthanaigal
   - coming-to-christ
 tune: காம்போதி, சாபு தாளம்
+glossary:
+  - உய்ய = பிழைக்க
+  - ஏதம் = குற்றம்
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."
   - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
   - Kristhava Keerthanaigal 190 was number 226 in older editions.
+  - Kristhava Keerthanaigal 190 prints "ஏதம் இல்லாத அ னாதி திருமகனே.", a misprint; we have "ஏதம் இல்லாத அனாதி திருமகனே.".
 sources:
   - csi-devakottai-church-app:K190
 ---
 
 ### c1
-நின் பாதம் துணை அல்லால், வேறொரு துணை இல்லை,
+நின் பாதம் துணை அல்லால், வேறொரு துணை இல்லை,-
 ~ Nin Paatham Thunai Allaal, Vaeroru Thunai Illai,
 நித்ய பரம போதா.
 ~ Nithya Parama Poathaa.

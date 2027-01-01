@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02676
 title: ஐயா, உனதருள் புரி, அருமை மேசையா!
 title_rom: Aiyaa Unatharul Puri Arumai Maesaiyaa
+aka:
+  - ஐயா உனதருள்புரி
 authors:
   - Vedhanayagam Sasthiriyar
 books:
@@ -11,6 +13,15 @@ topics:
   - keerthanaigal
   - repentance
 tune: மாஞ்சி, ஏக தாளம்
+glossary:
+  - வினவு = கேளு
+  - அந்தாதி = முதலும் இறுதியும்
+  - குலமே = மிகு வியாகுலம்
+  - பரம் = உதவி
+  - எந்தா = எந்தை
+  - பந்தா = வேத முதல்வன்
+  - பூசா = பூசைக்குரியவன்
+  - மாசா = கொடிய சாவு
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."
