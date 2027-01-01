@@ -14,6 +14,9 @@ rights: public_domain
 notes:
   - "The Paamaalai's wording of this hymn: More than 4 wording differences (v3 தாரீர்; நித்திய கர்த்தரே, v5 தாரீர்/புசிப்பதற்கு/உண்டாகுது, v7 எங்களைத் தற்காக்கிற, v8 பிழைத்து வாழ்கிறோம், v9 மனதே)."
   - "Paamaalai heads it: \"Ich singe dir mit Herz und Mund / Bavarian 110\" (the original hymn, then its tune), metre C.M.."
+  - Paamaalai 255 prints "உண்டான நம்மை யாவையும்", a misprint; we have "உண்டான நன்மை யாவையும்".
+  - Paamaalai 255 prints "புசிப்பதற்கு கப்பமும்", a misprint; we have "புசிப்பதற்கு அப்பமும்".
+  - Paamaalai 255 prints "நீ பிள்ளைப் பக்கியாய்", a misprint; we have "நீ பிள்ளைப் பாக்கியாய்".
 sources:
   - Paamaalai e-book, hymn 255 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---
@@ -109,8 +112,8 @@ sources:
 ~ Anantha Panggaamae.
 
 ### v10
-அவர் உன் பங்கு, உன் பலன்,
-~ Avar Un Panggu, Un Palan,
+அவர் உன் பங்கு, உன் பலன்;
+~ Avar Un Panggu, Un Palan;
 உன் கேடகம், நன்றாய்த்
 ~ Un Kaedagam, Nandraayth
 திடப்படுத்தும் உன் திடன்;
