@@ -6,10 +6,14 @@ title_rom: Eththanai Naavaal Paaduvaen
 translation_of: OCS-02576
 books:
   - TAC Song Book / 10
+  - Paamaalai / 388
 topics:
   - hymns
+  - thanksgiving
+tune: Selby (C.M.)
 notes:
   - Tamil translation of "O for a Thousand Tongues to Sing" (OCS-02576); the translator and the rights of this translation are unknown.
+  - "Paamaalai heads it: \"O for a thousand tongues to sing / Selby\" (the original hymn, then its tune), metre C.M.."
 sources:
   - mcruncher:2206
 ---

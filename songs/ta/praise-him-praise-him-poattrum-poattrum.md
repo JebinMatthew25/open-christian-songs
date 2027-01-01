@@ -6,16 +6,15 @@ title_rom: Praise Him Praise Him
 translation_of: OCS-02578
 books:
   - TAC Song Book / 4
-  - Paamaalai / 263
+  - Paamaalai / 267
 topics:
   - hymns
   - jesus-saviour
-tune: Ealing (L.M.)
 youtube:
   - https://www.youtube.com/watch?v=nGXmnjxMBk8
 notes:
   - Tamil translation of "Praise Him! Praise Him!" (OCS-02578); the translator and the rights of this translation are unknown.
-  - "Paamaalai heads it: \"Jesu Thou Joy of loving hearts / Ealing\" (the original hymn, then its tune), metre L.M.."
+  - "Paamaalai heads it: \"Praise Him praise Him Jesus\" (original hymn or tune), metre 12, 10, 12, 10, 12, 10, 12, 10."
 sources:
   - mcruncher:2234
 ---

@@ -11,7 +11,7 @@ whose song list brought in the public-domain Paamaalai and Keerthanai songs.
 
 ## Features
 
-- **1,800+ songs** in `songs/<language>/`, one file per song: lyrics, romanized lines
+- **2,100+ songs** in `songs/<language>/`, one file per song: lyrics, romanized lines
   (Tamil in English letters), songbook numbers, authors and recordings
 - **Search that forgives spelling**: `yesuvin naamam`, `yaesuvin namam` and
   `இயேசுவின் நாமமே` find the same song (rules in `search-rules/`)

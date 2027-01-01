@@ -5,8 +5,13 @@ title: கர்த்தர் நம் பட்சமே
 title_rom: Kalikooruvoam Karthar Nam Patchamae
 books:
   - Seyalveerar Geethanggal / 207
+  - Paamaalai / 356
+topics:
+  - joy
 youtube:
   - https://www.youtube.com/watch?v=-8Jy6VTD_Po
+notes:
+  - "Paamaalai heads it: \"Rejoice in the Lord O let His mercies\" (original hymn or tune), metre 11, 8, 11, 8 with refrain.."
 sources:
   - mcruncher:2178
 ---
