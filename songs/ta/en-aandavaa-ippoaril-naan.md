@@ -12,6 +12,7 @@ rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
   - "Paamaalai heads it: \"Rockingham\" (original hymn or tune), metre L.M.."
+  - Paamaalai 379 prints "விழாது இம் பிரசன்னத்தால்", a misprint; we have "விழாது உம் பிரசன்னத்தால்".
 sources:
   - Paamaalai e-book, hymn 379 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---

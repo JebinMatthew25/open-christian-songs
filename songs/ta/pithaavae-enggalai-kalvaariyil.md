@@ -13,6 +13,7 @@ rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
   - "Paamaalai heads it: \"And now O Father mindful of Thy love / Unde et Memores\" (the original hymn, then its tune), metre 10, 10, 10, 10, 10, 10."
+  - Paamaalai 197 prints "எத்தீங்கும் அனுகாமல் விலக்கும்;", a misprint; we have "எத்தீங்கும் அணுகாமல் விலக்கும்;".
 sources:
   - Paamaalai e-book, hymn 197 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---

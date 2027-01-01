@@ -13,6 +13,7 @@ rights: public_domain
 notes:
   - "The Paamaalai's wording of this hymn: More than 4 wording differences (v1 l2, v2 l1-2, v3 l4, v4 l3, v7 l1, v9 l4, refrain பூரிப்புமாய்)."
   - "Paamaalai heads it: \"Triumph triumph es kommt mit Pracht\" (original hymn or tune), metre L.M. with refrain."
+  - Paamaalai 129 prints "மா சாந்த ஆட்டிக்குட்டியாய்", a misprint; we have "மா சாந்த ஆட்டுக்குட்டியாய்".
 sources:
   - Paamaalai e-book, hymn 129 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---

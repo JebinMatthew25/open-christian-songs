@@ -13,6 +13,7 @@ rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
   - "Paamaalai heads it: \"Through all the changing / Wiltshire\" (the original hymn, then its tune), metre C.M.."
+  - Paamaalai 327 prints "சன்மார்க்கர் ஸ்தலம் சூந்துமே", a misprint; we have "சன்மார்க்கர் ஸ்தலம் சூழ்ந்துமே".
 sources:
   - Paamaalai e-book, hymn 327 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---

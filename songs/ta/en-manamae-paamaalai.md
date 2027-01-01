@@ -14,6 +14,8 @@ rights: public_domain
 notes:
   - "The Paamaalai's wording of this hymn: 4 or more wording differences: மனமே/மனது, துடிக்குமே/துடிக்குது, உடல்/சவம், மகா கர்த்தா/கர்த்தாவுட, உமது/அனலாம்."
   - "Paamaalai heads it: \"O Trauigkeit O Herzeleid / Bavarian 144\" (the original hymn, then its tune), metre 4, 4, 7, 7, 6."
+  - Paamaalai 104 prints "தேய்வ மைந்தனின் சவம்", a misprint; we have "தெய்வ மைந்தனின் சவம்".
+  - Paamaalai 104 prints "சாவத்தைச் சுமந்தார்", a misprint; we have "சாபத்தைச் சுமந்தார்".
 sources:
   - Paamaalai e-book, hymn 104 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---
