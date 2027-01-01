@@ -11,6 +11,14 @@ topics:
   - keerthanaigal
   - incarnation
 tune: ஆனந்தபைரவி, ஆதி தாளம்
+glossary:
+  - ஆ = பசு-(ஆ வீட்டில்=முன்னணை)
+  - ஏர் = அழகு
+  - மாது = ஏவாள்
+  - வேதாளக்குடி = பேய்
+  - மெத்தனவ = அழகற்றவர்
+  - புரக்க = புரக்க
+  - பொரிந்த = மங்கின
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."
@@ -35,9 +43,9 @@ sources:
 ~ Vallamaip Pithaavin Mainthan Pullathil Piranthaar; Anthoa! - Paavi
 
 ### v2
-வேத வாசகப்படி நெறிகாட்ட, வேதாளக்குடி ஓட்ட, இதோ!
+வேத வாசகப்படி நெறிகாட்ட, வேதாளக்குடி ஓட்ட,-இதோ!
 ~ Vaetha Vaasagappadi Nerigaatta, Vaethaalakkudi Oatta, Ithoa!
-வித்தகத் திரித்துவ ஏகத் தத்துவ சொரூபன் வந்தார். பாவி
+வித்தகத் திரித்துவ ஏகத் தத்துவ சொரூபன் வந்தார்.- பாவி
 ~ Viththagath Thiriththuva Aegath Thaththuva Sorooban Vanthaar. Paavi
 
 ### v3

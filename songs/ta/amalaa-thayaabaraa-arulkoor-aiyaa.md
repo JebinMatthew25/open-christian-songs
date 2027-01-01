@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02588
 title: அமலா, தயாபரா, அருள்கூர், ஐயா
 title_rom: Amalaa Thayaabaraa Arulkoor Aiyaa
+aka:
+  - அமலா தயாபரா
 authors:
   - Vedhanayagam Sasthiriyar
 books:
@@ -11,6 +13,16 @@ topics:
   - keerthanaigal
   - praise
 tune: ரீதிகெளள, ஆதி தாளம்
+glossary:
+  - அமலா = அருஞ்செயல்
+  - குருபரா = முதல் ஆசான்
+  - அடி = ஆதி
+  - அதீத = மனதுக்கு எட்டாத
+  - தேவப்ரசாத = ஜீவ அப்பமாகிய கிறிஸ்து
+  - வியாப = நிறைந்த
+  - சுகிர்தத் = நற்செயல்
+  - துல்லிபத் = நிறைவு-மிகச்சரியான
+  - நிராகரா = உருவமற்றவனே
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."
@@ -21,7 +33,7 @@ sources:
 ---
 
 ### c1
-அமலா, தயாபரா, அருள்கூர், ஐயா, குருபரா
+அமலா, தயாபரா, அருள்கூர், ஐயா,–குருபரா
 ~ Amalaa, Thayaabaraa, Arulkoor, Aiyaa, Kurubaraa
 
 ### v1

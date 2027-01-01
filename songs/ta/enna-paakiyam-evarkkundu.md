@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02465
 title: என்ன பாக்கியம் எவர்க்குண்டு
 title_rom: Enna Paakiyam Evarkkundu
+aka:
+  - என்ன பாக்கியம்
 authors:
   - Gabriel Ubathesiyaar
 books:
@@ -11,6 +13,11 @@ books:
 topics:
   - keerthanaigal
   - christmas
+glossary:
+  - ஆனகம் = தொழுவம்
+  - காமரு = அழகு
+  - தேங்கனி = இனிய கனி
+  - சொன்னமும் = தங்கம்
 notes:
   - Kristhava Keerthanaigal 38 was number 53 in older editions.
 tune: சங்கராபரணம், ஆதி தாளம்
@@ -65,7 +72,7 @@ sources:
 ### c1
 
 ### v4
-அன்னமும் நீயே கிடைத்தற்கருஞ்-சொன்னமும் நீயே;
+அன்னமும் நீயே;-கிடைத்தற்கருஞ்-சொன்னமும் நீயே;
 ~ Annamum Neeyae;-Kidaiththargarunj-Sonnamum Neeyae;
 மின்னறு மேகத் திருக்கை துறந்தையோ?
 ~ Minnaru Maegath Thirukkai Thuranthaiyoa?

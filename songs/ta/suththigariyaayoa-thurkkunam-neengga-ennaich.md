@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02641
 title: சுத்திகரியாயோ, துர்க்குணம் நீங்க என்னைச்
 title_rom: Suththigariyaayoa Thurkkunam Neengga Ennaich
+aka:
+  - சுத்திகரியாயோ
 authors:
   - Y. Palmer
 books:
@@ -11,6 +13,10 @@ topics:
   - keerthanaigal
   - holy-spirit
 tune: செஞ்சுருட்டி, ரூபக தாளம்
+glossary:
+  - பிரசாதனே = அநுக்கிரகம்
+  - முருகிலே = பண்டிகையில்
+  - உந்திய = உயர்ந்த
 rights: public_domain
 notes:
   - "Public domain: Y. Palmer died 1883 (per the church app's list; please verify)."
@@ -47,8 +53,8 @@ sources:
 ### v4
 சத்திய நெறியில் ஏறவே, நற்பத்தியில் தினம் தேறவே,
 ~ Saththiya Neriyil Aeravae, Narpaththiyil Thinam Thaeravae,
-புத்தியைத்தரும் ஆவியே, இதயத்தை உன்னருள் மேவியே.
-~ Puththiyaiththarum Aaviyae, Ithayaththai Unnarul Maeviyae.
+புத்தியைத்தரும் ஆவியே, இதயத்தை உன்னருள் மேவியே. - சுத்
+~ Puththiyaiththarum Aaviyae, Ithayaththai Unnarul Maeviyae. - Suth
 
 ### v5
 தேவ நல் வர மானவா, எங்கு மேவு மூன்றில் ஒன்றானவா,

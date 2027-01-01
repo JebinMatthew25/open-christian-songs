@@ -11,6 +11,13 @@ topics:
   - keerthanaigal
   - glory-of-christ
 tune: கமாஸ், ஆதி தாளம்
+glossary:
+  - மாங்கிஷ = மாமிசம்
+  - சுகக்கிரக = வீடு-மோட்சம்
+  - வேணஅபீஷ்டங்கள் = அதிகம் விரும்பப்பட்டவை
+  - சசி = சந்திரன்
+  - கதிர் = சூரியன்
+  - பௌதீக = உலகம்
 rights: public_domain
 notes:
   - "Public domain: Devavaram Munshi died 1874 (per the church app's list; please verify)."
@@ -33,8 +40,8 @@ sources:
 ~ Paathaththai Andri Unakkaar Kathiyae?
 பூசும் மாங்கிஷ மொடு புவி நிதியே வெறும்
 ~ Poosum Maanggisha Modu Puvi Nithiyae Verum
-பொய், பொய், பொய், பொய், பொய்.
-~ Poy, Poy, Poy, Poy, Poy.
+பொய், பொய், பொய், பொய், பொய். - ஏசு
+~ Poy, Poy, Poy, Poy, Poy. - Aesu
 
 ### v2
 ஆணுவ மெனும் பேயினை முடுக்கும், பர
@@ -43,8 +50,8 @@ sources:
 ~ Maanantha Sugakkiraga Patham Kodukkum,
 வேணஅபீஷ்டங்கள் வந்தடுக்கும், இது
 ~ Vaenaabeeshtanggal Vanthadukkum, Ithu
-மெய், மெய், மெய், மெய், மெய்.
-~ Mey, Mey, Mey, Mey, Mey.
+மெய், மெய், மெய், மெய், மெய். - ஏசு
+~ Mey, Mey, Mey, Mey, Mey. - Aesu
 
 ### v3
 தகை பெறும் விண்டலந் தனிலுதயம் செயும்
@@ -53,12 +60,12 @@ sources:
 ~ Sasi, Kathir, Meen Muthal Porulethaiyum
 வகையுடன் அருள் கடவுளை இருதயந்தனில்
 ~ Vagaiyudan Arul Kadavulai Iruthayanthanil
-வை, வை, வை, வை, வை.
-~ Vai, Vai, Vai, Vai, Vai.
+வை, வை, வை, வை, வை. - ஏசு
+~ Vai, Vai, Vai, Vai, Vai. - Aesu
 
 ### v4
-நாதபூத பெளதீக ஸ்தாபகனை, வேத
-~ Naathabootha Pelatheega Sthaabaganai, Vaetha
+நாதபூத பௌதீக ஸ்தாபகனை, வேத
+~ Naathabootha Pautheega Sthaabaganai, Vaetha
 நாவலர் மீதிலென்றும் ஞாபகனை
 ~ Naavalar Meethilendrum Gnaabaganai
 ஓதரிதான சர்வ வியாபகனைப் பணிந்து

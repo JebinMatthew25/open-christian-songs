@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02591
 title: பணியாயோ சிரசே, படியோர் பவமே சுமந்து
 title_rom: Paniyaayoa Sirasae Padiyoar Pavamae Sumanthu
+aka:
+  - பணியாயோ சிரசே
 authors:
   - G. S. Vedhanayagam
 books:
@@ -10,10 +12,17 @@ books:
 topics:
   - keerthanaigal
   - praise
+glossary:
+  - படியோர் = உலகோர்
+  - சேணும் = வானமும்
+  - துய்ய = அஞ்சாது உய்ய
+  - கைச்சிரம் = கோது அலகை சிரம் (தீய பிசாசின் தலை)
 rights: public_domain
 notes:
   - "Public domain: G. S. Vedhanayagam died 1932 (per the church app's list; please verify)."
   - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
+  - Kristhava Keerthanaigal 15 prints "பணியா யொசிரசே, படியோர் பவமே சுமந்து", a misprint; we have "பணியாயோ சிரசே, படியோர் பவமே சுமந்து".
+  - Kristhava Keerthanaigal 15 prints "நெற்றியே நிமிராய், நீதி யுாயநடுத்தீர்ப்பில்", a misprint; we have "நெற்றியே நிமிராய், நீதி யாயநடுத்தீர்ப்பில்".
 sources:
   - csi-devakottai-church-app:K15
 ---
@@ -27,7 +36,7 @@ sources:
 ### v2
 நெற்றியே நிமிராய், நீதி யாயநடுத்தீர்ப்பில்
 ~ Nettriyae Nimiraay, Neethi Yaayanaduththeerppil
-வெற்றி யுதிரச் சிலுவைக் குறிபூணும்- நெற்றி
+வெற்றி யுதிரச் சிலுவைக் குறிபூணும்-நெற்றி
 ~ Vettri Yuthirach Siluvaik Kuriboonum- Nettri
 
 ### v3

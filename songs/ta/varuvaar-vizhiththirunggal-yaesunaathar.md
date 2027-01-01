@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02616
 title: வருவார் விழித்திருங்கள்; இயேசுநாதர்
 title_rom: Varuvaar Vizhiththirunggal Yaesunaathar
+aka:
+  - வருவார் விழித்திருங்கள்
 authors:
   - Devavaram Munshi
 books:
@@ -11,6 +13,11 @@ topics:
   - keerthanaigal
   - second-coming
 tune: செளராஷ்டிரம், ஆதி தாளம்
+glossary:
+  - மேதையர் = புலவர்
+  - பேரிகையால் = முரசு
+  - பித்திகளும் = சுவர்கள்
+  - மலங்க = நிலை கலங்க
 rights: public_domain
 notes:
   - "Public domain: Devavaram Munshi died 1874 (per the church app's list; please verify)."
@@ -21,7 +28,7 @@ sources:
 ---
 
 ### c1
-வருவார் விழித்திருங்கள்; இயேசுநாதர்
+வருவார் விழித்திருங்கள்;-இயேசுநாதர்
 ~ Varuvaar Vizhiththirunggal; Yaesunaathar
 வருவார் விழித்திருங்கள்.
 ~ Varuvaar Vizhiththirunggal.
@@ -39,8 +46,8 @@ sources:
 ~ Paer Ekkaalath Thoniyaal Paeyk Kananggal Kalangga,
 தாரணியோர் மலங்க, தமைப் பற்றினோர்களும்
 ~ Thaaraniyoar Malangga, Thamaip Pattrinoarkalum
-சீர்நிறை தூதரும் சேர்ந்து சூழ்ந்திலங்க.
-~ Seernirai Thootharum Saernthu Soozhnthilangga.
+சீர்நிறை தூதரும் சேர்ந்து சூழ்ந்திலங்க. - வரு
+~ Seernirai Thootharum Saernthu Soozhnthilangga. - Varu
 
 ### v2
 வானம் மடமடென்க, வையம் கிடுகிடென்க,
@@ -49,8 +56,8 @@ sources:
 ~ Eenap Paeyaich Saerntha Evarum Nadunadungga,
 மானம் இன்றி வாழ்ந்த மா பாதகர் அடங்க,
 ~ Maanam Indri Vaazhntha Maa Paathagar Adangga,
-ஞான கானம் பாட நல்லோர் சபை தொடங்க.
-~ Gnaana Kaanam Paada Nalloar Sabai Thodangga.
+ஞான கானம் பாட நல்லோர் சபை தொடங்க. - வரு
+~ Gnaana Kaanam Paada Nalloar Sabai Thodangga. - Varu
 
 ### v3
 விசுவாசிகள் தமை மெச்சிப் புகழுதற்கும்,

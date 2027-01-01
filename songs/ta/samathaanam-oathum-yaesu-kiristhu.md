@@ -3,6 +3,8 @@ spec: 1
 id: OCS-01536
 title: சமாதானம் ஓதும் இயேசு
 title_rom: Samathaanam Oathum Yaesu Kiristhu
+aka:
+  - சமாதானம் ஓதும் ஏசுகிறிஸ்து
 authors:
   - Vedhanayagam Sasthiriyar
 books:
@@ -12,10 +14,15 @@ topics:
   - keerthanaigal
   - incarnation
 tune: காமி, ஆதி தாளம்
+glossary:
+  - சேயர் = மகன்
+  - தாயர் = மேய்ப்பர்
+  - ஆரணம் = வேதம்
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (death year stated). Source: https://en.wikipedia.org/wiki/Tamil_Christian_keerthanai"
   - Kristhava Keerthanaigal 29 was number 52 in older editions.
+  - Kristhava Keerthanaigal 29 prints "மெய்யாகவே மே சையாவுமே", a misprint; we have "மெய்யாகவே மேசியாவுமே".
 sources:
   - mcruncher:1536
 ---
@@ -23,19 +30,19 @@ sources:
 ### c1
 சமாதானம் ஓதும் ஏசுகிறிஸ்து
 ~ Samathanam oathum yaesu kiristhu
-இவர் தாம், இவர் தாம், இவர் தாம்
+இவர் தாம், இவர் தாம், இவர் தாம்.
 ~ Ivar thaam ivar thaam ivar thaam
 
 ### v1
-நம தாதி பிதாவின் திரு பாலர் இவர்
-~ Nama thaathi pithaavin thiru paalar ivar
-அனுகுகூலர் இவர், மனுவேலர் இவர்
-~ Anukoolar ivar, manuvaelar ivar
+நம தாதி பிதாவின் திருப் பாலர் இவர்,
+~ Nama Thaathi Pithaavin Thirup Paalar Ivar,
+அனுகூலர் இவர், மனுவேலர் இவர். - சமாதானம்
+~ Anugoolar Ivar, Manuvaelar Ivar. - Samaathaanam
 
 ### c1
 
 ### v2
-நேய கிருபையின் ஒரு சேயர் இவர்
+நேய கிருபையின் ஒரு சேயர் இவர்,
 ~ Naeya kirubaiyin oru saeyar ivar
 பரம ராயர் இவர், நம தாயர் இவர்
 ~ Parama raayar ivar nama thaayar ivar
@@ -43,18 +50,18 @@ sources:
 ### c1
 
 ### v3
-ஆதி நரர் செய்த தீதறவே
+ஆதி நரர் செய்த தீதறவே,
 ~ Aathi narar seitha theetharavae
-அருளானந்தமாய் அடியார் சொந்தமாய்
-~ Arulaananthamaai adiyaar sonthamaai
+அருளானந்தமாய், அடியார் சொந்தமாய். - சமாதானம்
+~ Arulaananthamaay, Adiyaar Sonthamaay. - Samaathaanam
 
 ### c1
 
 ### v4
-ஆரணம் பாடி விண்ணோர் ஆடவே
+ஆரணம் பாடி, விண்ணோர் ஆடவே,
 ~ Aaranam paadi vinnoar aadavae
-அறிஞோர் தேடவே, ஆயரும் கூடவே
-~ Aringoar thaedavae aayarum koodavae
+அறிஞோர் தேடவே, இடையோர் கூடவே. - சமாதானம்
+~ Arignoar Thaedavae, Idaiyoar Koodavae. - Samaathaanam
 
 ### c1
 
@@ -67,9 +74,9 @@ sources:
 ### c1
 
 ### v6
-அருளானந்த மோட்ச வழி காட்டினாரே
+அருளானந்த மோட்ச வழி காட்டினாரே,
 ~ Arulaanantha moatcha vazhi kaattinaarae
-நிலை நாட்டினரே, முடி சூட்டினாரே
-~ Nilai naatinaarae mudi soottinaarae
+நிலை நாட்டினாரே, முடி சூட்டினாரே - சமாதானம்
+~ Nilai Naattinaarae, Mudi Soottinaarae - Samaathaanam
 
 ### c1

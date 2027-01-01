@@ -8,6 +8,10 @@ books:
   - Kristhava Keerthanaigal / 8
 topics:
   - praise
+glossary:
+  - செய்ய = சிவந்த
+  - சோர = தீய
+  - புந்தி = புத்தி
 youtube:
   - https://www.youtube.com/watch?v=UjKej7LghGM
 sources:
@@ -33,9 +37,9 @@ sources:
 ~ Enthaay thunivaenoa yaan?
 
 ### o2
-புந்திக்கமலமாம் பூமாலை கோத்து நின்
-~ Punthikkamalamaam poomaalai koaththu nin
-பொற்பதம் பிடித்துக் கொள்வேன்
+புந்திக்கமலமாம் பூமாலை கோர்த்து நின்
+~ Punthikkamalamaam Poomaalai Koarththu Nin
+பொற்பதம் பிடித்துக் கொள்வேன்.
 ~ Porpatham pidiththuk kolvaen
 
 ### v3
@@ -45,7 +49,7 @@ sources:
 ~ Thaevae thavaridinum,
 
 ### o3
-கூவி விளித்துந் தன் மார்போடணைத் தன்பாய்
+கூவி விளித்துந் தன் மார்போடணைத்தன்பாய்
 ~ Koovi viliththun than maarboadanaith thanpaay
 யாவும் பொறுத்த நாதா!
 ~ Yaavum poruththa naathaa!
@@ -53,25 +57,25 @@ sources:
 ### v4
 மூர்க்ககுணம் கோபம் லோகம் சிற்றின்பமும்
 ~ Moorkkagunam koabam loagam sitrrinbamum
-மேற்கொள்ளும் நாச ஏக்கம்
-~ Maerkollum naasa aekkam
+மோக ஏக்கம் யாவும்
+~ Moaga Aekkam Yaavum
 
 ### o4
-தாக்கித் தடுமாறித் தயங்கிடும் வேளையில்
-~ Thaakkith thadumaarith thayanggidum vaelaiyil
-தூக்கித் தற்காத்தருள்வாய்
+தாக்கிடத் தடுமாறித் தயங்கிடும் வேளையில்,
+~ Thaakkidath Thadumaarith Thayanggidum Vaelaiyil,
+தூக்கித் தற்காத்தருள்வாய்.
 ~ Thookkith tharkaaththarulvaay
 
 ### v5
 ஆசை பாசம் பற்று ஆவலாய் நின்திருப்
 ~ Aasai paasam patrru aavalaay ninthirup
-பூசைப் பீடம் படைப்பேன்
+பூசைப் பீடம் படைப்பேன்;
 ~ Poosaip peedam padaippaen
 
 ### o5
 மோச வழிதனை முற்று மகற்றியென்
 ~ Moasa vazhithanai mutrru magatrriyen
-நேசனே நினைத் தொழுவேன்
+நேசனே நினைத் தொழுவேன்.
 ~ Naesanae ninaith thozhuvaen
 
 ### v6
@@ -81,7 +85,7 @@ sources:
 ~ Magimaiyoa, varunggaalamoa,
 
 ### o6
-பிற சிருஷ்டியோ, உயர்ந்ததோ, தாழ்ந்ததோ,
+பிற சிருஷ்டியோ, உயர்ந்ததோ, தாழ்ந்ததோ
 ~ Pira sirushtiyoa, uyarnthathoa, thaazhnthathoa,
 பிரித்திடுமோ தெய்வன்பை?
 ~ Piriththidumoa theyvanbai?

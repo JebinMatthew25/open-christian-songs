@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02488
 title: சுந்தரப் பரம தேவ மைந்தன்
 title_rom: Sunthara Parama Thaeva Mainthan
+aka:
+  - தேவ மைந்தனுக்கு நித்திய கீர்த்தனம்
 authors:
   - Mariyan Ubathesiyar
 books:
@@ -11,6 +13,11 @@ books:
 topics:
   - keerthanaigal
   - glory-of-christ
+glossary:
+  - அந்தரம் = வானுலகம்
+  - உசாவி = தேடி
+  - கோதணுகா = கோது-குற்றம்
+  - நண்ணும் = பெற்றுக் கொள்ளும்
 notes:
   - Kristhava Keerthanaigal 98 was number 303 in older editions.
 tune: சங்கராபரணம், ஆதி தாளம்
@@ -33,7 +40,7 @@ sources:
 ~ Niththiya Keerththanam Enrum!
 
 ### c3
-அந்தரம்புவியும் தந்து,
+அந்தரம் புவியும் தந்து,
 ~ Antharampuviyum Thanthu,
 சொந்த ஜீவனையும் ஈந்து
 ~ Sontha Jeevanaiyum Eenthu

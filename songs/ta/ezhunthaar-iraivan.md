@@ -11,6 +11,9 @@ books:
 topics:
   - keerthanaigal
   - easter
+glossary:
+  - தழுந்து = அமிழ்ந்து
+  - சுருதி = வேதம்
 youtube:
   - https://www.youtube.com/watch?v=2b3aSGo6lYU
 sources:

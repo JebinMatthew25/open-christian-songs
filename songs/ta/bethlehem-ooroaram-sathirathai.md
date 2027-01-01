@@ -3,12 +3,19 @@ spec: 1
 id: OCS-02461
 title: பெத்தலேகம் ஊரோரம் சத்திரத்தை
 title_rom: Bethlehem Ooroaram Sathirathai
+aka:
+  - பெத்லேகம் ஊரோரம்
 books:
   - Geethangalum Keerthanaigalum / 105
   - Kristhava Keerthanaigal / 32
 topics:
   - keerthanaigal
   - christmas
+glossary:
+  - துத்தியங்கள் = துதி
+  - மோடி = சிறப்பு
+  - இந்திரியுடு = கிழக்கு நட்சத்திரம்
+  - சந்திரந் = பொன்
 youtube:
   - https://www.youtube.com/watch?v=otdXuHgRC-8
 sources:

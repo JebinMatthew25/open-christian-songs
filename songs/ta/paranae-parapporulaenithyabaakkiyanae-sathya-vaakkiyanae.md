@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02607
 title: பரனே, பரப்பொருளே-நித்ய-பாக்கியனே சத்ய வாக்கியனே
 title_rom: Paranae Parapporulaenithyabaakkiyanae Sathya Vaakkiyanae
+aka:
+  - பரனே பரப்பொருளே
 authors:
   - Vedhanayagam Sasthiriyar
 books:
@@ -33,25 +35,25 @@ sources:
 ~ Maeviya Paavam Ara-bollaa-venjinak Kooliyin Vanjamara
 வேறோர் மலர்க்காவில்-சென்று-வேதனைப் போற்றி, மனம் நொறுங்கி
 ~ Vaeroar Malarkkaavil-sendru-vaethanaip Poattri, Manam Norunggi
-ஆறாக் கொடுந் துயரம்-உந்தன்- ஆத்துமத்தில் வரலானதுவோ?
+ஆறாக் கொடுந் துயரம்-உந்தன்-ஆத்துமத்தில் வரலானதுவோ?
 ~ Aaraak Kodun Thuyaram-unthan- Aaththumaththil Varalaanathuvoa?
 
 ### v3
 ஈராறு சீடர்களில்-பண இச்சை-மிகுந்த ஒரு சீடன்,
 ~ Eeraaru Seedarkalil-bana Icchai-miguntha Oru Seedan,
-பேர் யூதாஸ்காரி யோத்தாம், அவன்-பேசினதின்படி காசு பெற்று.
+பேர் யூதாஸ்காரி யோத்தாம்,-அவன்-பேசினதின்படி காசு பெற்று.
 ~ Paer Yoothaaskaari Yoaththaam, Avan-baesinathinbadi Kaasu Pettru.
 
 ### v4
 ஒன்னாரின் கும்புகளை-அழைத்-தோடிவந்தே, உம்மை நாடி வந்தே,
 ~ Onnaarin Kumbugalai-azhaith-thoadivanthae, Ummai Naadi Vanthae,
-கன்னத்தில் முத்தமிட்டே, உம்மைக்-காட்டிக் கொடுக்கத் துணிந்தானோ?
+கன்னத்தில் முத்தமிட்டே,-உம்மைக்-காட்டிக் கொடுக்கத் துணிந்தானோ?
 ~ Kannaththil Muththamittae, Ummaik-gaattik Kodukkath Thuninthaanoa?
 
 ### v5
-காட்டிக் கொடுத்திடவும், அந்த-காதகராகிய பாதகர் கை
+காட்டிக் கொடுத்திடவும்,-அந்த-காதகராகிய பாதகர் கை
 ~ Kaattik Koduththidavum, Antha-gaathagaraagiya Paathagar Kai
-போட்டே பிடித்திடவும், பின்னும்-பொற்கரங் கட்டி
+போட்டே பிடித்திடவும்,-பின்னும்-பொற்கரங் கட்டி
 ~ Poattae Pidiththidavum, Pinnum-borkarang Katti
 இழுத்திடவும்.
 ~ Izhuththidavum.

@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02639
 title: ஐயனே, நரர்மீதிரங்கி அருள்
 title_rom: Aiyanae Nararmeethiranggi Arul
+aka:
+  - நரர்மீதிரங்கி அருள்
 authors:
   - Vedhanayagam Sasthiriyar
 books:
@@ -11,6 +13,10 @@ topics:
   - keerthanaigal
   - holy-spirit
 tune: செஞ்சுருட்டி, ஆதி தாளம்
+glossary:
+  - போதத் = அறிவு
+  - துரைப் = வசனம்
+  - தந்தாள் = ஆளுகை செய்யும்
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."

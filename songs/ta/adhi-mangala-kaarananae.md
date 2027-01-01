@@ -11,6 +11,9 @@ books:
 topics:
   - keerthanaigal
   - incarnation
+glossary:
+  - சிங்கினர் = நிலைகுலைந்தோர்
+  - மாட்சியும் = மகிமை
 youtube:
   - https://www.youtube.com/watch?v=ft7lL03_kuY
 rights: public_domain
@@ -21,9 +24,9 @@ sources:
 ---
 
 ### c1
-அதி-மங்கல காரணனே,
+அதி - மங்கல காரணனே
 ~ Athi-Manggala Kaarananae,
-துதி-தங்கிய பூரணனே, நரர்
+துதி - தங்கிய பூரணனே - நரர்
 ~ Thuthi-Thangkiya Poorananae, Narar
 
 ### c2
@@ -33,40 +36,40 @@ sources:
 ~ Vanmaiyae Thaarananae!
 
 ### v1
-மதி-மங்கின எங்களுக்கும்,
+மதி - மங்கின எங்களுக்கும்
 ~ Mathi-Mangkina Enggalukkum,
-திதி-சிங்கினர் தங்களுக்கும்
-~ Thithi-Singkinar Thanggalukkum
+திதி - சிங்கினர் தங்களுக்கும் - உனின்
+~ Thithi - Singginar Thanggalukkum - Unin
 
 ### o1
-உனின் மாட்சியும் திவ்விய காட்சியும்
-~ Unin Maatchiyum Thivviya Kaatchiyum
-தோன்றிடவையாய் துங்கவனே — அதி-மங்கல
-~ Thoanridavaiyaay Thunggavanae — Athi-Manggala
+மாட்சியும், திவ்விய காட்சியும் தோன்றிட
+~ Maatsiyum, Thivviya Kaatsiyum Thoandrida
+வையாய் துங்கவனே! - அதி
+~ Vaiyaay Thunggavanae! - Athi
 
 ### v2
-முடி-மன்னர்கள் மேடையும்,
-~ Mudi-Mannargal Maedaiyum,
-மிகு-உன்னத வீடதையும் நீங்கி
-~ Miku-Unnatha Veedathaiyum Neengki
+முடி - மன்னர்கள் மேடையையும்,
+~ Mudi - Mannarkal Maedaiyaiyum,
+மிகு - உன்னத வீடதையும் - எண்ணா
+~ Migu - Unnatha Veedathaiyum - Ennaa
 
 ### o2
 மாட்டிடையே பிறந் தாட்டிடையர் தொழ,
 ~ Maattidaiyae Piran Thaattidaiyar Thozha,
-வந்தனையோ தரையில்? — அதி-மங்கல
-~ Vanthanaiyoa Tharaiyil? — Athi-Manggala
+வந்தனையோ தரையில்? - அதி
+~ Vanthanaiyoa Tharaiyil? - Athi
 
 ### v3
-தீய-பேய்த்திரள் ஓடுதற்கும்,
+தீய - பேய்த்திரள் ஓடுதற்கும்,
 ~ Theeya-Paeyththiral Oadutharkum,
-உம்பர்-வாய்திரள் பாடுதற்கும், உனைப்
+உம்பர் - வாய்திரள் பாடுதற்கும், - உனைப்
 ~ Umpar-Vaaythiral Paadutharkum, Unaip
 
 ### o3
 பின்பற்றுவோர் முற்றும் துன்பற்று வாழ்வதற்கும்
 ~ Pinpatrruvoar Mutrrum Thunpatrru Vaazhvatharkum
-பெற்ற நற்கோலம் இதோ? — அதி-மங்கல
-~ Perra Narkoalam Ithoa? — Athi-Manggala
+பெற்ற நல் கோலம் இதோ? - அதி
+~ Pettra Nal Koalam Ithoa? - Athi
 
 ### c1
 

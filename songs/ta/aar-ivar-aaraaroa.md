@@ -21,15 +21,15 @@ sources:
 ---
 
 ### c1
-ஆர் இவர் ஆராரோ - இந்த - அவனியோர் மாதிடமே
+ஆர் இவர் ஆராரோ-இந்த-அவனியோர் மாதிடமே
 ~ Aar Ivar Aaraaroa - Intha - Avaniyoar Maathidamae
 ஆனடை குடிலிடை மோனமாய் உதித்த இவ்வற்புதப் பாலகனார்?
 ~ Aanadai Kudilidai Moanamaay Uthiththa Ivvarputhap Paalaganaar?
 
 ### v1
-பாருருவாகுமுன்னே - இருந்த
+பாருருவாகுமுன்னே-இருந்த-
 ~ Paaruruvaakumunnae - Iruntha
-பரப்பொருள் தானிவரோ?
+பரப் பொருள் தானிவரோ?
 ~ Parapporul Thaanivaroa?
 
 ### o1
@@ -41,7 +41,7 @@ sources:
 ### c1
 
 ### v2
-மேசியா இவர்தானோ? - நம்மை
+மேசியா இவர்தானோ?-நம்மை-
 ~ Maesiyaa Ivarthaanoa? - Nammai
 மேய்த்திடும் நரர்கோனோ?
 ~ Maeyththidum Nararkoanoa?
@@ -55,21 +55,21 @@ sources:
 ### c1
 
 ### v3
-தித்திக்குந் தீங்கனியோ? - நமது
+தித்திக்குந் தீங்கனியோ?-நமது-
 ~ Thiththikkun Theengganiyoa? - Namathu
 தேவனின் கண்மணியோ?
 ~ Thaevanin Kanmaniyoa?
 
 ### o3
-மெத்தவே உலகிறுள் நீக்கிடும் அதிசய
-~ Meththavae Ulakirul Neekkidum Athisaya
-மேவிய விண்ணொளியோ?
-~ Maeviya Vinnoliyoa?
+மெத்தவே உலகிருள் நீக்கிடும் அதிசயமேவிய
+~ Meththavae Ulagirul Neekkidum Athisayamaeviya
+விண்ணொளியோ? - ஆர்
+~ Vinnoliyoa? - Aar
 
 ### c1
 
 ### v4
-பட்டத்துத் துரைமகனோ? - நம்மைப்
+பட்டத்துத் துரைமகனோ?-நம்மைப்-
 ~ Patdathuth Thuraimaganoa? - Nammaip
 பண்புடன் ஆள்பவனோ?
 ~ Panbudan Aalpavanoa?
@@ -83,7 +83,7 @@ sources:
 ### c1
 
 ### v5
-ஜீவனின் அப்பமோதான்? - தாகம்
+ஜீவனின் அப்பமோதான்?-தாகம்-
 ~ Jeevanin Appamoathaan? - Thaagam
 தீர்த்திடும் பானமோதான்?
 ~ Theerththidum Paanamoathaan?
@@ -91,7 +91,7 @@ sources:
 ### o5
 ஆவலாய் ஏழைகள் அடைந்திடும் அடைக்கல
 ~ Aavalaay Aezhaigal Adainthidum Adaikkala
-மானவர் இவர்தானோ?
-~ Maanavar Ivarthaanoa?
+மானவர் இவர் தானோ? - ஆர்
+~ Maanavar Ivar Thaanoa? - Aar
 
 ### c1

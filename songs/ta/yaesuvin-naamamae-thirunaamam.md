@@ -7,11 +7,12 @@ authors:
   - Gnanamani Iyer
 books:
   - Geethangalum Keerthanaigalum / 201
-  - Kristhava Keerthanaigal / 94
 topics:
   - keerthanaigal
   - glory-of-christ
 tune: ஹரிகாம்போதி, ஆதி தாளம்
+glossary:
+  - காசினியில் = உலகு
 rights: public_domain
 notes:
   - "Public domain: Gnanamani Iyer died 1922 (death year likely; author matched by name, please verify). Source: https://tamil.wiki/wiki/சி.பி._ஞானமணி"

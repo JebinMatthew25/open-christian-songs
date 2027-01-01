@@ -11,6 +11,9 @@ topics:
   - keerthanaigal
   - passion-week
 tune: நீலாம்புரி திஸ்ர, ஏக தாளம்
+glossary:
+  - காவலன் = அரசன்
+  - துன்னிய = கெட்டியான
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."
@@ -53,8 +56,8 @@ sources:
 ### v5
 துப்பினார் முகத்தினில் அதிக்கிரமமாய்,
 ~ Thuppinaar Mugaththinil Athikkiramamaay,
-துன்னிய கைக்கோலை வாங்கி சென்னியில் போட்டார்.
-~ Thunniya Kaikkoalai Vaanggi Senniyil Poattaar.
+துன்னிய கைக்கோலை வாங்கி சென்னியில் போட்டார். - சரணம்
+~ Thunniya Kaikkoalai Vaanggi Senniyil Poattaar. - Saranam
 
 ### v6
 முழங்காலிலே இருந்து தெண்டன் பண்ணியே,

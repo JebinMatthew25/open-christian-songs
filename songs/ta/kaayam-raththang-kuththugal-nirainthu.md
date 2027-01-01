@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02606
 title: காயம் ரத்தங் குத்துகள் நிறைந்து
 title_rom: Kaayam Raththang Kuththugal Nirainthu
+aka:
+  - நோக்கிப் பணிந்து நின்றேன்
 authors:
   - N. Samuel Iyer
 books:

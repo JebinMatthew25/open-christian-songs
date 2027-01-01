@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02638
 title: சமயமிது நல்லசமயம், உமதாவி
 title_rom: Samayamithu Nallasamayam Umathaavi
+aka:
+  - உமதாவி தரவேணுமே
 authors:
   - V. Maasilaamani
 books:
@@ -10,6 +12,8 @@ books:
 topics:
   - keerthanaigal
   - holy-spirit
+glossary:
+  - தவனம் = ஆசை
 rights: public_domain
 notes:
   - "Public domain: V. Maasilaamani died 1932 (per the church app's list; please verify)."
@@ -31,8 +35,8 @@ sources:
 ~ Arulgnaanath Thuyirindri,
 அமர்ந்து சேர்ந்தெழும்பா துறங்கிடும்
 ~ Amarnthu Saernthezhumbaa Thuranggidum
-அடியன்மீ தனல்மூட்டி யுயிர்தர,
-~ Adiyanmee Thanalmootti Yuyirthara,
+அடியன்மீ தனல்மூட்டி யுயிர்தர, - சமய
+~ Adiyanmee Thanalmootti Yuyirthara, - Samaya
 
 ### v1
 யேசுகிறிஸ்துவின்மேல் நேசம் பக்தியும்விசு
@@ -43,8 +47,8 @@ sources:
 ~ Veesunggiranaththaavi Naesacchuvaalaimootti
 மிஞ்சுஞ்சீவ நற்கனிகளீங்குமைக்
 ~ Minjunjeeva Narkanigaleenggumaik
-கெஞ்சுதாசனின் மனதிலோங்கிட,
-~ Kenjuthaasanin Manathiloanggida,
+கெஞ்சுதாசனின் மனதிலோங்கிட, - சமய
+~ Kenjuthaasanin Manathiloanggida, - Samaya
 
 ### v2
 ஜெயமோதவமோ தேவதியானமோ வாஞ்சையோ
@@ -53,10 +57,10 @@ sources:
 ~ Seyyunjuyamuyarsi Thoyyung Kaaranamaenoa?
 தவனம் ஞானாமுதின்மேல் சற்றுமில்லாததேனோ?
 ~ Thavanam Gnaanaamuthinmael Sattrumillaathathaenoa?
-தந் தையேயுயிர் தந்தென்னைத்தாங்கிட
+தந்தையேயுயிர் தந்தென்னைத்தாங்கிட
 ~ Than Thaiyaeyuyir Thanthennaiththaanggida
-உந்தயையினுற் சாகநல்லாவியை,
-~ Unthayaiyinudr Saaganallaaviyai,
+உந்தயையினுற் சாகநல்லாவியை, - சமய
+~ Unthayaiyinudr Saaganallaaviyai, - Samaya
 
 ### v3
 ஓதும் பிரசங்கமும் ஓசைக்கைத்தாளம்போல
@@ -67,8 +71,8 @@ sources:
 ~ Aethumattridum Pallaththelumbu Uyirththezhumba
 எசேக்கியேலுரை வாக்கிலுயிரருள்
 ~ Esaekkiyaelurai Vaakkiluyirarul
-போக்கியே செய்த ஆவியே இங்ஙனம்.
-~ Poakkiyae Seytha Aaviyae Ingnganam.
+போக்கியே செய்த ஆவியே இங்ஙனம். - சமய
+~ Poakkiyae Seytha Aaviyae Ingnganam. - Samaya
 
 ### v4
 பெந்தெகோஸ்தினில் கூடிவந்த சீடரையன்று

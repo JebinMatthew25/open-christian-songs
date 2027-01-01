@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02489
 title: ராச ராச பிதா மைந்த
 title_rom: Raasa Raasa Pithaa Maintha
+aka:
+  - மேசியா நந்தனே
 authors:
   - Vedhanayagam Sasthiriyar
 books:
@@ -12,6 +14,18 @@ topics:
   - keerthanaigal
   - glory-of-christ
 tune: ஹரிகாம்போதி, ஆதி தாளம்
+glossary:
+  - தேசுலாவுசதா = ஒளி
+  - நந்த = மகன்
+  - ஜெகதீசு = உலகம்
+  - மீசுரன் = இறைவன்
+  - மந்த்ர = வேதம்
+  - காந்தனே = தலைவன்
+  - னுந்தியிலே = வயிறு
+  - சித = ஞானம்
+  - நர = மானிட
+  - சுர = தூதர்
+  - கோவினான் = மோட்சத்தான்
 youtube:
   - https://www.youtube.com/watch?v=g3k5KUDSePo
 rights: public_domain
@@ -69,7 +83,7 @@ sources:
 ### v2
 ஆதியந்த மில்லான்
 ~ Aathiyantha Millaan
-அந்த மாதினுந்தியிலே, முந்த
+அந்த மாதி னுந்தியிலே, முந்த
 ~ Antha Maathinunthiyilae, Muntha
 
 ### o3
@@ -125,8 +139,8 @@ sources:
 ### o8
 நரவேட மேவினான்;
 ~ Naravaeda Maevinaan;
-சுரராடு கோவினான்;பர
-~ Suraraadu Koavinaan;Para
+சுரராடு கோவினான்; பர - ராச
+~ Suraraadu Koavinaan; Para - Raasa
 
 ### c1
 

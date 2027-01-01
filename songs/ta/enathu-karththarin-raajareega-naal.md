@@ -3,12 +3,16 @@ spec: 1
 id: OCS-02615
 title: எனது கர்த்தரின் ராஜரீக நாள்
 title_rom: Enathu Karththarin Raajareega Naal
+aka:
+  - கர்த்தரின் ராஜரீக நாள் எப்போது வரும்?
 books:
   - Kristhava Keerthanaigal / 74
 topics:
   - keerthanaigal
   - second-coming
 tune: அசாவேரி திஸ்ர, ஏக தாளம்
+glossary:
+  - கலி = துன்பம்
 rights: unknown
 notes:
   - From a Palayamkottai song (per the church app's list).
@@ -31,7 +35,7 @@ sources:
 ### p1
 மனிதசுதனின் அடையாளம் விண்ணில் காணும், என்றாரே,
 ~ Manithasuthanin Adaiyaalam Vinnil Kaanum, Endraarae,
-வல்லமையோடு மகிமையாய்த்தோன்றி, வருவேன் என்றாரே. - எனது
+வல்லமையோடு மகிமையாய்த்தோன்றி, வருவேன் என்றாரே. -எனது
 ~ Vallamaiyoadu Magimaiyaayththoandri, Varuvaen Endraarae. - Enathu
 
 ### v1
@@ -41,7 +45,7 @@ sources:
 ~ Jegaththil Aesuvaip Pattri Mariththoar Uyirththezhumbavae,
 ஜீவனுள்ளோரும் அவருடன் மறு ரூபமாகவே;
 ~ Jeevanulloarum Avarudan Maru Roobamaagavae;
-ஜெகத்தில் பக்தர்கள் கர்த்தரிடத்துக் கெழுந்துபோகவே - எனது
+ஜெகத்தில் பக்தர்கள் கர்த்தரிடத்துக் கெழுந்துபோகவே -எனது
 ~ Jegaththil Paktharkal Karththaridaththuk Kezhunthuboagavae - Enathu
 
 ### v2
@@ -51,7 +55,7 @@ sources:
 ~ Soathanai Kaalanthanil Thappavunnaik Kaappaen Endraarae;
 பாதக மனுஜாதி வேதனை அடையும் என்றாரே;
 ~ Paathaga Manujaathi Vaethanai Adaiyum Endraarae;
-பாவ மனுஷன் தோன்றி நாசமாய்ப் போவான் என்றாரே - எனது
+பாவ மனுஷன் தோன்றி நாசமாய்ப் போவான் என்றாரே -எனது
 ~ Paava Manushan Thoandri Naasamaayp Poavaan Endraarae - Enathu
 
 ### v3
@@ -61,7 +65,7 @@ sources:
 ~ Sagalarum Avar Kodiyin Keezh Vanthu Paninthu Soozhuvaar;
 நீதியாய்த் தானே மேசியா எங்கும் ஆளுகை செய்வார்,
 ~ Neethiyaayth Thaanae Maesiyaa Enggum Aalugai Seyvaar,
-நித்தம் பிரபுக்களும் நியாயமாய்த் துரைத்தனம் செய்வார். எனது
+நித்தம் பிரபுக்களும் நியாயமாய்த் துரைத்தனம் செய்வார்.-எனது
 ~ Niththam Pirabukkalum Niyaayamaayth Thuraiththanam Seyvaar. Enathu
 
 ### v4
@@ -71,7 +75,7 @@ sources:
 ~ Aezhaigal Mana Magizhnthu Karththarai Aeththip Paadumae;
 வருஷமாயிரம் அளவும் பூமியில் பலன்கள் நீடுமே;
 ~ Varushamaayiram Alavum Poomiyil Palankal Needumae;
-வானராச்சிய சேனைகள் யாவும் வந்து கூடுமே. - எனது
+வானராச்சிய சேனைகள் யாவும் வந்து கூடுமே. -எனது
 ~ Vaanaraacchiya Saenaigal Yaavum Vanthu Koodumae. - Enathu
 
 ### v5

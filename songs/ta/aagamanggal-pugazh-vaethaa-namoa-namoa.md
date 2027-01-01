@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02586
 title: ஆகமங்கள் புகழ் வேதா, நமோ நமோ!
 title_rom: Aagamanggal Pugazh Vaethaa Namoa Namoa
+aka:
+  - வேதா நமோ நமோ
 authors:
   - Vedhanayagam Sasthiriyar
 books:
@@ -10,6 +12,13 @@ books:
 topics:
   - keerthanaigal
   - praise
+glossary:
+  - வாகு = அழகு-ஒளி
+  - விலாசா = மாகமண்டல விலாசா= விண்ணெங்கும் வியாபித்திருக்கின்றவனே
+  - நாகவிம்பம் = வெண்கல சர்ப்பம்
+  - கோலா = நாகவிம்பம் உயர் கோலா = வான விரிவைப் போன்று எல்லையில்லாமல்
+  - மந்த்ரமுறு = வேதம்
+  - யூக = ஞானப்பிரபு
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."
@@ -21,7 +30,7 @@ sources:
 ### v1
 ஆகமங்கள் புகழ் வேதா, நமோ நமோ!
 ~ Aagamanggal Pugazh Vaethaa, Namoa Namoa!
-வாகு! தங்கு குருநாதா, நமோ நமோ!
+வாகு தங்கு குருநாதா, நமோ நமோ!
 ~ Vaagu! Thanggu Kurunaathaa, Namoa Namoa!
 ஆயர் வந்தனைசெய் பாதா, நமோ நமோ, - அருரூபா,
 ~ Aayar Vanthanaisey Paathaa, Namoa Namoa, - Aruroobaa,
@@ -41,7 +50,7 @@ sources:
 ~ Naadum Anbar Anugoolaa, Namoa Namoa, - Narathaevaa,
 ஏக மந்த்ரமுறு பூமா, நமோ நமோ!
 ~ Aega Manthramuru Poomaa, Namoa Namoa!
-யூக? தந்த்ரவதி சீமா, நமோ நமோ!
+யூக தந்த்ரவதி சீமா, நமோ நமோ!
 ~ Yooga? Thanthravathi Seemaa, Namoa Namoa!
 ஏசு வென்ற திருநாமா, நமோ நமோ, - இறையோனே!
 ~ Aesu Vendra Thirunaamaa, Namoa Namoa, - Iraiyoanae!

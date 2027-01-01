@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02593
 title: கருணா கரனே பரமே சுரனே
 title_rom: Karunaa Karanae Paramae Suranae
+aka:
+  - கருணாகரனே
 authors:
   - Vedhanayagam Sasthiriyar
 books:
@@ -11,6 +13,12 @@ topics:
   - keerthanaigal
   - incarnation
 tune: காம்போதி, சாபு தாளம்
+glossary:
+  - ஆர்ந்தின = உண்ட
+  - யோவாவே = எகோவாவே
+  - இருடியர் = ரிஷிகள்-தீர்க்கதரிசிகள்
+  - உந்தியில் = வயிறு
+  - கொடு = கொண்டு
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."
@@ -49,8 +57,8 @@ sources:
 ~ Vazhip Padaathu Pasaasuda, Sorpadi
 பாவையர் ஆர்ந்தின தீவினையால் நர
 ~ Paavaiyar Aarnthina Theevinaiyaal Nara
-தாவீது சேயென மேவு குணா நிதி.
-~ Thaaveethu Saeyena Maevu Kunaa Nithi.
+தாவீது சேயென மேவு குணா நிதி. - கருணா
+~ Thaaveethu Saeyena Maevu Kunaa Nithi. - Karunaa
 
 ### v2
 மறையாரணனே, நிறை பூரணனே,

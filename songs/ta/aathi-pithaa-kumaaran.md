@@ -3,16 +3,30 @@ spec: 1
 id: OCS-02067
 title: ஆதி பிதா குமாரன்
 title_rom: Aathi Pithaa Kumaaran
+aka:
+  - அனவரதமும் தோத்திரம்
 authors:
   - Gaabiriyael Upadhesiyaar
 books:
   - Kristhava Keerthanaigal / 10
 topics:
   - praise
+glossary:
+  - அனவரதமும் = எப்போதும்
+  - நீத = நீதி
+  - வாரி = கடல்
+  - துங்க = தூய
+  - போதர் = ஞானமுள்ளவர்
+  - பங்கில்லான் = நீதியாளர்
+  - பகர்அடி = ஆதி-தொடக்கம்
+  - சுயம்பு = தானக உருவானவர்
+  - பிரவாகன் = பூரணர்
+  - பாலனத்தை = பாதுகாத்தல்
 rights: public_domain
 notes:
   - Kristhava Keerthanaigal 10 was number 31 in older editions.
   - "Writer காபிரியேல் உபதேசியார் (Gaabiriyael Upadhesiyaar), as printed at the end of the song in Kristhava Keerthanaigal (https://archive.org/details/tamil-christian-ebook-07_202302). Public domain: died 1885 (year from the church app's list; please verify)."
+  - Kristhava Keerthanaigal 10 prints "பகர்ந்த தன்னடி யார்க்குறு சங்சலம்,", a misprint; we have "பகர்ந்த தன்னடி யார்க்குறு சஞ்சலம்,".
 tune: பூரிகல்யாணி, ஆதி தாளம்
 youtube:
   - https://www.youtube.com/watch?v=zE1nc96-sIg
@@ -21,82 +35,82 @@ sources:
 ---
 
 ### c1
-ஆதி பிதா குமாரன் –
-~ Aathi Pithaa Kumaaran
-ஆவி திரியேகர்க்கு
+ஆதிபிதாக் குமாரன்-
+~ Aathibithaak Kumaaran-
+ஆவி திரி யேகர்க்-கு
 ~ Aavi thriyaegarkku
 
 ### i1
-அனவரதமும் தோத்ரம்!- திரியேகர்க்கு
-~ Anavarathamum sthoathram - Thriyaegarkku
-அனவரதமும் தோத்ரம்.
-~ Anavarathamum sthoathram
+அனவரதமும் தோத்திரம்! - திரியேகர்க்-கு
+~ Anavarathamum Thoaththiram! - Thiriyaegark-gu
+அனவரதமும் தோத்திரம்.
+~ Anavarathamum Thoaththiram.
 
 ### c2
-நீத்த முதற் பொருளாய் நின்றருள் சர்வேசன்,
-~ Neetha muthar porulaai nindrarul sarvaesan
+நீத முதற் பொருளாய் நின்றருள் சருவேசன்,
+~ Neetha Muthar Porulaay Nindrarul Saruvaesan,
 நிதமும் பணிந்தவர்கள் இருதயமலர் வாசன்,
 ~ Nithamum paninthavargal iruthayamalar vaasan
 
 ### i2
-நிறைந்த சத்திய ஞான மனோகர
+நிறைந்த சத்திய ஞான மனோகர,
 ~ Niraintha saththiya gnaana manoagara
-உறைந்த நித்திய வேதா குணாகர,
-~ Uraintha niththiya vaethaa kunaagara
+உறைந்த நித்திய வேத குணாகர,
+~ Uraintha Niththiya Vaetha Kunaagara,
 
 ### i3
-நீடு வாரி திரை சூழ மேதினியை
-~ Needu vaari thirai soozha maethiniyai
-மூடு பாவ இருள் ஓடவே அருள் செய்
-~ Moodu paava irul oadavae arul seiyum
+நீடு வாரி திரை சூழு மேதினியை
+~ Needu Vaari Thirai Soozhu Maethiniyai
+மூடு பாவ இருள் ஓடவே அருள்செய். - ஆதி
+~ Moodu Paava Irul Oadavae Arulsey. - Aathi
 
 ### v1
-எங்கணும் நிறைந்த நாதர் – பரிசுத்தர்கள்
+எங்கணும் நிறைந்த நாதர்-பரிசுத்தர்கள்
 ~ Enganum niraintha naathar - parisuththargal
 என்றென்றைக்கும் பணிபாதர்,
 ~ Endrendraikkum panipaathar
 
 ### o1
-துங்கமா மறைப்பிர போதர்-கடைசி நடு
+துங்கமாமறைப்பிர போதர்,-கடைசி நடு
 ~ Thungamaa maraippira poathar - kadaisi nadu
-சோதனைசெய் அதி நீதர்,
+சோதனை செய் அதி நீதர்,
 ~ Soathanai sei athi neethar
 
 ### o2
-பங்கில்லான், தாபம் இல்லான்,பகர்அடி முடிவில்லான்
+பங்கில்லான், தாபம் இல்லான் பகர்அடி முடிவில்லான்,
 ~ Pangillaan, thaabam illaan, pagar adi mudivillaan
-பன் ஞானம்,சம்பூரணம்,பரிசுத்தம்,நீதி என்னும்
+பன் ஞானம், சம்பூரணம், பரிசுத்தம், நீதி, என்னும்
 ~ Pan gnaanam sambooranam parisuththam neethi ennum
 
 ### o3
-பண்பதாய்சு யம்பு விவேகன்,
+பண்பதாய் சுயம்பு விவேகன்,
 ~ Panpathaai suyambu vivegan
-அன்பிரக்கத யாளப்பிரவாகன்
+அன்பிரக்கத யாளப் பிரவாகன்
 ~ Anbirakkatha yaalap piravaagan
 
 ### o4
-பார்தலத்தில் சிருஷ்டிப்பு, மீட்பு,பரி
+பார்தலத்தில் சிருஷ்டிப்பு, மீட்பு, பரி
 ~ Paarthalaththil sirushtippu meetpu pari
-பாலனைத்தையும் பண்பாய் நடத்தி, அருள்
-~ Paalanaiththaiyum panpaai nadaththi arul
+பாலனத்தையும்பண் பாய்நடத்தி அருள். - ஆதி
+~ Paalanaththaiyumban Paaynadaththi Arul. - Aathi
 
 ### v2
-நீதியின் செங்கோல் கைக்கொண்டு -நடத்தினால் நாம்
+நீதியின் செங்கோல் கைக்கொண்டு-நடத்தினால் நாம்
 ~ Neethiyin sengoal kaikkondu - nadaththinaal naam
-நீணலத்தில்லாமல் அழிந்து,
-~ Neenalaththillaamal azhinthu
+நீணிலத்தில்லாமல் அழிந்து,
+~ Neenilaththillaamal Azhinthu,
 
 ### o5
-தீதறு நரகில் தள்ளுண்டு -மடிவோ மென்று
+தீதறு நரகில் தள்ளுண்டு-மடிவோ மென்று
 ~ Theetharu naragil thallundu - madivoa mendru
 தேவ திருவுளம் உணர்ந்து,
 ~ Thaeva thiruvulam unarnthu
 
 ### o6
-பாதகர்க் குயிர் தந்த பாலன் ஏசுவைக் கொண்டு
-~ Paathagark kuyir thantha paalan yaesuvaik kondu
-பரண் எங்கள்மிசை தயை வைத்தனர்;இது நன்று
-~ Paran enggalmisai thayai vaiththanar; ithu nandru
+பாதகர்க் குயிர் தந்த பாலன் யேசுவைக்கொண்டு
+~ Paathagark Kuyir Thantha Paalan Yaesuvaikkondu
+பரன் எங்கள்மிசை தயை வைத்தனர்; இது நன்று
+~ Paran Enggalmisai Thayai Vaiththanar; Ithu Nandru
 
 ### o7
 பகர்ந்த தன்னடி யார்க்குறு சஞ்சலம்,

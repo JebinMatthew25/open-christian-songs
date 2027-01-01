@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02478
 title: ஆவியை அருளுமே சுவாமீ
 title_rom: Aaviyai Arulumae Swaami
+aka:
+  - ஆவியை அருளுமே
 authors:
   - Arulanantham Pirasangiyar
 books:
@@ -11,6 +13,8 @@ books:
 topics:
   - keerthanaigal
   - holy-spirit
+glossary:
+  - அசூசங்கள் = அழுக்கு
 notes:
   - Kristhava Keerthanaigal 117 was number 136 in older editions.
 tune: காபி
@@ -35,7 +39,7 @@ sources:
 ### o1
 தேவ சமாதானம், நற்குணம், தயவு,
 ~ Thaeva Samaathaanam, Narkunam, Thayavu,
-திட விசுவாசம் சிறிதெனுமில்லை
+திட விசுவாசம் சிறிதெனுமில்லை.
 ~ Thida Visuvaasam Sirithenumillai.
 
 ### c1
@@ -49,7 +53,7 @@ sources:
 ### o2
 பாவ அசூசங்கள் விலக்கியே மாற்றும்,
 ~ Paava Asoosanggal Vilakkiyae Maatrrum,
-பரிசுத்தவரந் தந்தென் குறைகளைத் தீரும்
+பரிசுத்தவரந் தந்தென் குறைகளைத் தீரும்.
 ~ Parisuththavaran Thanthen Kuraigalaith Theerum.
 
 ### c1

@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02617
 title: வையகந்தனை நடுத்தீர்க்க இயேசு
 title_rom: Vaiyaganthanai Naduththeerkka Yaesu
+aka:
+  - வையகந்தன்னை நடுத்தீர்க்க
 authors:
   - N. Samuel Iyer
 books:
@@ -10,6 +12,12 @@ books:
 topics:
   - keerthanaigal
   - second-coming
+glossary:
+  - மாகிதலம் = பூதலம்
+  - பானு = சூரியன்
+  - மதி = சந்திரன்
+  - யுடு = நட்சத்திரம்
+  - க்ஷாமம் = பஞ்சம்
 rights: public_domain
 notes:
   - "Public domain: N. Samuel Iyer died 1927 (per the church app's list; please verify)."
@@ -27,18 +35,18 @@ sources:
 ### p1
 பொய்யுலகோர்களின் கண்களும் பார்க்க,
 ~ Poyyulagoarkalin Kankalum Paarkka,
-பொற்பதிதனிற் பரன் சேயரைச் சேர்க்க.
-~ Porpathithanidr Paran Saeyaraich Saerkka.
+பொற்பதிதனிற் பரன் சேயரைச் சேர்க்க. - வைய
+~ Porpathithanidr Paran Saeyaraich Saerkka. - Vaiya
 
 ### v1
 வானங்கள் மடமடப்போ டொழிந்திடவே,
 ~ Vaananggal Madamadappoa Dozhinthidavae,
 மாகிதலம் அதிர்ச்சியாய்த் தானடுங்கிடவே;
 ~ Maagithalam Athircchiyaayth Thaanadunggidavae;
-பானுவுன் மதி? யுடு அனைத்தும் மங்கிடவே,
+பானுவுன் மதி யுடு அனைத்தும் மங்கிடவே,
 ~ Paanuvun Mathi? Yudu Anaiththum Manggidavae,
-பஞ்சபூதியங்களுந் தானழிந்திடவே.
-~ Panjaboothiyanggalun Thaanazhinthidavae.
+பஞ்சபூதியங்களுந் தானழிந்திடவே. - வைய
+~ Panjaboothiyanggalun Thaanazhinthidavae. - Vaiya
 
 ### v2
 முக்கிய தூதனெக்காளமே தொனிக்க,
@@ -47,8 +55,8 @@ sources:
 ~ Muthal Mariththoarellaan Thaamezhunthirukka,
 ஆக்கணமுயிருள்ளோர் மறு உருத்தரிக்க,
 ~ Aakkanamuyirulloar Maru Uruththarikka,
-ஆண்டவர் வருகிறார், பக்தர்கள் களிக்க.
-~ Aandavar Varugiraar, Paktharkal Kalikka.
+ஆண்டவர் வருகிறார், பக்தர்கள் களிக்க. - வைய
+~ Aandavar Varugiraar, Paktharkal Kalikka. - Vaiya
 
 ### v3
 யாவரின் சிந்தை செய்கையும் வெளிப்படற்-கு
@@ -57,8 +65,8 @@ sources:
 ~ Irandu Puththaganggalun Thiranthavaravarkkup
 பூவுலகினிலவர் நடந்து வந்ததற்குப்
 ~ Poovulaginilavar Nadanthu Vanthatharkup
-புண்ணியனளவுடன் பலளளிப்பதற்கு.
-~ Punniyanalavudan Palalalippatharku.
+புண்ணியனளவுடன் பலனளிப்பதற்கு. - வைய
+~ Punniyanalavudan Palanalippatharku. - Vaiya
 
 ### v4
 அடைக்கலன் யேசுவை அறிந்தவர் நாமம்,

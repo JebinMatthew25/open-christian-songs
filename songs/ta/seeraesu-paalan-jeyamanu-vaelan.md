@@ -10,6 +10,9 @@ books:
 topics:
   - keerthanaigal
   - incarnation
+glossary:
+  - வண்ணம் = இசைப்பாடல்
+  - குவலயத்தை = பூலோகத்தை
 rights: public_domain
 notes:
   - "Public domain: S. Paramaanandham died 1960 (per the church app's list; please verify)."
@@ -37,7 +40,7 @@ sources:
 ~ Manni Laegina Maatsimai Yaalae,
 விண்ணவர்கள் போற்ற, வெற்றிக்கவி சாற்ற
 ~ Vinnavarkal Poattra, Vettrikkavi Saattra
-வண்ணம் பாடி நாம் மகிழ்ந்திட வேண்டாமோ? - சீரேசு
+வண்ணம் பாடி நாம் மகிழ்ந்திட வேண்டாமோ? -சீரேசு
 ~ Vannam Paadi Naam Magizhnthida Vaendaamoa? - Seeraesu
 
 ### v2
@@ -57,8 +60,8 @@ sources:
 ~ Saabaththai Nammael Naam Thaedinoamae,
 கோபத்தை ஒழித்தே குவலயத்தை மீட்க
 ~ Koabaththai Ozhiththae Kuvalayaththai Meetka
-தீபமாய் வந்த தேவமைந்தனான
-~ Theebamaay Vantha Thaevamainthanaana
+தீபமாய் வந்த தேவமைந்தனான - சீரேசு
+~ Theebamaay Vantha Thaevamainthanaana - Seeraesu
 
 ### v4
 நித்தனே, என் பாவம் எத்தனையானாலும்

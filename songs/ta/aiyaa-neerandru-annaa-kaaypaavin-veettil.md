@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02608
 title: ஐயா, நீரன்று அன்னா காய்பாவின் வீட்டில்
 title_rom: Aiyaa Neerandru Annaa Kaaypaavin Veettil
+aka:
+  - யேசையாவே
 authors:
   - A. Savarimuthu Poadhagar
 books:
@@ -11,6 +13,11 @@ topics:
   - keerthanaigal
   - passion-week
 tune: நீலாம்புரி., ஆதி தாளம்
+glossary:
+  - இருளர் = கொடியவர்
+  - கசையால் = சவுக்கால்
+  - செற்றலர்தாம் = பகைவர்கள்
+  - முறுக்கிக் = சினந்து
 rights: unknown
 notes:
   - A. Savarimuthu Poadhagar became a pastor in 1858 (per the church app's list); death year not known.

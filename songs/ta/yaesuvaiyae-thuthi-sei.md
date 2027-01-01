@@ -3,15 +3,18 @@ spec: 1
 id: OCS-01491
 title: இயேசுவையே துதி செய்
 title_rom: Yaesuvaiyae Thuthi Sei
+aka:
+  - ஏசுவையே துதிசெய்
 authors:
   - Vedhanayagam Sasthiriyar
 books:
   - Geethangalum Keerthanaigalum / 192
-  - Kristhava Keerthanaigal / 80
 topics:
   - keerthanaigal
   - glory-of-christ
 tune: எதுகுலகாம்போதி, ஆதி தாளம்
+glossary:
+  - முகிக்க = முடிக்க
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (death year stated). Source: https://en.wikipedia.org/wiki/Tamil_Christian_keerthanai"

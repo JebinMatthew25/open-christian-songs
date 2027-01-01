@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02609
 title: என்னாலே ஜீவன் விடுத்தீரோ, - ஸ்வாமீ?
 title_rom: Ennaalae Jeevan Viduththeeroa  Svaamee
+aka:
+  - என்னாலே ஜீவன் விடுத்தீரோ?
 authors:
   - Vedhanayagam Sasthiriyar
 books:
@@ -11,6 +13,10 @@ topics:
   - keerthanaigal
   - passion-week
 tune: ஆனந்தபைரவி, ஆதி தாளம்
+glossary:
+  - சோபம் = துக்கம்
+  - பரப்ரம = பரம்பொருள்
+  - பக்கிஷ = பட்சமுள்ள
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."
@@ -33,15 +39,15 @@ sources:
 ~ Porumaik Kalavilaatha Kirubaith Thirukkumaaraa,
 பூண்டு பொற் குருசினில் அறையுண்டெனை
 ~ Poondu Por Kurusinil Araiyundenai
-மீண்டனுக்ரக மிட நெறி கொண்டதோ?
-~ Meendanukraga Mida Neri Kondathoa?
+மீண்டனுக்ரக மிட நெறி கொண்டதோ? - என்
+~ Meendanukraga Mida Neri Kondathoa? - En
 
 ### v1
 கள்ளனைப்போல் கட்டுண்ட பரிதாபம், - மெய்ப்பூங்
 ~ Kallanaippoal Kattunda Parithaabam, - Meyppoong
-காவில் ஆத்துமத்துற்ற மனஸ்தாபம், வேர்த்து
+காவில் ஆத்துமத்துற்ற மனஸ்தாபம்,-வேர்த்து
 ~ Kaavil Aaththumaththuttra Manasthaabam, Vaerththu
-வெள்ளமாய் ரத்தம் புரண்ட சோபம், யாரால்
+வெள்ளமாய் ரத்தம் புரண்ட சோபம்,-யாரால்
 ~ Vellamaay Raththam Puranda Soabam, Yaaraal
 விபரித்து முடியும் உன் பிரஸ்தாபம்?
 ~ Vibariththu Mudiyum Un Pirasthaabam?
@@ -49,15 +55,15 @@ sources:
 ~ Ellaththanai Anbilaa Ullath Thuroagi Naanae;
 எனால் உமக்கென்ன லாபம்? யேசு
 ~ Enaal Umakkenna Laabam? Yaesu
-மனா பரப்ரம திரு வுளமோ இது?
-~ Manaa Paraprama Thiru Vulamoa Ithu?
+மனா பரப்ரம திரு வுளமோ இது? - என்
+~ Manaa Paraprama Thiru Vulamoa Ithu? - En
 
 ### v2
 சிலுவை மரத்தில் கைகால் நீட்டி, தேவரீர்
 ~ Siluvai Maraththil Kaigaal Neetti, Thaevareer
 திருவிலாவைத் துளைக்க ஈட்டி, காயம்
 ~ Thiruvilaavaith Thulaikka Eetti, Kaayam
-வலிய அன்பின் கடைக்கண் காட்டி, இன்னம்
+வலிய அன்பின் கடைக்கண் காட்டி,-இன்னம்
 ~ Valiya Anbin Kadaikkan Kaatti, Innam
 வரவழைக்கிறீர் தயை பாராட்டி;
 ~ Varavazhaikkireer Thayai Paaraatti;

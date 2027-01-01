@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02598
 title: வானம் பூமியோ? பராபரன்
 title_rom: Vaanam Poomiyoa Paraabaran
+aka:
+  - வானம் பூமியா
 authors:
   - Vedhanayagam Sasthiriyar
 books:
@@ -11,6 +13,11 @@ topics:
   - keerthanaigal
   - incarnation
 tune: செஞ்சுருட்டி திஸ்ர, ஏக தாளம்
+glossary:
+  - பூபதி = அரசன்
+  - சூட்சி = ஞானம்-உபாயம்
+  - ஈறில்லாத = முடிவு-முடிவில்லாத
+  - மாயமென்ன = ஆச்சரியம்
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."
@@ -35,15 +42,15 @@ sources:
 ~ Ponnagarath Thaalum, Unnathamae Neelum
 பொறுமைக் கிருபாசனத்துரை,
 ~ Porumaik Kirubaasanaththurai,
-பூபதி வந்ததே அதிசயம்! ஆ! என்ன இது! - வானம்
+பூபதி வந்ததே அதிசயம்!-ஆ! என்ன இது! - வானம்
 ~ Poobathi Vanthathae Athisayam! Aa! Enna Ithu! - Vaanam
 
 ### v2
-சத்ய சருவேசன், துத்ய கிருபைவாசன்
+சத்ய சருவேசன், துத்ய கிருபைவாசன்,
 ~ Sathya Saruvaesan, Thuthya Kirubaivaasan
 நித்ய பிதாவினோர்ம
 ~ Nithya Pithaavinoarma
-கத்துவக் குமாரனோ இவர்? ஆ! என்ன இது? - வானம்
+கத்துவக் குமாரனோ இவர்?-ஆ! என்ன இது? - வானம்
 ~ Kaththuvak Kumaaranoa Ivar? Aa! Enna Ithu? - Vaanam
 
 ### v3
@@ -51,7 +58,7 @@ sources:
 ~ Manthaik Kaattilae Maattukkottililae
 கந்தைத் துணியைப் பொதிந்த சூட்சி,
 ~ Kanthaith Thuniyaip Pothintha Sootsi,
-நிந்தைப் பாவிகள் சொந்தக் கண்காட்சி! ஆ! என்ன இது? - வானம்
+நிந்தைப் பாவிகள் சொந்தக் கண்காட்சி!-ஆ! என்ன இது? - வானம்
 ~ Ninthaip Paavigal Sonthak Kankaatsi! Aa! Enna Ithu? - Vaanam
 
 ### v4
@@ -67,5 +74,5 @@ sources:
 ~ Seeyoanin Maathae, Ini Kshenanthariyaathae,
 மாயமென்ன? உனக்குச் சொல்லவோ?
 ~ Maayamenna? Unakkuch Sollavoa?
-வந்தவர் மணவாளனல்லவோ? ஆ! என்ன இது? - வானம்
+வந்தவர் மணவாளனல்லவோ?-ஆ! என்ன இது? - வானம்
 ~ Vanthavar Manavaalanallavoa? Aa! Enna Ithu? - Vaanam

@@ -10,6 +10,9 @@ books:
 topics:
   - keerthanaigal
   - passion-week
+glossary:
+  - கோட்டிகள் = துன்பங்கள்
+  - புங்க = சிறந்த
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."

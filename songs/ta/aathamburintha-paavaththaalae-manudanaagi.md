@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02603
 title: ஆதம்புரிந்த பாவத்தாலே மனுடனாகி
 title_rom: Aathamburintha Paavaththaalae Manudanaagi
+aka:
+  - சிறை விடுத்தீரோ, பரனே
 authors:
   - Vedhanayagam Sasthiriyar
 books:
@@ -10,6 +12,9 @@ books:
 topics:
   - keerthanaigal
   - passion-week
+glossary:
+  - வேதம் = நியாயப்பிரமாணம்
+  - மைந்தரை = மாந்தரை
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."

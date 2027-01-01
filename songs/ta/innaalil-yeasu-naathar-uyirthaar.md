@@ -11,6 +11,9 @@ books:
 topics:
   - keerthanaigal
   - easter
+glossary:
+  - இகல் = பகை
+  - அலகை = பிசாசு
 rights: public_domain
 notes:
   - Kristhava Keerthanaigal 69 was number 113 in older editions.
@@ -43,7 +46,7 @@ sources:
 ### o1
 புகழார்ந்தெழுந்தனர்,
 ~ Pugazhaarnthezhunthanar,
-தூதன் வந்து கல்மூடிப் பிரிக்க - மகிழ்
+தூதன் வந்து கல்மூடிப் பிரிக்க -மகிழ்
 ~ Thoothan Vanthu Kalmoodip Pirikka - Makizh
 
 ### c1
@@ -57,7 +60,7 @@ sources:
 ### o2
 அக்கல்லறையினின் றேகினார்
 ~ Akkallaraiyinin Raekinaar
-இவர் ஆய்ந்து தேடிட - மகிழ்
+இவர் ஆய்ந்து தேடிட -மகிழ்
 ~ Ivar Aaynthu Thaedida - Makizh
 
 ### c1
@@ -71,7 +74,7 @@ sources:
 ### o3
 பகர் வேதச்சொற்படி பேதமற்றெழுந்தார்
 ~ Pagar Vaethassorpadi Paethamarrezhunthaar
-திருச்சுதன் - மகிழ்
+திருச்சுதன் -மகிழ்
 ~ Thiruchchuthan - Makizh
 
 ### c1
@@ -85,7 +88,7 @@ sources:
 ### o4
 எல்லோருமே களி கூர்ந்தினிதுடன்
 ~ Elloarumae Kali Koornthinithudan
-சேர்ந்துபாடுவோம். - மகிழ்
+சேர்ந்துபாடுவோம். -மகிழ்
 ~ Saernthupaaduvoam. - Makizh
 
 ### c1

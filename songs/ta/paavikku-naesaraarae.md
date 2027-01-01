@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02632
 title: பாவிக்கு நேசராரே
 title_rom: Paavikku Naesaraarae
+aka:
+  - பாவிக்கு நேசர்
 authors:
   - Vedhanayagam Sasthiriyar
 books:
@@ -10,6 +12,8 @@ books:
 topics:
   - keerthanaigal
   - glory-of-christ
+glossary:
+  - பொரிந்த = மங்கின
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."
@@ -21,29 +25,29 @@ sources:
 ### c1
 பாவிக்கு நேசராரே
 ~ Paavikku Naesaraarae
-யேசு மானுவேலரே, ஆ! நரர்
+யேசு மானுவேலரே,-ஆ! நரர்
 ~ Yaesu Maanuvaelarae, Aa! Narar
 
 ### v1
 மாசற்ற தேவனார், மைந்தப் பிரதாபரே,
 ~ Maasattra Thaevanaar, Mainthap Pirathaabarae,
-யேசுகிறிஸ்துநாதரே, ஆசை மானுவேலரே!
-~ Yaesugiristhunaatharae, Aasai Maanuvaelarae!
+யேசுகிறிஸ்துநாதரே, ஆசை மானுவேலரே! - ஆ!
+~ Yaesugiristhunaatharae, Aasai Maanuvaelarae! - Aa!
 
 ### v2
 பிரயாசத்தோரே, பாரஞ் சுமந்தோரே,
 ~ Pirayaasaththoarae, Paaragn Sumanthoarae,
-கிருபைக் கண்ணுள்ளோரே, யேசு மானுவேலரே!
-~ Kirubaik Kannulloarae, Yaesu Maanuvaelarae!
+கிருபைக் கண்ணுள்ளோரே, யேசு மானுவேலரே! - ஆ!
+~ Kirubaik Kannulloarae, Yaesu Maanuvaelarae! - Aa!
 
 ### v3
 நெரித்த நாணல் முறியார், பொரிந்த திரயவியார்,
 ~ Neriththa Naanal Muriyaar, Porintha Thirayaviyaar,
-நிர்ப்பந்தரைத் தள்ளாரே, யேசு மானுவேலரே!
-~ Nirppantharaith Thallaarae, Yaesu Maanuvaelarae!
+நிர்ப்பந்தரைத் தள்ளாரே, யேசு மானுவேலரே! - ஆ!
+~ Nirppantharaith Thallaarae, Yaesu Maanuvaelarae! - Aa!
 
 ### v4
 கெட்ட குமாரர்க்குக் கிருபைப் பிதா வந்தார்,
 ~ Ketta Kumaararkkuk Kirubaip Pithaa Vanthaar,
-இட்ட ப்ரசா தத்தாரே, யேசு மானுவேலரே!
-~ Itta Prasaa Thaththaarae, Yaesu Maanuvaelarae!
+இட்ட ப்ரசா தத்தாரே, யேசு மானுவேலரே! - ஆ!
+~ Itta Prasaa Thaththaarae, Yaesu Maanuvaelarae! - Aa!

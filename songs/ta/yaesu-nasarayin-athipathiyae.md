@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02487
 title: இயேசு நசரையி னதிபதியே
 title_rom: Yaesu Nasarayin Athipathiyae
+aka:
+  - யேசு நசரையின் அதிபதியே
 authors:
   - Savarimuthu Ubathiyayar
 books:
@@ -11,6 +13,12 @@ books:
 topics:
   - keerthanaigal
   - glory-of-christ
+glossary:
+  - தேசுறு = ஒளிவீசும்
+  - பரதல = பரலோகம்
+  - அமரர் = வானோர்
+  - பாவனே = மகானுபாவனே
+  - அலகை = பேய்
 notes:
   - Kristhava Keerthanaigal 95 was number 79 in older editions.
 tune: தோடி, ஆதி தாளம்
@@ -29,7 +37,7 @@ sources:
 ### c2
 தேசுறு பரதல வாசப் பிரகாசனே
 ~ Thaesuru Parathala Vaasap Piragaasanae
-ஜீவனே, அமரர் பாவனே மகத்துவ
+ஜீவனே, அமரர் பாவனே மகத்துவ.
 ~ Jeevanae, Amarar Paavanae Magathuva.
 
 ### c1
@@ -43,7 +51,7 @@ sources:
 ### o1
 தந்தர அலகை சூழ நின்று வாதாடுதே;
 ~ Thanthara Alakai Soozha Ninru Vaathaaduthae;
-சாமி, பாவியகம் நோயினில் வாடுதே
+சாமி, பாவியகம் நோயினில் வாடுதே.
 ~ Saami, Paaviyagam Noayinil Vaaduthae.
 
 ### c1
@@ -57,7 +65,7 @@ sources:
 ### o2
 தஞ்சம் உனை அடைந்தேன், தவற விடாது;
 ~ Thanjam Unai Adainthaen, Thavara Vidaathu;
-தாங்கி ஆள் கருணை ஓங்கி எப்போதும்
+தாங்கி ஆள் கருணை ஓங்கி எப்போதும்.
 ~ Thaangki Aal Karunai Oangki Eppoathum.
 
 ### c1
@@ -71,7 +79,7 @@ sources:
 ### o3
 பொறுமை, நம்பிக்கை, அன்பு, போதவே தாரும்;
 ~ Porumai, Nampikkai, Anbu, Poathavae Thaarum;
-பொன்னு லோகமதில் என்னையே சேரும்
+பொன்னு லோகமதில் என்னையே சேரும்.
 ~ Ponnu Loagamathil Ennaiyae Saerum.
 
 ### c1

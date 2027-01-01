@@ -12,6 +12,11 @@ topics:
   - keerthanaigal
   - second-coming
 tune: கரஹரப்பிரியா
+glossary:
+  - நிராதரா = ஆதாரமில்லாதவரே-ஆதரவற்றவர்
+  - தாதாவும் = தந்தை
+  - படியோர் = உலகோர்
+  - அதீதனே = மனதிற்கெட்டாதவர்-இறைவன்
 youtube:
   - https://www.youtube.com/watch?v=kw50xjh6dBI
 rights: public_domain

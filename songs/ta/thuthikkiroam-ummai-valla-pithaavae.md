@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02448
 title: துதிக்கிறோம் உம்மை வல்ல பிதாவே
 title_rom: Thuthikkiroam Ummai Valla Pithaavae
+aka:
+  - துதிக்கிறோம் உம்மை
 authors:
   - N. Samuel Iyer
 books:
@@ -53,5 +55,5 @@ sources:
 ### o3
 நிதமேகார்ச்சனையே – உன்னத
 ~ Nithamaegaarssanaiyae – Unnatha
-நேயருக் கர்ச்சனையே – ஆமேன்
+நேயருக் கர்ச்சனையே - ஆமேன்.
 ~ Naeyaruk Karssanaiyae – Aamaen

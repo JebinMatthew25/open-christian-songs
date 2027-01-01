@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02595
 title: ஆர் இவர் ஆரோ? ஆர் இவர் ஆரோ?
 title_rom: Aar Ivar Aaroa Aar Ivar Aaroa
+aka:
+  - ஆர் இவர் ஆரோ?
 authors:
   - Vedhanayagam Sasthiriyar
 books:
@@ -11,6 +13,9 @@ topics:
   - keerthanaigal
   - incarnation
 tune: செஞ்சுருட்டி, சாபு தாளம்
+glossary:
+  - உகந்திட = விரும்பிட
+  - கோனர் = மேய்ப்பர்
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."
@@ -33,7 +38,7 @@ sources:
 ~ Eer Ainthu Kunam Illaathoar Poalae,
 பாரினில் ஓர் எளிய கன்னிகையின்
 ~ Paarinil Oar Eliya Kannigaiyin
-பாலர் ஆனாரோ? - ஆர்
+பாலர் ஆனாரோ? -ஆர்
 ~ Paalar Aanaaroa? - Aar
 
 ### v2
@@ -41,7 +46,7 @@ sources:
 ~ Ooril Oar Idamum Uganthida Illaiyoa?
 சீர் அல்லாக் குடியிற் பிறந்தார் அதி
 ~ Seer Allaak Kudiyir Piranthaar Athi
-சயம் ஆனவரோ? - ஆர்
+சயம் ஆனவரோ? -ஆர்
 ~ Sayam Aanavaroa? - Aar
 
 ### v3
@@ -49,7 +54,7 @@ sources:
 ~ Karththaththuvamoa Kaanaathu Thoal Mael;
 சுற்றிவைக்கப் பழந்துணியோ? இவர்
 ~ Suttrivaikkap Pazhanthuniyoa? Ivar
-தூங்கப் புல் அணையோ? - ஆர்
+தூங்கப் புல் அணையோ? -ஆர்
 ~ Thoonggap Pul Anaiyoa? - Aar
 
 ### v4
@@ -57,5 +62,5 @@ sources:
 ~ Saenai Thoothar Ithoa! Sirappudan Paada,
 கானகக் கோனர் காண வர, இவர்
 ~ Kaanagak Koanar Kaana Vara, Ivar
-கர்த்தர் ஆவாரோ? - ஆர்
+கர்த்தர் ஆவாரோ? -ஆர்
 ~ Karththar Aavaaroa? - Aar

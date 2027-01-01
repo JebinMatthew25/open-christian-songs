@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02457
 title: மன்னுயிர்க்காகத் தன்னுயிர்
 title_rom: Mannuyirkkaaga Thannuyir
+aka:
+  - மன்னுயிர்க்காக
 authors:
   - Vedhanayagam Sasthiriyar
 books:
@@ -11,6 +13,9 @@ books:
 topics:
   - keerthanaigal
   - incarnation
+glossary:
+  - புரக்க = பாதுகாக்க
+  - நேமி = பூமி
 youtube:
   - https://www.youtube.com/watch?v=2rMJjdmHrss
 rights: public_domain
@@ -21,43 +26,43 @@ sources:
 ---
 
 ### v1
-மன்னுயிர்க்காகத் தன்னுயிர் விடுக்க‌
+மன்னுயிர்க்காகத் தன்னுயிர் விடுக்க
 ~ Mannuyirkkaagath Thannuyir Vidukka‌
 வல்ல பராபரன் வந்தார், வந்தார். -பாரில்
 ~ Valla Paraaparan Vanthaar, Vanthaar. -Paaril
 
 ### v2
-இந்நில‌ம் புர‌க்க‌, உன்ன‌த‌த் திருந்தே
+இந்நிலம் புரக்க, உன்னதத் திருந்தே
 ~ Innila‌m Pura‌Kka‌, Unna‌tha‌th Thirunthae
-ஏக‌ப‌ராப‌ர‌ன் வ‌ந்தார், வ‌ந்தார். -பாரில்
+ஏகபராபரன் வந்தார், வந்தார். -பாரில்
 ~ Aega‌pa‌raapa‌ra‌N Va‌nthaar, Va‌nthaar. -Paaril
 
 ### v3
-வான‌வ‌ர் ப‌ணியுஞ் சேனையின் க‌ருத்த‌ர்,
+வானவர் பணியுஞ் சேனையின் கருத்தர்,
 ~ Vaana‌va‌R Pa‌niyunj Saenaiyin Ka‌ruththa‌r,
-ம‌கிமைப் ப‌ராப‌ர‌ன் வ‌ந்தார், வ‌ந்தார். -பாரில்
+மகிமைப் பராபரன் வந்தார், வந்தார். -பாரில்
 ~ Ma‌kimaip Pa‌raapa‌ra‌n Va‌nthaar, Va‌nthaar. -Paaril
 
 ### v4
-நித்திய‌ பிதாவின் நேய‌ குமாரன்
+நித்திய பிதாவின் நேய குமாரன்
 ~ Niththiya‌ Pithaavin Naeya‌ Kumaaran
-நேமி அனைத்தும் வாழ‌ வ‌ந்தார், வ‌ந்தார். -பாரில்
+நேமி அனைத்தும் வாழ வந்தார், வந்தார். -பாரில்
 ~ Naemi Anaithum Vaazha‌ Va‌nthaar, Va‌Nthaar. -Paaril
 
 ### v5
-மெய்யான‌ தேவ‌ன், மெய்யான‌ ம‌னுட‌ன்,
+மெய்யான தேவன், மெய்யான மனுடன்,
 ~ Meyyaana‌ Thaeva‌n, Meyyaana‌ Ma‌nuda‌n,
-மேசியா, ஏசையா, வ‌ந்தார், வ‌ந்தார். -பாரில்
+மேசியா, ஏசையா, வந்தார், வந்தார். -பாரில்
 ~ Maesiyaa, Aesaiyaa, Vanthaar, Va‌nthaar. -Paaril
 
 ### v6
-தீவினை நாச‌ர், பாவிகள் நேச‌ர்,
+தீவினை நாசர், பாவிகள் நேசர்,
 ~ Theevinai Naasa‌r, Paavigal Naesa‌r,
-தேவ‌ கிறிஸ்தையா வ‌ந்தார், வ‌ந்தார். -பாரில்
+தேவ கிறிஸ்தையா வந்தார், வந்தார். -பாரில்
 ~ Thaeva‌ Kiristhaiyaa Va‌nthaar, Va‌nthaar. -Paaril
 
 ### v7
-ஜெய‌ அனுகூல‌ர், திவ்விய‌ பால‌ர்
+ஜெய அனுகூலர், திவ்விய பாலர்
 ~ Jeya‌ Anukoola‌R, Thivviya‌ Paala‌R
-திரு ம‌னுவேல‌னே வ‌ந்தார், வ‌ந்தார். -பாரில்
+திரு மனுவேலனே வந்தார், வந்தார். -பாரில்
 ~ Thiru Ma‌Nuvaela‌Nae Va‌Nthaar, Va‌Nthaar. -Paaril

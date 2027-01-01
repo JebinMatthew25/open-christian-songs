@@ -11,6 +11,8 @@ books:
 topics:
   - keerthanaigal
   - glory-of-christ
+glossary:
+  - பார்த்திபனை = அரசனை
 notes:
   - Kristhava Keerthanaigal 85 was number 60 in older editions.
 tune: பைரவி, ஆதி தாளம்
@@ -19,7 +21,7 @@ sources:
 ---
 
 ### c1
-தோத்திரம் செய்வேனே - ரட்சகனைத்
+தோத்திரம் செய்வேனே-ரட்சகனைத்
 ~ Thoathiram seivaenae - Ratchaganai
 தோத்திரம் செய்வேனே
 ~ Thoathiram seivaenae
@@ -31,43 +33,43 @@ sources:
 ~ Paarthibanai yootha koathiranai, endrum
 
 ### v1
-அன்னை மரி சுதனை - புல்மீது
+அன்னை மரி சுதனை,-புல் மீது
 ~ Annai mari suthanai - pulmeethu
-அமிழ்துக் கழுதவனை
+அமிழ்துக் கழுதவனை,
 ~ Amizhthuk kazhuthavanai
 
 ### o1
-முன்னணை மீதுற்ற சின்னக் குமாரனை
+முன்னணை மீதுற்ற சின்னக் குமாரனை,
 ~ Munnanai meethuttra chinna kumaaranai
-முன்னுரை நூற்படி இந்நிலத் துற்றோனை
+முன்னுரை நூற்படி, இந்நிலத் துற்றோனை.
 ~ Munnurai noorpadi innila thuttroanai
 
 ### c1
 
 ### v2
-கந்தை பொதிந்தவனை - வானோர்களும்
+கந்தை பொதிந்தவனை,-வானோர்களும்
 ~ Kanthai pothinthavanai - vaanoargalum
-வந்தடி பணிபவனை
+வந்தடி பணிபவனை,
 ~ Vanthadi panibavanai
 
 ### o2
 மந்தையர்க் கானந்த மாட்சியளித்தோனை
 ~ Manthaiyar kaanantha maatchiyalithoanai
-வான பரன் என்னும் ஞான குணவானை
+வான பரன் என்னும் ஞான குணவானை.
 ~ Vaana paran ennum gnana gunavaanai
 
 ### c1
 
 ### v3
-செம்பொன் னுருவானைத் - தேசிகர்கள்
+செம்பொன் னுருவானைத்,-தேசிகர்கள்
 ~ Sempon nuruvaanai - thaesigargal
-தேடும் குருவானை
+தேடும் குருவானை,
 ~ Thaedum kuruvaanai
 
 ### o3
 அம்பர மேவிய உம்பர் கணத்தோடு
 ~ Ambara maeviya umbar kanathoadu
-அன்பு பெற நின்று, பைம் பொன் மலர் தூவி
+அன்பு பெற நின்று, பைம் பொன் மலர் தூவி.
 ~ Anbu pera nindru, paim pon malar thoovi
 
 ### c1

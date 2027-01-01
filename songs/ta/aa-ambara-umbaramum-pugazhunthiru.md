@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02463
 title: ஆ அம்பர உம்பரமும் புகழுந்திரு
 title_rom: Aa Ambara Umbaramum Pugazhunthiru
+aka:
+  - ஆதிபன் பிறந்தார்
 authors:
   - Y. Yaakobu
 books:
@@ -11,6 +13,20 @@ books:
 topics:
   - keerthanaigal
   - christmas
+glossary:
+  - அம்பர = வானாதி வானங்கள்-வெட்டவெளி
+  - உம்பர = உம்பரர்-வானோர்
+  - ஆதிபன் = அதிபன்-இறைவன்
+  - அமலாதிபன் = பாவமற்ற
+  - அச்சய = கடவுள்-தொழுவதற்குரிய
+  - சச்சிதா = இறைவன்
+  - நீதம் = நீதி
+  - அல்லிராவினில் = இருள்
+  - பன்னரும் = சொல்லமுடியாத-சொல்லுவதற்கரிய
+  - கோனவர் = மேய்ப்பர்
+  - தானவர் = அரசர்-தூதர்
+  - கோத்திரர் = இனத்தார்
+  - விண்ணுடு = நட்சத்திரம்
 notes:
   - Kristhava Keerthanaigal 35 was number 47 in older editions.
 youtube:
@@ -34,8 +50,8 @@ sources:
 ### v1
 அன்பான பரனே!-அருள் மேவுங் காரணனே!-நவ
 ~ Anpaana Paranae!-Arul Maevung Kaarananae!-Nava
-அச்சய சச்சித-ரட்சகனாகிய
-~ Assaya Sassitha-Ratsaganaakiya
+அச்சய சச்சிதா-ரட்சகனாகிய
+~ Acchaya Sacchithaa-ratsaganaagiya
 உச்சிதவரனே! - ஆ!
 ~ Ussithavaranae! - Aa!
 

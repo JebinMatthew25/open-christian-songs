@@ -11,6 +11,10 @@ topics:
   - keerthanaigal
   - incarnation
 tune: சயிந்தவி
+glossary:
+  - தேசார் = ஒளி சிறந்த
+  - அந்தரம் = வானம்
+  - நேமியும் = கடலும்
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."
@@ -27,7 +31,7 @@ sources:
 ~ Maanida Naanaar, Jeya! Jeya!
 
 ### v1
-ஆசீர் வாதமே! கன தேசார் நீதமே! ஒளிர்
+ஆசீர் வாதமே!-கன தேசார் நீதமே!-ஒளிர்
 ~ Aaseer Vaathamae! Kana Thaesaar Neethamae! Olir
 காசினி மீததி நேசப் பிரகாச விண் வாச கிருபாசன- மாசில்லாத்
 ~ Kaasini Meethathi Naesap Piragaasa Vin Vaasa Kirubaasana- Maasillaath
@@ -39,7 +43,7 @@ sources:
 ~ Pethlagaem Oorthanilae Kari Siththuk Kanniyaasthiri Viththinil - Maasillaath
 
 ### v3
-அந்தரம் பூமியும்-அதி-சுந்தர நேமியும் - தினம்
+அந்தரம் பூமியும்-அதி-சுந்தர நேமியும்-தினம்
 ~ Antharam Poomiyum-athi-sunthara Naemiyum - Thinam
 ஐந்தொரு நாளினிலே தருமுந்தின மூன்றிலொன்றாகிய - மாசில்லாத்
 ~ Ainthoru Naalinilae Tharumunthina Moondrilondraagiya - Maasillaath

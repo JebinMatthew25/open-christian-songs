@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02456
 title: சாலேமின் ராசா சங்கையின் ராசா
 title_rom: Saalaemin Raasaa Sangaiyin Raasaa
+aka:
+  - சடுதி வாருமேன்
 authors:
   - Arulanantham
 books:
@@ -11,6 +13,10 @@ books:
 topics:
   - keerthanaigal
   - second-coming
+glossary:
+  - சங்கையின் = கனத்திற்குரிய
+  - நங்கை = குமாரத்தி-பெருமாட்டி
+  - சுபவிசேஷம் = நற்செய்தி
 youtube:
   - https://www.youtube.com/watch?v=8eRoGjhzwNI
 sources:
@@ -18,7 +24,7 @@ sources:
 ---
 
 ### v1
-சாலேமின் ராசா, சங்கையின் ராசா
+சாலேமின் ராசா, சங்கையின் ராசா,
 ~ Saalaemin Raasaa, Sangkaiyin Raasaa,
 ஸ்வாமி, வாருமேன், ஸ்வாமி, வாருமேன்,-இந்தத்
 ~ Svaami, Vaarumaen, Svaami, Vaarumaen,-Inthath

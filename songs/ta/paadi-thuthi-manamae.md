@@ -6,7 +6,6 @@ title_rom: Paadi Thuthi Manamae
 authors:
   - Vedhanayagam Sasthiriyar
 books:
-  - Kristhava Keerthanaigal / 18
 topics:
   - incarnation
 rights: public_domain

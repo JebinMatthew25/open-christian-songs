@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02630
 title: மன்னுயிர்த் தொகுதியீ டேற வானினும்
 title_rom: Mannuyirth Thoguthiyee Daera Vaaninum
+aka:
+  - திருநாமத் தோத்திரம்
 authors:
   - H. A. Krishna Pillai
 books:
@@ -10,6 +12,10 @@ books:
 topics:
   - keerthanaigal
   - glory-of-christ
+glossary:
+  - பன்னியேத் = பன்னி ஏத்து எடுப்பது - சொல்லிப் சொல்லிப் புகழ்வது
+  - திறத்ததி = தங்கியது
+  - நவையி = குற்றம்
 rights: public_domain
 notes:
   - "Public domain: H. A. Krishna Pillai died 1900 (per the church app's list; please verify)."

@@ -11,6 +11,10 @@ topics:
   - keerthanaigal
   - passion-week
 tune: நீலாம்புரி திஸ்ர, ஏக தாளம்
+glossary:
+  - சச்சிதானந்தா, = சத்து, சித்து, ஆனந்தம் என்னும் இறைநிலை
+  - தந்து = தந்திரம்
+  - பரபாசோ = பரபாசு
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."
@@ -29,7 +33,7 @@ sources:
 ### v1
 தேவசுதன் பொந்தியுப் பிலாத்தினிடமே,
 ~ Thaevasuthan Ponthiyup Pilaaththinidamae,
-சென்று பல பாடுபடவும் தயவானார். சரணம்
+சென்று பல பாடுபடவும் தயவானார்.- சரணம்
 ~ Sendru Pala Paadubadavum Thayavaanaar. Saranam
 
 ### v2

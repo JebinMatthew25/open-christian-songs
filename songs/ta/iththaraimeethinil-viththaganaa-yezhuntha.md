@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02628
 title: இத்தரைமீதினில் வித்தகனா யெழுந்த
 title_rom: Iththaraimeethinil Viththaganaa Yezhuntha
+aka:
+  - உத்தமனே தோத்திரம்
 authors:
   - S. Paramaanandham
 books:
@@ -10,6 +12,9 @@ books:
 topics:
   - keerthanaigal
   - glory-of-christ
+glossary:
+  - வித்தகனா = ஞானியாகி
+  - தாரணியில் = பூலோகத்தில்
 rights: public_domain
 notes:
   - "Public domain: S. Paramaanandham died 1960 (per the church app's list; please verify)."
@@ -57,8 +62,8 @@ sources:
 ~ Theeyanen Manappunkal Aattridum Avizhthamae,
 வானே யிருந்துபுவி வந்தபெரும் பதமே,
 ~ Vaanae Yirunthubuvi Vanthaberum Pathamae,
-மறவாது திருப்புகழ் வரைவேன் நிதம் நிதமே.
-~ Maravaathu Thiruppugazh Varaivaen Nitham Nithamae.
+மறவாது திருப்புகழ் வரைவேன் நிதம் நிதமே. - இத்
+~ Maravaathu Thiruppugazh Varaivaen Nitham Nithamae. - Ith
 
 ### v4
 வானாசனத்திலிருந்து மனுக்குலத்தை நினைத்து

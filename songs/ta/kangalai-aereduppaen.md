@@ -3,14 +3,18 @@ spec: 1
 id: OCS-01573
 title: கண்களை ஏறெடுப்பேன்
 title_rom: Kangalai Aereduppaen
+aka:
+  - கண்கணை ஏறெடுப்பேன்
 authors:
   - Aiyathurai Pagavathar
 books:
   - Geethangalum Keerthanaigalum / 22
-  - Kristhava Keerthanaigal / 17
 topics:
   - keerthanaigal
   - praise
+glossary:
+  - மாமேரு = கன்மலை
+  - வேலையில் = செங்கடல்
 sources:
   - mcruncher:1573
 ---

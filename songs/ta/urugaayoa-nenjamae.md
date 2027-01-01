@@ -14,25 +14,25 @@ sources:
 ### c1
 உருகாயோ நெஞ்சமே
 ~ Urugaayoa nenjamae
-குருசினில் அந்தோ பார்
+குருசினில் அந்தோ பார்!
 ~ Kurusinil anthoa paar
 
 ### c2
 கரங் கால்கள் ஆணி யேறித்
 ~ Karang kaalgal aani yeri
-திருமேனி நையுதே
+திரு மேனி நையுதே!
 ~ Thirumaeni naiyuthae
 
 ### v1
 மன்னுயிர்க்காய்த் தன்னுயிரை
 ~ Mannuyirkaay thannuyirai
-மாய்க்க வந்த மன்னவர்தாம்
-~ Maaykka vantha mannavar thaam
+மாய்க்க வந்த மன்னவனாம்,
+~ Maaykka Vantha Mannavanaam,
 
 ### o1
 இந்நிலமெல் லாம் புரக்க
 ~ Innilalamel laam purakka
-ஈன குரு சேறினார்
+ஈன குரு சேறினார்.
 ~ Eena kuru saerinaar
 
 ### c1
@@ -42,13 +42,13 @@ sources:
 ### v2
 தாக மிஞ்சி நாவறண்டு
 ~ Thaaga minji naavarandu
-தங்க மேனி மங்குதே
+தங்க மேனி மங்குதே.
 ~ Thangka maeni manguthae
 
 ### o2
 ஏகபரன் கண்ணயர்ந்து
 ~ Eega paran kannayarnthu
-எத்தனையாய் ஏங்குறார்
+எத்தனையாய் ஏங்குறார்.
 ~ Ethanaiyaai aenguraar
 
 ### c1
@@ -64,7 +64,7 @@ sources:
 ### o3
 சாவு வேளை வந்த போது
 ~ Saavu vaelai vantha poathu
-சிலுவையில் தொங்கினார்
+சிலுவையில் தொங்கினார்.
 ~ Siluvaiyil thonginaar
 
 ### c1

@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02624
 title: ஆயன் நான் தானே மெய்யாய்
 title_rom: Aayan Naan Thaanae Meyyaay
+aka:
+  - ஆயன் நான் தானே
 authors:
   - N. Samuel Iyer
 books:
@@ -16,6 +18,7 @@ notes:
   - "Public domain: N. Samuel Iyer died 1927 (per the church app's list; please verify)."
   - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
   - Kristhava Keerthanaigal 91 was number 551 in older editions.
+  - Kristhava Keerthanaigal 91 prints "காட்டோனாயைக்கண்டால் ஒட்டம் பிடிப்பேனோ?", a misprint; we have "காட்டோனாயைக்கண்டால் ஓட்டம் பிடிப்பேனோ?".
 sources:
   - csi-devakottai-church-app:K91
 ---
@@ -53,8 +56,8 @@ sources:
 ~ Thutta Narigalaik Kattukkannikkullae
 பட்டுக் கொள்ளப்பண்ணி திட்டத்துடனின்று
 ~ Pattuk Kollappanni Thittaththudanindru
-வெட்டிப்போடும் மிகக் கெட்டிக்கரமுள்ள
-~ Vettippoadum Migak Kettikkaramulla
+வெட்டிப்போடும் மிகக் கெட்டிக்கரமுள்ள - ஆயன்
+~ Vettippoadum Migak Kettikkaramulla - Aayan
 
 ### v4
 அன்புற்ற தாயவள் தன்பெற்ற பிள்ளையை

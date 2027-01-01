@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02637
 title: சுத்தபரன் சுத்த ஆவியே நின்மாமகிமை
 title_rom: Suththabaran Suththa Aaviyae Ninmaamagimai
+aka:
+  - சுத்தபரன் சுத்த ஆவியே
 authors:
   - N. Samuel Iyer
 books:
@@ -10,6 +12,8 @@ books:
 topics:
   - keerthanaigal
   - holy-spirit
+glossary:
+  - பொற்புற = மாட்சியுள்ள ஐக்யம்
 rights: public_domain
 notes:
   - "Public domain: N. Samuel Iyer died 1927 (per the church app's list; please verify)."
@@ -31,8 +35,8 @@ sources:
 ~ Maevinaen Nin Paathanthaanae,
 உத்தமனம் கெஞ்சுவேனே,
 ~ Uththamanam Kenjuvaenae,
-உன்னையல்லா லழிவேனே.
-~ Unnaiyallaa Lazhivaenae.
+உன்னையல்லா லழிவேனே. - சுத்த
+~ Unnaiyallaa Lazhivaenae. - Suththa
 
 ### v1
 அடியேன் புத்திபலத்தினால் என் ஆத்மமீட்பர்
@@ -49,8 +53,8 @@ sources:
 ~ Kaththaa Oar Vaarththai Sollu,
 திடசீவன் வரக்கொல்லு,
 ~ Thidaseevan Varakkollu,
-சேவடி நீ சேர்த்துக்கொள்ளு
-~ Saevadi Nee Saerththukkollu
+சேவடி நீ சேர்த்துக்கொள்ளு - சுத்த
+~ Saevadi Nee Saerththukkollu - Suththa
 
 ### v2
 சுவிசேடத்தின் தொனியினால் எனையழைக்கும்
@@ -67,8 +71,8 @@ sources:
 ~ Athanaal Thooymai Nannaesam,
 கவர்ந்துனைத் தொழும்பாசம்,
 ~ Kavarnthunaith Thozhumbaasam,
-கனிந்தளித்தாய் நல்வாசம்.
-~ Kaninthaliththaay Nalvaasam.
+கனிந்தளித்தாய் நல்வாசம். - சுத்த
+~ Kaninthaliththaay Nalvaasam. - Suththa
 
 ### v3
 பூமியெங்கும் உள்ள சபையை வரவழைத்துப்
@@ -85,8 +89,8 @@ sources:
 ~ Thinmaiyaip Pagaikkun Thooyaa,
 பாமரர்க்கு நற்சகாயா,
 ~ Paamararkku Narsagaayaa,
-பார்த்திபா என்றென்றும் மாயா.
-~ Paarththibaa Endrendrum Maayaa.
+பார்த்திபா என்றென்றும் மாயா. - சுத்த
+~ Paarththibaa Endrendrum Maayaa. - Suththa
 
 ### v4
 நித்தமும் பவம் பொறுக்கிறாய் திருச்சபையில்

@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02452
 title: ஆதித் திருவார்த்தை திவ்விய
 title_rom: Aathi Thiru vaarthai Thivviya
+aka:
+  - ஆதித் திரு வார்த்தை
 authors:
   - Vedhanayagam Sasthiriyar
 books:
@@ -12,6 +14,13 @@ topics:
   - keerthanaigal
   - incarnation
 tune: திஸ்ர, ஏக தாளம்
+glossary:
+  - ஆதிரை = உலகம்
+  - ரஞ்சிதனார் = இன்பமுடையவர்
+  - வன்னரர் = தம் மக்கள்; கொடிய மக்கள்
+  - இங்கிர்த = இனிய
+  - வங்கிஷத் = வம்சம்
+  - அல்லைகள் = மனத்துயர்
 youtube:
   - https://www.youtube.com/watch?v=xyHR7iSpVRc
 rights: public_domain
@@ -31,7 +40,7 @@ sources:
 ### c2
 ஆதந் தன் பாவத்தின் சாபத்தை தீர்த்திட
 ~ Aathan Than Paavaththin Saapaththai Theerththida
-ஆதிரை யோரையீ டேற்றிட.
+ஆதிரையோரையீ டேற்றிட.
 ~ Aathirai Yoaraiyee Daetrrida.
 
 ### c3
@@ -85,7 +94,7 @@ sources:
 ### o1
 யூதர் சிம்மாசனத்தாளுகை செய்வோர்
 ~ Yoothar Simmaasanaththaalukai Seyvoar
-ஈசாய் வங்கிஷத்தானுதித்தார்
+ஈசாய் வங்கிஷத்தானுதித்தார்.
 ~ Eesaay Vangkishaththaanuthiththaar.
 
 ### c1
@@ -141,7 +150,7 @@ sources:
 ### o3
 அல்லைகள், தொல்லைகள் எல்லாம் நீங்கிட
 ~ Allaigal,[4] Thollaigal Ellaam Neengkida
-அற்புதன் மெய்ப்பரன் தற்பரனார்
+அற்புதன் மெய்ப்பரன் தற்பரனார்.
 ~ Arputhan Meypparan Tharparanaar.
 
 ### c1

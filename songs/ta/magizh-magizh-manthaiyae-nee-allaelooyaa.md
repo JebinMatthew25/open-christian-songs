@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02613
 title: மகிழ், மகிழ், மந்தையே, நீ; அல்லேலூயா!
 title_rom: Magizh Magizh Manthaiyae Nee Allaelooyaa
+aka:
+  - மகிழ் மகிழ் மந்தையே
 authors:
   - N. Samuel Iyer
 books:
@@ -11,6 +13,8 @@ topics:
   - keerthanaigal
   - ascension
 tune: பூரிகல்யாணி, ஆதி தாளம்
+glossary:
+  - வளவில் = வீட்டில்
 rights: public_domain
 notes:
   - "Public domain: N. Samuel Iyer died 1927 (per the church app's list; please verify)."
@@ -29,8 +33,8 @@ sources:
 ### p1
 மகிழ், மகிழ்; பரன் மைந்தன் மகத்துவ பரமேறினார்;
 ~ Magizh, Magizh; Paran Mainthan Magaththuva Paramaerinaar;
-திகழ் திருச்சேனை பாடும் அல்லேலூயா, இன்று.
-~ Thigazh Thirucchaenai Paadum Allaelooyaa, Indru.
+திகழ் திருச்சேனை பாடும் அல்லேலூயா, இன்று. -மகிழ்
+~ Thigazh Thirucchaenai Paadum Allaelooyaa, Indru. -Magizh
 
 ### v1
 வானமெல்லாம் நிரப்ப மனுஷ மைந்தன் எல்லா
@@ -39,8 +43,8 @@ sources:
 ~ Vaananggal Maelaerinaar, Allaelooyaa!
 தீனதயாளு நம்மைச் சேர்ந்த தலைவராயினார்,
 ~ Theenathayaalu Nammaich Saerntha Thalaivaraayinaar,
-ஞானமுடன் பாடுங்கள், அல்லேலூயா, இன்று
-~ Gnaanamudan Paadunggal, Allaelooyaa, Indru
+ஞானமுடன் பாடுங்கள், அல்லேலூயா, இன்று -மகிழ்
+~ Gnaanamudan Paadunggal, Allaelooyaa, Indru -Magizh
 
 ### v2
 ஏசுபரன் நமக்கு இறையானார்; இது
@@ -49,8 +53,8 @@ sources:
 ~ Ellaavarkkugn Santhoasham, Allaelooyaa!
 வாசம் நாம் செய்யத் தந்தை வளவில் இடம்பிடித்த
 ~ Vaasam Naam Seyyath Thanthai Valavil Idambidiththa
-நேசமுன்னத நேசம், அல்லேலூயா, இன்று
-~ Naesamunnatha Naesam, Allaelooyaa, Indru
+நேசமுன்னத நேசம், அல்லேலூயா, இன்று -மகிழ்
+~ Naesamunnatha Naesam, Allaelooyaa, Indru -Magizh
 
 ### v3
 தந்தை வலப்பாகத்தில் சத்திய கிறிஸ்து எங்கள்
@@ -59,8 +63,8 @@ sources:
 ~ Saththurukkal Maersiranthaar, Allaelooyaa!
 சொந்தக் காயங்கள் காட்டிச் சுகிர்தமுடன் ஜெபிப்பார்;
 ~ Sonthak Kaayanggal Kaattich Sugirthamudan Jebippaar;
-மந்தையே, உந்தனுக்காய் அல்லேலூயா, இன்று
-~ Manthaiyae, Unthanukkaay Allaelooyaa, Indru
+மந்தையே, உந்தனுக்காய் அல்லேலூயா, இன்று -மகிழ்
+~ Manthaiyae, Unthanukkaay Allaelooyaa, Indru -Magizh
 
 ### v4
 மோட்ச சுதந்தரர் நாம் வானோருக்கும் ஒப்பர்,
@@ -69,8 +73,8 @@ sources:
 ~ Mudivillaap Paakkiyar Naam, Allaelooyaa!
 பாழ்ஜெகம் நிலையல்ல, பரம சஞ்சாரிகள் நாம்
 ~ Paazhjegam Nilaiyalla, Parama Sanjaarigal Naam
-சூட்சுமக் கர்த்தனுக்கே அல்லேலூயா, இன்று
-~ Sootsumak Karththanukkae Allaelooyaa, Indru
+சூட்சுமக் கர்த்தனுக்கே அல்லேலூயா, இன்று -மகிழ்
+~ Sootsumak Karththanukkae Allaelooyaa, Indru -Magizh
 
 ### v5
 பூதலமந்தமட்டும் உங்களுடனே நித்தம்
@@ -79,5 +83,5 @@ sources:
 ~ Punithan Iruppaenendraar; Allaelooyaa!
 ஏதெமக்குக் குறைச்சல் ஏசெங்களோடிருந்தால்,
 ~ Aethemakkuk Kuraicchal Aesenggaloadirunthaal,
-யாதுமோசந்தொடரும்? அல்லேலூயா, இன்று - மகிழ்
+யாதுமோசந்தொடரும்? அல்லேலூயா, இன்று -மகிழ்
 ~ Yaathumoasanthodarum? Allaelooyaa, Indru - Magizh

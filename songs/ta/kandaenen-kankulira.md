@@ -3,12 +3,17 @@ spec: 1
 id: OCS-02464
 title: கண்டேனென் கண்குளிர
 title_rom: Kandaenen Kankulira
+aka:
+  - கர்த்தனைக் கண்டேன்
 books:
   - Geethangalum Keerthanaigalum / 110
   - Kristhava Keerthanaigal / 37
 topics:
   - keerthanaigal
   - christmas
+glossary:
+  - கோமானைக் = அரசனை
+  - வந்த = விரும்பி
 youtube:
   - https://www.youtube.com/watch?v=ibRdSWppL4E
 sources:

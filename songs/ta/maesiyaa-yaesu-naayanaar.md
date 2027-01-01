@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02454
 title: மேசியா ஏசு நாயனார்
 title_rom: Maesiyaa Yaesu Naayanaar
+aka:
+  - ஏசு நாயனார் நரனாயினார்
 authors:
   - S. Joseph
 books:
@@ -11,6 +13,10 @@ books:
 topics:
   - keerthanaigal
   - incarnation
+glossary:
+  - நரனாயினார் = மானிடன்
+  - அண்டு = அண்டினோர்
+  - பார்த்திபன் = அரசன்
 notes:
   - Kristhava Keerthanaigal 31 was number 66 in older editions.
 tune: கமாஸ், சாபு தாளம்

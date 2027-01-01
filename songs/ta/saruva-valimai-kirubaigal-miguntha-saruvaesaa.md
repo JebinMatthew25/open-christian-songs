@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02590
 title: சருவ வலிமை கிருபைகள் மிகுந்த சருவேசா!
 title_rom: Saruva Valimai Kirubaigal Miguntha Saruvaesaa
+aka:
+  - கிருபைகள் மிகுந்த சருவேசா
 authors:
   - G. S. Vedhanayagam
 books:

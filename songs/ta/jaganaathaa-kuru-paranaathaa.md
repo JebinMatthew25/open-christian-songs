@@ -10,6 +10,18 @@ books:
 topics:
   - keerthanaigal
   - life-of-jesus
+glossary:
+  - திகழுறுந் = பிரகாசமுள்ள
+  - தாதா = தந்தை
+  - மொய் = பெருமை-பகை
+  - நர = மானிட
+  - உடு = நட்சத்திரம்
+  - தவன் = சிமியோன்
+  - மற = கோபமுள்ள-ஏரோது
+  - சிக் = அழுக்கு
+  - அமரர் = தூதர்கள்
+  - அடிகள் = திருப்பாதங்கள்
+  - திறல் = வலிமை
 rights: public_domain
 notes:
   - "Public domain: Veeramaamunivar (Constanzo Beschi) died 1747 (per the church app's list; please verify)."
@@ -37,8 +49,8 @@ sources:
 ~ Moy Kondu Kaniyunda Pazhiyaaloa?
 நற்காலம் நீ தெரிந்து, நவின்ற வண்ணம் பரிந்து,
 ~ Narkaalam Nee Therinthu, Navindra Vannam Parinthu,
-நரதேவனாக வந்தாய் மொழியாலோ?
-~ Narathaevanaaga Vanthaay Mozhiyaaloa?
+நரதேவனாக வந்தாய் மொழியாலோ? - ஜகநாதா
+~ Narathaevanaaga Vanthaay Mozhiyaaloa? - Jaganaathaa
 
 ### v2
 எளிய வேஷந் தரித்தே இங் கவதரித்தாலும்,

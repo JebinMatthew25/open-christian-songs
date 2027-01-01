@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02622
 title: ஆதி அந்தம் இல்லானே, அளவில்லா வல்லபனே
 title_rom: Aathi Antham Illaanae Alavillaa Vallabanae
+aka:
+  - ஆதியந்த மில்லானே
 authors:
   - Vedhanayagam Sasthiriyar
 books:
@@ -11,6 +13,9 @@ topics:
   - keerthanaigal
   - glory-of-christ
 tune: முகாரி, ஆதி தாளம்
+glossary:
+  - கோமானே = அரசனே
+  - குழாம் = கூட்டம்
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."

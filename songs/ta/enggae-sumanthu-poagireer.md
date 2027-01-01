@@ -18,10 +18,10 @@ sources:
 ~ Engkae sumanthu poagireer?
 
 ### v1
-எங்கே சுமந்து போகிறீர்? இந்தக் கானலில் உமது
-~ Engkae sumanthu poagireer? Intha kaanalil umathu
-அங்கம் சுமந்து நோக, ஐயா, என் ஏசுநாதா
-~ Angam sumanthu noaga, ayya, en yaesu naatha
+எங்கே சுமந்து போறீர்? இந்தக் கானலில் உமது
+~ Enggae Sumanthu Poareer? Inthak Kaanalil Umathu
+அங்கம் முழுதும் நோக, ஐயா, என் ஏசுநாதா - எங்கே
+~ Anggam Muzhuthum Noaga, Aiyaa, En Aesunaathaa - Enggae
 
 ### c1
 
@@ -34,7 +34,7 @@ sources:
 ### c1
 
 ### v3
-வாதையினால் உடலும் வாடித் தவிப்புண்டாக
+வாதையினால் உடலும் வாடித் தவிப்புண்டாக,
 ~ Vaathayinaal udalum vaadi thavippundaaga
 பேதம் இல்லாச் சீமோனும் பின்னாகத் தாங்கிவர
 ~ Paetham illaa seemoanum pinnaaga thaangkivara
@@ -42,7 +42,7 @@ sources:
 ### c1
 
 ### v4
-தாயார் அழுதுவர சார்ந்தவர் பின் தொடர
+தாயார் அழுதுவர சார்ந்தவர் பின் தொடர,
 ~ Thaayar azhuthu vara saarnthavar pin thodara
 மாயம் இல்லாத ஞான மாதர் புலம்பி வர
 ~ Maayam illaatha Nyaana maathar pulambi vara
@@ -50,7 +50,7 @@ sources:
 ### c1
 
 ### v5
-வல்ல பேயைக் கொல்லவும், மரணந்தனை வெல்லவும்
+வல்ல பேயைக் கொல்லவும், மரணந்தனை வெல்லவும்,
 ~ Valla paeiyai kollavum, maranthanai vellavum
 எல்லை இல்லாப் பாவங்கள் எல்லாம் நாசமாகவும்
 ~ Ellai illaa paavangal ellaam naasamaagavum

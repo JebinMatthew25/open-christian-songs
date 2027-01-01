@@ -11,6 +11,12 @@ topics:
   - keerthanaigal
   - life-of-jesus
 tune: காம்போதி திஸ்ர, ஏக தாளம்
+glossary:
+  - அண்டர் = வானோர்
+  - கோமான் = அரசன்
+  - விண்ட = உரைத்த-மொழிந்த
+  - சிதங்கள் = சிறந்தவை-ஞானமொழிகள்
+  - கதங்களை = பாம்புகளை-பகை
 rights: public_domain
 notes:
   - "Public domain: Devavaram Munshi died 1874 (per the church app's list; please verify)."
@@ -33,7 +39,7 @@ sources:
 ~ Mandalan Poo Mandalaththoar Thondanboal Aanaar.
 
 ### v3
-தொண்டனாகி, அண்டர் கோமான் விண்ட மறையே, பரி
+தொண்டனாகி, அண்டர் கோமான் விண்ட மறையே,-பரி
 ~ Thondanaagi, Andar Koamaan Vinda Maraiyae, Pari
 சுத்தம், மகா சத்யம், மிகு புத்திக்கும் ஊற்றே.
 ~ Suththam, Magaa Sathyam, Migu Puththikkum Oottrae.

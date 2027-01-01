@@ -11,6 +11,11 @@ topics:
   - keerthanaigal
   - praise
 tune: துசாவந்தி
+glossary:
+  - அந்த = அழகு
+  - மானியே = பெருமையுள்ளவனே
+  - தானியே = இடம்பெற்றவனே
+  - பானுவே = சூரியனே
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."
@@ -27,49 +32,49 @@ sources:
 ~ Vaa, En Jeevanae.
 
 ### p1
-காவலர்க் குபதேசனே, கனபாவிகட் கதிநேசனே - உயர்
+காவலர்க் குபதேசனே,- கனபாவிகட் கதிநேசனே - உயர்
 ~ Kaavalark Kubathaesanae, Kanabaavigat Kathinaesanae - Uyar
-கர்த்தன் ஏக திரித்துவ ஞான மகத்துவ ராஜகிறிஸ்துவாகிய - தேவ
+கர்த்தன் ஏக திரித்துவ ஞான மகத்துவ ராஜகிறிஸ்துவாகிய -தேவ
 ~ Karththan Aega Thiriththuva Gnaana Magaththuva Raajagiristhuvaagiya - Thaeva
 
 ### v1
-அந்த மேனியே, கனம் பெரும்-அனந்த ஞானியே,
+அந்த மேனியே,- கனம் பெரும்-அனந்த ஞானியே,
 ~ Antha Maeniyae, Kanam Perum-anantha Gnaaniyae,
-விந்தை மானியே, சுந்தரம்-மிகுந்த தானியே,
+விந்தை மானியே,-சுந்தரம்-மிகுந்த தானியே,
 ~ Vinthai Maaniyae, Suntharam-miguntha Thaaniyae,
-தந்தையர் தர, வந்தவா, பசு
+தந்தையர் தர, வந்தவா,-பசு
 ~ Thanthaiyar Thara, Vanthavaa, Pasu
-மந்தை யூடு பிறந்தவா, கதி
+மந்தை யூடு பிறந்தவா,-கதி
 ~ Manthai Yoodu Piranthavaa, Kathi
-தந்தவா, சொல் உவந்தவா, மெய்
+தந்தவா, சொல் உவந்தவா,-மெய்
 ~ Thanthavaa, Sol Uvanthavaa, Mey
-சிறந்தவா, விண்ணெழுந்தவா, திவ்ய
-~ Siranthavaa, Vinnezhunthavaa, Thivya
+சிறந்தவா, விண்ணெழுந்தவா, திவ்ய - தேவ
+~ Siranthavaa, Vinnezhunthavaa, Thivya - Thaeva
 
 ### v2
-சத்திய வாசனே, யூதர்குலத்-தவிது ராஜனே,
+சத்திய வாசனே,- யூதர்குலத்-தவிது ராஜனே,
 ~ Saththiya Vaasanae, Yootharkulath-thavithu Raajanae,
-நித்திய நேசனே, அடியவர்-நிலைமை ஈசனே,
+நித்திய நேசனே,-அடியவர்-நிலைமை ஈசனே,
 ~ Niththiya Naesanae, Adiyavar-nilaimai Eesanae,
-பத்தருக்குப காரனே, வளர்
+பத்தருக்குப காரனே,-வளர்
 ~ Paththarukkuba Kaaranae, Valar
-பெத்தலைக் கதிகாரனே, வளர்
+பெத்தலைக் கதிகாரனே,-வளர்
 ~ Peththalaik Kathigaaranae, Valar
-பாரனே, அதி தீரனே, நல்
+பாரனே, அதி தீரனே,- நல்
 ~ Paaranae, Athi Theeranae, Nal
-உதாரனே, பெல வீரனே, ஜெய
-~ Uthaaranae, Pela Veeranae, Jeya
+உதாரனே, பெல வீரனே, ஜெய - தேவ
+~ Uthaaranae, Pela Veeranae, Jeya - Thaeva
 
 ### v3
-வான சீலனே, மனு உரு-வான கோலனே,
+வான சீலனே,- மனு உரு-வான கோலனே,
 ~ Vaana Seelanae, Manu Uru-vaana Koalanae,
-ஞான பாலனே, அதிசய-நன்மை நூலனே,
+ஞான பாலனே,-அதிசய-நன்மை நூலனே,
 ~ Gnaana Paalanae, Athisaya-nanmai Noolanae,
-பானுவே மனுவேலனே, இம்
+பானுவே மனுவேலனே,-இம்
 ~ Paanuvae Manuvaelanae, Im
-மானுவேல் அனுகூலனே, கன
+மானுவேல் அனுகூலனே,-கன
 ~ Maanuvael Anugoolanae, Kana
-பத்தியே தரு துத்தியமே, நெடு
+பத்தியே தரு துத்தியமே,-நெடு
 ~ Paththiyae Tharu Thuththiyamae, Nedu
 நித்தியமாய் வளர் வஸ்துவே ஒரு - தேவ
 ~ Niththiyamaay Valar Vasthuvae Oru - Thaeva

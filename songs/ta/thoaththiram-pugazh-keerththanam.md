@@ -11,6 +11,10 @@ topics:
   - keerthanaigal
   - praise
 tune: ஆனந்த பைரவி, ரூபக தாளம்
+glossary:
+  - தனுவாய் = சிறுமையாகி
+  - பரிவாய் = அன்பாய்
+  - கந்தை = சுய அகந்தை
 rights: public_domain
 notes:
   - "Public domain: Mariyaan Upadhesiyaar died 1908 (per the church app's list; please verify)."
@@ -21,7 +25,7 @@ sources:
 ---
 
 ### c1
-தோத்திரம், புகழ் கீர்த்தனம், ஜெய சோபனம் உமக்கையா! துதி
+தோத்திரம், புகழ் கீர்த்தனம், ஜெய சோபனம் உமக்கையா!–துதி
 ~ Thoaththiram, Pugazh Keerththanam, Jeya Soabanam Umakkaiyaa! Thuthi
 சொல்லவும் தீதை வெல்லவும் க்ருபை சூட்டுவீர், கிறிஸ்தையா!
 ~ Sollavum Theethai Vellavum Krubai Soottuveer, Kiristhaiyaa!
@@ -47,11 +51,11 @@ sources:
 ~ Kondreerae, Pasaasaiyum Vendreerae, Jeyam Kondeerae Nithya. - Thoath
 
 ### v2
-சுத்த சுவிசேஷ சத்தியமொழியை வித்தரிக்க வரந்தாரும்; நேய
+சுத்த சுவிசேஷ சத்தியமொழியை வித்தரிக்க வரந்தாரும்;–நேய
 ~ Suththa Suvisaesha Saththiyamozhiyai Viththarikka Varanthaarum; Naeya
 சூரிய கிரண வீரியத்தால் எனக் காரோக்கியம் அருள்கூரும்;
 ~ Sooriya Kirana Veeriyaththaal Enak Kaaroakkiyam Arulkoorum;
-நித்தம் எனைத் தேவ பத்தியில் நடத்திச் சித்தம் இரங்கிக் கண்பாரும்; கரம்
+நித்தம் எனைத் தேவ பத்தியில் நடத்திச் சித்தம் இரங்கிக் கண்பாரும்;– கரம்
 ~ Niththam Enaith Thaeva Paththiyil Nadaththich Siththam Iranggik Kanbaarum; Karam
 நீட்டிக் கிருபையைச் சூட்டிக் கவலையை ஓட்டி என் துயரைத் தீரும்;
 ~ Neettik Kirubaiyaich Soottik Kavalaiyai Oatti En Thuyaraith Theerum;
@@ -63,7 +67,7 @@ sources:
 ~ Kollum, Aiyaa, Thuyyaa! - Thoath
 
 ### v3
-நித்திய ஜீவனைப் பெற்றும்மோடிருக்கச் சுத்தி கரித்தென்னை ஆளும்; பவ
+நித்திய ஜீவனைப் பெற்றும்மோடிருக்கச் சுத்தி கரித்தென்னை ஆளும்;–பவ
 ~ Niththiya Jeevanaip Pettrummoadirukkach Suththi Kariththennai Aalum; Pava
 நிந்தையோ டென் சுய கந்தை அகற்றி மெய் விந்தைக் கிருபையால் சூழும்;
 ~ Ninthaiyoa Den Suya Kanthai Agattri Mey Vinthaik Kirubaiyaal Soozhum;

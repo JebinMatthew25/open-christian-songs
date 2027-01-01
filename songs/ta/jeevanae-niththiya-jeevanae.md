@@ -11,6 +11,12 @@ topics:
   - keerthanaigal
   - glory-of-christ
 tune: வனஸ்பதி, ஆதி தாளம்
+glossary:
+  - காவ = ஏதேன்
+  - ஏவை = ஏவை
+  - துல்லிபத்தின் = புகழ்பெற்றவன்
+  - அல்லிருள் = சுத்தத்தின்
+  - குமரேசன் = மைந்தன்
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."
@@ -47,7 +53,7 @@ sources:
 ~ Niththiya Kirubaip Piragaasan, Aththanaark Korae Kumaraesan,
 சத்திய வேதத்தின் வாசன், ஸ்துத்திய மிகுஞ் சருவேசன்,
 ~ Saththiya Vaethaththin Vaasan, Sthuththiya Migugn Saruvaesan,
-சித்திரச் சுதனே, திரி-தத்வ அற்புதனே, பர
+சித்திரச் சுதனே,-திரி-தத்வ அற்புதனே,-பர
 ~ Siththirach Suthanae, Thiri-thathva Arputhanae, Para
 தேசு லாச நேச மேசியா வேந்தே! - ஜீவனே
 ~ Thaesu Laasa Naesa Maesiyaa Vaenthae! - Jeevanae
@@ -57,7 +63,7 @@ sources:
 ~ Vaanaththaip Padaiththa Karththar, Gnaanaththai Udaiththa Niththar
 மேன்மை தேவத்துவ பரிசுத்தர், கானத்துற்றெமைக்கரிசித்தர்,
 ~ Maenmai Thaevaththuva Parisuththar, Kaanaththuttremaikkarisiththar,
-மட்டளவற்றோர், மாட்டுக்-கொட்டிலுற்றோர்-இன்று
+மட்டளவற்றோர்,-மாட்டுக்-கொட்டிலுற்றோர்-இன்று
 ~ Mattalavattroar, Maattuk-gottiluttroar-indru
 வாழ்த்தி, ஏற்றி, போற்றி, ஸ்தோத்திரஞ் சொல்வோம். - ஜீவனே
 ~ Vaazhththi, Aettri, Poattri, Sthoaththiragn Solvoam. - Jeevanae

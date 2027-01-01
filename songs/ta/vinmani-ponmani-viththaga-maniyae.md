@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02631
 title: விண்மணி, பொன்மணி, வித்தக மணியே
 title_rom: Vinmani Ponmani Viththaga Maniyae
+aka:
+  - அருள் சூடாமணியே
 authors:
   - T. Aiyaathurai Bhaagavathar
 books:
@@ -10,10 +12,17 @@ books:
 topics:
   - keerthanaigal
   - glory-of-christ
+glossary:
+  - வித்தக = ஞான
+  - விட்புலம் = வானம்
+  - சூடாமணியே = தெய்வீக மணி
+  - பொன்றினோர் = பார்வையற்றோர்
+  - அம்மணியே = அழகுமிக்கவர்
 rights: public_domain
 notes:
   - "Public domain: T. Aiyaathurai Bhaagavathar died 1948 (per the church app's list; please verify)."
   - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
+  - Kristhava Keerthanaigal 101 prints "கண்மணி பொன்றினோர் கண்மணி ய்ருளக்", a misprint; we have "கண்மணி பொன்றினோர் கண்மணி யருளக்".
 sources:
   - csi-devakottai-church-app:K101
 ---

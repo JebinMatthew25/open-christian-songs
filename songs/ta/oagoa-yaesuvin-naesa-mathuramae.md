@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02633
 title: ஓகோ யேசுவின் நேச மதுரமே
 title_rom: Oagoa Yaesuvin Naesa Mathuramae
+aka:
+  - உணர்வாயே பாவி
 authors:
   - N. Samuel Iyer
 books:

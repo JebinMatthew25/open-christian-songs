@@ -13,7 +13,7 @@ sources:
 ---
 
 ### c1
-ஓசன்னா பாடுவோம், ஏசுவின் தாசரே
+ஓசன்னா பாடுவோம், ஏசுவின் தாசரே,
 ~ Oasannaa paaduvoam Yesuvin thaasarae
 உன்னதத்திலே தாவீது மைந்தனுக்கு ஓசன்னா!
 ~ Unnathathilae thaaveethu mainthanukku oasannaa!
@@ -27,7 +27,7 @@ sources:
 ### c1
 
 ### v2
-சின்ன மறி மீதில்ஏறி அன்பர் பவனி போனார்,
+சின்ன மறி மீதில்ஏறி அன்பர் பவனி போனார்
 ~ Sinna mari meethilaeri anbar pavani poanaar,
 இன்னும் என் அகத்தில் அவர் என்றும் அரசாளுவார்.
 ~ Innum en agathil avar endrum arasaaluvaar.
@@ -45,7 +45,7 @@ sources:
 ### v4
 பாலர்களின் கீதம் கேட்டுப் பாசமாக மகிழ்ந்தார்,
 ~ Paalargalin geetham kaettu paasamaaga magizhnthaar,
-ஜாலர் வீணையோடு பாடித் தாளைமுத்தி செய்குவோம்.
+ஜாலர் வீணையோடுபாடித் தாளைமுத்தி செய்குவோம்.
 ~ Jaalar veenaiyoadu paadi thaalaimuththi seiguvoam.
 
 ### c1

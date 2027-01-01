@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02594
 title: உன்னதத்திற் பரற்கு மகிமை உலகிற் சமாதானம்
 title_rom: Unnathaththir Pararku Magimai Ulagir Samaathaanam
+aka:
+  - தேவதூதர் பாடல்
 authors:
   - N. Samuel Iyer
 books:

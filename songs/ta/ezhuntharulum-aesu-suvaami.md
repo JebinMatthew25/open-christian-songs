@@ -11,6 +11,9 @@ topics:
   - keerthanaigal
   - easter
 tune: பூபாளம், ஆதி தாளம்
+glossary:
+  - தலகை = பேய்
+  - சுரரும் = தேவதூதரும்
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."
@@ -27,8 +30,8 @@ sources:
 ### p1
 விழுந் தலகை அழிந்தொழியத்
 ~ Vizhun Thalagai Azhinthozhiyath
-தொழுஞ் சுரரும் வரல் ஆச்சே
-~ Thozhugn Surarum Varal Aacchae
+தொழுஞ் சுரரும் வரல் ஆச்சே - எழுந்
+~ Thozhugn Surarum Varal Aacchae - Ezhun
 
 ### v1
 இஸ்திரீகள் கந்தவர்க்கம் எடுத் தேந்தி, பிரேதலங்கா
