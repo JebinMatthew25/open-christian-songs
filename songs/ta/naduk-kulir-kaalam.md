@@ -7,6 +7,7 @@ books:
   - Paamaalai / 65
 topics:
   - hymns
+  - christmas
 tune: Cranham (6, 5, 6, 5, 6, 5, 6, 3)
 rights: unknown
 notes:

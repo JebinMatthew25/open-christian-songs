@@ -7,6 +7,7 @@ books:
   - Paamaalai / 32
 topics:
   - hymns
+  - morning
 tune: Melcombe (L.M.)
 rights: unknown
 notes:

@@ -7,6 +7,7 @@ books:
   - Paamaalai / 49
 topics:
   - hymns
+  - advent
 tune: See the Conquering Hero (7, 7, 7, 7, 7, 7)
 rights: unknown
 notes:

@@ -7,6 +7,7 @@ books:
   - Paamaalai / 84
 topics:
   - hymns
+  - epiphany
 tune: Cruger, Meirionydd (7, 6, 7, 6 D)
 rights: unknown
 notes:

@@ -7,6 +7,7 @@ books:
   - Paamaalai / 76
 topics:
   - hymns
+  - saints-days
 tune: Golden Bells 417 C.M. with refrain (C.M. with refrain)
 rights: unknown
 notes:

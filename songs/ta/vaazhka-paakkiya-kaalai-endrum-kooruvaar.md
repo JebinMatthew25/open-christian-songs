@@ -7,6 +7,7 @@ books:
   - Paamaalai / 131
 topics:
   - hymns
+  - easter
 tune: Hermas (11, 11, 11, 11 with refrain)
 rights: unknown
 notes:

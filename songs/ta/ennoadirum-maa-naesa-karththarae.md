@@ -7,6 +7,7 @@ books:
   - Paamaalai / 36
 topics:
   - hymns
+  - evening
 tune: Eventide (10, 10, 10, 10)
 rights: unknown
 notes:

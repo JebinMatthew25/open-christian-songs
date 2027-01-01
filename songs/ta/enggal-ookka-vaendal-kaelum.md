@@ -7,6 +7,7 @@ books:
   - Paamaalai / 35
 topics:
   - hymns
+  - evening
 tune: Calrnbrook Minto (8, 5, 8, 3)
 rights: unknown
 notes:

@@ -7,6 +7,7 @@ books:
   - Paamaalai / 57
 topics:
   - hymns
+  - christmas
 tune: Christmas Caral (8, 6, 8, 6, 6, 6, 8, 6)
 rights: unknown
 notes:

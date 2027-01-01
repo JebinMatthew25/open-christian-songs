@@ -7,6 +7,7 @@ books:
   - Paamaalai / 51
 topics:
   - hymns
+  - advent
 tune: Bristol. St. Stephen (C.M.)
 rights: unknown
 notes:

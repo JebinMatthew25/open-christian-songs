@@ -7,6 +7,7 @@ books:
   - Paamaalai / 20
 topics:
   - hymns
+  - worship-opening
 tune: Nicolaus (Lobt Gott) (8, 6, 8, 8, 6)
 rights: unknown
 notes:

@@ -7,6 +7,7 @@ books:
   - Paamaalai / 33
 topics:
   - hymns
+  - evening
 tune: Canon (L.M.)
 rights: unknown
 notes:

@@ -7,6 +7,7 @@ books:
   - Paamaalai / 95
 topics:
   - hymns
+  - palm-sunday
 tune: Pange Lingua (8, 7, 8, 7, 8, 7)
 rights: unknown
 notes:

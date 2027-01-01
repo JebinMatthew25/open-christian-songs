@@ -7,6 +7,7 @@ books:
   - Paamaalai / 85
 topics:
   - hymns
+  - epiphany
 tune: Stuttgart (8, 7, 8, 7)
 rights: unknown
 notes:

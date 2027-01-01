@@ -7,6 +7,7 @@ books:
   - Paamaalai / 107
 topics:
   - hymns
+  - passion-week
 tune: St. Cross (L.M.)
 rights: unknown
 notes:

@@ -7,6 +7,7 @@ books:
   - Paamaalai / 90
 topics:
   - hymns
+  - lent
 tune: Heinlein (7, 7, 7, 7, 7, 7)
 rights: unknown
 notes:

@@ -7,6 +7,7 @@ books:
   - Paamaalai / 93
 topics:
   - hymns
+  - palm-sunday
 tune: Andernach. Vexilla Regis (L.M.)
 rights: unknown
 notes:

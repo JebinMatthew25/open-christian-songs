@@ -7,6 +7,7 @@ books:
   - Paamaalai / 45
 topics:
   - hymns
+  - lords-day
 tune: Day of Rest. Meirionydd (7, 6, 7, 6, D)
 rights: unknown
 notes:

@@ -7,6 +7,7 @@ books:
   - Paamaalai / 34
 topics:
   - hymns
+  - evening
 tune: Bavarlan 75, Montgomery (L.M.)
 rights: unknown
 notes:

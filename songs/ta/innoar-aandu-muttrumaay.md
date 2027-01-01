@@ -7,6 +7,7 @@ books:
   - Paamaalai / 80
 topics:
   - hymns
+  - new-year
 tune: Culbach (7, 7, 7, 7)
 rights: unknown
 notes:

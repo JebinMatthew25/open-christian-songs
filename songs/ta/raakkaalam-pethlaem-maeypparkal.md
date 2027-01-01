@@ -7,6 +7,7 @@ books:
   - Paamaalai / 72
 topics:
   - hymns
+  - christmas
 tune: Winchester Old-Northrop (C.M.)
 rights: unknown
 notes:

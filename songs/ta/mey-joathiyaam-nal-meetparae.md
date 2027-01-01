@@ -7,6 +7,7 @@ books:
   - Paamaalai / 40
 topics:
   - hymns
+  - evening
 tune: Abends. Keble (L.M.)
 rights: unknown
 notes:

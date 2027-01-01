@@ -7,6 +7,7 @@ books:
   - Paamaalai / 39
 topics:
   - hymns
+  - evening
 tune: St. Anatolius (7, 6, 7, 6, 8, 8)
 rights: unknown
 notes:

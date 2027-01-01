@@ -7,6 +7,7 @@ books:
   - Paamaalai / 44
 topics:
   - hymns
+  - lords-day
 tune: Angels. SS 252 (Mainze) (L.M.)
 rights: unknown
 notes:

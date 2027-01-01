@@ -7,6 +7,7 @@ books:
   - Paamaalai / 68
 topics:
   - hymns
+  - christmas
 tune: Omega and Alpha (7, 6, 7, 7)
 rights: unknown
 notes:

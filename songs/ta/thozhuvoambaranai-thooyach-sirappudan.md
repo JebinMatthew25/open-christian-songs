@@ -7,6 +7,7 @@ books:
   - Paamaalai / 23
 topics:
   - hymns
+  - worship-opening
 tune: Dymchurch (12, 10, 12, 10)
 rights: unknown
 notes:

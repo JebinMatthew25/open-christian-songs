@@ -7,6 +7,7 @@ books:
   - Paamaalai / 120
 topics:
   - hymns
+  - cross
 tune: Aber (S.M.)
 rights: unknown
 notes:

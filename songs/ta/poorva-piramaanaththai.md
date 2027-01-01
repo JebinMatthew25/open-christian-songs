@@ -7,6 +7,7 @@ books:
   - Paamaalai / 77
 topics:
   - hymns
+  - circumcision
 tune: St. Michael (S.M.)
 rights: unknown
 notes:

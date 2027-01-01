@@ -7,6 +7,7 @@ books:
   - Paamaalai / 38
 topics:
   - hymns
+  - evening
 tune: St. Clement (L.M.)
 rights: unknown
 notes:

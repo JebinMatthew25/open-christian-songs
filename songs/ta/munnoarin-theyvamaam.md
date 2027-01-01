@@ -7,6 +7,7 @@ books:
   - Paamaalai / 12
 topics:
   - hymns
+  - praise
 tune: Covenant, Leoni (6, 6, 8, 4 D)
 rights: unknown
 notes:

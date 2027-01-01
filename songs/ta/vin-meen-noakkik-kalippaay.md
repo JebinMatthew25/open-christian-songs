@@ -7,6 +7,7 @@ books:
   - Paamaalai / 87
 topics:
   - hymns
+  - epiphany
 tune: Dix (7, 7, 7, 7, 7, 7)
 rights: unknown
 notes:

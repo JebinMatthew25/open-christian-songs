@@ -7,6 +7,7 @@ books:
   - Paamaalai / 108
 topics:
   - hymns
+  - passion-week
 tune: Batty (8, 7, 8, 7)
 rights: unknown
 notes:

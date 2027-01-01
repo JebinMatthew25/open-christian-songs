@@ -7,6 +7,7 @@ books:
   - Paamaalai / 122
 topics:
   - hymns
+  - easter
 tune: O Filii Et Filiae (8, 8, 8 with Alleluyas)
 rights: unknown
 notes:

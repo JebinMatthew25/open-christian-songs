@@ -7,6 +7,7 @@ books:
   - Paamaalai / 55
 topics:
   - hymns
+  - christmas
 tune: Dundee Sat (C.M.)
 rights: unknown
 notes:

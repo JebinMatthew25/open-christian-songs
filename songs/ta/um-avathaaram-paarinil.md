@@ -7,6 +7,7 @@ books:
   - Paamaalai / 75
 topics:
   - hymns
+  - saints-days
 rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.

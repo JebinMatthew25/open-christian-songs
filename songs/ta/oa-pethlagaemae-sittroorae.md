@@ -7,6 +7,7 @@ books:
   - Paamaalai / 60
 topics:
   - hymns
+  - christmas
 tune: Forest Green, Christmas Carol (D.C.M.)
 rights: unknown
 notes:

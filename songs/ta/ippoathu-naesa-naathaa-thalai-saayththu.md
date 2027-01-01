@@ -7,6 +7,7 @@ books:
   - Paamaalai / 121
 topics:
   - hymns
+  - cross
 tune: Commendatio (11, 10, 11, 10)
 rights: unknown
 notes:

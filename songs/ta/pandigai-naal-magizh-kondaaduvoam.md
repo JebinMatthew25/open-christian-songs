@@ -7,6 +7,7 @@ books:
   - Paamaalai / 130
 topics:
   - hymns
+  - easter
 tune: Coventry (10, 10 with refrain)
 rights: unknown
 notes:

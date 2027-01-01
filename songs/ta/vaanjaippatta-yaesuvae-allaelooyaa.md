@@ -7,6 +7,7 @@ books:
   - Paamaalai / 136
 topics:
   - hymns
+  - ascension
 tune: Ascension. St. Albinus (7, 7, 7, 7 with Alleluyas)
 rights: unknown
 notes:

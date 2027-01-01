@@ -7,6 +7,7 @@ books:
   - Paamaalai / 13
 topics:
   - hymns
+  - praise
 tune: Laus Deo (8, 7, 8, 7)
 rights: unknown
 notes:

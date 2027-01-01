@@ -7,6 +7,7 @@ books:
   - Paamaalai / 74
 topics:
   - hymns
+  - saints-days
 tune: Lubeck (7, 7, 7, 7)
 rights: unknown
 notes:

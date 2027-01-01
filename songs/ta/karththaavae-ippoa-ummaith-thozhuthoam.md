@@ -7,6 +7,7 @@ books:
   - Paamaalai / 25
 topics:
   - hymns
+  - worship-closing
 tune: Ellers (10, 10, 10, 10)
 rights: unknown
 notes:

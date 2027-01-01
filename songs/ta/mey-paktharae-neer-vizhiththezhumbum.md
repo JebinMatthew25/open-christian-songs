@@ -7,6 +7,7 @@ books:
   - Paamaalai / 71
 topics:
   - hymns
+  - christmas
 tune: Stockport (10, 10, 10, 10, 10, 10)
 rights: unknown
 notes:

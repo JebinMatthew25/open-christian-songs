@@ -7,6 +7,7 @@ books:
   - Paamaalai / 52
 topics:
   - hymns
+  - advent
 tune: Franconia. Vespers (S.M.)
 rights: unknown
 notes:

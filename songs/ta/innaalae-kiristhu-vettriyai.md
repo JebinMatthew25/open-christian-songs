@@ -7,6 +7,7 @@ books:
   - Paamaalai / 124
 topics:
   - hymns
+  - easter
 tune: Easter Alleluya (L.M. with Alleluyas)
 rights: unknown
 notes:

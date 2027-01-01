@@ -7,6 +7,7 @@ books:
   - Paamaalai / 43
 topics:
   - hymns
+  - lords-day
 tune: Bavarlan 62 (8, 7, 8, 7, 7, 7)
 rights: unknown
 notes:

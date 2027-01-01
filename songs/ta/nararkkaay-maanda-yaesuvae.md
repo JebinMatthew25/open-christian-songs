@@ -7,6 +7,7 @@ books:
   - Paamaalai / 42
 topics:
   - hymns
+  - friday
 tune: Intercession (L.M.)
 rights: unknown
 notes:

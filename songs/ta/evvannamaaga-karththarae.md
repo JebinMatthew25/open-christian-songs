@@ -7,6 +7,7 @@ books:
   - Paamaalai / 19
 topics:
   - hymns
+  - worship-opening
 tune: Martyrdom. Wiltshire (C.M.)
 rights: unknown
 notes:

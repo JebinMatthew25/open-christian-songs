@@ -7,6 +7,7 @@ books:
   - Paamaalai / 117
 topics:
   - hymns
+  - cross
 tune: Stabat Mater (8, 8, 7 D)
 rights: unknown
 notes:

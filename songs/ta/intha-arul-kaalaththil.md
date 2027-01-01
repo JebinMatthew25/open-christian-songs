@@ -7,6 +7,7 @@ books:
   - Paamaalai / 88
 topics:
   - hymns
+  - lent
 tune: St. Philip (7, 7, 7)
 rights: unknown
 notes:

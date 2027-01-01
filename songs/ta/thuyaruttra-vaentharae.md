@@ -7,6 +7,7 @@ books:
   - Paamaalai / 118
 topics:
   - hymns
+  - cross
 tune: Gethsemane. Redhead 76 (7, 7, 7, 7, 7, 7)
 rights: unknown
 notes:

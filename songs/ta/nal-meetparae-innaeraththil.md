@@ -7,6 +7,7 @@ books:
   - Paamaalai / 26
 topics:
   - hymns
+  - worship-closing
 tune: St. Matthias (8, 8, 8, 8, 8, 8)
 rights: unknown
 notes:

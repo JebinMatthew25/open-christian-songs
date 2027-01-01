@@ -7,6 +7,7 @@ books:
   - Paamaalai / 86
 topics:
   - hymns
+  - epiphany
 tune: Bede. Eplphany Hymn (11, 10, 11, 10)
 rights: unknown
 notes:

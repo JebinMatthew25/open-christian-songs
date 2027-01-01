@@ -7,6 +7,7 @@ books:
   - Paamaalai / 46
 topics:
   - hymns
+  - advent
 tune: Veni Emmanuel (10, 10, 10, 10 with refrain)
 rights: unknown
 notes:

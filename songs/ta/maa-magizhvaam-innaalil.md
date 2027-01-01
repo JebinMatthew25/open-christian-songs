@@ -7,6 +7,7 @@ books:
   - Paamaalai / 70
 topics:
   - hymns
+  - christmas
 tune: American Lutheran Hymnal 610 (7, 6, 7, 6, 7, 6)
 rights: unknown
 notes:

@@ -7,6 +7,7 @@ books:
   - Paamaalai / 134
 topics:
   - hymns
+  - ascension
 tune: Diamemata (D.S.M.)
 notes:
   - Tamil translation of "Crown Him with Many Crowns" (OCS-02564); the translator and the rights of this translation are unknown.

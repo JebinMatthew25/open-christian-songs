@@ -7,6 +7,7 @@ books:
   - Paamaalai / 41
 topics:
   - hymns
+  - evening
 tune: Angelus (L.M.)
 rights: unknown
 notes:

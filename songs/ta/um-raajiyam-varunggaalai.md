@@ -7,6 +7,7 @@ books:
   - Paamaalai / 116
 topics:
   - hymns
+  - cross
 tune: Ellers. Finlandia (10, 10, 10, 10)
 rights: unknown
 notes:

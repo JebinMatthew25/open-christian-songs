@@ -7,6 +7,7 @@ books:
   - Paamaalai / 119
 topics:
   - hymns
+  - cross
 tune: Assisi. Misericordia (8, 8, 8, 6)
 rights: unknown
 notes:

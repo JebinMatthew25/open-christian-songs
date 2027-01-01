@@ -7,6 +7,7 @@ books:
   - Paamaalai / 127
 topics:
   - hymns
+  - easter
 tune: Resurrexit (8, 7, 8, 7, 7, 5, 7, 5 with refrain)
 rights: unknown
 notes:

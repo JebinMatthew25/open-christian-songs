@@ -7,6 +7,7 @@ books:
   - Paamaalai / 37
 topics:
   - hymns
+  - evening
 tune: Ar hyd nos (8, 4, 8, 4, 8, 8, 8, 4)
 rights: unknown
 notes:

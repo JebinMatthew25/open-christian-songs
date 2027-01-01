@@ -7,6 +7,7 @@ books:
   - Paamaalai / 89
 topics:
   - hymns
+  - lent
 tune: St. Bernard (C.M.)
 rights: unknown
 notes:

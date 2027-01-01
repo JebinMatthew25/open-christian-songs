@@ -7,6 +7,7 @@ books:
   - Paamaalai / 115
 topics:
   - hymns
+  - cross
 tune: St. Margaret (7, 6, 7, 6)
 rights: unknown
 notes:

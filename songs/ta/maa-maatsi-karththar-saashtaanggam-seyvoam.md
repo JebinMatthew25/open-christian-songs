@@ -7,6 +7,8 @@ books:
   - Paamaalai / 24
 topics:
   - hymns
+  - worship-opening
+  - worship-closing
 tune: Hanover (10, 10, 11, 11)
 rights: unknown
 notes:
