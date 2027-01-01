@@ -18,6 +18,11 @@ format is in [SPEC.md](SPEC.md); how to send a change is in [CONTRIBUTING.md](CO
   the book or source that shows it.
 - Otherwise `unknown`, with what is known in `notes` (e.g. the book's own account of who
   translated its hymns). `copyrighted` when an owner is known.
+- When adding a book's songs that we don't have: a writer who died by 1965 ->
+  `public_domain`; no writer printed -> `unknown`; a named writer whose death year we can't
+  find -> the song is listed (number, first line, writer) in `rights/<book>-listed.md`,
+  without its words, until the dates are known or the family or church is happy to share it.
+  A writer counts as known only when the printed name matches exactly, initials included.
 - A recording's copyright is not the words' copyright: a ministry that recorded an old
   hymn does not make its words copyrighted.
 - Anyone who holds the rights to a song can ask for it to be credited, linked or removed

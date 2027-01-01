@@ -5,6 +5,7 @@ title: எல்லாம் இயேசுவே
 title_rom: Ellaam Yaesuvae
 books:
   - Geethangalum Keerthanaigalum / 528
+  - Kristhava Keerthanaigal / 225
 topics:
   - keerthanaigal
 sources:
