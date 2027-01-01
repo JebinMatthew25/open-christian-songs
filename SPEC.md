@@ -55,6 +55,7 @@ Required: `spec`, `id`, `title`. Everything else is optional.
 | `topics` | What the song is about: `praise`, `prayer`, `burden-for-souls` |
 | `scripture` | Bible references, e.g. `John 3:16` |
 | `tune` | Tune name, or raga and tala |
+| `glossary` | Meanings of hard words, one per line: `word = meaning` (e.g. as a songbook prints them in footnotes) |
 | `youtube` | Links to recordings |
 | `rights` | `public_domain`, `licensed`, `permission`, `copyrighted` or `unknown` (default) |
 | `copyright` | Copyright notice as printed |
@@ -98,8 +99,8 @@ A long line's `~` may continue on the next line with another `~`.
 
 - **Files**: UTF-8, NFC, LF line endings. The header is YAML front matter. Read every value
   as a string (no booleans, numbers or dates; e.g. PyYAML `BaseLoader`). List keys (`aka`,
-  `authors`, `translators`, `artists`, `books`, `albums`, `topics`, `scripture`, `youtube`, `sources`,
-  `notes`) also accept a single string.
+  `authors`, `translators`, `artists`, `books`, `albums`, `topics`, `scripture`, `glossary`, `youtube`,
+  `sources`, `notes`) also accept a single string. A `glossary` entry is split at its first ` = `.
 - **Ids**: `OCS-` + 5 digits (more when needed). A workflow on the main branch assigns the
   next number to merged files with an empty `id`, one merge at a time. Imported songs keep
   their source numbers (mcruncher song 176 → `OCS-00176`); new numbers continue after the

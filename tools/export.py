@@ -11,6 +11,7 @@ songs.json:
   songs                    one object per song:
     id, title, title_rom, aka, translation_of, variant_of, authors, translators, artists,
     books, albums, topics, scripture, tune, youtube, rights, copyright      as in the song file
+    glossary   [{word, meaning}], from the song file's "word = meaning" entries
     lang       always present: the song's languages, main language first
     sections   [{name, label, repeat, recall, lines: [{text, rom, meaning, repeat}]}]
                a section with recall: true repeats the earlier section of that name
@@ -28,12 +29,14 @@ from tools.validate import load_dir, to_json
 
 EXPORT_VERSION = 1
 FIELDS = ['id', 'title', 'title_rom', 'aka', 'lang', 'translation_of', 'variant_of', 'authors', 'translators',
-          'artists', 'books', 'albums', 'topics', 'scripture', 'tune', 'youtube', 'rights', 'copyright']
+          'artists', 'books', 'albums', 'topics', 'scripture', 'tune', 'glossary', 'youtube', 'rights', 'copyright']
 
 
 def song_export(s, key):
     j = to_json(s); h = j['header']
     song = {k: h[k] for k in FIELDS if h.get(k)}
+    if song.get('glossary'):
+        song['glossary'] = [dict(zip(('word', 'meaning'), (x.strip() for x in g.split(' = ', 1)))) for g in song['glossary']]
     song['lang'] = h.get('lang') or [s.path.parent.name]  # main language first
     sections = []
     for sec in j['sections']:

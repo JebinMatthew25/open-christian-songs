@@ -8,7 +8,7 @@ from pathlib import Path
 import yaml
 
 SPEC = '1'
-LIST_KEYS = {'aka', 'authors', 'translators', 'artists', 'books', 'albums', 'topics', 'scripture',
+LIST_KEYS = {'aka', 'authors', 'translators', 'artists', 'books', 'albums', 'topics', 'scripture', 'glossary',
              'youtube', 'sources', 'notes'}
 STR_KEYS = {'spec', 'id', 'title', 'title_rom', 'translation_of', 'variant_of', 'rights',
             'copyright', 'license', 'ccli', 'tune', 'merged_into'}
@@ -138,6 +138,8 @@ def check(s, folder, ids):
     r = h.get('rights', 'unknown')
     if r not in RIGHTS: s.err(f'rights must be one of {", ".join(sorted(RIGHTS))}')
     if 'rights' not in h and 'merged_into' not in h: s.warn('no rights (treated as unknown)')
+    for v in h.get('glossary', []):
+        if ' = ' not in v: s.err(f'glossary entry {v!r} needs "word = meaning"')
     for k in ('authors', 'translators', 'artists'):
         for v in h.get(k, []):
             if not CREDIT_RE.match(v): s.err(f'cannot read {k} entry {v!r} — write "Name (words 1719)"')

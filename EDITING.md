@@ -63,6 +63,8 @@ version that book prints. A second translation printed in the same book is a var
 - `topics`: from the book's contents, each section mapped to a topic in
   `tools/importers/book_sections.yaml`.
 - `authors`: as the book prints them at the end of the song, in English letters.
+- `glossary`: the meanings of hard words that the book prints as footnotes, one per entry,
+  `word = meaning`, copied as printed.
 - Lines the book prints with a hymn that are not sung are not lyrics, but are kept:
   a Bible verse printed above it gives `scripture` (the reference) and a note with the
   words as printed (e.g. the seven words from the cross, Paamaalai 115–121); notes such as
