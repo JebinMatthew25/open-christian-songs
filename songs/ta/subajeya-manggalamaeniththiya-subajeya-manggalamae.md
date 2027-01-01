@@ -6,7 +6,7 @@ title_rom: Subajeya Manggalamaeniththiya Subajeya Manggalamae
 aka:
   - உயிர்த்த நாதருக்கே மங்களம்
 authors:
-  - A. J. Picchaimuththu
+  - A. J. Pichaimuthu
 books:
   - Kristhava Keerthanaigal / 107
 topics:
@@ -16,7 +16,7 @@ topics:
 tune: சங்கராபரணம், சாபு தாளம்
 rights: unknown
 notes:
-  - Writer அ.ஜ. பிச்சைமுத்து (A. J. Picchaimuththu), as printed at the end of the song in Kristhava Keerthanaigal 107 (https://archive.org/details/tamil-christian-ebook-07_202302). When the writer died is not known, so rights are unknown.
+  - Writer அ.ஜ. பிச்சைமுத்து (A. J. Pichaimuthu), as printed at the end of the song in Kristhava Keerthanaigal 107 (https://archive.org/details/tamil-christian-ebook-07_202302). When the writer died is not known, so rights are unknown.
 sources:
   - Kristhava Keerthanaigal e-book, song 107 (https://archive.org/details/tamil-christian-ebook-07_202302)
 ---

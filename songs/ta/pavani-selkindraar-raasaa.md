@@ -6,7 +6,7 @@ title_rom: Pavani Selkindraar Raasaa
 aka:
   - பவனி செல்கின்றார் ராஜா
 authors:
-  - S. Muththusuvaami
+  - S. Muthusamy
 books:
   - Kristhava Keerthanaigal / 42
 topics:
@@ -20,7 +20,7 @@ glossary:
   - கும்பாகவே = கூட்டம்
 rights: unknown
 notes:
-  - Writer சு. முத்துசுவாமி (S. Muththusuvaami), as printed at the end of the song in Kristhava Keerthanaigal 42 (https://archive.org/details/tamil-christian-ebook-07_202302). When the writer died is not known, so rights are unknown.
+  - Writer சு. முத்துசுவாமி (S. Muthusamy), as printed at the end of the song in Kristhava Keerthanaigal 42 (https://archive.org/details/tamil-christian-ebook-07_202302). When the writer died is not known, so rights are unknown.
 sources:
   - Kristhava Keerthanaigal e-book, song 42 (https://archive.org/details/tamil-christian-ebook-07_202302)
 ---

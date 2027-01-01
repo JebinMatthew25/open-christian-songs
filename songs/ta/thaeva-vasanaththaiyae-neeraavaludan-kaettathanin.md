@@ -6,7 +6,7 @@ title_rom: Thaeva Vasanaththaiyae Neeraavaludan Kaettathanin
 aka:
   - தேவ வசனத்தையே
 authors:
-  - L. Yoasuvar
+  - L. Joshua
 books:
   - Kristhava Keerthanaigal / 248
 topics:
@@ -15,7 +15,7 @@ topics:
 tune: உசேனி, ரூபக தாளம்
 rights: unknown
 notes:
-  - Writer ல. யோசுவர் (L. Yoasuvar), as printed at the end of the song in Kristhava Keerthanaigal 248 (https://archive.org/details/tamil-christian-ebook-07_202302). When the writer died is not known, so rights are unknown.
+  - Writer ல. யோசுவர் (L. Joshua), as printed at the end of the song in Kristhava Keerthanaigal 248 (https://archive.org/details/tamil-christian-ebook-07_202302). When the writer died is not known, so rights are unknown.
   - Kristhava Keerthanaigal 248 was number 59 L. in older editions.
 sources:
   - Kristhava Keerthanaigal e-book, song 248 (https://archive.org/details/tamil-christian-ebook-07_202302)

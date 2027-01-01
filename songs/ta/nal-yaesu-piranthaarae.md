@@ -3,29 +3,40 @@ spec: 1
 id: OCS-01428
 title: நல் இயேசு பிறந்தாரே
 title_rom: Nal Yaesu Piranthaarae
-lang: ta-Latn
+notes:
+  - The Tamil letters were worked out from the original English-letter text (the lines under them); no Tamil source was found, so a few words may need checking.
 sources:
   - mcruncher:1428
 ---
 
 ### v1
-Nal Yesu pirantharey Bethlegem ooriley
-Siru paalan pirantharey
-Maatu tholuvathiley
+நல் இயேசு பிறந்தாரே பெத்லகேம் ஊரிலே
+~ Nal Yesu pirantharey Bethlegem ooriley
+சிறு பாலன் பிறந்தாரே
+~ Siru paalan pirantharey
+மாட்டுத் தொழுவத்திலே
+~ Maatu tholuvathiley
 
 ### c1
-Vaanthar vaanthar
-Nammai Meetkavei
-Illavasamaane ratchipaley
+வந்தார் வந்தார்
+~ Vaanthar vaanthar
+நம்மை மீட்கவே
+~ Nammai Meetkavei
+இலவசமான இரட்சிப்பாலே
+~ Illavasamaane ratchipaley
 
 ### v2
-Maatu tholuvathiley piranthe yesuvukke
-Un ullathil pirekke aayatham seivayeh
+மாட்டுத் தொழுவத்திலே பிறந்த இயேசுவுக்கே
+~ Maatu tholuvathiley piranthe yesuvukke
+உன் உள்ளத்தில் பிறக்க ஆயத்தம் செய்வாயே
+~ Un ullathil pirekke aayatham seivayeh
 
 ### c1
 
 ### v3
-yesuvai yerpathaleh jeeva kreedom peruvai
-nithiya jeevanaiyum thanthethavai
+இயேசுவை ஏற்பதாலே ஜீவ கிரீடம் பெறுவாய்
+~ yesuvai yerpathaleh jeeva kreedom peruvai
+நித்திய ஜீவனையும் தந்திடுவாரே
+~ nithiya jeevanaiyum thanthethavai
 
 ### c1

@@ -1,8 +1,10 @@
 ---
 spec: 1
 id: OCS-02365
-title: என் ஆத்துமா அனுதினமும்
-title_rom: En Aathuma Anuthinam
+title: துதி செய்தலே ஏற்றதுவே
+title_rom: Thuthi Seythalae Aettrathuvae
+aka:
+  - என் ஆத்துமா அனுதினமும்
 authors:
   - Sarah Navaroji
 topics:

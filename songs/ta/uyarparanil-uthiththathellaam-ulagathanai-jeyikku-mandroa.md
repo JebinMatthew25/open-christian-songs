@@ -6,7 +6,7 @@ title_rom: Uyarparanil Uthiththathellaam Ulagathanai Jeyikku Mandroa
 aka:
   - உயர்பரனில் உதித்ததெல்லாம்
 authors:
-  - L. Yoasuvaa
+  - L. Joshua
 books:
   - Kristhava Keerthanaigal / 221
 topics:
@@ -15,7 +15,7 @@ topics:
 tune: ஆரமி, ஆதி தாளம்
 rights: unknown
 notes:
-  - Writer ல. யோசுவா (L. Yoasuvaa), as printed at the end of the song in Kristhava Keerthanaigal 221 (https://archive.org/details/tamil-christian-ebook-07_202302). When the writer died is not known, so rights are unknown.
+  - Writer ல. யோசுவா (L. Joshua), as printed at the end of the song in Kristhava Keerthanaigal 221 (https://archive.org/details/tamil-christian-ebook-07_202302). When the writer died is not known, so rights are unknown.
   - Kristhava Keerthanaigal 221 was number 56 L. in older editions.
 sources:
   - Kristhava Keerthanaigal e-book, song 221 (https://archive.org/details/tamil-christian-ebook-07_202302)

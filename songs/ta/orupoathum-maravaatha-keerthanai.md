@@ -7,7 +7,7 @@ variant_of: OCS-02439
 aka:
   - உனக்கென்ன குறை மகனே?
 authors:
-  - S. Muththusaami
+  - S. Muthusamy
 books:
   - Kristhava Keerthanaigal / 341
 topics:
@@ -16,7 +16,7 @@ tune: புன்னாகவராளி, சாபு தாளம்
 rights: unknown
 notes:
   - "The wording Kristhava Keerthanaigal prints. Full printed text: more than 4 places differ (mostly typing errors in ours) and the book's section layout differs."
-  - Writer ச. முத்துசாமி (S. Muththusaami), as printed at the end of the song in Kristhava Keerthanaigal 341 (https://archive.org/details/tamil-christian-ebook-07_202302). Death year not known.
+  - Writer ச. முத்துசாமி (S. Muthusamy), as printed at the end of the song in Kristhava Keerthanaigal 341 (https://archive.org/details/tamil-christian-ebook-07_202302). Death year not known.
 sources:
   - Kristhava Keerthanaigal e-book, song 341 (https://archive.org/details/tamil-christian-ebook-07_202302)
 ---

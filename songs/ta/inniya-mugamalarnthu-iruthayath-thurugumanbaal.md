@@ -6,7 +6,7 @@ title_rom: Inniya Mugamalarnthu Iruthayath Thurugumanbaal
 aka:
   - மன்னிப்பீர் என் பிதாவே
 authors:
-  - A. I. Picchaimuththu
+  - A. J. Pichaimuthu
 books:
   - Kristhava Keerthanaigal / 323
 topics:
@@ -19,7 +19,7 @@ glossary:
   - கோரன் = கொடியோன்
 rights: unknown
 notes:
-  - Writer ஆ.ஐ. பிச்சைமுத்து (A. I. Picchaimuththu), as printed at the end of the song in Kristhava Keerthanaigal 323 (https://archive.org/details/tamil-christian-ebook-07_202302). When the writer died is not known, so rights are unknown.
+  - Writer ஆ.ஐ. பிச்சைமுத்து (A. J. Pichaimuthu), as printed at the end of the song in Kristhava Keerthanaigal 323 (https://archive.org/details/tamil-christian-ebook-07_202302). When the writer died is not known, so rights are unknown.
 sources:
   - Kristhava Keerthanaigal e-book, song 323 (https://archive.org/details/tamil-christian-ebook-07_202302)
 ---

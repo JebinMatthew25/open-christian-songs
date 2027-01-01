@@ -3,30 +3,41 @@ spec: 1
 id: OCS-01812
 title: நீர் சொன்னால் போதும்
 title_rom: Neer Sonnaal Poathum
-lang: ta-Latn
 authors:
   - Gersson Edinbaro
+notes:
+  - The Tamil letters follow https://thegodsmusic.com/lyrics/neer-sonnal-pothum-seiven/; the lines under them are the original English-letter text.
 sources:
   - mcruncher:1812
 ---
 
 ### c1
-Neer sonnal pothum seiaen
-Neer kattum valizhil nadapaen
-Um patham ondrae pidipaen
-En anbu Yesuvae
+நீர் சொன்னால் போதும் செய்வேன்
+~ Neer sonnal pothum seiaen
+நீர் காட்டும் வழியில் நடப்பேன்
+~ Neer kattum valizhil nadapaen
+உம் பாதம் ஒன்றே பிடிப்பேன்
+~ Um patham ondrae pidipaen
+என் அன்பு இயேசுவே
+~ En anbu Yesuvae
 
 ### o1
-Aaradhanai Yesuvukae
-Aaradhanai yesuvukae
+ஆராதனை இயேசுவுக்கே
+~ Aaradhanai Yesuvukae
+ஆராதனை இயேசுவுக்கே
+~ Aaradhanai yesuvukae
 
 ### c1
 
 ### v1
-Kadalin meethu nadanthita
-Um arputha paathangal
-Enakku munne selvathaal
-Ennaku illa kavalai
+கடலின் மீது நடந்திட்ட
+~ Kadalin meethu nadanthita
+உம் அற்புத பாதங்கள்
+~ Um arputha paathangal
+எனக்கு முன்னே செல்வதால்
+~ Enakku munne selvathaal
+எனக்கு இல்லை கவலை
+~ Ennaku illa kavalai
 
 ### c1
 
@@ -35,10 +46,14 @@ Ennaku illa kavalai
 ### c1
 
 ### v2
-Kaatraiyum kadalaiyum athatiya
-Um arputha vaarthaigal
-Enthan thunaiyai nirpathaal
-Ennaku yaethu kavalai
+காற்றையும் கடலையும் அதட்டிய
+~ Kaatraiyum kadalaiyum athatiya
+உம் அற்புத வார்த்தைகள்
+~ Um arputha vaarthaigal
+எந்தன் துணையாய் நிற்பதால்
+~ Enthan thunaiyai nirpathaal
+எனக்கு ஏது கவலை
+~ Ennaku yaethu kavalai
 
 ### c1
 
@@ -47,10 +62,14 @@ Ennaku yaethu kavalai
 ### c1
 
 ### v3
-Pathai ellam anthagaaram
-soolnthu kondalum
-Pathai kata nesar unndu
-Bayamae illayae
+பாதை எல்லாம் அந்தகாரம்
+~ Pathai ellam anthagaaram
+சூழ்ந்து கொண்டாலும்
+~ soolnthu kondalum
+பாதை காட்ட நேசர் உண்டு
+~ Pathai kata nesar unndu
+பயமே இல்லையே
+~ Bayamae illayae
 
 ### c1
 
@@ -59,10 +78,14 @@ Bayamae illayae
 ### c1
 
 ### v4
-Parvoan senai thodarnthu vanthu
-Soolnthu kondalum
-Pathukaaka karthar unndu
-Bayamae illayae
+பார்வோன் சேனை தொடர்ந்து வந்து
+~ Parvoan senai thodarnthu vanthu
+சூழ்ந்து கொண்டாலும்
+~ Soolnthu kondalum
+பாதுகாக்க கர்த்தர் உண்டு
+~ Pathukaaka karthar unndu
+பயமே இல்லையே
+~ Bayamae illayae
 
 ### c1
 

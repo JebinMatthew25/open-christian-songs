@@ -6,7 +6,7 @@ title_rom: Niththam Arulsey Thayaalanaeenggal
 aka:
   - நித்தம் அருள்செய்
 authors:
-  - A. J. Picchaimuththu
+  - A. J. Pichaimuthu
 books:
   - Kristhava Keerthanaigal / 362
 topics:
@@ -20,7 +20,7 @@ glossary:
   - குன்றா = குறையாத
 rights: unknown
 notes:
-  - Writer ஆ.ஜா. பிச்சைமுத்து (A. J. Picchaimuththu), as printed at the end of the song in Kristhava Keerthanaigal 362 (https://archive.org/details/tamil-christian-ebook-07_202302). When the writer died is not known, so rights are unknown.
+  - Writer ஆ.ஜா. பிச்சைமுத்து (A. J. Pichaimuthu), as printed at the end of the song in Kristhava Keerthanaigal 362 (https://archive.org/details/tamil-christian-ebook-07_202302). When the writer died is not known, so rights are unknown.
 sources:
   - Kristhava Keerthanaigal e-book, song 362 (https://archive.org/details/tamil-christian-ebook-07_202302)
 ---

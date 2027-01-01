@@ -7,7 +7,7 @@ aka:
   - ராசாதி ராசன் யேசு மகாராசன்
   - உன்னதத்தின் தூதர்களே
 authors:
-  - A. I. Picchaimuththu
+  - A. J. Pichaimuthu
 books:
   - Kristhava Keerthanaigal / 325
 topics:
@@ -16,7 +16,7 @@ topics:
 tune: சங்கராபரணம், திஸ்ர ஏகதாளம்
 rights: unknown
 notes:
-  - Writer அ.ஐ. பிச்சைமுத்து (A. I. Picchaimuththu), as printed at the end of the song in Kristhava Keerthanaigal 325 (https://archive.org/details/tamil-christian-ebook-07_202302). When the writer died is not known, so rights are unknown.
+  - Writer அ.ஐ. பிச்சைமுத்து (A. J. Pichaimuthu), as printed at the end of the song in Kristhava Keerthanaigal 325 (https://archive.org/details/tamil-christian-ebook-07_202302). When the writer died is not known, so rights are unknown.
 sources:
   - Kristhava Keerthanaigal e-book, song 325 (https://archive.org/details/tamil-christian-ebook-07_202302)
 ---

@@ -6,7 +6,7 @@ title_rom: Kavalai Vaikkaathae Maganae
 aka:
   - கவலை வைக்காதே
 authors:
-  - S. Muththusaami Ubaaththiyaayar
+  - S. Muthusamy
 books:
   - Kristhava Keerthanaigal / 213
 topics:
@@ -21,7 +21,7 @@ glossary:
   - குவலயமெல்லாம் = பூமி
 rights: unknown
 notes:
-  - Writer ச. முத்துசாமி உபாத்தியாயர் (S. Muththusaami Ubaaththiyaayar), as printed at the end of the song in Kristhava Keerthanaigal 213 (https://archive.org/details/tamil-christian-ebook-07_202302). When the writer died is not known, so rights are unknown.
+  - Writer ச. முத்துசாமி உபாத்தியாயர் (S. Muthusamy), as printed at the end of the song in Kristhava Keerthanaigal 213 (https://archive.org/details/tamil-christian-ebook-07_202302). When the writer died is not known, so rights are unknown.
   - Kristhava Keerthanaigal 213 was number 146 L. in older editions.
 sources:
   - Kristhava Keerthanaigal e-book, song 213 (https://archive.org/details/tamil-christian-ebook-07_202302)

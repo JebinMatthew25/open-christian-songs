@@ -6,7 +6,7 @@ title_rom: Vaelai Ithu Sabaiyaeniththiraiyai
 aka:
   - வேளை இது சபையே
 authors:
-  - S. Muththusaami
+  - S. Muthusamy
 books:
   - Kristhava Keerthanaigal / 146
 topics:
@@ -15,7 +15,7 @@ topics:
 tune: பைரவி, ஆதி தாளம்
 rights: unknown
 notes:
-  - Writer சு. முத்துசாமி (S. Muththusaami), as printed at the end of the song in Kristhava Keerthanaigal 146 (https://archive.org/details/tamil-christian-ebook-07_202302). When the writer died is not known, so rights are unknown.
+  - Writer சு. முத்துசாமி (S. Muthusamy), as printed at the end of the song in Kristhava Keerthanaigal 146 (https://archive.org/details/tamil-christian-ebook-07_202302). When the writer died is not known, so rights are unknown.
   - Kristhava Keerthanaigal 146 was number 9 in older editions.
 sources:
   - Kristhava Keerthanaigal e-book, song 146 (https://archive.org/details/tamil-christian-ebook-07_202302)

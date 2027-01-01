@@ -6,7 +6,7 @@ title_rom: Ninaiyaen Manam Ninaiyaen Thinam
 aka:
   - நினையேன் மனம்
 authors:
-  - A. Allin
+  - A. Alvin
 books:
   - Kristhava Keerthanaigal / 206
 topics:
@@ -23,7 +23,7 @@ glossary:
   - ஏலவே = பெறவே
 rights: unknown
 notes:
-  - Writer ஆ. அல்லின் (A. Allin), as printed at the end of the song in Kristhava Keerthanaigal 206 (https://archive.org/details/tamil-christian-ebook-07_202302). When the writer died is not known, so rights are unknown.
+  - Writer ஆ. அல்லின் (A. Alvin), as printed at the end of the song in Kristhava Keerthanaigal 206 (https://archive.org/details/tamil-christian-ebook-07_202302). When the writer died is not known, so rights are unknown.
   - Kristhava Keerthanaigal 206 was number 209 in older editions.
 sources:
   - Kristhava Keerthanaigal e-book, song 206 (https://archive.org/details/tamil-christian-ebook-07_202302)
