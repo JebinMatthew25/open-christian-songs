@@ -9,8 +9,10 @@ books:
 topics:
   - hymns
   - worship-opening
+tune: Nicaea (Irregular)
 notes:
   - Tamil translation of "Holy, Holy, Holy! Lord God Almighty" (OCS-02568); the translator and the rights of this translation are unknown.
+  - "Paamaalai heads it: \"Holy, Holy, Holy, Lord God Almighty / Nicaea\" (the original hymn, then its tune), metre Irregular."
 sources:
   - mcruncher:2245
 ---

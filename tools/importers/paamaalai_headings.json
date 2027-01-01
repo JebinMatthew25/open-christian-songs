@@ -7,6 +7,10 @@
   "heading": "Laudamus te / Lobe den Herren",
   "metre": "14, 14, 4, 7, 8"
  },
+ "3": {
+  "heading": "Praise to the Holiest in the height / Gerontius Richmond",
+  "metre": "C.M."
+ },
  "4": {
   "heading": "Glorin in Excelsis Do / Frankfort",
   "metre": "8, 8, 7, 8, 8, 7, 4, 12, 8"
@@ -14,6 +18,10 @@
  "5": {
   "heading": "Halleluya Lob preis und Ehr / Frankfort",
   "metre": "8, 8, 7, 8, 8, 7, 4, 12, 8"
+ },
+ "9": {
+  "heading": "All people that on earth do well / A.M. 166 Old Hundredth",
+  "metre": "L.M."
  },
  "10": {
   "heading": "Praise to the Lord the Almighty / Lobe den Herren",
@@ -58,6 +66,14 @@
  "20": {
   "heading": "Dear Lord and Father of mankind / Nicolaus (Lobt Gott)",
   "metre": "8, 6, 8, 8, 6"
+ },
+ "21": {
+  "heading": "Sp S 23",
+  "metre": "5, 6, 7, 5, 5, 8"
+ },
+ "22": {
+  "heading": "Holy, Holy, Holy, Lord God Almighty / Nicaea",
+  "metre": "Irregular"
  },
  "23": {
   "heading": "O worship the Lord in the beauty of holiness / Dymchurch",
@@ -203,9 +219,17 @@
   "heading": "Warrington",
   "metre": "L.M."
  },
+ "59": {
+  "heading": "Silent Night Holy Night / Christmas Caral",
+  "metre": ""
+ },
  "60": {
   "heading": "O Little town of Bethlehem / Forest Green, Christmas Carol",
   "metre": "D.C.M."
+ },
+ "61": {
+  "heading": "O come all ye faithful / Adeste fideles",
+  "metre": "Irregular"
  },
  "62": {
   "heading": "Hark! the herald angels sing / Mendelssohn",
@@ -334,6 +358,10 @@
  "93": {
   "heading": "The royal banners forward go / Andernach. Vexilla Regis",
   "metre": "L.M."
+ },
+ "94": {
+  "heading": "Ride on ride on in majesty / St. Drostane. Winchester New",
+  "metre": ""
  },
  "95": {
   "heading": "Sing my tongue the glorious / Pange Lingua",
@@ -586,6 +614,10 @@
  "157": {
   "heading": "King of saints to whom the number / Everton",
   "metre": "8, 7, 8, 7 D"
+ },
+ "158": {
+  "heading": "Behold the Master passeth by / Gloucester",
+  "metre": "L.M."
  },
  "159": {
   "heading": "Life and strength of all Thy servants / Langdale",

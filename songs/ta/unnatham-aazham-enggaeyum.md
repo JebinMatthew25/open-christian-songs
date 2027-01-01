@@ -8,9 +8,11 @@ books:
 topics:
   - hymns
   - praise
+tune: Gerontius Richmond (C.M.)
 rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
+  - "Paamaalai heads it: \"Praise to the Holiest in the height / Gerontius Richmond\" (the original hymn, then its tune), metre C.M.."
 sources:
   - Paamaalai e-book, hymn 3 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---

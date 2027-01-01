@@ -9,9 +9,11 @@ books:
 topics:
   - hymns
   - christmas
+tune: Adeste fideles (Irregular)
 notes:
   - Tamil translation of "O Come, All Ye Faithful" (OCS-02575); the translator and the rights of this translation are unknown.
   - Paamaalai 61 prints this translation first, and "பக்தரே, வாரும்" after it as its second wording (வேறு வசனம்).
+  - "Paamaalai heads it: \"O come all ye faithful / Adeste fideles\" (the original hymn, then its tune), metre Irregular."
 sources:
   - mcruncher:2303
 ---

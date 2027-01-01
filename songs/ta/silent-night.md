@@ -9,10 +9,12 @@ books:
 topics:
   - hymns
   - christmas
+tune: Christmas Caral
 youtube:
   - https://www.youtube.com/watch?v=lUs_odpy4FI
 notes:
   - Tamil translation of "Silent Night" (OCS-02582); the translator and the rights of this translation are unknown.
+  - "Paamaalai heads it: \"Silent Night Holy Night / Christmas Caral\" (the original hymn, then its tune)."
 sources:
   - mcruncher:2304
 ---

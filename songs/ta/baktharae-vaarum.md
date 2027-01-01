@@ -9,10 +9,12 @@ books:
 topics:
   - hymns
   - christmas
+tune: Adeste fideles (Irregular)
 rights: public_domain
 notes:
   - "Public domain: an anonymous Tamil translation of \"O Come, All Ye Faithful\" (OCS-02575), marked public domain on hymnary.org."
   - Paamaalai 61 prints this as the second wording (வேறு வசனம்) of "O come, all ye faithful", after "கிறிஸ்தோரே எல்லாரும்".
+  - "Paamaalai heads it: \"O come all ye faithful / Adeste fideles\" (the original hymn, then its tune), metre Irregular."
 sources:
   - https://hymnary.org/text/paktare_varum
 ---

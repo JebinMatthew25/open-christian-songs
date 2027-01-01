@@ -11,6 +11,7 @@ topics:
 rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
+  - "Paamaalai heads it: \"Sp S 23\" (original hymn or tune), metre 5, 6, 7, 5, 5, 8."
 sources:
   - Paamaalai e-book, hymn 21 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---

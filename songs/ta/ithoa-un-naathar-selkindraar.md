@@ -8,9 +8,11 @@ books:
 topics:
   - hymns
   - saints-days
+tune: Gloucester (L.M.)
 rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
+  - "Paamaalai heads it: \"Behold the Master passeth by / Gloucester\" (the original hymn, then its tune), metre L.M.."
 sources:
   - Paamaalai e-book, hymn 158 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---

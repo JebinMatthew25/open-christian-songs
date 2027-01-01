@@ -320,12 +320,13 @@ def add_headings(songs):
         if not m or m.group(1) not in heads or 'Paamaalai heads it' in t: continue
         h = heads[m.group(1)]; parts = h['heading'].split(' / ')
         head, sep, body = t[4:].partition('\n---\n')
-        note = f'Paamaalai heads it: "{h["heading"]}" (the original hymn, then its tune), metre {h["metre"]}.' if len(parts) == 2 \
-            else f'Paamaalai heads it: "{h["heading"]}" (original hymn or tune), metre {h["metre"]}.'
+        note = f'Paamaalai heads it: "{h["heading"]}" (the original hymn, then its tune)' if len(parts) == 2 \
+            else f'Paamaalai heads it: "{h["heading"]}" (original hymn or tune)'
+        note += f', metre {h["metre"]}.' if h['metre'] else '.'
         if not re.search(r'^tune:', head, re.M) and len(parts) == 2:
             lines = head.split('\n')
             at = next((i for i, l in enumerate(lines) if re.match(r'(youtube|rights|copyright|license|ccli|sources|notes):', l)), len(lines))
-            lines[at:at] = [yaml_field('tune', f'{parts[1]} ({h["metre"]})').rstrip('\n')]
+            lines[at:at] = [yaml_field('tune', (f'{parts[1]} ({h["metre"]})' if h['metre'] else parts[1])).rstrip('\n')]
             head = '\n'.join(lines)
         if re.search(r'^notes:\n', head, re.M):
             head = re.sub(r'^(notes:\n(?:  - .*\n)*)', lambda mm: mm.group(1) + yaml_field('x', [note]).split('\n', 1)[1], head + '\n', count=1, flags=re.M).rstrip('\n')

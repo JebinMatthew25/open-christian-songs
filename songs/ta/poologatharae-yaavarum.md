@@ -7,6 +7,9 @@ books:
   - Paamaalai / 9
 topics:
   - praise
+tune: A.M. 166 Old Hundredth (L.M.)
+notes:
+  - "Paamaalai heads it: \"All people that on earth do well / A.M. 166 Old Hundredth\" (the original hymn, then its tune), metre L.M.."
 sources:
   - mcruncher:1435
 ---
