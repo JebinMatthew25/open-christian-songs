@@ -59,7 +59,7 @@ sources:
 நன்மைச் சொரூபனார், ரஞ்சிதனார்,
 ~ Nanmais Soroopanaar, Ranjithanaar,
 தாம், தாம், தன்னரர் வன்னரர்
-~ Thaam, Thaam, Thannarar Vannarar [2]
+~ Thaam, Thaam, Thannarar Vannarar
 தீம், தீம், தீமையகற்றிட
 ~ Theem, Theem, Theemaiyagatrrida
 சங்கிர்த, சங்கிர்த, சங்கிர்த சந்தோ
@@ -111,7 +111,7 @@ sources:
 ஆனந்த கீதங்கள் பாடவே,
 ~ Aanantha Keethanggal Paadavae,
 அல்லைகள், தொல்லைகள் எல்லாம் நீங்கிட
-~ Allaigal,[4] Thollaigal Ellaam Neengkida
+~ Allaigal, Thollaigal Ellaam Neengkida
 அற்புதன் மெய்ப்பரன் தற்பரனார்.
 ~ Arputhan Meypparan Tharparanaar.
 
