@@ -20,6 +20,7 @@ rights: public_domain
 notes:
   - "Writer ச.த. ஞானமணி (C. D. Gnanamani), as printed at the end of the song in Kristhava Keerthanaigal 392 (https://archive.org/details/tamil-christian-ebook-07_202302). Public domain: died 1953 (source: https://tamil.wiki/wiki/சி.டி._ஞானமணி)."
   - Kristhava Keerthanaigal 392 was number 380 in older editions.
+  - Kristhava Keerthanaigal 392 prints "ஆதித்தன் தோன்றிளார் ஜாதிக ளேநீர், - எந்நாளுந்", a misprint; we have "ஆதித்தன் தோன்றினார் ஜாதிக ளேநீர், - எந்நாளுந்".
 sources:
   - Kristhava Keerthanaigal e-book, song 392 (https://archive.org/details/tamil-christian-ebook-07_202302)
 ---
@@ -69,8 +70,8 @@ sources:
 ~ Anggubira Kaasamadainthu
 அந்தச மாதான உந்தரங் கண்டிட
 ~ Anthasa Maathaana Untharang Kandida
-ஆதித்தன் தோன்றிளார் ஜாதிக ளேநீர், - எந்நாளுந்
-~ Aathiththan Thoandrilaar Jaathiga Laeneer, - Ennaalun
+ஆதித்தன் தோன்றினார் ஜாதிக ளேநீர், - எந்நாளுந்
+~ Aathiththan Thoandrinaar Jaathiga Laeneer, - Ennaalun
 
 ### v4
 விந்தைப்பி தாவர்க்கும்-ஏக

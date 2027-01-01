@@ -21,6 +21,7 @@ rights: public_domain
 notes:
   - "Writer ச. யோசேப்பு (Rev. S. Joseph), as printed at the end of the song in Kristhava Keerthanaigal 367 (https://archive.org/details/tamil-christian-ebook-07_202302). Public domain: died 1895 (source: https://www.kurugu.in/2026/08/gnanachandra-johnson-baptism-The-Origin-and-Growth-of-Christian-Tamil-Lyrics-A-Historical-perspective.html)."
   - Kristhava Keerthanaigal 367 was number 328 in older editions.
+  - Kristhava Keerthanaigal 367 prints "நட்ட பயிர்கள் மழை இல்லாமல் பட்டுப்போச்சுதே் மிகக்", a misprint; we have "நட்ட பயிர்கள் மழை இல்லாமல் பட்டுப்போச்சுதே மிகக்".
 sources:
   - Kristhava Keerthanaigal e-book, song 367 (https://archive.org/details/tamil-christian-ebook-07_202302)
 ---
@@ -38,8 +39,8 @@ sources:
 ~ Kaedum Neendathae. - Vaarum
 
 ### v2
-நட்ட பயிர்கள் மழை இல்லாமல் பட்டுப்போச்சுதே் மிகக்
-~ Natta Payirkal Mazhai Illaamal Pattuppoacchuthae் Migak
+நட்ட பயிர்கள் மழை இல்லாமல் பட்டுப்போச்சுதே மிகக்
+~ Natta Payirkal Mazhai Illaamal Pattuppoacchuthae Migak
 கஷ்டம் ஆச்சுதே. - வாரும்
 ~ Kashtam Aacchuthae. - Vaarum
 
