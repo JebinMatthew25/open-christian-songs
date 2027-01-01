@@ -19,36 +19,54 @@ sources:
 
 ### v1
 ஒப்பில்லா – திரு இரா
+~ Oppillaa – Thiru Iraa
 இதில்தான் மா பிதா
+~ Ithilthaan Maa Pithaa
 
 ### o1
 ஏக மைந்தனை லோகத்துக்கு
+~ Aega Mainthanai Loagaththukku
 மீட்பராக அனுப்பினது
+~ Meetparaaga Anuppinathu
 
 ### o2
 அன்பின் அதிசயமாம்
+~ Anbin Athisayamaam
 அன்பின் அதிசயமாம்
+~ Anbin Athisayamaam
 
 ### v2
 ஒப்பில்லா – திரு இரா
+~ Oppillaa – Thiru Iraa
 யாவையும் ஆளும் மா
+~ Yaavaiyum Aalum Maa
 
 ### o3
 தெய்வ மைந்தனார் பாவிகளை
+~ Theyva Mainthanaar Paavigalai
 மீட்டு விண்ணுக்குயர்த்த தம்மை
+~ Meettu Vinnukkuyarththa Thammai
 
 ### o4
 எத்தனை தாழ்த்துகிறார்
+~ Eththanai Thaazhththugiraar
 எத்தனை தாழ்த்துகிறார்
+~ Eththanai Thaazhththugiraar
 
 ### v3
 ஒப்பில்லா – திரு இரா
+~ Oppillaa – Thiru Iraa
 ஜென்மித்தார் மேசியா
+~ Jenmiththaar Maesiyaa
 
 ### o5
 தெய்வ தூதரின் சேனைகளை
+~ Theyva Thootharin Saenaigalai
 நாமும் சேர்ந்து பராபரனை
+~ Naamum Saernthu Paraabaranai
 
 ### o6
 பூரிப்பாய் ஸ்தோத்திரிப்போம்
+~ Poorippaay Sthoaththirippoam
 பூரிப்பாய் ஸ்தோத்திரிப்போம்
+~ Poorippaay Sthoaththirippoam
