@@ -11,6 +11,7 @@ books:
 topics:
   - keerthanaigal
   - worship
+tune: உசேனி, ரூபகதாளம்
 glossary:
   - விள்ளற்கரியதோர் = உரைக்கமுடியாத
   - ஒய்யாரத்துச் = அலங்கார

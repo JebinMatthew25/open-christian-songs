@@ -12,6 +12,7 @@ books:
 topics:
   - keerthanaigal
   - worship
+tune: சங்கராபரணம், ரூபகதாளம்
 rights: public_domain
 notes:
   - "Public domain: N. Samuel Iyer died 1927 (per the church app's list; please verify)."

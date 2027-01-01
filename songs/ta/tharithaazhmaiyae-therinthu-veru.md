@@ -6,7 +6,7 @@ title_rom: Tharithaazhmaiyae Therinthu Veru
 aka:
   - தரி தாழ்மையே
 authors:
-  - Y. Palmer
+  - John Palmer
 books:
   - Kristhava Keerthanaigal / 259
 topics:

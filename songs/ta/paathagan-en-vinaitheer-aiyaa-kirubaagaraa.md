@@ -6,7 +6,7 @@ title_rom: Paathagan En Vinaitheer Aiyaa Kirubaagaraa
 aka:
   - பாதகன் என் வினைதீர்
 authors:
-  - Y. Palmer
+  - John Palmer
 books:
   - Kristhava Keerthanaigal / 154
 topics:

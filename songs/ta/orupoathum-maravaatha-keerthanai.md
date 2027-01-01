@@ -12,6 +12,7 @@ books:
   - Kristhava Keerthanaigal / 341
 topics:
   - lords-day
+tune: புன்னாகவராளி, சாபு தாளம்
 rights: unknown
 notes:
   - "The wording Kristhava Keerthanaigal prints. Full printed text: more than 4 places differ (mostly typing errors in ours) and the book's section layout differs."

@@ -6,7 +6,7 @@ title_rom: Oayvu Naalathai Sthaabith Tharuliya
 aka:
   - ஓய்வுநாளை ஸ்தாபித்த உன்னதா
 authors:
-  - Y. Palmer
+  - John Palmer
 books:
   - Kristhava Keerthanaigal / 342
 topics:

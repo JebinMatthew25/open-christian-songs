@@ -12,6 +12,7 @@ books:
 topics:
   - keerthanaigal
   - praise
+tune: செஞ்சுருட்டி, சாபுதாளம்
 glossary:
   - படியோர் = உலகோர்
   - சேணும் = வானமும்
@@ -23,6 +24,7 @@ notes:
   - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
   - Kristhava Keerthanaigal 15 prints "பணியா யொசிரசே, படியோர் பவமே சுமந்து", a misprint; we have "பணியாயோ சிரசே, படியோர் பவமே சுமந்து".
   - Kristhava Keerthanaigal 15 prints "நெற்றியே நிமிராய், நீதி யுாயநடுத்தீர்ப்பில்", a misprint; we have "நெற்றியே நிமிராய், நீதி யாயநடுத்தீர்ப்பில்".
+  - Kristhava Keerthanaigal 15 heads the words "அங்கமாலை".
 sources:
   - csi-devakottai-church-app:K15
 ---

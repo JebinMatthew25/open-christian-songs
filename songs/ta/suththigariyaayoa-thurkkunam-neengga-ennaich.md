@@ -6,7 +6,7 @@ title_rom: Suththigariyaayoa Thurkkunam Neengga Ennaich
 aka:
   - சுத்திகரியாயோ
 authors:
-  - Y. Palmer
+  - John Palmer
 books:
   - Kristhava Keerthanaigal / 120
 topics:

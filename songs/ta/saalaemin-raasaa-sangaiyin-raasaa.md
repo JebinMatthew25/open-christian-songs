@@ -13,6 +13,7 @@ books:
 topics:
   - keerthanaigal
   - second-coming
+tune: மோகனம், ஆதிதாளம்
 glossary:
   - சங்கையின் = கனத்திற்குரிய
   - நங்கை = குமாரத்தி-பெருமாட்டி

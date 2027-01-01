@@ -6,7 +6,7 @@ title_rom: Saranam Saranam Saranam Enakkun
 aka:
   - எனக்குன் தயை புரியும்
 authors:
-  - Y. Palmer
+  - John Palmer
 books:
   - Kristhava Keerthanaigal / 292
 topics:

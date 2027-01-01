@@ -13,6 +13,7 @@ books:
 topics:
   - keerthanaigal
   - morning
+tune: சங்கராபரணம், ஆதிதாளம்
 glossary:
   - பொன்றிடா = அழியாத
 youtube:
@@ -21,6 +22,7 @@ rights: public_domain
 notes:
   - "Public domain: N. Samuel Iyer died 1927 (death year likely; author matched by name, please verify). Source: https://tamil.wiki/wiki/ஞா._சாமுவேல்"
   - Kristhava Keerthanaigal 330 prints "சென்றதாம் இரவில் தேவரீனென்னைச்", a misprint; we have "சென்றதாம் இரவில் தேவரீரென்னைச்".
+  - Kristhava Keerthanaigal 330 heads the words "கண்ணிகள்".
 sources:
   - mcruncher:2451
 ---

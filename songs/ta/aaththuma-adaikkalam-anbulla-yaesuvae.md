@@ -21,6 +21,7 @@ notes:
   - "Public domain: A. Vedhakkan died 1892 (per the church app's list; please verify)."
   - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
   - Kristhava Keerthanaigal 237 was number 262 in older editions.
+  - Kristhava Keerthanaigal 237 heads the words "கண்ணிகள்".
 sources:
   - csi-devakottai-church-app:K237
 ---

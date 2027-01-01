@@ -12,6 +12,7 @@ books:
 topics:
   - keerthanaigal
   - glory-of-christ
+tune: சங்கராபரணம், ஆதிதாளம்
 glossary:
   - அட்சயன் = நிறைவானவர்
 sources:

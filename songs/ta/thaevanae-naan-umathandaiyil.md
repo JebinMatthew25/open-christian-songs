@@ -11,6 +11,7 @@ books:
   - Kristhava Keerthanaigal / 198
 topics:
   - coming-to-christ
+tune: ஆனந்தபைரவி, ஏகதாளம்
 glossary:
   - கோவே = அரசனே
 notes:

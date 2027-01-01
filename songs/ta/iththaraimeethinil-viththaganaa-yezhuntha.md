@@ -12,6 +12,7 @@ books:
 topics:
   - keerthanaigal
   - glory-of-christ
+tune: சாவேரி, ஆதிதாளம்
 glossary:
   - வித்தகனா = ஞானியாகி
   - தாரணியில் = பூலோகத்தில்

@@ -14,7 +14,6 @@ topics:
   - holy-communion
 tune: தேவகாந்தாரி, ஆதி தாளம்
 glossary:
-  - தாரகமே = தாரகமே
   - தசையுதிர = மாமிசம் இரத்தம்
 rights: public_domain
 notes:

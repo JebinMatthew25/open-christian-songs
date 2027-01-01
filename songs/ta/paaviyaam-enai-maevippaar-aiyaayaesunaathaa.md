@@ -6,7 +6,7 @@ title_rom: Paaviyaam Enai Maevippaar Aiyaayaesunaathaa
 aka:
   - பாவியாம் எனை மேவிப்பார்
 authors:
-  - Y. Palmer
+  - John Palmer
 books:
   - Kristhava Keerthanaigal / 161
 topics:
@@ -21,6 +21,7 @@ notes:
   - "Public domain: Y. Palmer died 1883 (per the church app's list; please verify)."
   - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
   - Kristhava Keerthanaigal 161 was number 179 in older editions.
+  - Kristhava Keerthanaigal 161 heads the words "கண்ணிகள்".
 sources:
   - csi-devakottai-church-app:K161
 ---

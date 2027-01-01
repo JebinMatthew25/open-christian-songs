@@ -12,6 +12,7 @@ books:
 topics:
   - keerthanaigal
   - coming-to-christ
+tune: தேசிகதோடி, சாபு தாளம்
 glossary:
   - குய்யும் = பிழைக்கும்
 rights: public_domain

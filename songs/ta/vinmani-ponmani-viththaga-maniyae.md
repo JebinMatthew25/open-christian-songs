@@ -12,6 +12,7 @@ books:
 topics:
   - keerthanaigal
   - glory-of-christ
+tune: சுருட்டி, சாபு தாளம்
 glossary:
   - வித்தக = ஞான
   - விட்புலம் = வானம்

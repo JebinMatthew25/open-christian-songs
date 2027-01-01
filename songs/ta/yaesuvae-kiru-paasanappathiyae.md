@@ -6,7 +6,7 @@ title_rom: Yaesuvae Kiru Paasanappathiyae
 aka:
   - இழிஞன் எனை மீட்டருள்
 authors:
-  - Y. Palmer
+  - John Palmer
 books:
   - Kristhava Keerthanaigal / 181
 topics:

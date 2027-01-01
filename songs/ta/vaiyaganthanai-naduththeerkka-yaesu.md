@@ -12,6 +12,7 @@ books:
 topics:
   - keerthanaigal
   - second-coming
+tune: காபி, ஆதி தாளம்
 glossary:
   - மாகிதலம் = பூதலம்
   - பானு = சூரியன்

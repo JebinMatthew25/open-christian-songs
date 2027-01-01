@@ -12,6 +12,7 @@ books:
 topics:
   - keerthanaigal
   - salvation
+tune: நவரோஜ், சாபு தாளம்
 glossary:
   - வினைவிடம் = விஷம்
   - நவையினேன் = குற்றமுள்ளேன்

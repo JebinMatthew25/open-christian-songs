@@ -6,7 +6,7 @@ title_rom: Bethalayil Piranthavarai
 aka:
   - பெத்தலையில் பிறந்தவரைப் போற்றித் துதி
 authors:
-  - Y. Palmer
+  - John Palmer
 books:
   - TAC Song Book / 143
   - Geethangalum Keerthanaigalum / 106
@@ -14,6 +14,7 @@ books:
 topics:
   - keerthanaigal
   - christmas
+tune: சரசாங்கி, திஸ்ர ஏகதாளம்
 glossary:
   - ஆக்களுட = பசுக்களுடைய
 youtube:

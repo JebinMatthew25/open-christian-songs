@@ -13,6 +13,7 @@ books:
 topics:
   - keerthanaigal
   - praise
+tune: பியாகு, சாபுதாளம்
 glossary:
   - மாமேரு = கன்மலை
   - வேலையில் = செங்கடல்

@@ -10,6 +10,7 @@ books:
 topics:
   - keerthanaigal
   - passion-week
+tune: முகாரி, ஆதிதாளம்
 glossary:
   - கோட்டிகள் = துன்பங்கள்
   - புங்க = சிறந்த

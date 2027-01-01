@@ -4,12 +4,13 @@ id: OCS-02592
 title: சுய அதிகாரா, சுந்தரக் குமாரா!
 title_rom: Suya Athigaaraa Suntharak Kumaaraa
 authors:
-  - Y. Palmer
+  - John Palmer
 books:
   - Kristhava Keerthanaigal / 16
 topics:
   - keerthanaigal
   - praise
+tune: கமாஸ், ஆதிதாளம்
 rights: public_domain
 notes:
   - "Public domain: Y. Palmer died 1883 (per the church app's list; please verify)."

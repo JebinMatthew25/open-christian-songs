@@ -12,6 +12,7 @@ books:
 topics:
   - keerthanaigal
   - praise
+tune: சாமா, ஆதிதாளம்
 rights: public_domain
 notes:
   - "Public domain: G. S. Vedhanayagam died 1932 (per the church app's list; please verify)."

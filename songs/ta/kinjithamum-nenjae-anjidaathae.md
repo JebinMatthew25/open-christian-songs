@@ -6,7 +6,7 @@ title_rom: Kinjithamum Nenjae Anjidaathae
 aka:
   - விசுவாசக் கேடகத்தைப் பிடி
 authors:
-  - Y. Palmer
+  - John Palmer
 books:
   - Kristhava Keerthanaigal / 229
 topics:

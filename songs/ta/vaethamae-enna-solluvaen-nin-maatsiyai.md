@@ -12,6 +12,7 @@ books:
 topics:
   - keerthanaigal
   - prayer
+tune: கமாஸ், ஆதி தாளம்
 glossary:
   - மானைகள் = யானைகள்
   - அபரஞ்சியிலும் = புடமிட்ட பொன்னிலும்

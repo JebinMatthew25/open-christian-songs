@@ -14,6 +14,7 @@ topics:
   - keerthanaigal
   - praise
   - coming-to-christ
+tune: பைரவி, ரூபக தாளம்
 glossary:
   - சுந்தர = அழகு
   - துங்க = தூய

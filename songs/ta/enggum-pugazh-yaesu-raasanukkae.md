@@ -11,6 +11,7 @@ books:
 topics:
   - keerthanaigal
   - youth
+tune: கரகரப்ரியை, ஆதி தாளம்
 notes:
   - Writer ல. பொன்னுசுவாமி (L. Ponnusaami), as printed at the end of the song in Kristhava Keerthanaigal 397 (https://archive.org/details/tamil-christian-ebook-07_202302). Death year not known.
 youtube:

@@ -12,6 +12,7 @@ books:
 topics:
   - keerthanaigal
   - invitation
+tune: மோகனம், ஆதி தாளம்
 rights: public_domain
 notes:
   - "Public domain: V. Maasilaamani died 1932 (per the church app's list; please verify)."

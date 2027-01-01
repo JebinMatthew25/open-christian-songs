@@ -10,6 +10,7 @@ books:
 topics:
   - keerthanaigal
   - consecration
+tune: தேவகாந்தாரி, ரூபக தாளம்
 glossary:
   - அஷ்டதிக்கும் = எட்டுத் திசைகள்
 rights: public_domain

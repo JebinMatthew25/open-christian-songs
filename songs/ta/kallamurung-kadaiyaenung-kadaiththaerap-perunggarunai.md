@@ -12,6 +12,7 @@ books:
 topics:
   - keerthanaigal
   - coming-to-christ
+tune: ஆரபி, ஆதி தாளம்
 glossary:
   - விமலலோ சனநிதியை = பரிசுத்த கண்ணின் செல்வப் பெருக்கை
   - உலவாத = ஒழியாத

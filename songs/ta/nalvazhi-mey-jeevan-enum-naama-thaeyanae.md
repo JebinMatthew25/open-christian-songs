@@ -6,7 +6,7 @@ title_rom: Nalvazhi Mey Jeevan Enum Naama Thaeyanae
 aka:
   - நல்வழி, மெய், ஜீவன்
 authors:
-  - Y. Palmer
+  - John Palmer
 books:
   - Kristhava Keerthanaigal / 204
 topics:

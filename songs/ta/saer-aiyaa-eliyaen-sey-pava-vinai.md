@@ -6,7 +6,7 @@ title_rom: Saer Aiyaa Eliyaen Sey Pava Vinai
 aka:
   - சேர் ஐயா
 authors:
-  - Y. Palmer
+  - John Palmer
 books:
   - Kristhava Keerthanaigal / 168
 topics:

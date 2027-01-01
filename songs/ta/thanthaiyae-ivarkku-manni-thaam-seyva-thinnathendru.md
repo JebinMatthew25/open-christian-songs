@@ -12,6 +12,7 @@ books:
 topics:
   - keerthanaigal
   - good-friday
+tune: நீலாம்புரி, ஏக தாளம்
 glossary:
   - குவலயத் = பூலோகம்
   - இடர்கொடு = துன்பம்கொண்டு
@@ -21,6 +22,7 @@ rights: public_domain
 notes:
   - "Public domain: G. S. Vedhanayagam died 1932 (per the church app's list; please verify)."
   - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
+  - Kristhava Keerthanaigal 324 heads the words "தேவாரம்".
 sources:
   - csi-devakottai-church-app:K324
 ---

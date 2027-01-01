@@ -12,6 +12,7 @@ books:
 topics:
   - keerthanaigal
   - engagement
+tune: மோகனம், ரூபகதாளம்
 glossary:
   - திருத்தாளரண் = திருப்பாதமாகிய கோட்டை
   - அங்கனை = மகன்

@@ -12,6 +12,7 @@ books:
 topics:
   - keerthanaigal
   - morning
+tune: நவரோஜ், ஏகதாளம்
 glossary:
   - விக்கினம் = இடையூறு
 rights: public_domain

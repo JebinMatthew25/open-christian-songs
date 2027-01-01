@@ -6,7 +6,7 @@ title_rom: Iraivan Neeyae Eliyanuk Kirangguvaayae
 aka:
   - எளியனுக்கிரங்குவாயே
 authors:
-  - Y. Palmer
+  - John Palmer
 books:
   - Kristhava Keerthanaigal / 175
 topics:

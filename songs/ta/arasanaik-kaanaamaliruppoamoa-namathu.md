@@ -12,6 +12,7 @@ books:
 topics:
   - keerthanaigal
   - christmas
+tune: மாஞ்சி, ஆதிதாளம்
 glossary:
   - கதிக்குமென்றே = மிகுதல்
   - தாரகை = நட்சத்திரம்

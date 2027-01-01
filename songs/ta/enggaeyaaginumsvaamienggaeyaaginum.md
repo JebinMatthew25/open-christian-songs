@@ -12,6 +12,7 @@ books:
 topics:
   - keerthanaigal
   - invitation
+tune: தோடி, ரூபக தாளம்
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."

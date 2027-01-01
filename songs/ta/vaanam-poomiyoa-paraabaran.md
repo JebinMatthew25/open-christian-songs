@@ -12,7 +12,7 @@ books:
 topics:
   - keerthanaigal
   - incarnation
-tune: செஞ்சுருட்டி திஸ்ர, ஏக தாளம்
+tune: செஞ்சுருட்டி, திஸ்ர ஏகதாளம்
 glossary:
   - பூபதி = அரசன்
   - சூட்சி = ஞானம்-உபாயம்

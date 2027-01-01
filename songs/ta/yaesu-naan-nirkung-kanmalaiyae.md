@@ -10,6 +10,7 @@ books:
 topics:
   - keerthanaigal
   - coming-to-christ
+tune: நாதநாமக்ரியை, சாபு தாளம்
 glossary:
   - உரமாகக் = பலமாக
   - உலையாத = அழியாத

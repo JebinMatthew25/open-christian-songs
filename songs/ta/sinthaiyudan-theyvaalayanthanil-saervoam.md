@@ -12,6 +12,7 @@ books:
 topics:
   - keerthanaigal
   - worship
+tune: சஹானா, ஆதிதாளம்
 glossary:
   - திருத்தாள் = திருப்பாதங்கள்
   - செற்றலர் = பகைவர்

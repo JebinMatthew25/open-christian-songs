@@ -11,6 +11,7 @@ books:
 topics:
   - keerthanaigal
   - easter
+tune: பியாகு, ஆதிதாளம்
 glossary:
   - தழுந்து = அமிழ்ந்து
   - சுருதி = வேதம்

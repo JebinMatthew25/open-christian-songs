@@ -12,6 +12,7 @@ books:
 topics:
   - keerthanaigal
   - missions
+tune: மோகனம், சாபுதாளம்
 glossary:
   - வேதனத்தின் = சம்பளத்தின்
   - கானகம் = காடு

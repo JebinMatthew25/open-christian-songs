@@ -13,6 +13,7 @@ books:
 topics:
   - keerthanaigal
   - praise
+tune: பூரிகல்யாணி, ஆதிதாளம்
 glossary:
   - நாருறுந் = அன்புறும்
   - எந்தவிர் = வறுமைத்துயர்

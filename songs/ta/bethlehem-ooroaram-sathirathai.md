@@ -11,6 +11,7 @@ books:
 topics:
   - keerthanaigal
   - christmas
+tune: சங்கராபரணம், ஏகதாளம்
 glossary:
   - துத்தியங்கள் = துதி
   - மோடி = சிறப்பு

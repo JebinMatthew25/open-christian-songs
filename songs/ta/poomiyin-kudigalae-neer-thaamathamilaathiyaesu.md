@@ -12,9 +12,9 @@ books:
 topics:
   - keerthanaigal
   - gospel
+tune: சங்கராபரணம், ஆதி தாளம்
 glossary:
   - ஓமனாதி = ஆதி ஒலி (திருவார்த்தை)
-  - உத்தபரன் = எக்காளம்
   - காளம் = எக்காளம்
 rights: public_domain
 notes:

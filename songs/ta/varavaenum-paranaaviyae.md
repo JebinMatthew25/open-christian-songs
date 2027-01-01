@@ -10,6 +10,7 @@ books:
 topics:
   - keerthanaigal
   - holy-spirit
+tune: கரஹரப்பிரியை, ஆதி தாளம்
 rights: public_domain
 notes:
   - "Public domain: V. Santhiyagu died 1929 (per the church app's list; please verify)."

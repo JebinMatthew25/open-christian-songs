@@ -6,7 +6,7 @@ title_rom: Oagoa Paavaththinaivit Doadaayoa
 aka:
   - பாவத்தினை விட்டோடாயோ?
 authors:
-  - Y. Palmer
+  - John Palmer
 books:
   - Kristhava Keerthanaigal / 149
 topics:

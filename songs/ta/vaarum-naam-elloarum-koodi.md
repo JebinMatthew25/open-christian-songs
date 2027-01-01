@@ -6,7 +6,7 @@ title_rom: Vaarum Naam Elloarum Koodi
 aka:
   - நாம் கூடி மகிழ் கொண்டாடுவோம்
 authors:
-  - Y. Palmer
+  - John Palmer
 books:
   - Geethangalum Keerthanaigalum / 215
   - Kristhava Keerthanaigal / 293

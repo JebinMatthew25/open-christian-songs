@@ -15,6 +15,7 @@ topics:
   - praise
 youtube:
   - _https://www.youtube.com/watch?v=-cCFwlaJ9ec
+tune: சங்கராபரணம், ஆதிதாளம்
 rights: public_domain
 notes:
   - "Public domain: N. Samuel Iyer died 1927 (death year likely; author matched by name, please verify). Source: https://tamil.wiki/wiki/ஞா._சாமுவேல்"

@@ -12,6 +12,7 @@ books:
 topics:
   - keerthanaigal
   - coming-to-christ
+tune: உசேனி, ரூபக தாளம்
 glossary:
   - அம்பரா = வானுலகோனே
   - ஆழி = கடல்

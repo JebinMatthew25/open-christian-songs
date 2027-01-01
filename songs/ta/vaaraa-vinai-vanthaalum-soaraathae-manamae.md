@@ -6,7 +6,7 @@ title_rom: Vaaraa Vinai Vanthaalum Soaraathae Manamae
 aka:
   - வல்ல கிறிஸ்துனக்கு நல்ல தாரகமே
 authors:
-  - Y. Palmer
+  - John Palmer
 books:
   - Kristhava Keerthanaigal / 235
 topics:

@@ -6,7 +6,7 @@ title_rom: Aaridaththil Aeguvoam Em Aandavanae
 aka:
   - ஆரிடத்தினில் ஏகுவோம்?
 authors:
-  - Y. Palmer
+  - John Palmer
 books:
   - Kristhava Keerthanaigal / 189
 topics:

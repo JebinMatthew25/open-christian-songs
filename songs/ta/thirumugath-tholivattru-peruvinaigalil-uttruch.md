@@ -6,7 +6,7 @@ title_rom: Thirumugath Tholivattru Peruvinaigalil Uttruch
 aka:
   - சீர்கெட்ட பாவி ஆனேன்
 authors:
-  - Y. Palmer
+  - John Palmer
 books:
   - Kristhava Keerthanaigal / 164
 topics:

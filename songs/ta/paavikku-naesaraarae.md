@@ -12,6 +12,7 @@ books:
 topics:
   - keerthanaigal
   - glory-of-christ
+tune: ஹரிகாம்போதி, ஏக தாளம்
 glossary:
   - பொரிந்த = மங்கின
 rights: public_domain

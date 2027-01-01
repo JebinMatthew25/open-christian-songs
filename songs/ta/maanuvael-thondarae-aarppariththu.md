@@ -12,6 +12,7 @@ books:
 topics:
   - keerthanaigal
   - gospel
+tune: உசேனி, ரூபகதாளம்
 glossary:
   - நானிலமெங்கும் = பூமியெங்கும்
 rights: public_domain

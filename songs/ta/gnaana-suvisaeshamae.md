@@ -4,7 +4,7 @@ id: OCS-02725
 title: ஞான சுவிசேஷமே
 title_rom: Gnaana Suvisaeshamae
 authors:
-  - Y. Palmer
+  - John Palmer
 books:
   - Kristhava Keerthanaigal / 247
 topics:

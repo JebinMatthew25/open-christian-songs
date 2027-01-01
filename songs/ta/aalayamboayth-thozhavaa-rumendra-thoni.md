@@ -12,6 +12,7 @@ books:
 topics:
   - keerthanaigal
   - worship
+tune: ஆனந்தபைரவி, ஆதிதாளம்
 glossary:
   - சாலவும் = மிகவும்
   - ஆன்றோருரை = ஞானிகள் உரைத்த வழி

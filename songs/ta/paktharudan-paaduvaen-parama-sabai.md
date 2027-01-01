@@ -13,6 +13,7 @@ books:
 topics:
   - keerthanaigal
   - all-saints
+tune: கேதாரகௌளம், சாபுதாளம்
 glossary:
   - தமியன் = தனித்தவன்
 youtube:

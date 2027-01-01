@@ -12,6 +12,7 @@ books:
 topics:
   - keerthanaigal
   - glory-of-christ
+tune: பியாகு, ஆதிதாளம்
 glossary:
   - புவன = உலகம்
   - சித்தன் = வல்லவர்

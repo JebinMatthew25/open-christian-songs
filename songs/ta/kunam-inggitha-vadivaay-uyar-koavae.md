@@ -6,7 +6,7 @@ title_rom: Kunam Inggitha Vadivaay Uyar Koavae
 aka:
   - மணம் இங்கதிவளமாய் உற வருவீர்
 authors:
-  - Y. Palmer
+  - John Palmer
 books:
   - Kristhava Keerthanaigal / 346
 topics:

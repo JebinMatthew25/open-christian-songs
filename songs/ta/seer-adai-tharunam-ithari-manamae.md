@@ -6,7 +6,7 @@ title_rom: Seer Adai Tharunam Ithari Manamae
 aka:
   - சீரடை தருணம் இதறி
 authors:
-  - Y. Palmer
+  - John Palmer
 books:
   - Kristhava Keerthanaigal / 147
 topics:

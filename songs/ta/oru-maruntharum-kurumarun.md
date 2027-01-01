@@ -6,7 +6,7 @@ title_rom: Oru Maruntharum Kurumarun
 aka:
   - அரும் குருமருந்தே
 authors:
-  - Y. Palmer
+  - John Palmer
 books:
   - Kristhava Keerthanaigal / 126
 topics:

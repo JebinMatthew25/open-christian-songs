@@ -12,6 +12,7 @@ books:
 topics:
   - keerthanaigal
   - consecration
+tune: கேதாரகௌளம், கண்டசாபு தாளம்
 glossary:
   - நிரந்து = நிறைந்து
   - உனதசுனையாய்ச் = உயர்ந்த மலையூற்றாய்
@@ -19,6 +20,7 @@ rights: public_domain
 notes:
   - "Public domain: V. Santhiyagu died 1929 (per the church app's list; please verify)."
   - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
+  - Kristhava Keerthanaigal 224 heads the words "திருப்புகழ்".
 sources:
   - csi-devakottai-church-app:K224
 ---

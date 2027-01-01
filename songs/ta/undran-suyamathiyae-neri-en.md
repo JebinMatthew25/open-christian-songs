@@ -6,7 +6,7 @@ title_rom: Undran Suyamathiyae Neri En
 aka:
   - சுயமதியே நெறியென்று சாயாதே
 authors:
-  - Y. Palmer
+  - John Palmer
 books:
   - Kristhava Keerthanaigal / 141
 topics:

@@ -6,7 +6,7 @@ title_rom: Nenjamae Thallaadi Nonthu
 aka:
   - கிறிஸ்தேசுவே உனக்கு நேச துணையே
 authors:
-  - Y. Palmer
+  - John Palmer
 books:
   - Kristhava Keerthanaigal / 236
 topics:

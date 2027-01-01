@@ -4,7 +4,7 @@ id: OCS-02679
 title: தருணம் இதில் அருள் செய்
 title_rom: Tharunam Ithil Arul Sey
 authors:
-  - Y. Palmer
+  - John Palmer
 books:
   - Kristhava Keerthanaigal / 172
 topics:

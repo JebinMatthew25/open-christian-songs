@@ -12,6 +12,7 @@ books:
 topics:
   - keerthanaigal
   - coming-to-christ
+tune: சங்கராபரணம், ஆதி தாளம்
 glossary:
   - கிளத்தினும் = கூறினும்
 rights: public_domain

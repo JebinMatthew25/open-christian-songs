@@ -13,6 +13,7 @@ books:
 topics:
   - keerthanaigal
   - worship
+tune: பிலஹரி, ஆதிதாளம்
 glossary:
   - திருவிலம் = திருவில்லம் (ஆலயம்)
   - அளவற = அளவில்லா

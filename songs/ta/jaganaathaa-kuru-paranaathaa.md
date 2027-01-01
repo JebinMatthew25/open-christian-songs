@@ -10,6 +10,7 @@ books:
 topics:
   - keerthanaigal
   - life-of-jesus
+tune: சங்கராபரணம், ஆதிதாளம்
 glossary:
   - திகழுறுந் = பிரகாசமுள்ள
   - தாதா = தந்தை

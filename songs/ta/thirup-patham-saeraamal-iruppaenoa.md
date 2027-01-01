@@ -10,6 +10,7 @@ books:
 topics:
   - keerthanaigal
   - salvation
+tune: செஞ்சுருட்டி, ஆதி தாளம்
 glossary:
   - மலையா = வருந்தாது
 rights: public_domain

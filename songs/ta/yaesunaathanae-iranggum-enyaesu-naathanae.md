@@ -12,6 +12,7 @@ books:
 topics:
   - keerthanaigal
   - repentance
+tune: உசேனி, ரூபகதாளம்
 glossary:
   - பிரலாபம் = குறைகூறி புலம்புதல்
 rights: public_domain

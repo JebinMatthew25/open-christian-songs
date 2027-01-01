@@ -11,6 +11,7 @@ books:
 topics:
   - keerthanaigal
   - anniversary
+tune: பியாகு, சாபு தாளம்
 notes:
   - "Writer அருள்திரு. சா. பரமானந்தம் (S. Paramaanandham), as printed at the end of the song in Kristhava Keerthanaigal 360 (https://archive.org/details/tamil-christian-ebook-07_202302). Public domain: died 1960 (source: research)."
 rights: public_domain

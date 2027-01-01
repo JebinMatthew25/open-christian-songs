@@ -11,6 +11,7 @@ books:
 topics:
   - keerthanaigal
   - incarnation
+tune: திஸ்ர ஏகதாளம்
 glossary:
   - சிங்கினர் = நிலைகுலைந்தோர்
   - மாட்சியும் = மகிமை

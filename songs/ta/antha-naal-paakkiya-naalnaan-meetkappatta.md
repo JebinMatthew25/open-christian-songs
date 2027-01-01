@@ -12,6 +12,7 @@ books:
 topics:
   - keerthanaigal
   - invitation
+tune: வசந்தபைரவி, திரிபுடதாளம்
 rights: public_domain
 notes:
   - "Public domain: V. Santhiyagu died 1929 (per the church app's list; please verify)."

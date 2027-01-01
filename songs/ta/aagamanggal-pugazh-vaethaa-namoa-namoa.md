@@ -12,6 +12,7 @@ books:
 topics:
   - keerthanaigal
   - praise
+tune: சங்கராபரணம், ஆதிதாளம்
 glossary:
   - வாகு = அழகு-ஒளி
   - விலாசா = மாகமண்டல விலாசா= விண்ணெங்கும் வியாபித்திருக்கின்றவனே
@@ -23,6 +24,7 @@ rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."
   - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
+  - Kristhava Keerthanaigal 3 heads the words "திருப்புகழ்".
 sources:
   - csi-devakottai-church-app:K3
 ---

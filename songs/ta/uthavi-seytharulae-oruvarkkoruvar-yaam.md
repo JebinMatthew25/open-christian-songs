@@ -12,6 +12,7 @@ books:
 topics:
   - keerthanaigal
   - christian-living
+tune: காம்போதி, சாபுதாளம்
 rights: public_domain
 notes:
   - "Public domain: V. Maasilaamani died 1932 (per the church app's list; please verify)."

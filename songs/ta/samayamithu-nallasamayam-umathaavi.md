@@ -12,6 +12,7 @@ books:
 topics:
   - keerthanaigal
   - holy-spirit
+tune: மோகனம், ஆதி தாளம்
 glossary:
   - தவனம் = ஆசை
 rights: public_domain

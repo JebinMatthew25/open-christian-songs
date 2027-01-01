@@ -10,12 +10,14 @@ books:
   - Kristhava Keerthanaigal / 8
 topics:
   - praise
+tune: குந்தளவராளி, ஆதிதாளம்
 glossary:
   - செய்ய = சிவந்த
   - சோர = தீய
   - புந்தி = புத்தி
 notes:
   - Writer சவரியான் ஏசுதாசன் (Savariyaan Aesuthaasan), as printed at the end of the song in Kristhava Keerthanaigal 8 (https://archive.org/details/tamil-christian-ebook-07_202302). Death year not known.
+  - Kristhava Keerthanaigal 8 heads the words "கண்ணிகள்".
 youtube:
   - https://www.youtube.com/watch?v=UjKej7LghGM
 rights: unknown

@@ -12,6 +12,7 @@ books:
 topics:
   - keerthanaigal
   - worship
+tune: ஆனந்தபைரவி, ஆதிதாளம்
 glossary:
   - கனகார் = பொன் நிறைந்த
 rights: public_domain

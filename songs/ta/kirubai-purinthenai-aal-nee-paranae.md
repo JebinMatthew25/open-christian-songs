@@ -12,6 +12,7 @@ books:
 topics:
   - keerthanaigal
   - repentance
+tune: சதுருலகாம்போதி, ஆதி தாளம்
 glossary:
   - நிண்ணயமாய் = திட்டமாய்
   - கடி = பேய்

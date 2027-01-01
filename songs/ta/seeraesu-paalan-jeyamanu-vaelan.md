@@ -10,6 +10,7 @@ books:
 topics:
   - keerthanaigal
   - incarnation
+tune: ஹம்சத்வனி, ஆதிதாளம்
 glossary:
   - வண்ணம் = இசைப்பாடல்
   - குவலயத்தை = பூலோகத்தை

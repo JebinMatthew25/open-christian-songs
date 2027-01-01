@@ -12,6 +12,7 @@ books:
 topics:
   - keerthanaigal
   - coming-to-christ
+tune: கமாஸ், ஆதி தாளம்
 glossary:
   - அத்தனே = இறைவன்
   - சாட்டு = சமர்ப்பி

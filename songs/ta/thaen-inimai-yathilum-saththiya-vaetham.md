@@ -6,7 +6,7 @@ title_rom: Thaen Inimai Yathilum Saththiya Vaetham
 aka:
   - சத்திய வேதம் திவ்யமான மதுரம்
 authors:
-  - Y. Palmer
+  - John Palmer
 books:
   - Kristhava Keerthanaigal / 244
 topics:

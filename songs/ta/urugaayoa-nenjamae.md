@@ -9,6 +9,7 @@ books:
   - Kristhava Keerthanaigal / 59
 topics:
   - passion-week
+tune: சலநாட்டை, திரிபுடை தாளம்
 notes:
   - Writer சத்தியவாசகம் பண்டிதர் (Sathiyavaasagam Pandithar), as printed at the end of the song in Kristhava Keerthanaigal 59 (https://archive.org/details/tamil-christian-ebook-07_202302). Death year not known.
 rights: unknown

@@ -10,7 +10,7 @@ books:
 topics:
   - keerthanaigal
   - death
-tune: துஜாவந்தி ஆதி தாம்
+tune: துஜாவந்தி, ஆதி தாளம்
 glossary:
   - உம்பர் = வானோர்
 rights: public_domain

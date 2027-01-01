@@ -6,7 +6,7 @@ title_rom: Theeyan Aayinaen Aiyaa Eliyaen Uttra
 aka:
   - தீயன் ஆயினேன்
 authors:
-  - Y. Palmer
+  - John Palmer
 books:
   - Kristhava Keerthanaigal / 158
 topics:

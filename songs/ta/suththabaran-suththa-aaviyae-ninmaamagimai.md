@@ -12,6 +12,7 @@ books:
 topics:
   - keerthanaigal
   - holy-spirit
+tune: ஆனந்தபைரவி, ரூபக தாளம்
 glossary:
   - பொற்புற = மாட்சியுள்ள ஐக்யம்
 rights: public_domain

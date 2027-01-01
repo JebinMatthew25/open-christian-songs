@@ -6,7 +6,7 @@ title_rom: Manggalam Jeyamanggalam Magaththuvarku
 aka:
   - மங்கள ஜெய மங்களம்
 authors:
-  - Y. Palmer
+  - John Palmer
 books:
   - Kristhava Keerthanaigal / 379
 topics:

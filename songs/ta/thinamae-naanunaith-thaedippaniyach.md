@@ -12,6 +12,7 @@ books:
 topics:
   - keerthanaigal
   - coming-to-christ
+tune: சுத்தபங்களா, ஆதி தாளம்
 glossary:
   - மருகினேன் = வந்தேன்
 rights: public_domain
