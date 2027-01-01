@@ -8,10 +8,11 @@ books:
 topics:
   - hymns
   - confirmation
+tune: Hesperus. Abends (L.M.)
 rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
-  - "Paamaalai heads it: \"Just as I am Thine own to be          Hesperus. Abends\" (original hymn or tune), metre L.M.."
+  - "Paamaalai heads it: \"Just as I am Thine own to be / Hesperus. Abends\" (the original hymn, then its tune), metre L.M.."
 sources:
   - Paamaalai e-book, hymn 182 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---

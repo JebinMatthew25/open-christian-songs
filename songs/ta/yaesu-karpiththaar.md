@@ -8,10 +8,11 @@ books:
 topics:
   - hymns
   - children
+tune: SS 1138 (5, 5, 6, 5, 6, 5, 6, 5)
 rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
-  - "Paamaalai heads it: \"Jesus bids us shine\" (original hymn or tune), metre 5, 5, 6, 5, 6, 5, 6, 5."
+  - "Paamaalai heads it: \"Jesus bids us shine / SS 1138\" (the original hymn, then its tune), metre 5, 5, 6, 5, 6, 5, 6, 5."
 sources:
   - Paamaalai e-book, hymn 239 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---

@@ -8,10 +8,11 @@ books:
 topics:
   - hymns
   - praise
+tune: Frankfort (8, 8, 7, 8, 8, 7, 4, 12, 8)
 rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
-  - "Paamaalai heads it: \"Glorin in Excelsis Do                          Frankfort\" (original hymn or tune), metre 8, 8, 7, 8, 8, 7, 4, 12, 8."
+  - "Paamaalai heads it: \"Glorin in Excelsis Do / Frankfort\" (the original hymn, then its tune), metre 8, 8, 7, 8, 8, 7, 4, 12, 8."
 sources:
   - Paamaalai e-book, hymn 4 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---

@@ -8,10 +8,11 @@ books:
 topics:
   - hymns
   - pentecost
+tune: SS 187 (C.M.)
 rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
-  - "Paamaalai heads it: \"Spirit Divine attend our prayers\" (original hymn or tune), metre C.M.."
+  - "Paamaalai heads it: \"Spirit Divine attend our prayers / SS 187\" (the original hymn, then its tune), metre C.M.."
 sources:
   - Paamaalai e-book, hymn 139 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---

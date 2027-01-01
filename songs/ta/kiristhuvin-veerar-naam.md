@@ -8,10 +8,11 @@ books:
 topics:
   - hymns
   - youth
+tune: SS 684 (D.S.M. with refrain)
 rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
-  - "Paamaalai heads it: \"We're soldiers of the King\" (original hymn or tune), metre D.S.M. with refrain."
+  - "Paamaalai heads it: \"We're soldiers of the King / SS 684\" (the original hymn, then its tune), metre D.S.M. with refrain."
 sources:
   - Paamaalai e-book, hymn 248 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---

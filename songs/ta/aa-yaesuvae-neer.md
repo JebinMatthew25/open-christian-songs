@@ -8,10 +8,11 @@ books:
 topics:
   - hymns
   - faith
+tune: MH 200 (5, 5, 12 D.)
 rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
-  - "Paamaalai heads it: \"O Jesus my hope\" (original hymn or tune), metre 5, 5, 12 D.."
+  - "Paamaalai heads it: \"O Jesus my hope / MH 200\" (the original hymn, then its tune), metre 5, 5, 12 D.."
 sources:
   - Paamaalai e-book, hymn 330 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---

@@ -8,10 +8,11 @@ books:
 topics:
   - hymns
   - passion-week
+tune: Sp S 12 (4, 4, 7 D.)
 rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
-  - "Paamaalai heads it: \"Jesus Wunden\" (original hymn or tune), metre 4, 4, 7 D.."
+  - "Paamaalai heads it: \"Jesus Wunden / Sp S 12\" (the original hymn, then its tune), metre 4, 4, 7 D.."
 sources:
   - Paamaalai e-book, hymn 100 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---

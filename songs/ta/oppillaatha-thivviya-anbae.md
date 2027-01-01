@@ -8,10 +8,11 @@ books:
 topics:
   - hymns
   - love
+tune: SS 242 (8, 7, 8, 7 D.)
 rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
-  - "Paamaalai heads it: \"Love Divine all loves excelling\" (original hymn or tune), metre 8, 7, 8, 7 D.."
+  - "Paamaalai heads it: \"Love Divine all loves excelling / SS 242\" (the original hymn, then its tune), metre 8, 7, 8, 7 D.."
 sources:
   - Paamaalai e-book, hymn 361 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---

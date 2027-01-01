@@ -8,10 +8,11 @@ books:
 topics:
   - hymns
   - holiness
+tune: SS 587 (C.M.)
 rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
-  - "Paamaalai heads it: \"Search me O God my\" (original hymn or tune), metre C.M.."
+  - "Paamaalai heads it: \"Search me O God my / SS 587\" (the original hymn, then its tune), metre C.M.."
 sources:
   - Paamaalai e-book, hymn 298 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---

@@ -8,10 +8,11 @@ books:
 topics:
   - hymns
   - missions
+tune: SS 372 (8, 7, 8, 7 with refrain)
 rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
-  - "Paamaalai heads it: \"There is a gate that stands ajar\" (original hymn or tune), metre 8, 7, 8, 7 with refrain."
+  - "Paamaalai heads it: \"There is a gate that stands ajar / SS 372\" (the original hymn, then its tune), metre 8, 7, 8, 7 with refrain."
 sources:
   - Paamaalai e-book, hymn 203 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---

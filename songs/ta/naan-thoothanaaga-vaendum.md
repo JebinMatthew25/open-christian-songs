@@ -8,10 +8,11 @@ books:
 topics:
   - hymns
   - children
+tune: Ellacombe (7, 6, 7, 6 D.)
 rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
-  - "Paamaalai heads it: \"Home Sweet Home.              Ellacombe\" (original hymn or tune), metre 7, 6, 7, 6 D.."
+  - "Paamaalai heads it: \"Home Sweet Home. / Ellacombe\" (the original hymn, then its tune), metre 7, 6, 7, 6 D.."
 sources:
   - Paamaalai e-book, hymn 242 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---

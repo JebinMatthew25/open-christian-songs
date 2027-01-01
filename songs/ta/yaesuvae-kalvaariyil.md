@@ -8,10 +8,11 @@ books:
 topics:
   - hymns
   - faith
+tune: SS 134 (7, 6, 7, 6 with refrain)
 rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
-  - "Paamaalai heads it: \"Jesus keep me near the Cross\" (original hymn or tune), metre 7, 6, 7, 6 with refrain."
+  - "Paamaalai heads it: \"Jesus keep me near the Cross / SS 134\" (the original hymn, then its tune), metre 7, 6, 7, 6 with refrain."
 sources:
   - Paamaalai e-book, hymn 333 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---

@@ -8,10 +8,11 @@ books:
   - Paamaalai / 356
 topics:
   - joy
+tune: SS 508 (11, 8, 11, 8 with refrain.)
 youtube:
   - https://www.youtube.com/watch?v=-8Jy6VTD_Po
 notes:
-  - "Paamaalai heads it: \"Rejoice in the Lord O let His mercies\" (original hymn or tune), metre 11, 8, 11, 8 with refrain.."
+  - "Paamaalai heads it: \"Rejoice in the Lord O let His mercies / SS 508\" (the original hymn, then its tune), metre 11, 8, 11, 8 with refrain.."
 sources:
   - mcruncher:2178
 ---

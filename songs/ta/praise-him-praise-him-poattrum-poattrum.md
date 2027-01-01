@@ -10,11 +10,12 @@ books:
 topics:
   - hymns
   - jesus-saviour
+tune: SS 208 (12, 10, 12, 10, 12, 10, 12, 10)
 youtube:
   - https://www.youtube.com/watch?v=nGXmnjxMBk8
 notes:
   - Tamil translation of "Praise Him! Praise Him!" (OCS-02578); the translator and the rights of this translation are unknown.
-  - "Paamaalai heads it: \"Praise Him praise Him Jesus\" (original hymn or tune), metre 12, 10, 12, 10, 12, 10, 12, 10."
+  - "Paamaalai heads it: \"Praise Him praise Him Jesus / SS 208\" (the original hymn, then its tune), metre 12, 10, 12, 10, 12, 10, 12, 10."
 sources:
   - mcruncher:2234
 ---

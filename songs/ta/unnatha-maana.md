@@ -8,10 +8,11 @@ books:
 topics:
   - hymns
   - jesus-saviour
+tune: Sp S 23 (5, 6, 7, 5, 5, 8)
 rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
-  - "Paamaalai heads it: \"Schonster Herr Jesu\" (original hymn or tune), metre 5, 6, 7, 5, 5, 8."
+  - "Paamaalai heads it: \"Schonster Herr Jesu / Sp S 23\" (the original hymn, then its tune), metre 5, 6, 7, 5, 5, 8."
 sources:
   - Paamaalai e-book, hymn 260 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---

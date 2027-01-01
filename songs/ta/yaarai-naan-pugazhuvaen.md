@@ -8,10 +8,11 @@ books:
 topics:
   - hymns
   - jesus-saviour
+tune: Sp S 14 (7, 7, 7, 7, 7)
 rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
-  - "Paamaalai heads it: \"Wollt ihr wissen was mein Preis\" (original hymn or tune), metre 7, 7, 7, 7, 7."
+  - "Paamaalai heads it: \"Wollt ihr wissen was mein Preis / Sp S 14\" (the original hymn, then its tune), metre 7, 7, 7, 7, 7."
 sources:
   - Paamaalai e-book, hymn 271 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---
