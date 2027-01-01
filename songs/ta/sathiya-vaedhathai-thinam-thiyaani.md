@@ -32,7 +32,7 @@ sources:
 சகல பேர்க்கும் அதபிமானி.
 ~ Sagala paerkkum adhabimaani.
 
-### b1
+### p1
 உத்தமஜீவிய வழி காட்டும், உயர்வானுலகில் உனைக்கூட்டும்
 ~ Uthama jeeviya vazhi kaattum, uyar vaanulagil unai koottum
 
@@ -78,6 +78,6 @@ sources:
 
 ### c1
 
-### b1
+### p1
 
 ### c1

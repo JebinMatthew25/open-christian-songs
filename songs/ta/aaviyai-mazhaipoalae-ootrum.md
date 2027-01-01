@@ -26,7 +26,7 @@ sources:
 சாதிகளை யேசு மந்தையிற் கூட்டும்.
 ~ Saathigalai Yaesu Manthaiyir Koottum.
 
-### c2
+### p1
 பாவிக்காய் ஜீவனை விட்ட கிறிஸ்தே,
 ~ Paavikkaay Jeevanai Vitda Kiristhae,
 பரிந்து நீர் பேசியே இறங்கிடச் செய்யும்.
@@ -39,10 +39,6 @@ sources:
 ~ Anpinaal Jeevanai Vitdeer,
 அருள் மாரி பொழியவே பரலோகஞ் சென்றீர்;
 ~ Arul Maari Pozhiyavae Paraloaganj Senreer;
-
-### c1
-
-### o1
 இன்பப் பெருக்கிலே பொங்கி மகிழ
 ~ Inpap Perukkilae Pongki Makizha
 ஏராளமான ஜனங்களைச் சேரும்.
@@ -55,8 +51,6 @@ sources:
 ~ Sitharundalaikira Aatdaip-Pinnum
 தேடிப் பிடித்து நீர் தூக்கிச் சுமந்து,
 ~ Thaedip Pidithu Neer Thookkis Sumanthu,
-
-### o2
 பதறாதே நான்தான் உன் நல்மேய்ப்பன் யேசு
 ~ Patharaathae Naanthaan Un Nalmaeyppan Yaesu
 பாக்கியரென்னும் நல் வாக்கையருளும்.
@@ -69,8 +63,6 @@ sources:
 ~ Kaaththiruntha Pala Paerum-Manang
 கடினங்கொள்ளா முன்னே உம் பாதஞ் சேரும்;
 ~ Kadinangkollaa Munnae Um Paathanj Saerum;
-
-### o3
 தோத்திரக் கீதங்கள் பாடிப் புகழ்ந்து
 ~ Thoaththirak Keethanggal Paadip Pugazhnthu
 சுத்தலோகம் வரத் தூயாவி ஊற்றும்.
@@ -83,8 +75,6 @@ sources:
 ~ Thoaththirak Keethanggal Paadi-Engum
 சுவிசேஷ ஜெயத்தையே நிதம் நிதம் தேடிப்
 ~ Suvisaesha Jeyaththaiyae Nitham Nitham Thaedip
-
-### o4
 பாத்திரராக அநேகரெழும்பப்
 ~ Paaththiraraaga Anaegarezhumpap
 பரிசுத்த ஆவியின் அருள்மாரி ஊற்றும்.
@@ -92,6 +82,6 @@ sources:
 
 ### c1
 
-### c2
+### p1
 
 ### c1

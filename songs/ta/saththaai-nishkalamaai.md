@@ -48,8 +48,6 @@ sources:
 ~ Saththaay Nishkalamaay Oru Saamiyamum Ilathaay,
 சித்தாய் ஆனந்தமாய்த் திகழ்கின்ற திரித்துவமே,
 ~ Siththaay Aananthamaayth Thigazhkindra Thiriththuvamae,
-
-### o1
 எத்தால் நாயடியேன் கடைத்தேறுவன் என்பவந்தீர்ந்-து;
 ~ Eththaal Naayadiyaen Kadaiththaeruvan Enbavantheern-thu;
 அத்தா, உன்னையல்லால் எனக்கார்துணை, யாருறவே?
@@ -64,8 +62,6 @@ sources:
 ~ Emmaavikkuruki Uyireenthu Purantha Tharkoar
 கைம்மா றுண்டுகொலோ? கடைகாறுங் கை யடையாய்,
 ~ Kaimmaa Rundugoloa? Kadaigaarung Kai Yadaiyaay,
-
-### o2
 சும்மார ட்சணைசெய், சொல்சுதந்தரம் யாதுமிலேன்,
 ~ Summaara Tsanaisey, Solsuthantharam Yaathumilaen,
 அம்மான், உன்னையல்லால் எனக்கார்துணை, யாருறவே?
@@ -78,8 +74,6 @@ sources:
 ~ Eendae Yennullaththil Visuvaasa Vilakkilanggath
 தூண்டா யென்னிலந்தோ மயல் சூழ்ந்து கெடுத்திடுங்காண்
 ~ Thoondaa Yennilanthoa Mayal Soozhnthu Keduththidunggaan
-
-### o3
 மாண்டா யெம் பிழைக்காய் உயிர்த்தாயெமை வாழ்விக்கவே
 ~ Maandaa Yem Pizhaikkaay Uyirththaayemai Vaazhvikkavae
 ஆண்டா யுன்னை யல்லாலெனக்கார் துணை யாருறவே?
@@ -92,8 +86,6 @@ sources:
 ~ Maiyaar Kannirundu Sevi Vaayadaithuk Kuzhari
 ஐயால் மூச்சொடுங்கி உயிராக்கை விட்டே கிடும்நாள்
 ~ Aiyaal Moossodungki Uyiraakkai Vitdae Kidumnaal
-
-### o4
 நையேல் கை வெகிவேனுனை நாணுண் பஞ்சலென
 ~ Naiyael Kai Vekivaenunai Naanun Panjalena
 ஐயா உன்னையல்லா லெனக்கார் துணை யாருறவே?
@@ -106,8 +98,6 @@ sources:
 ~ Thiraisaer Vembavamaam Kadalmoozhkiya Theeyaremaik
 கரைசேர்த் துய்க்கவென்றே புணையாயினை கண்ணிலியான்,
 ~ Karai Saerthuykka Venrae Punaiyaayinai Kanniliyaan
-
-### o5
 பரசேன் பற்றுகிலேன்; என்னைப்பற்றிய பற்றுவிடாய்,
 ~ Parasaen Pattrugilaen; Ennaippattriya Pattruvidaay,
 அரசே, உன்னையல்லால் எனக்கார்துணை, யாருறவே?

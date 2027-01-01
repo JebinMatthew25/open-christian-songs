@@ -20,7 +20,6 @@ glossary:
 rights: unknown
 notes:
   - Kristhava Keerthanaigal 201 was number 261 in older editions.
-  - Writer வேதநாயகம் பாகவதர் (Vedhanayagam Bhaagavathar), as printed at the end of the song in Kristhava Keerthanaigal (https://archive.org/details/tamil-christian-ebook-07_202302).
   - Writer சு.ச. ஏரேமியா (S. S. Aeraemiyaa), as printed at the end of the song in Kristhava Keerthanaigal 201 (https://archive.org/details/tamil-christian-ebook-07_202302). Death year not known.
 tune: உசேனி, ரூபக தாளம்
 sources:

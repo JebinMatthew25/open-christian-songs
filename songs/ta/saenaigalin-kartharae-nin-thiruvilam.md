@@ -35,7 +35,7 @@ sources:
 திருவிலம் அளவற இனிதினிதே!
 ~ Thiruvilamalavara[Inithinithae!
 
-### c2
+### p1
 வானவானங்கள் கொள்ளாத
 ~ Vaanavaananggal Kollaatha
 ஈன ஆன்மாவைத் தள்ளாத - சேனை
@@ -64,8 +64,6 @@ sources:
 ~ Puviyoar Pathivaan Puganithiyae!
 புனருவி ருறுமுழுக் கருளினிதே!
 ~ Punaruvi Rurumuzhuk Karulinithae!
-
-### o1
 புதுவிடமே, புகுமனமே, புதுமதியே!
 ~ Puthuvidamae, Pukumanamae, Puthumathiyae!
 பரிவொடு இனிதருள்! - சேனை
@@ -78,20 +76,14 @@ sources:
 ~ Paeyoada Puvi Paethai Maamisam
 பேணிடாதடியாருனைப்
 ~ Paenidaathadiyaarunaip
-
-### o2
 பேறு தந்தவனே, யெனச்சொலி
 ~ Paeru Thanthavanae, Yenassoli
 பேணிடத்துணை ஈவையே!
 ~ Paenidathunai Eevaiyae!
-
-### o3
 பேசருமுன்னந்தம், பேதைகளின் சொந்தம் பேதமிலானந்தம்
 ~ Paesarumunnantham, Paethaigalin Sontham Paethamilaanantham
 பிசகொழியே, திடமளியே!
 ~ Pisakozhiyae, Thidamaliyae!
-
-### o4
 பெருமலையினிலரு முயிர்தரும் - சேனை
 ~ Perumalaiyinilaru Muyirtharum - Saenai
 
@@ -102,26 +94,18 @@ sources:
 ~ Aalaya Mathu Niraivaaga,
 அவைக் குறை வொழிந்தேக,
 ~ Avaik Kurai Vozhinthaega,
-
-### o5
 அவரவருனதில மெனமன விடர்சாக,
 ~ Avaravarunathila Menamana Vidarsaaga,
 அருளும் பொருளுந் தெருளும் செறிந்திடும்,
 ~ Arulum Porulun Therulum Serinthidum,
-
-### o6
 ஆலய பர னேச,
 ~ Aalaya Para Naesa,
 ஆசுக மது வீச,
 ~ Aasuga Mathu Veesa,
-
-### o7
 ஆரண மொழி பேச,
 ~ Aarana Mozhi Paesa,
 ஆ! புது எருசலையாம்
 ~ Aa! Puthu Erusalaiyaam
-
-### o8
 ஆலய மொரு நிலையாம்
 ~ Aalaya Moru Nilaiyaam
 அது நிக ரெது? - சேனை

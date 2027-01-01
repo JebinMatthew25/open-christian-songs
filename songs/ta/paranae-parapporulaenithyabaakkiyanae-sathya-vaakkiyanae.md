@@ -33,24 +33,26 @@ sources:
 ~ Kaavil Atham Aevai-thaeva-garpanai Mareenathaal Ulagil
 மேவிய பாவம் அற-பொல்லா-வெஞ்சினக் கூளியின் வஞ்சமற
 ~ Maeviya Paavam Ara-bollaa-venjinak Kooliyin Vanjamara
+
+### v3
 வேறோர் மலர்க்காவில்-சென்று-வேதனைப் போற்றி, மனம் நொறுங்கி
 ~ Vaeroar Malarkkaavil-sendru-vaethanaip Poattri, Manam Norunggi
 ஆறாக் கொடுந் துயரம்-உந்தன்-ஆத்துமத்தில் வரலானதுவோ?
 ~ Aaraak Kodun Thuyaram-unthan- Aaththumaththil Varalaanathuvoa?
 
-### v3
+### v4
 ஈராறு சீடர்களில்-பண இச்சை-மிகுந்த ஒரு சீடன்,
 ~ Eeraaru Seedarkalil-bana Icchai-miguntha Oru Seedan,
 பேர் யூதாஸ்காரி யோத்தாம்,-அவன்-பேசினதின்படி காசு பெற்று.
 ~ Paer Yoothaaskaari Yoaththaam, Avan-baesinathinbadi Kaasu Pettru.
 
-### v4
+### v5
 ஒன்னாரின் கும்புகளை-அழைத்-தோடிவந்தே, உம்மை நாடி வந்தே,
 ~ Onnaarin Kumbugalai-azhaith-thoadivanthae, Ummai Naadi Vanthae,
 கன்னத்தில் முத்தமிட்டே,-உம்மைக்-காட்டிக் கொடுக்கத் துணிந்தானோ?
 ~ Kannaththil Muththamittae, Ummaik-gaattik Kodukkath Thuninthaanoa?
 
-### v5
+### v6
 காட்டிக் கொடுத்திடவும்,-அந்த-காதகராகிய பாதகர் கை
 ~ Kaattik Koduththidavum, Antha-gaathagaraagiya Paathagar Kai
 போட்டே பிடித்திடவும்,-பின்னும்-பொற்கரங் கட்டி
@@ -58,7 +60,7 @@ sources:
 இழுத்திடவும்.
 ~ Izhuththidavum.
 
-### v6
+### v7
 செம்புருவையைப் போலே-கூடச்-சென்றிடக் காய்பாமுன் நின்றிடவும்,
 ~ Semburuvaiyaip Poalae-goodach-sendridak Kaaypaamun Nindridavum,
 அம்பரனே, உந்தனுக்கு-இந்த-ஆபத்துவந்த தென் பாவம் அல்லோ?

@@ -36,7 +36,7 @@ sources:
 திரி யேக நாதனுக்குச் சுபமங்களம்.
 ~ Thiri Yaega Naathanukkuch Subamanggalam.
 
-### c2
+### p1
 பாரேறு நீதனுக்கு, பரம பொற் பாதனுக்கு,
 ~ Paaraeru neethanukku parama potrpaathanukku
 நேரேறு போதனுக்கு நித்திய சங்கீதனுக்கு. - சீர்
@@ -47,8 +47,6 @@ sources:
 ~ Aathi saru vaesanukku eesanukku mangkalam
 அகிலப் பிர காசனுக்கு, நேசனுக்கு மங்களம்
 ~ Akilap pirakaasanukku naesanukku mangkalam
-
-### o1
 நீதி பரன் பாலனுக்கு, நித்திய குணாலனுக்கு,
 ~ Neethi Paran Paalanukku, Niththiya Kunaalanukku,
 ஓதும் அனு கூலனுக்கு, உயர் மனுவேலனுக்கு. - சீர்
@@ -61,8 +59,6 @@ sources:
 ~ Maanaapi maananukku vaananukku mangkalam
 வளர் கலைக் கியானனுக்கு, ஞானனுக்கு மங்களம்
 ~ Valar kalaik kiyaananukku nyaananukku mangkalam
-
-### o2
 கானான் நல் தேயனுக்குக், கன்னிமரிசேயனுக்கு
 ~ Kaanaan Nal Thaeyanukkuk, Kannimarisaeyanukku
 கோனார் சகாயனுக்குக், கூறு பெத்த லேயனுக்கு. - சீர்
@@ -75,8 +71,6 @@ sources:
 ~ Paththu latsa naththanukkuch suththanukku mangkalam
 பரம பதத்தனுக்கு நித்தனுக்கு மங்களம்;
 ~ Parama pathaththanukku niththanukku mangkalam
-
-### o3
 சத்திய விஸ்தாரனுக்குச், சருவாதி காரனுக்கு,
 ~ Saththiya visthaaranukkuch saruvaathi kaaranukku
 பத்தர் உப காரனுக்குப், பரம குமாரனுக்கு. - சீர்

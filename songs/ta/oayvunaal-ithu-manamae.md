@@ -14,7 +14,6 @@ notes:
   - From a Palayamkottai song (per the church app's list).
   - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
   - Kristhava Keerthanaigal 340 was number 23 in older editions.
-  - Writer ச. முத்துசாமி (S. Muththusaami), as printed at the end of the song in Kristhava Keerthanaigal (https://archive.org/details/tamil-christian-ebook-07_202302).
 sources:
   - csi-devakottai-church-app:K340
 ---

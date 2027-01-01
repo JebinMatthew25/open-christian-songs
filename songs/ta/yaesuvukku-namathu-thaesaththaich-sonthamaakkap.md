@@ -57,14 +57,12 @@ sources:
 ~ Theeya Maamool Vazhakkam Oaya, Veenbakthi Neengga,
 மாயக் கோட்பாடு முற்றும் மாறவே,-யேசு
 ~ Maayak Koatpaadu Muttrum Maaravae, Yaesu
-
-### v4
 தூயன் சத்தியவேத ஞாயவிதிகள் உள்ளம்
 ~ Thooyan Saththiyavaetha Gnaayavithigal Ullam
 பாயநம் நாட்டார் குணமாகவே, வல்ல. - யேசு
 ~ Paayanam Naattaar Kunamaagavae, Valla. - Yaesu
 
-### v5
+### v4
 நம்மை வெறுத்து யேசுநாதனுக் கொப்புவித்துச்
 ~ Nammai Veruththu Yaesunaathanuk Koppuviththuch
 செம்மையுடன் உழைத்துச் சேவிப்போம்;-அவர்க்

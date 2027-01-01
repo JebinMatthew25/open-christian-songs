@@ -33,7 +33,7 @@ sources:
 இந்தச் சிலாக்கியம்?
 ~ Inthas Silaakkiyam?
 
-### c2
+### p1
 விண்ணவரும், புவிமேவும் முனிவர்களும்,
 ~ Vinnavarum, Puvimaevum Munivargalum,
 மன்னவருங் காணா மகிபனை யான் கண்டேன்;

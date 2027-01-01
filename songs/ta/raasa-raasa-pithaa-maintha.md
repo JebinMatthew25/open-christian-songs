@@ -41,14 +41,12 @@ sources:
 ~ Raasa Raasa Pithaa Maintha
 தேசுலாவுசதா நந்த
 ~ Thaesulaavusathaa Nantha
-
-### c2
 யேசு நாயகனார் சொந்த
 ~ Yaesu Naayaganaar Sontha
 மேசியா நந்தனே!
 ~ Maesiyaa Nanthanae!
 
-### c3
+### p1
 ஜெகதீசு ரேசுரன் சுக நேச
 ~ Jegatheesu Raesuran Suga Naesa
 மீசுரன் மக
@@ -56,21 +54,15 @@ sources:
 
 ### c1
 
-### c2
-
 ### v1
 மாசிலா மணியே! மந்த்ர
 ~ Maasilaa Maniyae! Manthra
 ஆசிலா அணியே! சுந்த்ர
 ~ Aasilaa Aniyae! Sunthra
-
-### o1
 நேசமே பணியே, தந்திர
 ~ Naesamae Paniyae, Thanthira
 மோசமே தணியே;
 ~ Moasamae Thaniyae;
-
-### o2
 நிறைவான காந்தனே!
 ~ Niraivaana Kaanthanae!
 இறையான சாந்தனே! மறை
@@ -78,21 +70,15 @@ sources:
 
 ### c1
 
-### c2
-
 ### v2
 ஆதியந்த மில்லான்
 ~ Aathiyantha Millaan
 அந்த மாதி னுந்தியிலே, முந்த
 ~ Antha Maathinunthiyilae, Muntha
-
-### o3
 வேத பந்தனமாய்
 ~ Vaetha Panthanamaay
 வந்த பாதம் வந்தனமே;
 ~ Vantha Paatham Vanthanamae;
-
-### o4
 பத ஆமனாமனா!
 ~ Patha Aamanaamanaa!
 சுதனாமனாமனா! சித
@@ -100,21 +86,15 @@ sources:
 
 ### c1
 
-### c2
-
 ### v3
 மேன்மையா சனனே,
 ~ Maenmaiyaa Sananae,
 நன்மை மேவுபோசனனே, தொன்மை
 ~ Nanmai Maevupoasananae, Thonmai
-
-### o5
 பான்மை வாசனனே,
 ~ Paanmai Vaasananae,
 புன்மை பாவ மோசனனே,
 ~ Punmai Paava Moasananae,
-
-### o6
 கிருபா கரா நரா! சருவேசுரா,
 ~ Kirupaa Karaa Naraa!
 பரா ஸிரீ
@@ -122,26 +102,18 @@ sources:
 
 ### c1
 
-### c2
-
 ### v4
 வீடுதேடவுமே,
 ~ Veeduthaedavumae,
 தந்தை நாடுகூடவுமே, மைந்தர்
 ~ Thanthai Naadukoodavumae, Mainthar
-
-### o7
 கேடு மூடவுமே,
 ~ Kaedu Moodavumae,
 விந்தையோடு பாடவுமே,
 ~ Vinthaiyoadu Paadavumae,
-
-### o8
 நரவேட மேவினான்;
 ~ Naravaeda Maevinaan;
 சுரராடு கோவினான்; பர - ராச
 ~ Suraraadu Koavinaan; Para - Raasa
 
 ### c1
-
-### c2

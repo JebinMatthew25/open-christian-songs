@@ -29,8 +29,6 @@ sources:
 ~ Thirimuthal Kirupaasananae Saranam!
 ஜெக தல ரட்சக தேவா, சரணம்!
 ~ Jega Thala Ratsaga Thaevaa Saranam!
-
-### o1
 தினம் அனுதினம் சரணம்; - கடாட்சி!
 ~ Thinam Anuthinam Saranam Kadaatchi!
 தினம் அனுதினம் சரணம், - சருவேசா!
@@ -41,8 +39,6 @@ sources:
 ~ Nalam Valar Aega Thirithuvaa Saranam!
 நமஸ்கரி உம்பர்கள் நாதா, சரணம்
 ~ Namasgari Umpargal Naathaa Saranam!
-
-### o2
 நம்பினேன் இது தருணம்; - தருணம்;
 ~ Nampinaen Ithu Tharunam Tharunam
 நம்பினேன், தினம் சரணம், - சருவேசா!
@@ -53,8 +49,6 @@ sources:
 ~ Aruvuruvae Arularasae Saranam!
 அன்று மின்று மென்றும் உள்ளாய் சரணம்!
 ~ Anru Minru Menrum Ullaay Saranam
-
-### o3
 அதிகுணனே, தருணம் - கிரணமொளிர்
 ~ Athikunanae Tharunam Kiranamolir
 அருள் வடிவே, சரணம். - சருவேசா!
@@ -65,8 +59,6 @@ sources:
 ~ Ulakida Maeviya Unathaa Saranam!
 ஓர் கிருபாசன ஒளியே, சரணம்!
 ~ Oar Kirupaasana Oliyae Saranam!
-
-### o4
 ஒளி அருள்வாய், தருணம் - மனுவோர்க்-கு
 ~ Oli Arulvaay Tharunam Manuvoarkku
 உத்தமனே, சரணம், - சருவேசா!
@@ -77,8 +69,6 @@ sources:
 ~ Niththiya Thoaththira Nimalaa Saranam!
 நிதி இசுரேலரின் அதிபதி, சரணம்!
 ~ Nithi Isuraelarin Athibathi, Saranam!
-
-### o5
 நீதா, இது தருணம் - கிருபைக் கொரு
 ~ Neethaa Ithu Tharunam Kirupaikkoru
 ஆதாரா, சரணம் - சருவேசா!

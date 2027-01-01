@@ -26,7 +26,7 @@ sources:
 எழில் மாட்சிமை வளர் வாலிபரே!
 ~ Ezhil Maatchimai Valar Vaaliparae!
 
-### c2
+### p1
 உங்களையல்லவோ உண்மை வேதங் காக்கும்,
 ~ Unggalaiyallavoa Unmai Vaethang Kaakkum,
 உயர்வீரரெனப் பக்தர் ஓதுகிறார்
@@ -39,8 +39,6 @@ sources:
 ~ Aayirath Thoruvar Aaviralloa Neerum
 அதை அறிந்து துதி செய்குவீர்;
 ~ Athai Arinthu Thuthi Seykuveer;
-
-### o1
 தாயினும் மடங்கு சதம் அன்புடைய
 ~ Thaayinum Madangu Satham Anbudaiya
 சாமி யேசுவிக்கிதயம் தந்திடுவீர்
@@ -53,8 +51,6 @@ sources:
 ~ Galvi Karravargal Kalvi Kallaathoarkkuk
 கடன்பட்டவர்கள் கண்திறக்கவே;
 ~ Kadanpatdavargal Kanthirakkavae;
-
-### o2
 பல்வழி அலையும் பாதைதப்பினோரைப்
 ~ Palvazhi Alaiyum Paathaithappinoaraip
 பரிந்து திருப்ப நிதம் பார்த்திடுவீர்
@@ -67,8 +63,6 @@ sources:
 ~ Thaazhmai Sarkunamum Thayai Kaarunyamum
 தழைப்பதல்லோ தகுந்த கல்வி?
 ~ Thazhaippathalloa Thakuntha Kalvi?
-
-### o3
 பாழுந்துர்க்குணமும் பாவச் செய்கையாவும்
 ~ Paazhunthurkkunamum Paavas Seykaiyaavum
 பறந்தோடப் பார்ப்பதுங்கள் பாரமன்றோ?
@@ -81,8 +75,6 @@ sources:
 ~ Suththa Suvisaesham Thurithamaays Sella
 தூதர் நீங்களே தூயன்வீரரே;
 ~ Thoothar Neenggalae Thooyanveerarae;
-
-### o4
 கர்த்தரின் பாதத்தில் காலைமாலை தங்கிக்
 ~ Karththarin Paathaththil Kaalaimaalai Thangkik
 கருணை நிறை வசனம் கற்றிடுவீர்

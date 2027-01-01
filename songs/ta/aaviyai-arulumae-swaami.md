@@ -35,8 +35,6 @@ sources:
 ~ Paavikku Aaviyin Kaniyenunj Sinaegam,
 பரம சந்தோஷம், நீடிய சாந்தம்,
 ~ Parama Santhoasham, Neediya Saantham,
-
-### o1
 தேவ சமாதானம், நற்குணம், தயவு,
 ~ Thaeva Samaathaanam, Narkunam, Thayavu,
 திட விசுவாசம் சிறிதெனுமில்லை.
@@ -49,8 +47,6 @@ sources:
 ~ Theepathuk Kennaiyais Seekkiram Ootrrum;
 திரி யவியாமலே தீண்டியே யேற்றும்,
 ~ Thiri Yaviyaamalae Theendiyae Yaetrrum,
-
-### o2
 பாவ அசூசங்கள் விலக்கியே மாற்றும்,
 ~ Paava Asoosanggal Vilakkiyae Maatrrum,
 பரிசுத்தவரந் தந்தென் குறைகளைத் தீரும்.
@@ -63,8 +59,6 @@ sources:
 ~ Nargani Thaedivarung Kaalangga Lallavoa?
 நானொரு கனியற்ற பாழ்மர மல்லவோ?
 ~ Naanoru Kaniyarra Paazhmara Mallavoa?
-
-### o3
 முற்கனி முகங்காணா வெம்பயி ரல்லவோ?
 ~ Murgani Muganggaanaa Vempayi Rallavoa?
 முழுநெஞ்சம் விளைவற்ற உவர்நில மல்லவோ?

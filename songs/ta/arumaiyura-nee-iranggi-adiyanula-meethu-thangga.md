@@ -32,6 +32,8 @@ sources:
 ~ Aruloli Anbae Yurainthu Athigavuyarvaay Valarntha
 அகமுழுதுமே நிறைந்து-வழிந்தோடும்.
 ~ Agamuzhuthumae Nirainthu-vazhinthoadum.
+
+### v2
 திருவரசுன் சீர்குணங்கள் இனிய திருவாசகங்கள்
 ~ Thiruvarasun Seerkunanggal Iniya Thiruvaasaganggal
 திவிய வரமாக வந்து-எனதாகும்;
@@ -41,7 +43,7 @@ sources:
 சிறுமை செயும் 'நான்' மறைந்து-பறந்தோடி.
 ~ Sirumai Seyum Naan Marainthu-baranthoadi.
 
-### v2
+### v3
 மருவு கிறிஸ்தேசுன் அன்பும் அமருமழகான இன்பும்
 ~ Maruvu Kiristhaesun Anbum Amarumazhagaana Inbum
 மலர் முக சந்தோஷ பண்பும்-சுடரா
@@ -51,7 +53,7 @@ sources:
 வளமை வரவே விளைந்து-நிலையாக.
 ~ Valamai Varavae Vilainthu-nilaiyaaga.
 
-### v3
+### v4
 உரிமையுடனே உவந்து மனமதியெலாங் கவர்ந்து,
 ~ Urimaiyudanae Uvanthu Manamathiyelaang Kavarnthu,
 உனதடிமையாய்ப் பரிந்து-எனையாளாய்!

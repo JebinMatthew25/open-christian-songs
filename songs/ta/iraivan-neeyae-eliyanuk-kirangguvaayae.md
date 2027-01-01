@@ -51,6 +51,8 @@ sources:
 ~ Thondarkaluk Karul Puriyum Nan Manath
 தூயா, அன்பர் நேயா, என். - இறை
 ~ Thooyaa, Anbar Naeyaa, En. - Irai
+
+### v2
 நன்று திகழ் பெரியோனே-திவ்ய
 ~ Nandru Thigazh Periyoanae Thivya
 ஞானம் எனும் பெயரோனே,-இயல்
@@ -60,7 +62,7 @@ sources:
 ஐயா, ஒளிர் மெய்யா, என். - இறை
 ~ Aiyaa, Olir Meyyaa, En. - Irai
 
-### v2
+### v3
 எங்கும் நிறைந்த வல்லோனே,-அன்பர்க்
 ~ Enggum Niraintha Valloanae, Anbark
 கின்பு செய்கின்ற நல்லோனே,-மிக

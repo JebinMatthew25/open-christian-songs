@@ -70,12 +70,12 @@ sources:
 ~ Duyyumbadi Arul Seyyum, Anaathi Oar
 ஏகதிரித்துவனே. - ஐயையா
 ~ Aegathiriththuvanae. - Aiyaiyaa
+
+### v5
 உன்னை யாவற்றிலும் பார்க்கச் சிநேகித்
 ~ Unnai Yaavattrilum Paarkkach Sinaegith
 துனதடியார்களையும்,-நான்
 ~ Thunathadiyaarkalaiyum, Naan
-
-### v5
 என்னைச் சிநேகிக்கிறாற்போல் சிநேகிக்க
 ~ Ennaich Sinaegikkiraarpoal Sinaegikka
 ஏவும் பராபரனே - ஐயையா

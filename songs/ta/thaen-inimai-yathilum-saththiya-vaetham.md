@@ -67,12 +67,12 @@ sources:
 ~ Thinna Mathaay Endrum Siranthilagum Jeeva
 திருமறை எனில் தங்கிப் பலன் தர அனுக்ரதி - தேன்
 ~ Thirumarai Enil Thanggip Palan Thara Anukrathi - Thaen
+
+### v4
 எத்திசையிலுமுள்ள நரர் யாவரும்
 ~ Eththisaiyilumulla Narar Yaavarum
 ஏகன் நின் அறிவு கொள்ள,
 ~ Aegan Nin Arivu Kolla,
-
-### v4
 சுத்த சுவிசேஷம் துலங்கிப்ர காசிக்கத்
 ~ Suththa Suvisaesham Thulanggipra Kaasikkath
 தூய நல் ஆவியை யாவர்க்கும் ஈந்தருள். - தேன்

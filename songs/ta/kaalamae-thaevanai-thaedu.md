@@ -29,7 +29,7 @@ artists:
 காருண்யர் பாதம் பணிந்து மன்றாடு.
 ~ Kaarunyar paatham paninthu mandraadu
 
-### c2
+### p1
 சீலமுடன் பதம் பாடிக்கொண்டாடு;
 ~ Seelamudan patham paadikkondaadu
 சீரான நித்திய ஜீவனை நாடு
@@ -40,8 +40,6 @@ artists:
 ~ Mannuyirkkaai marithoarae manu
 மைந்தனென நாமம் வைத்திருந்தாரே;
 ~ Mainthan ena naamam vaithirunthaarae
-
-### o1
 உன் சிருட்டிகரை நீ உதயத்திலெண்ணு!
 ~ Un sirushtigarai nee uthayathil ennu
 உள்ளங்கனிந்து தனிஜெபம் பண்ணு. - காலமே
@@ -54,8 +52,6 @@ artists:
 ~ Paava soathanaigalai vellu ketta
 பாருடல் பேயுடன் போருக்கு நில்லு,
 ~ Paarudal paeyudan poarukku nillu
-
-### o2
 ஜீவ கிரீடஞ் சிரத்திலணியச்
 ~ Jeeva kireedam sirathil aniya
 சிந்தனை செய்; மனுவேலனைப் பணிய. - காலமே
@@ -68,8 +64,6 @@ artists:
 ~ Siruvargal ennidam saera thadai
 செய்யா திருங்களென்றார் மனதார;
 ~ Seyya thirungal endraar manathaara
-
-### o3
 பரலோக செல்வ மவர்க்குப் பலிக்கும்;
 ~ Paraloaga selvam avarkku palikkum
 பாக்கியமெல்லாம் பரந்து ஜொலிக்கும்
@@ -82,8 +76,6 @@ artists:
 ~ Vaelaiyunakku kaikooda sathya
 வேதன் கிருபை வரத்தை மன்றாட,
 ~ Vaethan kirubai varathai mandraada
-
-### o4
 காலை தேடுவோர் எனைக் கண்டடைவாரே,
 ~ Kaalai thaeduvoar enaik kandadaivaarae
 கண்விழித்து ஜெபஞ் செய்யுமென்றாரே
@@ -91,4 +83,4 @@ artists:
 
 ### c1
 
-### c2
+### p1

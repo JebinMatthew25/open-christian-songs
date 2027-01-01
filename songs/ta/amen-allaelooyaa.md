@@ -29,7 +29,7 @@ sources:
 ஆமென், அல்லேலூயா! ஜெயம்! ஜெயம்! அனந்த தோத்திரா.
 ~ Amen alleluiah jeyam jeyam anantha thoathiraa
 
-### c2
+### p1
 ஓம் அனாதி தந்தார், வந்தார், இறந்
 ~ Oam Anaathi Thanthaar, Vanthaar, Iran
 துயிர்த்தெழுந்தாரே, உன்னதமே! - ஆமென்
@@ -40,8 +40,6 @@ sources:
 ~ Vettrigon Daarppariththu-godumvae
 தாளத்தைச் சங்கரித்து,-முறித்து;
 ~ Thaalaththaich Sanggariththu,-muriththu;
-
-### o1
 பத்ராசனக் கிறிஸ்து-மரித்து,
 ~ Pathrasana kristhu marithu
 பாடுபட்டுத்தரித்து, முடித்தார். - ஆமென்
@@ -54,8 +52,6 @@ sources:
 ~ Saavin koor odinthu madinthu
 தடுப்புச் சுவர் இடிந்து,-விழுந்து,
 ~ Thaduppu suvar idinthu vizhunthu
-
-### o2
 ஜீவனே விடிந்து,-தேவாலயத்
 ~ Jeevanae vidinthu thevaalaya
 திரை ரண்டாய்க் கிழிந்து ஒழிந்தது
@@ -68,8 +64,6 @@ sources:
 ~ Vaetham niraivaetri meithoattri
 மீட்டுக் கரையேற்றி,-பொய் மாற்றி,
 ~ Meetu karaiyetri poimaatri
-
-### o3
 பாவிகளைத் தேற்றி,-கொண்டாற்றி,
 ~ Paavikalai thaetri kondaatri
 பத்ராசனத் தேற்றி வாழ்வித்தார்

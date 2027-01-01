@@ -65,14 +65,12 @@ sources:
 ~ Aaviyun Thaevan
 அகமதுதானே;-ரீ-ரீ-ரீ-ரீ
 ~ Agamathuthaanae;-ree-ree-ree-ree
-
-### v5
 தேவதுதிக ளதிலே-எழச்
 ~ Thaevathuthiga Lathilae-ezhach
 செய்வீர் தினமு மிகவே. -விலை
 ~ Seyveer Thinamu Migavae. -Vilai
 
-### v6
+### v5
 மனமது அவர்க்கு
 ~ Manamathu Avarkku
 மாத்திரம் சொந்தம்,-ரீ-ரீ-ரீ-ரீ

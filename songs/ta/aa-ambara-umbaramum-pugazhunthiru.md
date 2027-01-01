@@ -41,7 +41,7 @@ sources:
 ஆதிபன் பிறந்தார்
 ~ Aathipan Piranthaar
 
-### c2
+### p1
 ஆதிபன் பிறந்தார்,-அமலாதிபன் பிறந்தார். - ஆ!
 ~ Aathipan Piranthaar,-Amalaathipan Piranthaar. - Aa!
 
@@ -97,6 +97,6 @@ sources:
 
 ### c1
 
-### c2
+### p1
 
 ### c1

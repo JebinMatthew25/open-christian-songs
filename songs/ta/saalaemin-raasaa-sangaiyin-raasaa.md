@@ -28,22 +28,16 @@ sources:
 ~ Saalaemin Raasaa, Sangkaiyin Raasaa,
 ஸ்வாமி, வாருமேன், ஸ்வாமி, வாருமேன்,-இந்தத்
 ~ Svaami, Vaarumaen, Svaami, Vaarumaen,-Inthath
-
-### o1
 தாரணிமீதினில் ஆளுகை செய்திடச்
 ~ Thaaranimeethinil Aalukai Seythidas
 சடுதி வாருமேன்
 ~ Saduthi Vaarumaen.
-
-### v1
 
 ### v2
 சீக்கிரம் வருவோமென்றுரைத்துப்போன
 ~ Seekkiram Varuvoamenruraithuppoana
 செல்வக்குமாரனே;-இந்தச்
 ~ Selvakkumaaranae;-Intha
-
-### o2
 சீயோனின் மாதுகள் தேடித்திரிகின்ற
 ~ Seeyoanin Maathugal Thaediththirikinra
 செய்திகேளீரோ?
@@ -56,8 +50,6 @@ sources:
 ~ Etti Etti Ummai Annaanthupaarthuk
 கண்பூத்துப் போகுதே;-நீர்
 ~ Kanpoothup Poakuthae;-Neer
-
-### o3
 சுட்டிக்காட்டிப்போன வாக்குத்தத்தம்
 ~ Suttikkaattippoana Vaakkuththaththam
 நிறைவேறலாகுதே
@@ -70,8 +62,6 @@ sources:
 ~ Nangki Erusalaempatdanam Ummai
 நாடித்தேடுதே;-இந்த
 ~ Naadiththaeduthae;-Intha
-
-### o4
 நானிலத்திலுள்ள ஜீவப்பிராணிகள்
 ~ Naanilaththilulla Jeevappiraanigal
 தேடிவாடுதே
@@ -84,12 +74,9 @@ sources:
 ~ Saatchiyaagas Supavisaesham
 தாரணிமேவுதே;-உந்தஞ்
 ~ Thaaranimaevuthae;-Unthan
-
-### o5
 சாட்சிகளுடைய இரத்தங்களெல்லாம்
 ~ Saatchigaludaiya Iraththanggalellaam
 தாவிக்கூவுதே
 ~ Thaavikkoovuthae.
 
 ### v1
-

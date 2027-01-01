@@ -31,8 +31,6 @@ sources:
 ~ Paaruruvaakumunnae - Iruntha
 பரப் பொருள் தானிவரோ?
 ~ Parapporul Thaanivaroa?
-
-### o1
 சீருடன் புவி, வான், அவை பொருள் யாவையுஞ்
 ~ Seerudan Puvi, Vaan, Avai Porul Yaavaiyunj
 சிருட்டித்த மாவலரோ?
@@ -45,8 +43,6 @@ sources:
 ~ Maesiyaa Ivarthaanoa? - Nammai
 மேய்த்திடும் நரர்கோனோ?
 ~ Maeyththidum Nararkoanoa?
-
-### o2
 ஆசையாய் மனிதருக்காய் மரித்திடும் அதி
 ~ Aasaiyaay Manitharukkaay Mariththidum Athi
 அன்புள்ள மனசானோ?
@@ -59,8 +55,6 @@ sources:
 ~ Thiththikkun Theengganiyoa? - Namathu
 தேவனின் கண்மணியோ?
 ~ Thaevanin Kanmaniyoa?
-
-### o3
 மெத்தவே உலகிருள் நீக்கிடும் அதிசயமேவிய
 ~ Meththavae Ulagirul Neekkidum Athisayamaeviya
 விண்ணொளியோ? - ஆர்
@@ -73,8 +67,6 @@ sources:
 ~ Patdathuth Thuraimaganoa? - Nammaip
 பண்புடன் ஆள்பவனோ?
 ~ Panbudan Aalpavanoa?
-
-### o4
 கட்டளை மீறிடும் யாவர்க்கும் மன்னிப்புக்
 ~ Katdalai Meeridum Yaavarkkum Mannippuk
 காட்டிடுந் தாயகனோ?
@@ -87,8 +79,6 @@ sources:
 ~ Jeevanin Appamoathaan? - Thaagam
 தீர்த்திடும் பானமோதான்?
 ~ Theerththidum Paanamoathaan?
-
-### o5
 ஆவலாய் ஏழைகள் அடைந்திடும் அடைக்கல
 ~ Aavalaay Aezhaigal Adainthidum Adaikkala
 மானவர் இவர் தானோ? - ஆர்

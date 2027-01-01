@@ -40,8 +40,6 @@ sources:
 ~ Maegabanthiyi Nulaasaa, Namoa Namoa!
 வான சங்கம விஸ்வாசா, நமோ நமோ, - மனுவேலா,
 ~ Vaana Sanggama Visvaasaa, Namoa Namoa, - Manuvaelaa,
-
-### v2
 நாகவிம்பம் உயர் கோலா, நமோ நமோ!
 ~ Naagavimbam Uyar Koalaa, Namoa Namoa!
 காகமும் பணிசெய் சீலா, நமோ நமோ!
@@ -55,7 +53,7 @@ sources:
 ஏசு வென்ற திருநாமா, நமோ நமோ, - இறையோனே!
 ~ Aesu Vendra Thirunaamaa, Namoa Namoa, - Iraiyoanae!
 
-### v3
+### v2
 அறிவி னுருவாகிய மூலா, நமோ நமோ!
 ~ Arivi Nuruvaagiya Moolaa, Namoa Namoa!
 மறையவர்கள் தேடிய நூலா, நமோ நமோ!
@@ -68,8 +66,6 @@ sources:
 ~ Kuraiyanuvilaatha Kumaaraa, Namoa Namoa!
 புவன முழுதாள் அதிகாரா, நமோ நமோ, - புதுவேதா,
 ~ Puvana Muzhuthaal Athigaaraa, Namoa Namoa, - Puthuvaethaa,
-
-### v4
 நிறைவழியின் மேவிய கோனே, நமோ நமோ!
 ~ Niraivazhiyin Maeviya Koanae, Namoa Namoa!
 முறைகள் தவறாத விணோனே, நமோ நமோ!

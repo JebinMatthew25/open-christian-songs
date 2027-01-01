@@ -26,7 +26,7 @@ sources:
 யேசுவுக்குச் சொந்தமாக்குவோம்.
 ~ Yaesuvukkuch Sonthamaakkuvoam.
 
-### c2
+### p1
 நேசமாய் இயேசுவைக் கூறுவோம், அவரைக்
 ~ Naesamaai yesuvai kooruvoam, avarai
 காண்பிப்போம், மாவிருள் நீக்குவோம்,
@@ -39,8 +39,6 @@ sources:
 ~ Varuththappattup Paaranjumanthoarai,
 வருந்தியன்பாய் அழைத்திடுவோம்,
 ~ Varunthiyanbaai azhaithiduvoam
-
-### o1
 உரித்தாய் யேசு பாவப் பாரத்தை,
 ~ Uriththaay Yaesu Paavap Paaraththai,
 நமது துக்கத்தை, நமது துன்பத்தைச் சுமந்து தீர்த்தாரே. -தாசரே
@@ -53,8 +51,6 @@ sources:
 ~ Pasiyuttroarkku piniyaalikatku
 பட்சமாக உதவி செய்வோம்;
 ~ Patchamaaga uthavi seivoam
-
-### o2
 உசித நன்மைகள் நிறைந்து, தமை மறந்து,
 ~ Usitha nanmaigal nirainthu thamai maranthu
 யேசு கனிந்து, திரிந்தனரே. -தாசரே
@@ -67,8 +63,6 @@ sources:
 ~ Nerukkappattu odukkappattoarai
 நீசரை நாம் உயர்த்திடுவோம்;
 ~ Neesarai naam uyarthiduvoam
-
-### o3
 பொறுக்கவொண்ணா கஷ்டத்துக்குள்,
 ~ Porukka vonnaa kashtathukkul
 நிஷ்டூரத்துக்குள், படுகுழிக்குள் விழுந்தனரே
@@ -81,8 +75,6 @@ sources:
 ~ Inthiyathaesa Maathu Siroamanigal
 விந்தை யொளிக்குள் வரவழைப்போம்;
 ~ Vinthai yozhikkul varavazhaippoam
-
-### o4
 சுந்தர குணங்களடைந்து, அறிவிலுயர்ந்து,
 ~ Sunthara gunangaladainthu ariviluyarnthu
 நிர்பந்தங்கள் தீர்ந்து, சிறந்திலங்கிட. - தாசரே
@@ -95,8 +87,6 @@ sources:
 ~ Maarkkam thappi nadappoarai sathya
 வழிக்குள் வந்திடச் சேர்த்திடுவோம்;
 ~ Vazhikkul vanthida chaerthiduvoam
-
-### o5
 ஊக்கமாக ஜெபித்திடுவோம், நாமுயன்றிடுவோம்,
 ~ Ookkamaaga jebithiduvoam naamuyandriduvoam
 நாம் உழைத்திடுவோம், நாம் ஜெயித்திடுவோம்
@@ -104,4 +94,4 @@ sources:
 
 ### c1
 
-### c2
+### p1

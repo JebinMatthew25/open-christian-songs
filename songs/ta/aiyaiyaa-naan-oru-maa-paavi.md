@@ -36,8 +36,6 @@ sources:
 ~ Mey Aiyaa, Ithu Tharunam, Aiyaa;-Enran
 மீதிலிரங்கச் சமயம், ஐயா;
 ~ Meethiliranggas Samayam, Aiyaa;
-
-### o1
 ஐயையா, இப்போ தென்மேல் இரங்கி-வெகு
 ~ Aiyaiyaa, Ippoa Thenmael Irangki-Veku
 அவசியம் வரவேணும், தேவாவி!
@@ -50,16 +48,10 @@ sources:
 ~ Enathiruthayam Paazhnilamaam;-Aezhai
 என்னைத் திருத்தி நீர் அன்பாகத்
 ~ Ennaith Thiruththi Neer Anpaagath
-
-### o2
 தினமும் வந்து வழி நடத்தும்,-ஞான
 ~ Thinamum Vanthu Vazhi Nadathum,-Nyaana
 தீபமே, உன்னத தேவாவி!
 ~ Theepamae, Unnatha Thaevaavi!
-
-### c1
-
-### o1
 
 ### c1
 
@@ -68,10 +60,8 @@ sources:
 ~ Aagaatha Loagaththin Vaazhvai Ellaam-Thinam
 அருவருத்து நான் தள்ளுதற்கு
 ~ Aruvaruthu Naan Thallutharku
-
-### o3
-வாகான[1] சுத்த மனம் தருவீர்,-நீர்
-~ Vaagaana[1] Suththa Manam Tharuveer,-Neer
+வாகான சுத்த மனம் தருவீர்,-நீர்
+~ Vaagaana Suththa Manam Tharuveer,-Neer
 வல்லவராகிய தேவாவி
 ~ Vallavaraakiya Thaevaavi.
 
@@ -82,8 +72,6 @@ sources:
 ~ Paththiyin Paathai Vilagaamal,-Ketda
 பாவத்தில் ஆசைகள் வையாமல்
 ~ Paavaththil Aasaigal Vaiyaamal
-
-### o4
 சத்திய வேதப்படி நடக்க,-என்னைத்
 ~ Saththiya Vaethappadi Nadakka,-Ennaith
 தாங்கி நடத்திடும், தேவாவி!
@@ -96,8 +84,6 @@ sources:
 ~ Anbu, Porumai, Nar Santhoasham,-En
 ஆண்டவரின் மேல் விசுவாசம்,
 ~ Aandavarin Mael Visuvaasam,
-
-### o5
 இன்ப மிகு மெய்ச் சமாதானம்,-இவை
 ~ Inpa Miku Meys Samaathaanam,-Ivai
 யாவும் தருவீரே, தேவாவி!
@@ -110,8 +96,6 @@ sources:
 ~ Aesukiristhuvil Naan Saarnthu,-Avar
 இடத்திலேயே நம்பிக்கை வைக்க,
 ~ Idaththilaeyae Nampikkai Vaikka,
-
-### o6
 மாசில்லாத் துய்யனே, வந்துதவும்;-நீர்
 ~ Maasillaath Thuyyanae, Vanthuthavum;-Neer
 வராமல் தீராதே, தேவாவி!

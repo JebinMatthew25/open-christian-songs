@@ -29,7 +29,7 @@ sources:
 கண்டேனென் கண்குளிர-கர்த்தனை யின்று
 ~ Kandaenen Kankulira-Garththanai Yinru
 
-### c2
+### p1
 கொண்டாடும் விண்ணோர்கள் கோமானைக் கையிலேந்திக்
 ~ Kondaadum Vinnoargal Koamaanaik Kaiyilaenthik
 

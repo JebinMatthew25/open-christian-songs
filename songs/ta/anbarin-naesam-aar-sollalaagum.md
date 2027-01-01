@@ -28,7 +28,7 @@ sources:
 அன்பரின் நேசம் ஆர் சொல்லலாகும்?
 ~ Anbarin naesam aar sollalaagum
 
-### b1
+### p1
 துன்ப அகோரம் தொடர்ந்திடும் நேரம். - அதிசய
 ~ Thunba agoaram thodarnthidum naeram - Adhisaya
 
@@ -74,6 +74,6 @@ sources:
 
 ### c1
 
-### b1
+### p1
 
 ### c1

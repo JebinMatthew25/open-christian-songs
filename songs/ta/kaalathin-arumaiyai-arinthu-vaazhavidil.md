@@ -30,7 +30,7 @@ sources:
 கண்ணீர் விடுவாயே.
 ~ Kanneer Viduvaayae.
 
-### c2
+### p1
 ஞாலத்தில் பரனுன்னை நாட்டின நோக்கத்தைச்
 ~ Nyaalaththil Paranunnai Naattina Noakkaththais
 சீலமாய் நினைத்தவர் மூலம் பிழைத்திடுவாய்
@@ -43,8 +43,6 @@ sources:
 ~ Mathiyai Yizhanthutheeya Vazhiyilae Nee Nadanthaal
 வருங்கோபம் அறிந்திடாயோ?
 ~ Varungkoapam Arinthidaayoa?
-
-### o1
 கதியாம் ரக்ஷண்ய வாழ்வை கண்டு நீ மகிழ்ந்திட
 ~ Kathiyaam Rakshanya Vaazhvai Kandu Nee Makizhnthida
 காலம் இதுவே நல்ல காலம் என்றறியாயோ?
@@ -57,8 +55,6 @@ sources:
 ~ Igaththinil Oozhiyam Agaththinil Niraivaera
 ஏசுனை அழைத்தாரல்லோ?
 ~ Aesunai Azhaiththaaralloa?
-
-### o2
 மகத்துவ வேலையை மறந்து தூங்குவாயானால்
 ~ Magathuva Vaelaiyai Maranthu Thoonguvaayaanaal
 பகற்கால முடியும் ராக்காலத்திலென்ன செய்வாய்?
@@ -71,8 +67,6 @@ sources:
 ~ Noavaavin Kaalaththil Nootrrirupathu Aandu
 நோக்கிப்பின் அழித்தாரன்றோ?
 ~ Noakkippin Azhiththaarandroa?
-
-### o3
 தாவாத கிருபையால் தாங்கி உனக்களித்த
 ~ Thaavaatha Kirupaiyaal Thaangki Unakkaliththa
 தவணையின் காலமிவ் வருட முடியலாமே
@@ -85,8 +79,6 @@ sources:
 ~ Munthina Eraemiyaa Ananiyaavuk Kuraiththa
 முடிவை நீ அறியாயோ?
 ~ Mudivai Nee Ariyaayoa?
-
-### o4
 எந்தக் காலமும் சிரஞ்சீவியென்றெண்ணிடாமல்
 ~ Enthak Kaalamum Siranjseeviyenrennidaamal
 ஏற்ற ஆயத்தமாய் எப்போதும் இருந்திடாயோ?
@@ -94,6 +86,6 @@ sources:
 
 ### c1
 
-### c2
+### p1
 
 ### c1

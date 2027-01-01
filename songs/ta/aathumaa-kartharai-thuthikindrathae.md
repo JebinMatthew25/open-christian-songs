@@ -31,7 +31,7 @@ sources:
 ஆவியும் அவரில் களிக்கின்றதே,-இதோ!
 ~ Aaviyum Avaril Kalikkinrathae,-Ithoa!
 
-### c2
+### p1
 நேர்த்தியாய்ப் பாடுவேன், நிதங்கனிந்தே எந்தன்
 ~ Naerththiyaayp Paaduvaen, Nithangganinthae Enthan
 பார்த்திப னுட பதந் தினம்பணிந்தே.-இதோ!
@@ -44,8 +44,6 @@ sources:
 ~ Adimaiyin Thaazhmaiyaip Paarththaarae,-Ennai
 அனைவரும் பாக்கிய ளென்பாரே,
 ~ Anaivarum Paakkiya Lenpaarae,
-
-### o1
 முடிவில்லா மகிமை செய்தாரே,-பல
 ~ Mudivillaa Makimai Seythaarae,-Pala
 முடையவர் பரிசுத்தர் என்பாரே.-இதோ!
@@ -58,8 +56,6 @@ sources:
 ~ Payappadum Paththaruk Kirangukiraar,-Narar
 பார்த்திடப் பெருஞ்செயல் புரிகின்றார்;
 ~ Paarththidap Perunjseyal Purikinraar;
-
-### o2
 உயர்த்திடு நரர்களைச் சிதறடிப்பார்,-தன்னை
 ~ Uyarththidu Narargalais Sitharadippaar,-Thannai
 உகந்தவர் தாழ்ந்திடில் உயர்த்துகின்றார்.-இதோ!
@@ -72,8 +68,6 @@ sources:
 ~ Murpithaak Kalukkavar Sonnathupoal-Antha
 முனியாபி ராமுட ஜனமதன்பால்,
 ~ Muniyaapi Raamuda Janamathanpaal,
-
-### o3
 நட்புடன் நினைவொடு நல்லிசரேல்-அவன்
 ~ Natpudan Ninaivodu Nallisarael-Avan
 நலம்பெற ஆதரித் தார்மறவேல்.-இதோ!
@@ -81,6 +75,6 @@ sources:
 
 ### c1
 
-### c2
+### p1
 
 ### c1

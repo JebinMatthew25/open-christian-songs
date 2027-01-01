@@ -26,7 +26,7 @@ sources:
 தோத்திரம் செய்வேனே
 ~ Thoathiram seivaenae
 
-### c2
+### p1
 பாத்திரமாக்க இம்மாத்ரம் கருணைவைத்த
 ~ Paathiramaakka immaathram karunaivaitha
 பார்த்திபனை யூதக் கோத்திரனை, என்றும்
@@ -37,8 +37,6 @@ sources:
 ~ Annai mari suthanai - pulmeethu
 அமிழ்துக் கழுதவனை,
 ~ Amizhthuk kazhuthavanai
-
-### o1
 முன்னணை மீதுற்ற சின்னக் குமாரனை,
 ~ Munnanai meethuttra chinna kumaaranai
 முன்னுரை நூற்படி, இந்நிலத் துற்றோனை.
@@ -51,8 +49,6 @@ sources:
 ~ Kanthai pothinthavanai - vaanoargalum
 வந்தடி பணிபவனை,
 ~ Vanthadi panibavanai
-
-### o2
 மந்தையர்க் கானந்த மாட்சியளித்தோனை
 ~ Manthaiyar kaanantha maatchiyalithoanai
 வான பரன் என்னும் ஞான குணவானை.
@@ -65,8 +61,6 @@ sources:
 ~ Sempon nuruvaanai - thaesigargal
 தேடும் குருவானை,
 ~ Thaedum kuruvaanai
-
-### o3
 அம்பர மேவிய உம்பர் கணத்தோடு
 ~ Ambara maeviya umbar kanathoadu
 அன்பு பெற நின்று, பைம் பொன் மலர் தூவி.
@@ -74,4 +68,4 @@ sources:
 
 ### c1
 
-### c2
+### p1

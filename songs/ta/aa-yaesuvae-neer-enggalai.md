@@ -29,6 +29,8 @@ sources:
 ~ Naeyaa Arul Anukragaththaiyum
 நிமலா தந்து காரும்.
 ~ Nimalaa Thanthu Kaarum.
+
+### v2
 பரந் தன்னில் நீர் பரிசுத்தர், மா
 ~ Paran Thannil Neer Parisuththar, Maa
 பரிசுத்தர், மா பரிசுத்தரே,
@@ -38,7 +40,7 @@ sources:
 பகர்ந்தே பார்க்குமளவும்.
 ~ Pagarnthae Paarkkumalavum.
 
-### v2
+### v3
 வாயும் மையே போற்றி எங்கள்
 ~ Vaayum Maiyae Poattri Enggal
 மனம் நின் அன்பை ருசிக்க நற்ச
@@ -48,7 +50,7 @@ sources:
 காரும் எம்மைப் பாரும்.
 ~ Kaarum Emmaip Paarum.
 
-### v3
+### v4
 மூவாட் களாய் ஒரு வஸ்துவாய்
 ~ Moovaat Kalaay Oru Vasthuvaay
 மூலோகமும் ஆளும்பரா

@@ -72,8 +72,6 @@ sources:
 ~ Pandaiyar Anthap Parisaiyinaal Alloa,
 கண்டடைந்தார் பேறு? - நல்ல
 ~ Kandadainthaar Paeru? - Nalla
-
-### v3
 தொண்டன் ஆபேல் முதலான வைதீகரைத்
 ~ Thondan Aabael Muthalaana Vaitheegaraith
 தொகுத்து வெவ்வேறு
@@ -87,7 +85,7 @@ sources:
 காரியங்களையும் பார்; இது மா ஜெயம். - கிஞ்சிதமும்
 ~ Kaariyanggalaiyum Paar; Ithu Maa Jeyam. - Kinjithamum
 
-### v4
+### v3
 ஊற்றமுடன் இப்பரிசைப் பிடித்திட
 ~ Oottramudan Ipparisaip Pidiththida
 உன் செயல் மா பேதம்;-அதின்

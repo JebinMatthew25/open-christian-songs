@@ -36,8 +36,6 @@ sources:
 ~ Ennuyir meetkavae thannuyir kotuththoar,
 என்னோடிருக்கவே எழுந்திருந்தோர்;
 ~ Ennoatirukkavae ezhunthirunthoar;
-
-### o1
 விண்ணுல குயர்ந்தோர், உன்னதஞ் சிறந்தோர்,
 ~ Vinnula kuyarnthoar, unnathanjchiranthoar,
 மித்திரனே, சுகபத்திர மருளும்.
@@ -50,8 +48,6 @@ sources:
 ~ Paapamoa, maranamoa, narakamoa,paeyoa,
 பயந்து நடுங்கிட ஜெயஞ் சிறந்தோர்,
 ~ Payanthu natungkita jeyanj chiranthoar,
-
-### o2
 சாபமே தீர்த்தோர் சற்குருநாதன்;
 ~ Saapamae theerththoar satrkurunaathan;
 சஞ்சலமினியேன்? நெஞ்சமே, மகிழாய்.
@@ -64,8 +60,6 @@ sources:
 ~ Aachi cheythituvaar, arulmika alippaar,
 அம்பரந் தனிலெனக்காய் ஜெபிப்பார்;
 ~ Amparan thanilenakkaay jepippaar;
-
-### o3
 மோசமே மறைப்பார், முன்னமே நடப்பார்;
 ~ Moasamae matraippaar, munnamae natappaar;
 மோட்சவழி சத்யம் வாசல் உயிரெனும்.
@@ -78,8 +72,6 @@ sources:
 ~ Kavalaikal theerppaar, kanneer thutaippaar,
 கடைசிமட்டுங் கைவிடா திருப்பார்;
 ~ Kataichimattung kaivitaa thiruppaar;
-
-### o4
 பவமனிப்பளிப்பார், பாக்கியங் கொடுப்பார்,
 ~ Pavamanippalippaar, paakkiyang kotuppaar,
 பரம பதவியினுள் என்றனை எடுப்பார்
@@ -92,8 +84,6 @@ sources:
 ~ Poanathu poakattum, puvivachai paesattum,
 பொல்லான் அம்புக ளெய்திடட்டும்,
 ~ Pollaan ampuka leythitattum,
-
-### o5
 ஆனது ஆகட்டும், அருள்மழை பெய்திடும்,
 ~ Aanathu aakattum, arulmazhai peythitum,
 அன்புமிகும் பேரின்ப மெனக்கருள்

@@ -24,7 +24,7 @@ sources:
 கர்த்தரின் பந்தியில் வா.
 ~ Karththarin panthiyil vaa
 
-### c2
+### p1
 கர்த்தர் அன்பாய்ச் சொந்த ரத்தத்தைச் சிந்தின
 ~ Karththar anpaaych chontha raththaththaich chinthina
 காரணத்தை மனப் பூரணமாய் எண்ணி
@@ -37,8 +37,6 @@ sources:
 ~ Thiruch sareeram alloa
 பாவ மனங் கல்லோ?-உனக்காய்ப்
 ~ Paava Manang Kalloa?-unakkaayp
-
-### o1
 பகிரப்பட்ட தல்லோ?
 ~ Pakirappatta thalloa
 தேவ குமாரனின் ஜீவ அப்பத்தை நீ
@@ -55,8 +53,6 @@ sources:
 ~ Cheeshar kutrai theeru
 பாவக் கேட்டைக் கூறு;-ராப்போசன
 ~ Paavak kaettaik kooru raappoasana
-
-### o2
 பந்திதனில் சேரு;
 ~ Panthithanil saeru
 சாவுக்குரிய மா பாவமுள்ள லோகம்
@@ -73,8 +69,6 @@ sources:
 ~ Aikyap panthi yaamae
 துன்பம் துயர் போமே;-இருதயம்
 ~ Thunpam thuyar poamae iruthayam
-
-### o3
 சுத்த திடனாமே;
 ~ Suththa thitanaamae
 இன்பம் மிகும் தேவ அன்பின் விருந்துக்கு
@@ -84,4 +78,4 @@ sources:
 
 ### c1
 
-### c2
+### p1

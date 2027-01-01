@@ -51,14 +51,12 @@ sources:
 ~ Paaracchumaiyoadu Paaril Varuththanggal
 பட்டு உழல்வோரே,-வாரும்,
 ~ Pattu Uzhalvoarae, Vaarum,
-
-### v4
 நேரே, உமக்கிளைப்பாறுதலாவியை
 ~ Naerae, Umakkilaippaaruthalaaviyai
 நேசமாய்த் தந்திடுவேன். - ஓ!
 ~ Naesamaayth Thanthiduvaen. - Oa!
 
-### v5
+### v4
 அப்பமல்லாத பொருளையும் திருப்தி
 ~ Appamallaatha Porulaiyum Thirupthi
 ஆகாத வஸ்துவையும்,-நம்பித்
@@ -68,7 +66,7 @@ sources:
 தன்னையுமேன் கெடுப்பீர்? - ஓ!
 ~ Thannaiyumaen Keduppeer? - Oa!
 
-### v6
+### v5
 கர்த்தரைக் கண்டடையத்தக்க காலத்தில்
 ~ Karththaraik Kandadaiyaththakka Kaalaththil
 கண்டிடுமே உடனே;-உந்தன்

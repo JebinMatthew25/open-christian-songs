@@ -23,8 +23,6 @@ sources:
 ~ Enna en aanantham enna en aanantham
 இயம்பலாகாதா,
 ~ Yambalaagaathaa,
-
-### c2
 மன்னன் கிறிஸ்து என் பாவத்தை எல்லாம்
 ~ Mannan kiristhu en paavathai ellaam
 மன்னித்து விட்டாரே.
@@ -35,8 +33,6 @@ sources:
 ~ Kooduvoam, aaduvoam, paaduvoam, nandraai
 மகிழ் கொண்டாடுவோம்;
 ~ Magizh kondaaduvoam
-
-### o1
 நாடியே நம்மைத் தேடியே வந்த
 ~ Naadiyae nammai thaediyae vantha
 நாதனைப் போற்றிடுவோம்.
@@ -47,8 +43,6 @@ sources:
 ~ Paavanggal, saabanggal, koabanggal ellaam
 பரிகரித்தாரே;
 ~ Parigarithaarae
-
-### o2
 தேவாதி தேவன் என் உள்ளத்தில் வந்து
 ~ Thevaathi thevan en ullathil vanthu
 தேற்றியே விட்டாரே.
@@ -59,8 +53,6 @@ sources:
 ~ Atchayan patchamaai ratchippai engalukk
 அருளினதாலே,
 ~ Arulinathaalae
-
-### o3
 நிச்சயம் சுவாமியைப் பற்றியே சாட்சி
 ~ Nichayam suvaamiyai pattriyae saatchi
 பகரவேண்டியதே.
@@ -71,13 +63,9 @@ sources:
 ~ Vennangi ponmudi vaathiyam mael veettil
 ஜெயக் கொடியுடனே,
 ~ Jeya kodiyudanae
-
-### o4
 மண்ணுலகில் வந்து விண்ணுலகில் சென்ற
 ~ Mannulagil vanthu vinnulagil sendra
 மன்னனைத் தோத்தரிப்போம்.
 ~ Mannanai thoatharippoam.
 
 ### c1
-
-### c2

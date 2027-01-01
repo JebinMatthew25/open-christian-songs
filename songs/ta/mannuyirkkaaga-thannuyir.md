@@ -25,43 +25,43 @@ sources:
   - mcruncher:2457
 ---
 
-### v1
+### c1
 மன்னுயிர்க்காகத் தன்னுயிர் விடுக்க
 ~ Mannuyirkkaagath Thannuyir Vidukka‌
 வல்ல பராபரன் வந்தார், வந்தார். -பாரில்
 ~ Valla Paraaparan Vanthaar, Vanthaar. -Paaril
 
-### v2
+### v1
 இந்நிலம் புரக்க, உன்னதத் திருந்தே
 ~ Innila‌m Pura‌Kka‌, Unna‌tha‌th Thirunthae
 ஏகபராபரன் வந்தார், வந்தார். -பாரில்
 ~ Aega‌pa‌raapa‌ra‌N Va‌nthaar, Va‌nthaar. -Paaril
 
-### v3
+### v2
 வானவர் பணியுஞ் சேனையின் கருத்தர்,
 ~ Vaana‌va‌R Pa‌niyunj Saenaiyin Ka‌ruththa‌r,
 மகிமைப் பராபரன் வந்தார், வந்தார். -பாரில்
 ~ Ma‌kimaip Pa‌raapa‌ra‌n Va‌nthaar, Va‌nthaar. -Paaril
 
-### v4
+### v3
 நித்திய பிதாவின் நேய குமாரன்
 ~ Niththiya‌ Pithaavin Naeya‌ Kumaaran
 நேமி அனைத்தும் வாழ வந்தார், வந்தார். -பாரில்
 ~ Naemi Anaithum Vaazha‌ Va‌nthaar, Va‌Nthaar. -Paaril
 
-### v5
+### v4
 மெய்யான தேவன், மெய்யான மனுடன்,
 ~ Meyyaana‌ Thaeva‌n, Meyyaana‌ Ma‌nuda‌n,
 மேசியா, ஏசையா, வந்தார், வந்தார். -பாரில்
 ~ Maesiyaa, Aesaiyaa, Vanthaar, Va‌nthaar. -Paaril
 
-### v6
+### v5
 தீவினை நாசர், பாவிகள் நேசர்,
 ~ Theevinai Naasa‌r, Paavigal Naesa‌r,
 தேவ கிறிஸ்தையா வந்தார், வந்தார். -பாரில்
 ~ Thaeva‌ Kiristhaiyaa Va‌nthaar, Va‌nthaar. -Paaril
 
-### v7
+### v6
 ஜெய அனுகூலர், திவ்விய பாலர்
 ~ Jeya‌ Anukoola‌R, Thivviya‌ Paala‌R
 திரு மனுவேலனே வந்தார், வந்தார். -பாரில்

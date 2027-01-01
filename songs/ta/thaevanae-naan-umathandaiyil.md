@@ -28,7 +28,7 @@ sources:
 சேர்வதே என் ஆவல் பூமியில்.
 ~ Chervathae en aaval boomiyil
 
-### c2
+### p1
 மாவலிய கோரமாக
 ~ Maavaliya koaramaaga
 வன் சிலுவை மீதினில் நான்
@@ -45,8 +45,6 @@ sources:
 ~ Pozhuthu pattu
 இராவில் இருள் வந்து மூடிட,
 ~ Raavil irul vanthu moodida
-
-### o1
 தூக்கத்தால் நான் கல்லில் சாய்ந்து
 ~ Thookkathaal naan kallil saainthu
 தூங்கினாலும் என் கனாவில்
@@ -65,8 +63,6 @@ sources:
 ~ En paathai thondra
 பண்ணும் ஐயா, என்றன் தேவனே,
 ~ Pannum aiyaa, endran thevanae
-
-### o2
 கிருபையாக நீர் எனக்குத்
 ~ Kirubaiyaaga neer enakku
 தருவதெல்லாம் உமதண்டை
@@ -85,8 +81,6 @@ sources:
 ~ Kaalai ezhunthu
 கர்த்தாவே, நான் உம்மைப் போற்றுவேன்;
 ~ Karthaavae, naan ummai poattruvaen
-
-### o3
 இத்தரையில் உந்தன் வீடாய்
 ~ Iththaraiyil unthan veedai
 என் துயர்க் கல் நாட்டுவேனே,
@@ -105,8 +99,6 @@ sources:
 ~ Paravasamaai
 ஆகாயத்தில் ஏறிப் போயினும்,
 ~ Aagayathil aeri poayinum
-
-### o4
 வான மண்டலங் கடந்து பறந்து
 ~ Vaana mandalangadanthu paranthu
 மேலே சென்றிடினும்,

@@ -30,8 +30,6 @@ sources:
 ~ Aiyanae! Umathu Thiruvadi Kalukkae
 ஆயிரந்தரந் தோத்திரம்!
 ~ Aayirantharan Thoaththiram!
-
-### o1
 மெய்யனே! உமது தயைகளை அடியேன்
 ~ Meyyanae! Umathu Thayaigalai Adiyaen
 விவரிக்க எம்மாத்திரம்?
@@ -42,8 +40,6 @@ sources:
 ~ Senrathaam Iravil Thaevareerennais
 சேர்த்தரவணைத்தீரே;
 ~ Saerththaravanaiththeerae;
-
-### o2
 அந்தடைவாயிப் பகலிலுங் கிருபை
 ~ Anthadaivaayip Pagalilung Kirupai
 யாகவா தரிப்பீரே.
@@ -54,8 +50,6 @@ sources:
 ~ Iruthayan Thanai Neer Puthiyathae Yaakkum
 ஏழையைக் குணமாக்கும்.
 ~ Aezhaiyaik Kunamaakkum
-
-### o3
 கருணையாய் என்னை உமதகமாக்கிக்
 ~ Karunaiyaay Ennai Umathagamaakkik
 கன்மமெல்லாம் போக்கும்.
@@ -66,8 +60,6 @@ sources:
 ~ Naavizhi Seviyai Naathanae, Intha
 நாளெல்லாம் நீர் காரும்.
 ~ Naalellaam Neer Kaarum.
-
-### o4
 தீவினை விலகிநான் திருமுகம் நோக்க,
 ~ Theevinai Vilaki Naan Thirumugam Noakka
 தெய்வமே, அருள்கூரும்.
@@ -78,8 +70,6 @@ sources:
 ~ Kaigaalaal Naan Pavam Puriyaamal
 சுத்தனே துணை நில்லும்.
 ~ Suththanae Thunai Nillum
-
-### o5
 துய்யனே, உம்மால் தான் எனதிதயம்
 ~ Thuyyanae, Ummaal Thaan Enathithayam
 தூய்வழியே செல்லும்.
@@ -90,8 +80,6 @@ sources:
 ~ Oozhiyan Thanainaan Unmaiyaach Seyya
 உதவி நீர் செய்வீரே.
 ~ Uthavi Neer Seyveerae
-
-### o6
 ஏழைநான் உமக்கே இசையநல் ஆவி
 ~ Aezhainaan Umakkae Isaiyanal Aavi
 இன்பமாய்ப் பெய்வீரே.
@@ -102,8 +90,6 @@ sources:
 ~ Aththanae! Umathu Makimaiyai Noakka
 அயலான் நலம் பார்க்கச்
 ~ Ayalaan Nalam Paarkkas
-
-### o7
 சித்தமாய் அருளும், மெய்விசுவாசம்,
 ~ Siththamaay Arulum, Mey Visuvaasam
 தேவனே உமக்கேற்க.

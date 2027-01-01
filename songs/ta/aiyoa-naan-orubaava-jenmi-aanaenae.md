@@ -44,44 +44,36 @@ sources:
 ~ Nal Varamaayp Pettra Neethi, Susi, Paakkiyam
 ஞானம் எலாம் இழந்து,-மனுவேலனே!
 ~ Gnaanam Elaam Izhanthu, Manuvaelanae!
-
-### v3
 சொல்ல வெட்கம் அநீதி, சுசிகேடு, நிர்பாக்கியம்,
 ~ Solla Vetkam Aneethi, Susigaedu, Nirpaakkiyam,
 துர்ப்புத்தியும் அடைந்தேன், - மனுவேலனே!
 ~ Thurppuththiyum Adainthaen, - Manuvaelanae!
 
-### v4
+### v3
 மாட்சி உறும் சிங்கார வனமாம் என துளத்தை
 ~ Maatsi Urum Singgaara Vanamaam Ena Thulaththai
 மங்கு கடாக்கி னேனே,-மனுவேலனே!
 ~ Manggu Kadaakki Naenae, -Manuvaelanae!
-
-### v5
 ஆட்சி கொளும் உன் சுத்த ஆலயமாம் என் நெஞ்சை
 ~ Aatsi Kolum Un Suththa Aalayamaam En Nenjai
 அலகைக் கிடம் ஆக்கினேன், - மனுவேலனே!
 ~ Alagaik Kidam Aakkinaen, - Manuvaelanae!
 
-### v6
+### v4
 உன்னை முழுப் பெலத்தால் நேசியாமலே நெஞ்சம்
 ~ Unnai Muzhup Pelaththaal Naesiyaamalae Nenjam
 உரங் கொண்ட பாவி ஆனேன்;-மனுவேலனே!
 ~ Urang Konda Paavi Aanaen; Manuvaelanae!
-
-### v7
 என்னை நிகராக என் பிறனை நேசியாமல் நான்
 ~ Ennai Nigaraaga En Piranai Naesiyaamal Naan
 இகலுற் றிருந்தேனையா, - மனுவேலனே!
 ~ Igalur Rirunthaenaiyaa, - Manuvaelanae!
 
-### v8
+### v5
 துப்புர வாம் சுத்தக் கண்ணனே, உன் முன் இன்னும்
 ~ Thuppura Vaam Suththak Kannanae, Un Mun Innum
 துணிகர மாய் நடந்து,-மனுவேலனே!
 ~ Thunigara Maay Nadanthu, Manuvaelanae!
-
-### v9
 இப்படி ஜென்ம கன்ம பாவத்தால் கேடடைந்த
 ~ Ippadi Jenma Kanma Paavaththaal Kaedadaintha
 ஏழைப் பாவிக் கிரங்காய், - மனுவேலனே!

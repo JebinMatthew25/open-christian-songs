@@ -34,7 +34,7 @@ sources:
 பவ நரர்பிணை யென வரும்.
 ~ Pava Nararpinai Yena Varum.
 
-### c2
+### p1
 தேசுறு பரதல வாசப் பிரகாசனே
 ~ Thaesuru Parathala Vaasap Piragaasanae
 ஜீவனே, அமரர் பாவனே மகத்துவ.
@@ -47,8 +47,6 @@ sources:
 ~ Intha Ulaku Suvai Thanthu Poaraaduthae,
 எனதுடலும் அதுவோ டிசைந்து சீராடுதே;
 ~ Enathudalum Athuvoa Disainthu Seeraaduthae;
-
-### o1
 தந்தர அலகை சூழ நின்று வாதாடுதே;
 ~ Thanthara Alakai Soozha Ninru Vaathaaduthae;
 சாமி, பாவியகம் நோயினில் வாடுதே.
@@ -61,8 +59,6 @@ sources:
 ~ Nin Suya Pelanallaamal En Pelan Aethu
 நினைவு, செயல், வசனம், முழுதும் பொல்லாது;
 ~ Ninaivu, Seyal, Vasanam, Muzhuthum Pollaathu;
-
-### o2
 தஞ்சம் உனை அடைந்தேன், தவற விடாது;
 ~ Thanjam Unai Adainthaen, Thavara Vidaathu;
 தாங்கி ஆள் கருணை ஓங்கி எப்போதும்.
@@ -75,8 +71,6 @@ sources:
 ~ Kirupaiyudan En Iruthayanthanil Vaarum;
 கேடு பாடுகள் யாவையும் தீரும்;
 ~ Kaedu Paadugal Yaavaiyum Theerum;
-
-### o3
 பொறுமை, நம்பிக்கை, அன்பு, போதவே தாரும்;
 ~ Porumai, Nampikkai, Anbu, Poathavae Thaarum;
 பொன்னு லோகமதில் என்னையே சேரும்.
@@ -84,4 +78,4 @@ sources:
 
 ### c1
 
-### c2
+### p1

@@ -47,6 +47,8 @@ sources:
 ~ Saeyarkal Panividai Maeviya Naesa Vi
 லாச க்ருபாசன யேசு நரேந்திரா! - தயை
 ~ Laasa Krubaasana Yaesu Naraenthiraa! - Thayai
+
+### v2
 வானத்திலிருந்து வந்து, ஞானத் துரு உவந்து,
 ~ Vaanaththilirunthu Vanthu, Gnaanath Thuru Uvanthu,
 வளமை கொண்டு, கிருபை விண்டு, குடில் கண்டு,
@@ -56,7 +58,7 @@ sources:
 நீடின போதினி மோடியதாமோ? - தயை
 ~ Needina Poathini Moadiyathaamoa? - Thayai
 
-### v2
+### v3
 தந்தை பிதாவின் மைந்தன் மைந்தர் வடிவமாகி,
 ~ Thanthai Pithaavin Mainthan Mainthar Vadivamaagi,
 தராதலமேவி வா, பாவி எனக் கூவி,
@@ -66,7 +68,7 @@ sources:
 ஈங்கிசையாய் உயிர் நீங்கினதாலே நீ. - தயை
 ~ Eenggisaiyaay Uyir Neengginathaalae Nee. - Thayai
 
-### v3
+### v4
 தேவ ரட்சிப்பனைத்தும் பாவிகட்காய் விளைத்தும்,
 ~ Thaeva Ratsippanaiththum Paavigatkaay Vilaiththum,
 சிலுவையில் மாண்டும், துயர் பூண்டும், சிறை மீண்டும்

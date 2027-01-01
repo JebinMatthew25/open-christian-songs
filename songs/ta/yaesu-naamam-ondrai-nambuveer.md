@@ -40,8 +40,6 @@ sources:
 ~ Yaesu Naamam Ondrai Nambum;
 ரட்சண்யத்துக் கிதுவே ஸ்தம்பம்;
 ~ Ratsanyaththuk Kithuvae Sthambam;
-
-### o1
 பேசும் வேறே நாமமெல்லாம்
 ~ Paesum vaerae naamamaellaam
 பேருலகை ரட்சிக்காதே
@@ -54,8 +52,6 @@ sources:
 ~ Paarthiban thaaveethu kula
 கோத்திரக் கன்னிமரிபால்,
 ~ Koathira kanni maripaal
-
-### o2
 நேத்திரம் போலே உதித்து
 ~ Naethiram poalae uthithu
 நேமியின் ரட்சகனான, - யேசு
@@ -68,8 +64,6 @@ sources:
 ~ Poothala thangnaana irul
 போக்கவே மெஞ்ஞான பெருஞ்
 ~ Poakkavae maingnaana perunj
-
-### o3
 ஜோதியாய் விளங்கும் நீதிச்
 ~ Joathiyaai vilangum neethi
 சூரிய னான மகத்வ
@@ -82,8 +76,6 @@ sources:
 ~ Paavigaleedaera moatcha
 பாக்கியம் பெறுவதற்காய்
 ~ Paakiyam peruvatharkaai
-
-### o4
 ஜீவன் விட்டுயிர்த்தெழுந்து
 ~ Jeevan vittuyir thezhunthu
 சேணுலகுக் கேறிச் சென்ற, - யேசு
@@ -96,8 +88,6 @@ sources:
 ~ Vindala thavargal soozha
 வெருண்டலகை பதறி வீழ;
 ~ Verundalagai pathari veezha
-
-### o5
 மண்டலத்தைத் தீர்வை செய்ய
 ~ Mandalathai theervai seiya
 மாமுகில் மீதேறி வரும், - யேசு

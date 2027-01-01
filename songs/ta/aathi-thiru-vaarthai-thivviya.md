@@ -36,48 +36,36 @@ sources:
 ~ Aathith Thiruvaarththai Thivviya
 அற்புதப் பாலகனாகப் பிறந்தார்;
 ~ Arputhap Paalaganaagap Piranthaar;
-
-### c2
 ஆதந் தன் பாவத்தின் சாபத்தை தீர்த்திட
 ~ Aathan Than Paavaththin Saapaththai Theerththida
 ஆதிரையோரையீ டேற்றிட.
 ~ Aathirai Yoaraiyee Daetrrida.
 
-### c3
+### p1
 மாசற்ற ஜோதி திரித்துவத் தோர் வஸ்து
 ~ Maasarra Joathi Thirithuvath Thoar Vasthu
 மரியாம் கன்னியிட முதித்து
 ~ Mariyaam Kanniyida Muthithu
-
-### p1
 மகிமையை மறந்து தமை வெறுத்து
 ~ Makimaiyai Maranthu Thamai Veruthu
 மனுக்குமாரன் வேஷமாய்,
 ~ Manukkumaaran Vaeshamaay,
 உன்ன தகஞ்சீர், முகஞ்சீர் வாசகர்,
 ~ Unna Thaganjseer, Muganjseer Vaasagar,
-
-### p2
 மின்னுச்சீர் வாசகர், மேனிநிறம் எழும்
 ~ Minnusseer Vaasagar, Maeniniram Ezhum
 உன்னத காதலும் பொருந்தவே சர்வ
 ~ Unnatha Kaathalum Porunthavae Sarva
 நன்மைச் சொரூபனார், ரஞ்சிதனார்,
 ~ Nanmais Soroopanaar, Ranjithanaar,
-
-### p3
 தாம், தாம், தன்னரர் வன்னரர்
 ~ Thaam, Thaam, Thannarar Vannarar [2]
 தீம், தீம், தீமையகற்றிட
 ~ Theem, Theem, Theemaiyagatrrida
-
-### p4
 சங்கிர்த, சங்கிர்த, சங்கிர்த சந்தோ
 ~ Sangkirtha, Sangkirtha, Sangkirtha Santhoa
 ஷமென சோபனம்பாடவே,
 ~ Shamena Soapanampaadavae,
-
-### p5
 இங்கிர்த, இங்கிர்த, இங்கிர்த நமது
 ~ Ingkirtha,] Ingkirtha, Ingkirtha Namathu
 இருதயத்திலும் எங்கும் நிறைந்திட
@@ -90,8 +78,6 @@ sources:
 ~ Aathaam Saathi Aevinar;
 ஆபிரகாம் விசுவாசவித்து,
 ~ Aapiragaam Visuvaasavithu,
-
-### o1
 யூதர் சிம்மாசனத்தாளுகை செய்வோர்
 ~ Yoothar Simmaasanaththaalukai Seyvoar
 ஈசாய் வங்கிஷத்தானுதித்தார்.
@@ -99,17 +85,7 @@ sources:
 
 ### c1
 
-### c3
-
 ### p1
-
-### p2
-
-### p3
-
-### p4
-
-### p5
 
 ### c1
 
@@ -118,8 +94,6 @@ sources:
 ~ Pooloagap Paava Vimoasanar,
 பூரண கிருபையின் வாசனர்,
 ~ Poorana Kirupaiyin Vaasanar,
-
-### o2
 மேலோக இராஜாதி இராஜன் சிம்மாசனன்
 ~ Maeloaga Iraajaathi Iraajan Simmaasanan
 மேன்மை மகிமைப் பிரதாபன் வந்தார்
@@ -127,17 +101,7 @@ sources:
 
 ### c1
 
-### c3
-
 ### p1
-
-### p2
-
-### p3
-
-### p4
-
-### p5
 
 ### c1
 
@@ -146,8 +110,6 @@ sources:
 ~ Allaelooyaa! Sangkeerththanam,
 ஆனந்த கீதங்கள் பாடவே,
 ~ Aanantha Keethanggal Paadavae,
-
-### o3
 அல்லைகள், தொல்லைகள் எல்லாம் நீங்கிட
 ~ Allaigal,[4] Thollaigal Ellaam Neengkida
 அற்புதன் மெய்ப்பரன் தற்பரனார்.
@@ -155,16 +117,6 @@ sources:
 
 ### c1
 
-### c3
-
 ### p1
-
-### p2
-
-### p3
-
-### p4
-
-### p5
 
 ### c1

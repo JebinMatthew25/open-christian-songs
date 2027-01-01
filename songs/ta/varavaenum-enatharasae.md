@@ -33,7 +33,7 @@ sources:
 மனுவேல், இஸரேல் சிரசே.
 ~ Manuvael, Isarael Sirasae.
 
-### c2
+### p1
 அருணோ தயம் ஒளிர் பிரகாசா,
 ~ Arunoa Thayam Olir Piragaasaa,
 அசரீரி ஒரே சரு வேசா!
@@ -46,8 +46,6 @@ sources:
 ~ Vaethaa, Karunaa Karaa, Meyyaana Paraa Paraa,
 ஆதார நிராதரா, அன்பான சகோ தரா,
 ~ Aathaara Niraatharaa, Anpaana Sakoa Tharaa,
-
-### o1
 தாதாவும் தாய் சகலமும் நீயே;
 ~ Thaathaavum Thaay Sagalamum Neeyae;
 நாதா, உன் தாபரம் நல்குவாயே
@@ -60,8 +58,6 @@ sources:
 ~ Padiyoar Pava Moasanaa, Paraloaga Simmaasanaa,
 முடியா தருள் போசனா, முதன் மா மறை வாசனா,
 ~ Mudiyaa Tharul Poasanaa, Muthan Maa Marai Vaasanaa,
-
-### o2
 இடையர் குடிலிடை மேவி எழுந்தாய்,
 ~ Idaiyar Kudilidai Maevi Ezhunthaay,
 இமையவர் அடி தொழு மேன்மையின் எந்தாய்
@@ -74,8 +70,6 @@ sources:
 ~ Vaanoar Thozhum Naathanae, Maraiyaagama Poathanae,
 கானாவின் அதீதனே, கலிலேய வினோதனே,
 ~ Kaanaavin Atheethanae, Kalilaeya Vinoathanae,
-
-### o3
 ஞானாகரமே, நடு நிலை யோவா,
 ~ Nyaanaagaramae, Nadu Nilai Yoavaa,
 நண்பா, உனத நன்மையின் மகாதேவா!
@@ -83,4 +77,4 @@ sources:
 
 ### c1
 
-### c2
+### p1
