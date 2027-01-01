@@ -7,6 +7,7 @@ books:
   - Paamaalai / 11
 topics:
   - hymns
+  - praise
 tune: Bavarian 47 (8, 7, 8, 7, 8, 8, 7)
 rights: public_domain
 notes:

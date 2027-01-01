@@ -7,6 +7,7 @@ books:
   - Paamaalai / 389
 topics:
   - hymns
+  - thanksgiving
 tune: Bavarian 126 (C.M.)
 rights: public_domain
 notes:

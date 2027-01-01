@@ -7,6 +7,7 @@ books:
   - Paamaalai / 301
 topics:
   - hymns
+  - holiness
 tune: St. Flavian. Bavarian 110 (C.M.)
 rights: public_domain
 notes:

@@ -6,6 +6,8 @@ title_rom: Chinna Parathaesi
 books:
   - Seyalveerar Geethanggal / 205
   - Paamaalai / 241
+topics:
+  - children
 rights: copyrighted
 notes:
   - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"

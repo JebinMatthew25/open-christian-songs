@@ -7,6 +7,7 @@ books:
   - Paamaalai / 328
 topics:
   - hymns
+  - faith
 tune: Manna. Innsbruck (8, 8, 6, D)
 rights: public_domain
 notes:

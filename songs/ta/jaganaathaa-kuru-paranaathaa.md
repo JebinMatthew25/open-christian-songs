@@ -9,6 +9,7 @@ books:
   - Kristhava Keerthanaigal / 41
 topics:
   - keerthanaigal
+  - life-of-jesus
 rights: public_domain
 notes:
   - "Public domain: Veeramaamunivar (Constanzo Beschi) died 1747 (per the church app's list; please verify)."

@@ -10,6 +10,10 @@ books:
   - Kristhava Keerthanaigal / 306
 topics:
   - keerthanaigal
+  - holy-communion
+notes:
+  - Kristhava Keerthanaigal 306 was number 304 in older editions.
+tune: சங்கராபரணம், ரூபக தாளம்
 sources:
   - mcruncher:1574
 ---

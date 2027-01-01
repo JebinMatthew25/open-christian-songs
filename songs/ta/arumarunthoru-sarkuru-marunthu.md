@@ -9,6 +9,7 @@ books:
   - Kristhava Keerthanaigal / 127
 topics:
   - keerthanaigal
+  - invitation
 rights: public_domain
 notes:
   - "Public domain: T. Aiyaathurai Bhaagavathar died 1948 (per the church app's list; please verify)."

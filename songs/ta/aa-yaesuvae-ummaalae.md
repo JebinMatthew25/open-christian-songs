@@ -7,6 +7,7 @@ books:
   - Paamaalai / 184
 topics:
   - hymns
+  - holy-communion
 tune: Dies Dominica (7, 6, 7, 6 D)
 rights: public_domain
 notes:

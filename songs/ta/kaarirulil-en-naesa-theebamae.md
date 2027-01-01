@@ -7,6 +7,7 @@ books:
   - Paamaalai / 323
 topics:
   - hymns
+  - guidance
 tune: Lux Benigna. Sandon (10, 4, 10, 4, 10, 10)
 rights: public_domain
 notes:

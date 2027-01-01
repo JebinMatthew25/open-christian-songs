@@ -10,6 +10,7 @@ books:
   - Kristhava Keerthanaigal / 17
 topics:
   - keerthanaigal
+  - praise
 sources:
   - mcruncher:1573
 ---

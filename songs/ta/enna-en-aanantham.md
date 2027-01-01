@@ -11,6 +11,7 @@ books:
   - Kristhava Keerthanaigal / 77
 topics:
   - keerthanaigal
+  - glory-of-christ
 sources:
   - mcruncher:1492
 ---

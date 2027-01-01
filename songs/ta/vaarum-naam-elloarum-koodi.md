@@ -10,11 +10,14 @@ books:
   - Kristhava Keerthanaigal / 293
 topics:
   - keerthanaigal
+  - worship
+tune: சங்கராபரணம், ஏக தாளம்
 youtube:
   - https://www.youtube.com/watch?v=9MAg28cIdCk
 rights: public_domain
 notes:
   - "Public domain: Y. Palmer died 1883 (death year inferred; author matched by name, please verify). Source: https://tamil.wiki/wiki/ஜான்_பால்மர்"
+  - Kristhava Keerthanaigal 293 was number 4 in older editions.
 sources:
   - mcruncher:2490
 ---

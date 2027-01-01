@@ -7,6 +7,7 @@ books:
   - Paamaalai / 135
 topics:
   - hymns
+  - ascension
 tune: Church Triumphant. Truro (L.M.)
 rights: public_domain
 notes:

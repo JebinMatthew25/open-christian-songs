@@ -8,6 +8,7 @@ books:
   - Paamaalai / 59
 topics:
   - hymns
+  - christmas
 youtube:
   - https://www.youtube.com/watch?v=lUs_odpy4FI
 notes:

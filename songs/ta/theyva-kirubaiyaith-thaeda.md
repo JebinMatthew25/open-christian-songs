@@ -7,6 +7,7 @@ books:
   - Paamaalai / 383
 topics:
   - hymns
+  - spiritual-warfare
 tune: St. Oswald. Bavarian 147 (8, 7, 8, 7)
 rights: public_domain
 notes:

@@ -7,6 +7,7 @@ books:
   - Paamaalai / 73
 topics:
   - hymns
+  - christmas
 tune: Irby (8, 7, 8, 7, 7, 7)
 rights: public_domain
 notes:

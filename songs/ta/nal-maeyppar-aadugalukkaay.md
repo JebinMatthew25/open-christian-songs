@@ -7,6 +7,7 @@ books:
   - Paamaalai / 195
 topics:
   - hymns
+  - holy-communion
 tune: Bavarian 84 (8, 7, 8, 7)
 rights: public_domain
 notes:

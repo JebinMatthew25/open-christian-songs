@@ -7,6 +7,7 @@ books:
   - Paamaalai / 278
 topics:
   - hymns
+  - holy-spirit
 tune: Sp S 19, Bavarian 62; 155 (8, 7, 8, 7, 7, 7)
 rights: public_domain
 notes:

@@ -9,6 +9,7 @@ books:
   - Kristhava Keerthanaigal / 183
 topics:
   - keerthanaigal
+  - repentance
 rights: public_domain
 notes:
   - "Public domain: Madhuranaayagam Upadhesiyaar died 1918 (per the church app's list; please verify)."

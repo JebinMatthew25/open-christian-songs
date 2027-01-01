@@ -6,6 +6,8 @@ translation_of: OCS-02569
 books:
   - TAC Song Book / 22
   - Paamaalai / 66
+topics:
+  - christmas
 tune: Noel (D.C.M.)
 youtube:
   - https://www.youtube.com/watch?v=k8mTLFSWWyM

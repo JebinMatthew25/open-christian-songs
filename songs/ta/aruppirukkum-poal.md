@@ -7,6 +7,7 @@ books:
   - Paamaalai / 56
 topics:
   - hymns
+  - christmas
 tune: Bavarlan Appendix 6 (6, 6, 6, 6, 7, 6, 5)
 rights: public_domain
 notes:

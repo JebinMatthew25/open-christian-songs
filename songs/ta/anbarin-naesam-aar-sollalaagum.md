@@ -10,6 +10,10 @@ books:
   - Kristhava Keerthanaigal / 311
 topics:
   - keerthanaigal
+  - holy-communion
+notes:
+  - Kristhava Keerthanaigal 311 was number 309 in older editions.
+tune: தேவகாந்தாரி, ஆதி தாளம்
 sources:
   - mcruncher:2504
 ---

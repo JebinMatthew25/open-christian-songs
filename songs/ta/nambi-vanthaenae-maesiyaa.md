@@ -3,11 +3,19 @@ spec: 1
 id: OCS-01535
 title: நம்பி வந்தேனே மேசியா
 title_rom: Nambi Vanthaenae Maesiyaa
+authors:
+  - V. Santhiyagu
 books:
   - Geethangalum Keerthanaigalum / 495
   - Kristhava Keerthanaigal / 196
 topics:
   - keerthanaigal
+  - coming-to-christ
+rights: public_domain
+notes:
+  - Kristhava Keerthanaigal 196 was number 247 in older editions.
+  - "Writer அருள்திரு. வே. சந்தியாகு (V. Santhiyagu), as printed at the end of the song in Kristhava Keerthanaigal (https://archive.org/details/tamil-christian-ebook-07_202302). Public domain: died 1929 (year from the church app's list; please verify)."
+tune: செஞ்சுருட்டி, ஆதி தாளம்
 sources:
   - mcruncher:1535
 ---

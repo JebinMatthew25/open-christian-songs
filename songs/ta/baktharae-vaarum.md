@@ -8,6 +8,7 @@ books:
   - Paamaalai / 61
 topics:
   - hymns
+  - christmas
 rights: public_domain
 notes:
   - 'Public domain: an anonymous Tamil translation of "O Come, All Ye Faithful" (OCS-02575), marked public domain on hymnary.org.'

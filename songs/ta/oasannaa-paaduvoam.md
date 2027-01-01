@@ -5,6 +5,9 @@ title: ஓசன்னா பாடுவோம்
 title_rom: Oasannaa Paaduvoam
 books:
   - Kristhava Keerthanaigal / 43
+topics:
+  - life-of-jesus
+  - palm-sunday
 sources:
   - mcruncher:1495
 ---

@@ -8,6 +8,7 @@ books:
   - Paamaalai / 350
 topics:
   - hymns
+  - faith
 tune: Redhead 76. SS 277 (7, 7, 7, 7, 7, 7)
 notes:
   - Tamil translation of "Rock of Ages" (OCS-02580); the translator and the rights of this translation are unknown.

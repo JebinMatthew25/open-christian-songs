@@ -8,6 +8,7 @@ books:
   - Kristhava Keerthanaigal / 360
 topics:
   - keerthanaigal
+  - anniversary
 sources:
   - mcruncher:1493
 ---

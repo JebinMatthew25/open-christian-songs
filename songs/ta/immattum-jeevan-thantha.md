@@ -7,6 +7,7 @@ books:
   - Paamaalai / 79
 topics:
   - hymns
+  - new-year
 tune: Bavarian 130 (7, 7, 7, 7)
 rights: public_domain
 notes:

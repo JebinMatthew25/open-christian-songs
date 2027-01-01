@@ -7,6 +7,7 @@ books:
   - Paamaalai / 126
 topics:
   - hymns
+  - easter
 tune: Easter Hymn (7, 7, 7, 7 with Alleluyas)
 rights: public_domain
 notes:

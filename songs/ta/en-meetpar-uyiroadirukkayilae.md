@@ -10,9 +10,12 @@ books:
   - Kristhava Keerthanaigal / 208
 topics:
   - keerthanaigal
+  - coming-to-christ
+tune: பியாக், ஆதி தாளம்
 rights: public_domain
 notes:
   - "Public domain: N. Samuel Iyer died 1927 (death year likely; author matched by name, please verify). Source: https://tamil.wiki/wiki/ஞா._சாமுவேல்"
+  - Kristhava Keerthanaigal 208 was number 246 in older editions.
 sources:
   - mcruncher:1571
 ---

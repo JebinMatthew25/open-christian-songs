@@ -7,6 +7,7 @@ books:
   - Paamaalai / 82
 topics:
   - hymns
+  - year-end
 tune: Bavarlan 8 (8, 7, 8, 7, 8, 8, 7)
 rights: public_domain
 notes:

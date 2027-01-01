@@ -9,6 +9,7 @@ books:
   - Kristhava Keerthanaigal / 194
 topics:
   - keerthanaigal
+  - coming-to-christ
 rights: public_domain
 notes:
   - "Public domain: T. A. Gnaanaabharanam Pandithar died 1955 (per the church app's list; please verify)."

@@ -10,6 +10,10 @@ books:
   - Kristhava Keerthanaigal / 11
 topics:
   - keerthanaigal
+  - praise
+notes:
+  - Kristhava Keerthanaigal 11 was number 35 in older editions.
+tune: சங்கராபரணம், சாபு தாளம்
 youtube:
   - https://www.youtube.com/watch?v=VL_zwRUT72g
 sources:

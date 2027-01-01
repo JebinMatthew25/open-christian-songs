@@ -10,9 +10,12 @@ books:
   - Kristhava Keerthanaigal / 81
 topics:
   - keerthanaigal
+  - glory-of-christ
+tune: சூரியகாந்தம், ரூபக தாளம்
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (death year stated). Source: https://en.wikipedia.org/wiki/Tamil_Christian_keerthanai"
+  - Kristhava Keerthanaigal 81 was number 57 in older editions.
 sources:
   - mcruncher:1537
 ---

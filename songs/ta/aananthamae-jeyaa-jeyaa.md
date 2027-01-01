@@ -3,11 +3,19 @@ spec: 1
 id: OCS-01490
 title: ஆனந்தமே ஜெயா ஜெயா
 title_rom: Aananthamae Jeyaa Jeyaa
+authors:
+  - S. Paramaanandham
 books:
   - Geethangalum Keerthanaigalum / 393
   - Kristhava Keerthanaigal / 359
 topics:
   - keerthanaigal
+  - anniversary
+rights: public_domain
+notes:
+  - Kristhava Keerthanaigal 359 was number 322 in older editions.
+  - "Writer அருள்திரு. சா. பரமானந்தம் (S. Paramaanandham), as printed at the end of the song in Kristhava Keerthanaigal (https://archive.org/details/tamil-christian-ebook-07_202302). Public domain: died 1960 (year from the church app's list; please verify)."
+tune: பிலகரி
 youtube:
   - https://www.youtube.com/watch?v=-xFjyYNpQw0
 sources:

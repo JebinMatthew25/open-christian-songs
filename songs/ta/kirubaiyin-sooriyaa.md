@@ -7,6 +7,7 @@ books:
   - Paamaalai / 30
 topics:
   - hymns
+  - morning
 tune: Bavarian 123 (7, 8, 7, 8, 7, 3)
 rights: public_domain
 notes:

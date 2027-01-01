@@ -7,6 +7,7 @@ books:
   - Paamaalai / 102
 topics:
   - hymns
+  - passion-week
 tune: Passion Chorale (7, 6, 7, 6, D)
 rights: public_domain
 notes:

@@ -7,6 +7,7 @@ books:
   - Paamaalai / 400
 topics:
   - hymns
+  - heaven
 tune: Southwell. SS 129 (C.M.)
 rights: public_domain
 notes:

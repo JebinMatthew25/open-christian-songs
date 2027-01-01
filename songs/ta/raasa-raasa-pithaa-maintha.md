@@ -10,11 +10,14 @@ books:
   - Kristhava Keerthanaigal / 106
 topics:
   - keerthanaigal
+  - glory-of-christ
+tune: ஹரிகாம்போதி, ஆதி தாளம்
 youtube:
   - https://www.youtube.com/watch?v=g3k5KUDSePo
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (death year stated). Source: https://en.wikipedia.org/wiki/Tamil_Christian_keerthanai"
+  - Kristhava Keerthanaigal 106 was number 40 in older editions.
 sources:
   - mcruncher:2489
 ---

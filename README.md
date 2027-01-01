@@ -76,4 +76,8 @@ The Paamaalai and Keerthanai songs came from the church app's `songs.json`:
 `~` lines), adds book numbers and missing verses to songs we have, and reports anything
 a person should check. Running it again adds nothing twice.
 
+`python -m tools.importers.book_meta` adds what the songbooks print about each song: its
+topic from the book's contents (`book_sections.yaml`), and for Kristhava Keerthanaigal the
+raga and tala, and its number in older editions (`keerthanai_headings.json`).
+
 The tools need Python 3 with PyYAML. Tool code is MIT licensed (`LICENSE`).

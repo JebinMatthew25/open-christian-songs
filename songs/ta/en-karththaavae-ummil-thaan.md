@@ -7,6 +7,7 @@ books:
   - Paamaalai / 360
 topics:
   - hymns
+  - love
 tune: Cassel. Heathlands (7, 7, 7, 7, 7, 7)
 rights: public_domain
 notes:

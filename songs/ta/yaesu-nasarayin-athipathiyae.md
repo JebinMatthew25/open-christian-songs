@@ -10,6 +10,10 @@ books:
   - Kristhava Keerthanaigal / 95
 topics:
   - keerthanaigal
+  - glory-of-christ
+notes:
+  - Kristhava Keerthanaigal 95 was number 79 in older editions.
+tune: தோடி, ஆதி தாளம்
 youtube:
   - https://www.youtube.com/watch?v=hGjQDAxws7s
 sources:

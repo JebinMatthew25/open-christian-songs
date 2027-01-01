@@ -7,6 +7,7 @@ books:
   - Paamaalai / 345
 topics:
   - hymns
+  - faith
 tune: Batty. Bavarian 147 (8, 7, 8, 7)
 rights: public_domain
 notes:

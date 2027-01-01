@@ -7,6 +7,7 @@ books:
   - Paamaalai / 125
 topics:
   - hymns
+  - easter
 tune: St. Albinus (7, 8, 7, 8 with Alleluyas)
 rights: public_domain
 notes:

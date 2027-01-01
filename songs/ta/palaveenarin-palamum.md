@@ -7,6 +7,7 @@ books:
   - Paamaalai / 294
 topics:
   - hymns
+  - repentance
 tune: Bavarian Appendix 4 (8, 7, 8, 7, 8, 8)
 rights: public_domain
 notes:

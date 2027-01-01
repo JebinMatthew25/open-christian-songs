@@ -11,6 +11,10 @@ books:
   - Kristhava Keerthanaigal / 185
 topics:
   - keerthanaigal
+  - repentance
+notes:
+  - Kristhava Keerthanaigal 185 was number 202 in older editions.
+tune: முகாரி, சாபு தாளம்
 youtube:
   - https://www.youtube.com/watch?v=nngUqODFTTw
 sources:

@@ -8,6 +8,7 @@ books:
   - Paamaalai / 261
 topics:
   - hymns
+  - jesus-saviour
 tune: Mileslane. SS 203 II (Coronation) (C.M.)
 notes:
   - Tamil translation of "All Hail the Power of Jesus' Name" (OCS-02560); the translator and the rights of this translation are unknown.

@@ -7,6 +7,7 @@ books:
   - Paamaalai / 335
 topics:
   - hymns
+  - faith
 tune: BBavarian 172, Stella (9, 8, 9, 8, 8, 8)
 rights: public_domain
 notes:

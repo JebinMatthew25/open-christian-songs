@@ -9,6 +9,7 @@ books:
   - Paamaalai / 238
 topics:
   - hymns
+  - children
 youtube:
   - https://www.youtube.com/watch?v=KBALcN701NU
 notes:

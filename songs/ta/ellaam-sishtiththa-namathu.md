@@ -7,6 +7,7 @@ books:
   - Paamaalai / 5
 topics:
   - hymns
+  - praise
 tune: Frankfort (8, 8, 7, 8, 8, 7, 4, 12, 8)
 rights: public_domain
 notes:

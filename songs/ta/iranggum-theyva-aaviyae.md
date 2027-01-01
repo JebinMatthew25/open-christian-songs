@@ -7,6 +7,7 @@ books:
   - Paamaalai / 273
 topics:
   - hymns
+  - holy-spirit
 tune: Warrington (L.M.)
 rights: public_domain
 notes:

@@ -10,6 +10,10 @@ books:
   - Kristhava Keerthanaigal / 243
 topics:
   - keerthanaigal
+  - prayer
+notes:
+  - Kristhava Keerthanaigal 243 was number 141 in older editions.
+tune: ஹரிகாம்போதி, ஆதி தாளம்
 youtube:
   - https://www.youtube.com/watch?v=QnGQfwRDTVM
 sources:

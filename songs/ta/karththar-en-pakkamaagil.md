@@ -7,6 +7,7 @@ books:
   - Paamaalai / 342
 topics:
   - hymns
+  - faith
 tune: Crager. Bavarian 154 (7, 6, 7, 6 D.)
 rights: public_domain
 notes:

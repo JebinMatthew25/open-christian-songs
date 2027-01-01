@@ -3,8 +3,17 @@ spec: 1
 id: OCS-01553
 title: பாடித் துதி மனமே
 title_rom: Paadi Thuthi Manamae
+authors:
+  - Vedhanayagam Sasthiriyar
 books:
   - Kristhava Keerthanaigal / 18
+topics:
+  - incarnation
+rights: public_domain
+notes:
+  - Kristhava Keerthanaigal 18 was number 279 in older editions.
+  - "Writer வே. சாஸ்திரியார் (Vedhanayagam Sasthiriyar), as printed at the end of the song in Kristhava Keerthanaigal (https://archive.org/details/tamil-christian-ebook-07_202302). Public domain: died 1864 (year from the church app's list; please verify)."
+tune: காம்போதி
 sources:
   - mcruncher:1553
 artists:

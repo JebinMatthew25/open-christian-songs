@@ -9,6 +9,7 @@ books:
   - Paamaalai / 326
 topics:
   - hymns
+  - guidance
 tune: Neale. SS 1164 (8, 7, 8, 7, 8, 7)
 notes:
   - Tamil translation of "Savior, Like a Shepherd Lead Us" (OCS-02581); the translator and the rights of this translation are unknown.

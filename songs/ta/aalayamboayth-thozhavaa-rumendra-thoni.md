@@ -9,6 +9,7 @@ books:
   - Kristhava Keerthanaigal / 289
 topics:
   - keerthanaigal
+  - worship
 rights: public_domain
 notes:
   - "Public domain: G. S. Vedhanayagam died 1932 (per the church app's list; please verify)."

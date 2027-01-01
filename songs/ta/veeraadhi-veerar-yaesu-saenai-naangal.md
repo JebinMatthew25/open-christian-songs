@@ -10,6 +10,10 @@ books:
   - Kristhava Keerthanaigal / 272
 topics:
   - keerthanaigal
+  - missions
+notes:
+  - Kristhava Keerthanaigal 272 was number 356 in older editions.
+tune: பியாகு, ஆதி தாளம்
 sources:
   - mcruncher:2505
 ---

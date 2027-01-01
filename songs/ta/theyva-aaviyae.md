@@ -7,6 +7,7 @@ books:
   - Paamaalai / 138
 topics:
   - hymns
+  - pentecost
 rights: public_domain
 notes:
   - "Public domain: printed without a writer's name in the old Gnaanappaattu hymn books of 1861 and 1898 (per the church app's list)."

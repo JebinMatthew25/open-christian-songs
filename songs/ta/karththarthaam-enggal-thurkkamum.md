@@ -7,6 +7,7 @@ books:
   - Paamaalai / 206
 topics:
   - hymns
+  - missions
 tune: Ein' Feste Burg (8, 7, 8, 7, 6, 6, 6, 6, 7)
 rights: public_domain
 notes:

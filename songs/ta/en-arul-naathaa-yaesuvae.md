@@ -7,6 +7,7 @@ books:
   - Paamaalai / 103
 topics:
   - hymns
+  - passion-week
 tune: Rockingham (L.M.)
 rights: public_domain
 notes:

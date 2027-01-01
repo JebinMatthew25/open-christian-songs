@@ -7,6 +7,7 @@ books:
   - Paamaalai / 178
 topics:
   - hymns
+  - baptism
 tune: Bavarian 106 (7, 8, 7, 8, 8, 8)
 rights: public_domain
 notes:

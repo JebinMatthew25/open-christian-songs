@@ -11,6 +11,7 @@ books:
   - Kristhava Keerthanaigal / 33
 topics:
   - keerthanaigal
+  - christmas
 youtube:
   - https://www.youtube.com/watch?v=ftzzuQ_zfpE
 rights: public_domain

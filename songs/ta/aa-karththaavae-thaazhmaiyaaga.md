@@ -7,6 +7,7 @@ books:
   - Paamaalai / 16
 topics:
   - hymns
+  - worship-opening
 tune: Alleluya dulce carmen (8, 7, 8, 7, 4, 7)
 rights: public_domain
 notes:

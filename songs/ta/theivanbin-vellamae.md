@@ -6,6 +6,8 @@ title_rom: Theivanbin Vellamae
 books:
   - Seyalveerar Geethanggal / 238
   - Kristhava Keerthanaigal / 8
+topics:
+  - praise
 youtube:
   - https://www.youtube.com/watch?v=UjKej7LghGM
 sources:

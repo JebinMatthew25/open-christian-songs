@@ -10,6 +10,10 @@ books:
   - Kristhava Keerthanaigal / 122
 topics:
   - keerthanaigal
+  - holy-spirit
+notes:
+  - Kristhava Keerthanaigal 122 was number 132 in older editions.
+tune: சயிந்தவி, ஆதி தாளம்
 youtube:
   - https://www.youtube.com/watch?v=YZiA3ACaVUQ
 sources:

@@ -3,11 +3,18 @@ spec: 1
 id: OCS-01552
 title: பாதம் ஒன்றே வேண்டும்
 title_rom: Paatham Ondrae Vaendum
+authors:
+  - Vedhanayagam Bhaagavathar
 books:
   - Geethangalum Keerthanaigalum / 497
   - Kristhava Keerthanaigal / 201
 topics:
   - keerthanaigal
+  - coming-to-christ
+notes:
+  - Kristhava Keerthanaigal 201 was number 261 in older editions.
+  - Writer வேதநாயகம் பாகவதர் (Vedhanayagam Bhaagavathar), as printed at the end of the song in Kristhava Keerthanaigal (https://archive.org/details/tamil-christian-ebook-07_202302).
+tune: உசேனி, ரூபக தாளம்
 sources:
   - mcruncher:1552
 ---

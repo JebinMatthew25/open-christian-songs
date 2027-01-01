@@ -10,6 +10,7 @@ books:
   - Kristhava Keerthanaigal / 72
 topics:
   - keerthanaigal
+  - second-coming
 youtube:
   - https://www.youtube.com/watch?v=8eRoGjhzwNI
 sources:

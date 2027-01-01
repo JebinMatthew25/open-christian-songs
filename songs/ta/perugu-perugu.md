@@ -7,6 +7,7 @@ books:
   - Paamaalai / 213
 topics:
   - hymns
+  - missions
 tune: Bavarian 53 (6, 7, 8, 7, 8, 9, 6)
 rights: public_domain
 notes:

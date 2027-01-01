@@ -3,11 +3,19 @@ spec: 1
 id: OCS-02473
 title: விசுவாசியின் காதில் பட
 title_rom: Visuvaasiyin Kaathil Pada
+authors:
+  - S. Paramaanandham
 books:
   - Geethangalum Keerthanaigalum / 423
   - Kristhava Keerthanaigal / 128
 topics:
   - keerthanaigal
+  - invitation
+rights: public_domain
+notes:
+  - Kristhava Keerthanaigal 128 was number 207 in older editions.
+  - "Writer அருள்திரு. சா. பரமானந்தம் (S. Paramaanandham), as printed at the end of the song in Kristhava Keerthanaigal (https://archive.org/details/tamil-christian-ebook-07_202302). Public domain: died 1960 (year from the church app's list; please verify)."
+tune: சூரியகாந்தம், ரூபக தாளம்
 youtube:
   - https://www.youtube.com/watch?v=l1RRgJu0RDg
 sources:

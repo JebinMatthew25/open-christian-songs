@@ -7,6 +7,7 @@ books:
   - Paamaalai / 94
 topics:
   - hymns
+  - palm-sunday
 rights: public_domain
 notes:
   - "Public domain: printed without a writer's name in a hymn book printed in Madurai in 1944 (per the church app's list)."

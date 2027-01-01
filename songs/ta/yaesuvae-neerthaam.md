@@ -7,6 +7,7 @@ books:
   - Paamaalai / 317
 topics:
   - hymns
+  - guidance
 tune: Arnstadt (5, 5, 8, 8, 5, 5)
 rights: public_domain
 notes:

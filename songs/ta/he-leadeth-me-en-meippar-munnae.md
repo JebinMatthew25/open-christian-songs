@@ -10,6 +10,7 @@ books:
   - Paamaalai / 320
 topics:
   - hymns
+  - guidance
 youtube:
   - https://www.youtube.com/watch?v=xvDR1GVIdVM
 notes:

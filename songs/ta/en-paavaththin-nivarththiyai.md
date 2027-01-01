@@ -7,6 +7,7 @@ books:
   - Paamaalai / 287
 topics:
   - hymns
+  - repentance
 tune: Philippine. Bavarian 129 (L.M.)
 rights: public_domain
 notes:

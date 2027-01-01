@@ -7,6 +7,7 @@ books:
   - Paamaalai / 280
 topics:
   - hymns
+  - invitation
 tune: Bavarian 138 (6, 7, 6, 7, 6, 6, 6, 6)
 rights: public_domain
 notes:

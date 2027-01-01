@@ -7,6 +7,7 @@ books:
   - Paamaalai / 387
 topics:
   - hymns
+  - thanksgiving
 tune: Surrey. Bavarian Supplement 38 (9, 8, 9, 8, 8, 8)
 rights: public_domain
 notes:

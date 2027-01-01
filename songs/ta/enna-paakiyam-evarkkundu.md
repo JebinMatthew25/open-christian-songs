@@ -10,6 +10,10 @@ books:
   - Kristhava Keerthanaigal / 38
 topics:
   - keerthanaigal
+  - christmas
+notes:
+  - Kristhava Keerthanaigal 38 was number 53 in older editions.
+tune: சங்கராபரணம், ஆதி தாளம்
 youtube:
   - https://www.youtube.com/watch?v=U2apAMgha3E
 sources:

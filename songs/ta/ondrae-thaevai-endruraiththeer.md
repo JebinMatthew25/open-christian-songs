@@ -7,6 +7,7 @@ books:
   - Paamaalai / 341
 topics:
   - hymns
+  - faith
 tune: Bavarian 43 (8, 7, 8, 7, 12, 12, 11, 11)
 rights: public_domain
 notes:

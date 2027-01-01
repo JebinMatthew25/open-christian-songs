@@ -10,6 +10,7 @@ books:
   - Kristhava Keerthanaigal / 68
 topics:
   - keerthanaigal
+  - easter
 youtube:
   - https://www.youtube.com/watch?v=2b3aSGo6lYU
 sources:

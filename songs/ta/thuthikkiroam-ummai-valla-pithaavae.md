@@ -10,6 +10,7 @@ books:
   - Kristhava Keerthanaigal / 7
 topics:
   - keerthanaigal
+  - praise
 youtube:
   - _https://www.youtube.com/watch?v=-cCFwlaJ9ec
 rights: public_domain

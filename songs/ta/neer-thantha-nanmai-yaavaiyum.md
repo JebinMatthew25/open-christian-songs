@@ -7,6 +7,7 @@ books:
   - Paamaalai / 83
 topics:
   - hymns
+  - year-end
 tune: Contemplation (C.M.)
 rights: public_domain
 notes:

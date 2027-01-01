@@ -11,6 +11,7 @@ books:
   - Paamaalai / 1
 topics:
   - hymns
+  - praise
 notes:
   - Tamil translation of "Praise, My Soul, the King of Heaven" (OCS-02579); the translator and the rights of this translation are unknown.
   - "Paamaalai heads it: \"Praise my soul the King of Heaven / Alleluya dulce carmen / Praise my Soul\" (original hymn or tune), metre 8, 7, 8, 7, 8, 7."

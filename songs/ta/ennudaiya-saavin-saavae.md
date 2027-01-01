@@ -7,6 +7,7 @@ books:
   - Paamaalai / 105
 topics:
   - hymns
+  - passion-week
 tune: Bavarian 97 (8, 7, 8, 7, 8, 8, 7, 7)
 rights: public_domain
 notes:

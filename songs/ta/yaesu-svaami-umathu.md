@@ -7,6 +7,7 @@ books:
   - Paamaalai / 17
 topics:
   - hymns
+  - worship-opening
 tune: Bavarian 106 (7, 8, 7, 8, 8, 8)
 rights: public_domain
 notes:

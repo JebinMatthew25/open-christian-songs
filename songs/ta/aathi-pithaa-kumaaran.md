@@ -3,8 +3,17 @@ spec: 1
 id: OCS-02067
 title: ஆதி பிதா குமாரன்
 title_rom: Aathi Pithaa Kumaaran
+authors:
+  - Gaabiriyael Upadhesiyaar
 books:
   - Kristhava Keerthanaigal / 10
+topics:
+  - praise
+rights: public_domain
+notes:
+  - Kristhava Keerthanaigal 10 was number 31 in older editions.
+  - "Writer காபிரியேல் உபதேசியார் (Gaabiriyael Upadhesiyaar), as printed at the end of the song in Kristhava Keerthanaigal (https://archive.org/details/tamil-christian-ebook-07_202302). Public domain: died 1885 (year from the church app's list; please verify)."
+tune: பூரிகல்யாணி, ஆதி தாளம்
 youtube:
   - https://www.youtube.com/watch?v=zE1nc96-sIg
 sources:

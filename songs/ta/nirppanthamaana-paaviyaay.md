@@ -7,6 +7,7 @@ books:
   - Paamaalai / 293
 topics:
   - hymns
+  - repentance
 tune: Stella. St. Matthias. Melita (8, 8, 8, 8, 8, 8)
 rights: public_domain
 notes:

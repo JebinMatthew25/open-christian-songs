@@ -9,6 +9,7 @@ books:
   - Paamaalai / 386
 topics:
   - hymns
+  - thanksgiving
 tune: Bavarian 125 (6, 7, 6, 7, 6, 6, 6, 6)
 notes:
   - Tamil translation of "Now Thank We All Our God" (OCS-02574); the translator and the rights of this translation are unknown.

@@ -12,6 +12,10 @@ books:
   - Kristhava Keerthanaigal / 5
 topics:
   - keerthanaigal
+  - praise
+notes:
+  - Kristhava Keerthanaigal 5 was number 29 in older editions.
+tune: சங்கராபரணம், ஆதி தாளம்
 youtube:
   - https://www.youtube.com/watch?v=FCBLl7YwXdg
 sources:

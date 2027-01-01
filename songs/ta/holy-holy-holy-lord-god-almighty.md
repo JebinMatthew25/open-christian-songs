@@ -8,6 +8,7 @@ books:
   - Paamaalai / 22
 topics:
   - hymns
+  - worship-opening
 notes:
   - Tamil translation of "Holy, Holy, Holy! Lord God Almighty" (OCS-02568); the translator and the rights of this translation are unknown.
 sources:

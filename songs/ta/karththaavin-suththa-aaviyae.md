@@ -7,6 +7,7 @@ books:
   - Paamaalai / 137
 topics:
   - hymns
+  - pentecost
 tune: Frankfort (8, 8, 7, 8, 8, 7, 4, 8, 4, 8)
 rights: public_domain
 notes:

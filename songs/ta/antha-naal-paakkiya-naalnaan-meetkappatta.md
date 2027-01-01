@@ -9,6 +9,7 @@ books:
   - Kristhava Keerthanaigal / 140
 topics:
   - keerthanaigal
+  - invitation
 rights: public_domain
 notes:
   - "Public domain: V. Santhiyagu died 1929 (per the church app's list; please verify)."

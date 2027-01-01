@@ -3,11 +3,18 @@ spec: 1
 id: OCS-02467
 title: குருசினில் தொங்கியே
 title_rom: Kurusinil Thonggiyae
+authors:
+  - P. Mikaavael
 books:
   - Geethangalum Keerthanaigalum / 155
   - Kristhava Keerthanaigal / 64
 topics:
   - keerthanaigal
+  - passion-week
+notes:
+  - Kristhava Keerthanaigal 64 was number 107 in older editions.
+  - Writer பா. மிகாவேல் (P. Mikaavael), as printed at the end of the song in Kristhava Keerthanaigal (https://archive.org/details/tamil-christian-ebook-07_202302).
+tune: சங்கராபரணம்
 youtube:
   - https://www.youtube.com/watch?v=lYuC5SHp67o
 sources:

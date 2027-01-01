@@ -12,6 +12,10 @@ books:
 topics:
   - hymns
   - keerthanaigal
+  - invitation
+notes:
+  - Kristhava Keerthanaigal 131 was number 152 in older editions.
+tune: கமாஸ், ஆதி தாளம்
 youtube:
   - https://www.youtube.com/watch?v=-NPV7NQiqzI
 sources:

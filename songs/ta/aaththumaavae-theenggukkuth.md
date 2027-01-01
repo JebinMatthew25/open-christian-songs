@@ -7,6 +7,7 @@ books:
   - Paamaalai / 378
 topics:
   - hymns
+  - spiritual-warfare
 tune: Bavarian 154 (7, 6, 7, 6, 3, 3, 6, 6)
 rights: public_domain
 notes:

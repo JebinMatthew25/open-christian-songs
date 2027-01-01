@@ -7,6 +7,7 @@ books:
   - Paamaalai / 314
 topics:
   - hymns
+  - discipleship
 tune: Ad laferes. Bavarian 147 (8, 7, 8, 7)
 rights: public_domain
 notes:

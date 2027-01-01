@@ -7,6 +7,7 @@ books:
   - Paamaalai / 123
 topics:
   - hymns
+  - easter
 tune: Victory (8, 8, 8 with Alleluyas)
 rights: public_domain
 notes:

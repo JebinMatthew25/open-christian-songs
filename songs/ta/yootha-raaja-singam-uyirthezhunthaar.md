@@ -8,6 +8,10 @@ books:
   - Kristhava Keerthanaigal / 388
 topics:
   - keerthanaigal
+  - easter
+notes:
+  - Kristhava Keerthanaigal 388 was number 385 in older editions.
+tune: கேதாரம், ஆதி தாளம்
 youtube:
   - https://www.youtube.com/watch?v=fPmL2-ZFvUI
 sources:

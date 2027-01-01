@@ -10,11 +10,14 @@ books:
   - Kristhava Keerthanaigal / 363
 topics:
   - keerthanaigal
+  - anniversary
+tune: ஆனந்தபைரவி, ஆதி தாளம்
 youtube:
   - https://www.youtube.com/watch?v=jyeeJKJroBg
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (death year stated). Source: https://en.wikipedia.org/wiki/Tamil_Christian_keerthanai"
+  - Kristhava Keerthanaigal 363 was number 320 in older editions.
 sources:
   - mcruncher:2474
 ---

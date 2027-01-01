@@ -7,6 +7,7 @@ books:
   - Paamaalai / 106
 topics:
   - hymns
+  - passion-week
 rights: public_domain
 notes:
   - "Public domain: printed without a writer's name in a hymn book printed in Madurai in 1944 (per the church app's list)."

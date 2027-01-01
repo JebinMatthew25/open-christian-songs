@@ -10,6 +10,10 @@ books:
   - Kristhava Keerthanaigal / 116
 topics:
   - keerthanaigal
+  - holy-spirit
+notes:
+  - Kristhava Keerthanaigal 116 was number 137 in older editions.
+tune: அமிர்தகல்யாணி, சாபு தாளம்
 youtube:
   - https://www.youtube.com/watch?v=MsgPE3EUmTE
 sources:

@@ -9,6 +9,7 @@ books:
   - Kristhava Keerthanaigal / 265
 topics:
   - keerthanaigal
+  - christian-living
 rights: public_domain
 notes:
   - "Public domain: V. Maasilaamani died 1932 (per the church app's list; please verify)."

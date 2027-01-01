@@ -3,14 +3,20 @@ spec: 1
 id: OCS-01737
 title: காலமே தேவனைத் தேடு
 title_rom: Kaalamae Thaevanai Thaedu
+authors:
+  - N. Samuel Iyer
 books:
   - Seyalveerar Geethanggal / 9
   - Kristhava Keerthanaigal / 329
+topics:
+  - morning
+tune: மோகனம், சாபு தாளம்
 youtube:
   - https://www.youtube.com/watch?v=fQH5n3gSH3Y
-rights: copyrighted
+rights: public_domain
 notes:
-  - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
+  - Kristhava Keerthanaigal 329 was number 15 in older editions.
+  - "Writer அருள்திரு. ஞா. சாமுவேல் (N. Samuel Iyer), as printed at the end of the song in Kristhava Keerthanaigal (https://archive.org/details/tamil-christian-ebook-07_202302). Public domain: died 1927 (year from the church app's list; please verify). The FMPB copyright covers their recording, not these words."
 sources:
   - mcruncher:1737
 artists:

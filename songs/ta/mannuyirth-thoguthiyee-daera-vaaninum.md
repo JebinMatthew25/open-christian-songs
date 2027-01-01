@@ -9,6 +9,7 @@ books:
   - Kristhava Keerthanaigal / 100
 topics:
   - keerthanaigal
+  - glory-of-christ
 rights: public_domain
 notes:
   - "Public domain: H. A. Krishna Pillai died 1900 (per the church app's list; please verify)."

@@ -7,6 +7,7 @@ books:
   - Paamaalai / 255
 topics:
   - hymns
+  - god-the-father
 tune: Bavarian 110 (C.M.)
 rights: public_domain
 notes:

@@ -8,6 +8,7 @@ books:
   - Paamaalai / 253
 topics:
   - hymns
+  - god-the-father
 tune: St. Anne (11, 11, 11, 11)
 notes:
   - Tamil translation of "O God, Our Help in Ages Past" (OCS-02577); the translator and the rights of this translation are unknown.

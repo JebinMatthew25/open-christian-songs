@@ -9,6 +9,7 @@ books:
   - Kristhava Keerthanaigal / 142
 topics:
   - keerthanaigal
+  - invitation
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."

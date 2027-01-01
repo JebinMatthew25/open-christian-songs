@@ -7,10 +7,13 @@ books:
   - Kristhava Keerthanaigal / 339
 topics:
   - keerthanaigal
+  - evening
+tune: தன்யாசி, ஆதி தாளம்
 rights: unknown
 notes:
   - From a Palayamkottai song (per the church app's list).
   - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
+  - Kristhava Keerthanaigal 339 was number 22 in older editions.
 sources:
   - csi-devakottai-church-app:K339
 ---

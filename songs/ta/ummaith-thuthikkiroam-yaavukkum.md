@@ -7,6 +7,7 @@ books:
   - Paamaalai / 2
 topics:
   - hymns
+  - praise
 tune: Lobe den Herren (14, 14, 4, 7, 8)
 rights: public_domain
 notes:

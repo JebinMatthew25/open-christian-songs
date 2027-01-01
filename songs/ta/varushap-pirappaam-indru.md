@@ -7,6 +7,7 @@ books:
   - Paamaalai / 81
 topics:
   - hymns
+  - new-year
 tune: Deerhurst. Bavarlan 171 (8, 7, 8, 7 D)
 rights: public_domain
 notes:

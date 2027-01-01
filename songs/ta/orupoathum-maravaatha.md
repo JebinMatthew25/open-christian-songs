@@ -7,6 +7,8 @@ authors:
   - Sarah Navaroji
 books:
   - Kristhava Keerthanaigal / 341
+topics:
+  - lords-day
 sources:
   - mcruncher:2439
 ---

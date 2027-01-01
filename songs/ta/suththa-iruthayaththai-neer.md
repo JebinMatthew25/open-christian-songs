@@ -7,6 +7,7 @@ books:
   - Paamaalai / 304
 topics:
   - hymns
+  - holiness
 tune: Bavarian 102 (L.M.)
 rights: public_domain
 notes:

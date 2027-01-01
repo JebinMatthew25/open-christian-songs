@@ -7,6 +7,7 @@ books:
   - Paamaalai / 231
 topics:
   - hymns
+  - drought-famine
 tune: Luther (8, 7, 8, 7, 8, 8, 7)
 rights: public_domain
 notes:

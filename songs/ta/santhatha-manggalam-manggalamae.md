@@ -9,10 +9,13 @@ books:
   - Kristhava Keerthanaigal / 347
 topics:
   - keerthanaigal
+  - marriage
+tune: கேதாருகெளளம், ரூபக தாளம்
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."
   - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
+  - Kristhava Keerthanaigal 347 was number 310 in older editions.
 sources:
   - csi-devakottai-church-app:K347
 ---

@@ -9,10 +9,13 @@ books:
   - Kristhava Keerthanaigal / 75
 topics:
   - keerthanaigal
+  - second-coming
+tune: செளராஷ்டிரம், ஆதி தாளம்
 rights: public_domain
 notes:
   - "Public domain: Devavaram Munshi died 1874 (per the church app's list; please verify)."
   - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
+  - Kristhava Keerthanaigal 75 was number 126 in older editions.
 sources:
   - csi-devakottai-church-app:K75
 ---

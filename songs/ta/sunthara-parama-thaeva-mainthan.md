@@ -10,6 +10,10 @@ books:
   - Kristhava Keerthanaigal / 98
 topics:
   - keerthanaigal
+  - glory-of-christ
+notes:
+  - Kristhava Keerthanaigal 98 was number 303 in older editions.
+tune: சங்கராபரணம், ஆதி தாளம்
 youtube:
   - https://www.youtube.com/watch?v=3CuCKS1fcpg
 sources:

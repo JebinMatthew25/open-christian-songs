@@ -8,6 +8,7 @@ books:
   - Kristhava Keerthanaigal / 37
 topics:
   - keerthanaigal
+  - christmas
 youtube:
   - https://www.youtube.com/watch?v=ibRdSWppL4E
 sources:

@@ -9,6 +9,7 @@ books:
   - Paamaalai / 339
 topics:
   - hymns
+  - faith
 tune: Credo (8, 8, 8, 8, 8, 8)
 youtube:
   - https://www.youtube.com/watch?v=YgRl9ZlHm8E

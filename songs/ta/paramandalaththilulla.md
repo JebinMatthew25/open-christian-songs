@@ -7,6 +7,7 @@ books:
   - Paamaalai / 403
 topics:
   - hymns
+  - heaven
 tune: Bavarian 155 (8, 7, 8, 7, 7, 7)
 rights: public_domain
 notes:

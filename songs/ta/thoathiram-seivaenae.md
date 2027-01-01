@@ -10,6 +10,10 @@ books:
   - Kristhava Keerthanaigal / 85
 topics:
   - keerthanaigal
+  - glory-of-christ
+notes:
+  - Kristhava Keerthanaigal 85 was number 60 in older editions.
+tune: பைரவி, ஆதி தாளம்
 sources:
   - mcruncher:1477
 ---

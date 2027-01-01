@@ -5,6 +5,8 @@ title: உருகாயோ நெஞ்சமே
 title_rom: Urugaayoa Nenjamae
 books:
   - Kristhava Keerthanaigal / 59
+topics:
+  - passion-week
 sources:
   - mcruncher:1538
 ---

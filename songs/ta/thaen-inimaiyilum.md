@@ -3,12 +3,19 @@ spec: 1
 id: OCS-01560
 title: தேன் இனிமையிலும்
 title_rom: Thaen Inimaiyilum
+authors:
+  - A. Savarimuthu Poadhagar
 books:
   - TAC Song Book / 180
   - Geethangalum Keerthanaigalum / 422
   - Kristhava Keerthanaigal / 125
 topics:
   - keerthanaigal
+  - invitation
+notes:
+  - Kristhava Keerthanaigal 125 was number 206 in older editions.
+  - Writer அருள்திரு. ஆ. சவரிமுத்து (A. Savarimuthu Poadhagar), as printed at the end of the song in Kristhava Keerthanaigal (https://archive.org/details/tamil-christian-ebook-07_202302).
+tune: ஹரிகாம்போதி, ஆதி தாளம்
 youtube:
   - https://www.youtube.com/watch?v=x9hzx6q29to
 sources:

@@ -7,6 +7,7 @@ books:
   - Paamaalai / 354
 topics:
   - hymns
+  - joy
 tune: St. Stephen (C.M.)
 rights: public_domain
 notes:

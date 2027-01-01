@@ -8,6 +8,7 @@ books:
   - Paamaalai / 249
 topics:
   - hymns
+  - youth
 notes:
   - Tamil translation of "Stand Up, Stand Up for Jesus" (OCS-02583); the translator and the rights of this translation are unknown.
   - "Paamaalai heads it: \"Stand up stand up for Jesus\" (original hymn or tune), metre 7, 6, 7, 6 D.."

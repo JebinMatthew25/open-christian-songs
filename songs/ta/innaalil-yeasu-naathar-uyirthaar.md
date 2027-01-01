@@ -3,11 +3,19 @@ spec: 1
 id: OCS-02469
 title: இந்நாளில் ஏசுநாதர் உயிர்த்தார்
 title_rom: Innaalil Yeasu Naathar Uyirthaar
+authors:
+  - Y. Palmer
 books:
   - Geethangalum Keerthanaigalum / 179
   - Kristhava Keerthanaigal / 69
 topics:
   - keerthanaigal
+  - easter
+rights: public_domain
+notes:
+  - Kristhava Keerthanaigal 69 was number 113 in older editions.
+  - "Writer யோ. பால்மர் (Y. Palmer), as printed at the end of the song in Kristhava Keerthanaigal (https://archive.org/details/tamil-christian-ebook-07_202302). Public domain: died 1883 (year from the church app's list; please verify)."
+tune: சங்கராபரணம் திஸ்ர, ஏக தாளம்
 youtube:
   - https://www.youtube.com/watch?v=9yY4etqJc8A
 sources:

@@ -7,6 +7,7 @@ books:
   - Paamaalai / 256
 topics:
   - hymns
+  - god-the-father
 tune: Westminster (C.M.)
 rights: public_domain
 notes:

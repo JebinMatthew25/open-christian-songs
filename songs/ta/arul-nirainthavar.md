@@ -7,6 +7,7 @@ books:
   - Paamaalai / 366
 topics:
   - hymns
+  - prayer
 tune: Olivet. Denbigh (6, 6, 4, 6, 6, 6, 4)
 rights: public_domain
 notes:

@@ -10,6 +10,10 @@ books:
   - Kristhava Keerthanaigal / 117
 topics:
   - keerthanaigal
+  - holy-spirit
+notes:
+  - Kristhava Keerthanaigal 117 was number 136 in older editions.
+tune: காபி
 youtube:
   - https://www.youtube.com/watch?v=tpqXcHs84zA
 sources:

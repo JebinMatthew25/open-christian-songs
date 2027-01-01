@@ -7,6 +7,7 @@ books:
   - Paamaalai / 54
 topics:
   - hymns
+  - advent
 tune: Bavarlan 112 (8, 8, 8, 8, 8, 8, 6, 6)
 rights: public_domain
 notes:

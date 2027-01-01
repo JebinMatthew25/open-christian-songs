@@ -9,6 +9,7 @@ books:
   - Kristhava Keerthanaigal / 104
 topics:
   - keerthanaigal
+  - glory-of-christ
 rights: public_domain
 notes:
   - "Public domain: N. Samuel Iyer died 1927 (per the church app's list; please verify)."

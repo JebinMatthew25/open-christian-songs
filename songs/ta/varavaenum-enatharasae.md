@@ -10,11 +10,14 @@ books:
   - Kristhava Keerthanaigal / 71
 topics:
   - keerthanaigal
+  - second-coming
+tune: கரஹரப்பிரியா
 youtube:
   - https://www.youtube.com/watch?v=kw50xjh6dBI
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (death year stated). Source: https://en.wikipedia.org/wiki/Tamil_Christian_keerthanai"
+  - Kristhava Keerthanaigal 71 was number 119 in older editions.
 sources:
   - mcruncher:2455
 ---

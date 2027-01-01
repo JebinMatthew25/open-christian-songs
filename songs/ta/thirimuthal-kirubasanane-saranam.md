@@ -3,11 +3,19 @@ spec: 1
 id: OCS-02445
 title: திரிமுதல் கிருபாசனனே சரணம்
 title_rom: Thirimuthal Kirubasanane Saranam
+authors:
+  - N. Samuel Iyer
 books:
   - Geethangalum Keerthanaigalum / 11
   - Kristhava Keerthanaigal / 2
 topics:
   - keerthanaigal
+  - praise
+rights: public_domain
+notes:
+  - Kristhava Keerthanaigal 2 was number 3 in older editions.
+  - "Writer ஞா. சாமுவேல் (N. Samuel Iyer), as printed at the end of the song in Kristhava Keerthanaigal (https://archive.org/details/tamil-christian-ebook-07_202302). Public domain: died 1927 (year from the church app's list; please verify)."
+tune: சங்கராபரணம், ஆதி தாளம்
 youtube:
   - https://www.youtube.com/watch?v=0qX-ewkMj4g
 sources:

@@ -10,11 +10,14 @@ books:
   - Kristhava Keerthanaigal / 20
 topics:
   - keerthanaigal
+  - incarnation
+tune: திஸ்ர, ஏக தாளம்
 youtube:
   - https://www.youtube.com/watch?v=xyHR7iSpVRc
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (death year stated). Source: https://en.wikipedia.org/wiki/Tamil_Christian_keerthanai"
+  - Kristhava Keerthanaigal 20 was number 37 in older editions.
 sources:
   - mcruncher:2452
 ---

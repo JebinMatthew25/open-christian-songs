@@ -10,9 +10,12 @@ books:
   - Kristhava Keerthanaigal / 94
 topics:
   - keerthanaigal
+  - glory-of-christ
+tune: ஹரிகாம்போதி, ஆதி தாளம்
 rights: public_domain
 notes:
   - "Public domain: Gnanamani Iyer died 1922 (death year likely; author matched by name, please verify). Source: https://tamil.wiki/wiki/சி.பி._ஞானமணி"
+  - Kristhava Keerthanaigal 94 was number 73 in older editions.
 sources:
   - mcruncher:1329
 ---

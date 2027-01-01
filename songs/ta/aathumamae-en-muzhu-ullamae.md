@@ -10,6 +10,10 @@ books:
   - Kristhava Keerthanaigal / 78
 topics:
   - keerthanaigal
+  - glory-of-christ
+notes:
+  - Kristhava Keerthanaigal 78 was number 7 in older editions.
+tune: ஆனந்தபைரவி, ஆதி தாளம்
 sources:
   - mcruncher:1488
 ---

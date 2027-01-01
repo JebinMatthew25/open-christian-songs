@@ -7,6 +7,7 @@ books:
   - Paamaalai / 67
 topics:
   - hymns
+  - christmas
 tune: Bavarian 195 (L.M.)
 rights: public_domain
 notes:

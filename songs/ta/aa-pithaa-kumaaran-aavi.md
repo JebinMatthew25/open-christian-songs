@@ -7,6 +7,7 @@ books:
   - Paamaalai / 28
 topics:
   - hymns
+  - morning
 tune: Bavarlan 62 (8, 7, 8, 7, 7, 7)
 rights: public_domain
 notes:

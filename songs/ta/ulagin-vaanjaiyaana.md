@@ -7,6 +7,7 @@ books:
   - Paamaalai / 47
 topics:
   - hymns
+  - advent
 tune: Ellacombe, Nyland. Bavarian 15 (7, 6, 7, 6 D.)
 rights: public_domain
 notes:

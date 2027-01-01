@@ -10,6 +10,10 @@ books:
   - Kristhava Keerthanaigal / 31
 topics:
   - keerthanaigal
+  - incarnation
+notes:
+  - Kristhava Keerthanaigal 31 was number 66 in older editions.
+tune: கமாஸ், சாபு தாளம்
 youtube:
   - https://www.youtube.com/watch?v=T_ktRHO6Vbs
 sources:

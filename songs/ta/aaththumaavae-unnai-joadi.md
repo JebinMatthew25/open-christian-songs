@@ -7,6 +7,7 @@ books:
   - Paamaalai / 186
 topics:
   - hymns
+  - holy-communion
 tune: St. Raphael (8, 7, 8, 7, 4, 7.)
 rights: public_domain
 notes:

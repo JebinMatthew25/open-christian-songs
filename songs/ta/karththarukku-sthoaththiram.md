@@ -7,6 +7,7 @@ books:
   - Paamaalai / 48
 topics:
   - hymns
+  - advent
 tune: Monkland. Bavarian 128 (7, 7, 7, 7)
 rights: public_domain
 notes:

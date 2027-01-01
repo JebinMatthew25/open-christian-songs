@@ -9,6 +9,7 @@ books:
   - Kristhava Keerthanaigal / 25
 topics:
   - keerthanaigal
+  - incarnation
 rights: public_domain
 notes:
   - "Public domain: S. Paramaanandham died 1960 (per the church app's list; please verify)."

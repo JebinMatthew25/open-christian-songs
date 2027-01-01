@@ -8,6 +8,7 @@ books:
   - Paamaalai / 351
 topics:
   - discipleship
+  - faith
 notes:
   - "Paamaalai heads it: \"Whom have I Lord in heaven but Thee\" (original hymn or tune), metre 8, 6, 8, 6, 8, 8, 8, 6."
 sources:

@@ -11,6 +11,7 @@ books:
   - Kristhava Keerthanaigal / 286
 topics:
   - keerthanaigal
+  - worship
 youtube:
   - https://www.youtube.com/watch?v=CEazUmdrltE
 sources:

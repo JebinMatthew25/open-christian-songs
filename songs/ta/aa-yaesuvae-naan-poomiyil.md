@@ -7,6 +7,7 @@ books:
   - Paamaalai / 297
 topics:
   - hymns
+  - holiness
 tune: Wareham. Bavarian 46 (L.M.)
 rights: public_domain
 notes:

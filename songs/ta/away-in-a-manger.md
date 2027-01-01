@@ -9,6 +9,7 @@ books:
   - Paamaalai / 244
 topics:
   - hymns
+  - children
 tune: Cradle Song (11, 11, 11, 11)
 youtube:
   - https://www.youtube.com/watch?v=AnwO_0DrpCk

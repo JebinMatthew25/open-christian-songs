@@ -10,11 +10,14 @@ books:
   - Kristhava Keerthanaigal / 83
 topics:
   - keerthanaigal
+  - glory-of-christ
+tune: சுருட்டி, ஆதி தாளம்
 youtube:
   - https://www.youtube.com/watch?v=O5G1sC8LIe0
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (death year stated). Source: https://en.wikipedia.org/wiki/Tamil_Christian_keerthanai"
+  - Kristhava Keerthanaigal 83 was number 58 in older editions.
 sources:
   - mcruncher:1583
 ---

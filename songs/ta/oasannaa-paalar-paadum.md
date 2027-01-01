@@ -7,6 +7,7 @@ books:
   - Paamaalai / 92
 topics:
   - hymns
+  - palm-sunday
 tune: St. Theodulph (7, 6, 7, 6 with refrain)
 rights: public_domain
 notes:

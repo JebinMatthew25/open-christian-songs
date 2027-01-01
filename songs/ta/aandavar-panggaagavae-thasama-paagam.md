@@ -9,10 +9,13 @@ books:
   - Kristhava Keerthanaigal / 273
 topics:
   - keerthanaigal
+  - offering
+tune: பியாகு, ரூபக தாளம்
 rights: public_domain
 notes:
   - "Public domain: G. S. Vedhanayagam died 1932 (per the church app's list; please verify)."
   - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
+  - Kristhava Keerthanaigal 273 was number 300 in older editions.
 sources:
   - csi-devakottai-church-app:K273
 ---

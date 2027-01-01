@@ -9,6 +9,7 @@ books:
   - Paamaalai / 336
 topics:
   - hymns
+  - faith
 tune: Horbary, Bethany (6, 4, 6, 4, 6, 6, 4)
 youtube:
   - https://www.youtube.com/watch?v=5ML-F9xT8Js

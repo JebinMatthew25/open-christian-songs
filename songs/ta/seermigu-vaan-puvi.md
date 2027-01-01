@@ -10,6 +10,10 @@ books:
   - Kristhava Keerthanaigal / 6
 topics:
   - keerthanaigal
+  - praise
+notes:
+  - Kristhava Keerthanaigal 6 was number 277 in older editions.
+tune: சங்கராபரணம், ஆதி தாளம்
 youtube:
   - https://www.youtube.com/watch?v=gVPrHVqVs24
 sources:

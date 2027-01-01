@@ -8,6 +8,7 @@ books:
   - Kristhava Keerthanaigal / 1
 topics:
   - keerthanaigal
+  - praise
 youtube:
   - https://www.youtube.com/watch?v=uknGrLQhWO0
 sources:

@@ -7,6 +7,7 @@ books:
   - Paamaalai / 322
 topics:
   - hymns
+  - guidance
 tune: Bavarian 172 (9, 8, 9, 8, 8, 8)
 rights: public_domain
 notes:

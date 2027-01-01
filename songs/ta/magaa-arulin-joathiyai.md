@@ -7,6 +7,7 @@ books:
   - Paamaalai / 268
 topics:
   - hymns
+  - jesus-saviour
 tune: Frankfort (8, 8, 7, 8, 8, 7, 4, 12, 8)
 rights: public_domain
 notes:

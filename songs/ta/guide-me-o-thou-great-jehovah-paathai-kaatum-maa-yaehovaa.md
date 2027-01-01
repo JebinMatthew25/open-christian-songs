@@ -9,6 +9,7 @@ books:
   - Paamaalai / 324
 topics:
   - hymns
+  - guidance
 tune: Mannheion. Rhondda (8, 7, 8, 7, 4, 7)
 notes:
   - Tamil translation of "Guide Me, O Thou Great Jehovah" (OCS-02565); the translator and the rights of this translation are unknown.

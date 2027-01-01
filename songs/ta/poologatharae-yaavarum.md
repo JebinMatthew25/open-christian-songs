@@ -5,6 +5,8 @@ title: பூலோகத்தாரே யாவரும்
 title_rom: Poologatharae Yaavarum
 books:
   - Paamaalai / 9
+topics:
+  - praise
 sources:
   - mcruncher:1435
 ---

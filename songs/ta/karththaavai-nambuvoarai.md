@@ -7,6 +7,7 @@ books:
   - Paamaalai / 303
 topics:
   - hymns
+  - holiness
 tune: Bavarian 77. Ewing (7, 6, 7, 6 D)
 rights: public_domain
 notes:

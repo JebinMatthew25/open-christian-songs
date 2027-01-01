@@ -10,6 +10,9 @@ books:
   - Kristhava Keerthanaigal / 35
 topics:
   - keerthanaigal
+  - christmas
+notes:
+  - Kristhava Keerthanaigal 35 was number 47 in older editions.
 youtube:
   - https://www.youtube.com/watch?v=9Qbk38bkWRo
 sources:

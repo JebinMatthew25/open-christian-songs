@@ -7,6 +7,7 @@ books:
   - Paamaalai / 133
 topics:
   - hymns
+  - ascension
 tune: Bavarian 2 (4, 4, 7 D)
 rights: public_domain
 notes:

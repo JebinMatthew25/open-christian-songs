@@ -7,6 +7,7 @@ books:
   - Paamaalai / 259
 topics:
   - hymns
+  - jesus-saviour
 tune: Bavarian (6, 6, 5, 6, 6, 5, 7, 8, 6)
 rights: public_domain
 notes:

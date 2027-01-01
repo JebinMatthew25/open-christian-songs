@@ -7,10 +7,13 @@ books:
   - Kristhava Keerthanaigal / 74
 topics:
   - keerthanaigal
+  - second-coming
+tune: அசாவேரி திஸ்ர, ஏக தாளம்
 rights: unknown
 notes:
   - From a Palayamkottai song (per the church app's list).
   - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
+  - Kristhava Keerthanaigal 74 was number 122 in older editions.
 sources:
   - csi-devakottai-church-app:K74
 ---

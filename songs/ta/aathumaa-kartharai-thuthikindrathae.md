@@ -10,6 +10,7 @@ books:
   - Kristhava Keerthanaigal / 319
 topics:
   - keerthanaigal
+  - church
 youtube:
   - https://www.youtube.com/watch?v=T3Oz6FnGM6c
 rights: public_domain

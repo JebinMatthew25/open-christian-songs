@@ -11,6 +11,7 @@ books:
 topics:
   - keerthanaigal
   - praise
+  - coming-to-christ
 sources:
   - mcruncher:2519
 ---

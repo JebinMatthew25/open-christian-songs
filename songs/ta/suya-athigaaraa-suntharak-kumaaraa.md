@@ -9,6 +9,7 @@ books:
   - Kristhava Keerthanaigal / 16
 topics:
   - keerthanaigal
+  - praise
 rights: public_domain
 notes:
   - "Public domain: Y. Palmer died 1883 (per the church app's list; please verify)."

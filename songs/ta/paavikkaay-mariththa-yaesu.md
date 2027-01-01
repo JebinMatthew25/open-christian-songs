@@ -7,6 +7,7 @@ books:
   - Paamaalai / 53
 topics:
   - hymns
+  - advent
 tune: Helmsley (8, 7, 8, 7, 4, 7)
 rights: public_domain
 notes:

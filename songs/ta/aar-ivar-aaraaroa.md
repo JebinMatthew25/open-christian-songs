@@ -10,6 +10,10 @@ books:
   - Kristhava Keerthanaigal / 34
 topics:
   - keerthanaigal
+  - christmas
+notes:
+  - Kristhava Keerthanaigal 34 was number 350 in older editions.
+tune: சங்கராபரணம், ஆதி தாளம்
 youtube:
   - https://www.youtube.com/watch?v=LVqtqsM0lSw
 sources:

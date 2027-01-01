@@ -6,6 +6,8 @@ title_rom: Aandavaa Pirasannamaagi
 books:
   - Seyalveerar Geethanggal / 85
   - Paamaalai / 367
+topics:
+  - prayer
 youtube:
   - https://www.youtube.com/watch?v=W1ByHDwuSWo
 rights: copyrighted

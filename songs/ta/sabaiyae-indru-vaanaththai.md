@@ -7,6 +7,7 @@ books:
   - Paamaalai / 63
 topics:
   - hymns
+  - christmas
 tune: Nottingham (C.M.)
 rights: public_domain
 notes:

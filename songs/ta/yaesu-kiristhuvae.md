@@ -7,6 +7,7 @@ books:
   - Paamaalai / 257
 topics:
   - hymns
+  - jesus-saviour
 tune: Arnstadt. Hampstead (5, 5, 8, 8, 5, 5)
 rights: public_domain
 notes:
