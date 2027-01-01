@@ -5,10 +5,13 @@ title: கிறிஸ்தோரே எல்லாரும்
 translation_of: OCS-02575
 books:
   - TAC Song Book / 20
+  - Paamaalai / 61
 topics:
   - hymns
+  - christmas
 notes:
   - Tamil translation of "O Come, All Ye Faithful" (OCS-02575); the translator and the rights of this translation are unknown.
+  - Paamaalai 61 prints this translation first, and "பக்தரே, வாரும்" after it as its second wording (வேறு வசனம்).
 sources:
   - mcruncher:2303
 ---

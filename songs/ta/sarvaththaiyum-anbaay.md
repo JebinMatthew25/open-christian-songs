@@ -14,6 +14,7 @@ rights: unknown
 notes:
   - The Paamaalai's second translation of "Nun danket alle Gott" (Now thank we all our God), printed after 386 as "வேறு வசனம்" (other words).
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
+  - "Paamaalai heads it: \"Now thank we all our God / Bavarian 125\" (the original hymn, then its tune), metre 6, 7, 6, 7, 6, 6, 6, 6."
 sources:
   - Paamaalai e-book, after hymn 386, page 419 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---
