@@ -13,6 +13,7 @@ rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
   - "Paamaalai heads it: \"The sands of time are sinking / Rutherford\" (the original hymn, then its tune), metre 7, 6, 7, 6 D.."
+  - Paamaalai 394 prints "கீரிடத்தை", a misprint; we have "கிரீடத்தை".
 sources:
   - Paamaalai e-book, hymn 394 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---
@@ -96,8 +97,8 @@ sources:
 ~ Parththaavin Mugaththai
 பத்தினி நோக்குமாறு,
 ~ Paththini Noakkumaaru,
-நான் ஜீவ கீரிடத்தை
-~ Naan Jeeva Keeridaththai
+நான் ஜீவ கிரீடத்தை
+~ Naan Jeeva Kireedaththai
 நோக்காமல், மீட்பர் மாண்பை
 ~ Noakkaamal, Meetpar Maanbai
 பார்ப்பேன் அவ்வேளையில்;

@@ -13,6 +13,7 @@ rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
   - "Paamaalai heads it: \"The saints of God their confict past / Rest\" (the original hymn, then its tune), metre 8, 8, 8, 8, 8, 8."
+  - Paamaalai 164 prints "ஒய்ந்ததே", a misprint; we have "ஓய்ந்ததே".
 sources:
   - Paamaalai e-book, hymn 164 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---
@@ -48,8 +49,8 @@ sources:
 ### v3
 ஆ பாக்கிய தெய்வ பக்தரே!
 ~ Aa Paakkiya Theyva Paktharae!
-இஜ்ஜீவ யாத்திரை ஒய்ந்ததே;
-~ Ijjeeva Yaaththirai Oynthathae;
+இஜ்ஜீவ யாத்திரை ஓய்ந்ததே;
+~ Ijjeeva Yaaththirai Oaynthathae;
 இப்போதபாயப் புயலும்
 ~ Ippoathabaayap Puyalum
 உம்மைச் சேராது கிஞ்சித்தும்

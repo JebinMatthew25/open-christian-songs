@@ -13,6 +13,7 @@ rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
   - "Paamaalai heads it: \"The happy Christmas comes once more / American Lutheran Hymnal 358\" (the original hymn, then its tune), metre L.M.."
+  - Paamaalai 69 prints "கர்த்தன்நீர்", a misprint; we have "கர்த்தன் நீர்".
 sources:
   - Paamaalai e-book, hymn 69 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---
@@ -64,8 +65,8 @@ sources:
 ~ Aa! Joathi Vaazhvin Vidivae!
 ஆ! ஈசன் திரு வார்த்தை நீர்!
 ~ Aa! Eesan Thiru Vaarththai Neer!
-தாவீதின் மைந்தன் கர்த்தன்நீர்
-~ Thaaveethin Mainthan Karththanneer
+தாவீதின் மைந்தன் கர்த்தன் நீர்
+~ Thaaveethin Mainthan Karththan Neer
 
 ### v6
 பண்டிகை இன்றே வருவீர்,

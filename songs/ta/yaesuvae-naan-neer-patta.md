@@ -13,6 +13,7 @@ rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
   - "Paamaalai heads it: \"Jesus deine Passion / Bavarian Supplement 10\" (the original hymn, then its tune), metre 7, 6, 7, 6 D."
+  - Paamaalai 101 prints "உம்மைப பற்றிப்கொள்ளும்", a misprint; we have "உம்மைப் பற்றிக்கொள்ளும்".
 sources:
   - Paamaalai e-book, hymn 101 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---
@@ -82,8 +83,8 @@ sources:
 ~ Kaattumboathanbaaga,
 துணைநின்றென் நெஞ்சிலே
 ~ Thunainindren Nenjilae
-உம்மைப பற்றிப்கொள்ளும்
-~ Ummaiba Pattripkollum
+உம்மைப் பற்றிக்கொள்ளும்
+~ Ummaip Pattrikkollum
 விசுவாசத்தை நீரே
 ~ Visuvaasaththai Neerae
 தந்து திடன் சொல்லும்.

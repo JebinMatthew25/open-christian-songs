@@ -13,6 +13,7 @@ rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
   - "Paamaalai heads it: \"Gott Schopfer Stifter heil'ger Ehe / Bavarian 70\" (the original hymn, then its tune), metre L.M.."
+  - Paamaalai 215 prints "பக்கியாய்", a misprint; we have "பாக்கியாய்".
 sources:
   - Paamaalai e-book, hymn 215 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---
@@ -40,8 +41,8 @@ sources:
 ### v3
 இருவரும் சிநேகமாய்
 ~ Iruvarum Sinaegamaay
-இணைக்கப்பட்டு, பக்கியாய்
-~ Inaikkappattu, Pakkiyaay
+இணைக்கப்பட்டு, பாக்கியாய்
+~ Inaikkappattu, Paakkiyaay
 உம்மில் நிலைத்து வாழவே
 ~ Ummil Nilaiththu Vaazhavae
 துணை புரியும் கர்த்தரே.

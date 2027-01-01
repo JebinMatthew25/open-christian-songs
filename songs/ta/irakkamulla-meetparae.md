@@ -12,6 +12,7 @@ rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
   - "Paamaalai heads it: \"Warrington\" (original hymn or tune), metre L.M.."
+  - Paamaalai 58 prints "அத்தனேமெத்த", a misprint; we have "அத்தனே மெத்த".
 sources:
   - Paamaalai e-book, hymn 58 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---
@@ -33,8 +34,8 @@ sources:
 ~ Suththa Maa Kannimariyin
 புத்திரனாய் வந்துதித்த
 ~ Puththiranaay Vanthuthiththa
-அத்தனேமெத்த ஸ்தோத்திரம்!
-~ Aththanaemeththa Sthoaththiram!
+அத்தனே மெத்த ஸ்தோத்திரம்!
+~ Aththanae Meththa Sthoaththiram!
 
 ### v3
 ஆதித் திருவார்த்தையான

@@ -13,6 +13,7 @@ rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
   - "Paamaalai heads it: \"Jesus is our Shepherd / SS 1153 (Goshen) Pastor Bonus\" (the original hymn, then its tune), metre 6, 5, 6, 5, D."
+  - Paamaalai 237 prints "தேற்றூவார்", a misprint; we have "தேற்றுவார்".
 sources:
   - Paamaalai e-book, hymn 237 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---
@@ -46,8 +47,8 @@ sources:
 ~ Kaettuk Kalippoam;
 கண்டித்தாலும் நேசர்
 ~ Kandiththaalum Naesar
-ஆற்றித் தேற்றூவார்;
-~ Aattrith Thaettroovaar;
+ஆற்றித் தேற்றுவார்;
+~ Aattrith Thaettruvaar;
 நாங்கள் பின்னே செல்ல
 ~ Naanggal Pinnae Sella
 வழி காட்டுவார்.

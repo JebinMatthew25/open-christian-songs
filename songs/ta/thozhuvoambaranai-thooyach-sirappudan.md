@@ -1,8 +1,8 @@
 ---
 spec: 1
 id: OCS-02926
-title: தொழுவோம்பரனை தூயச் சிறப்புடன்
-title_rom: Thozhuvoambaranai Thooyach Sirappudan
+title: தொழுவோம் பரனை தூயச் சிறப்புடன்
+title_rom: Thozhuvoam Paranai Thooyach Sirappudan
 books:
   - Paamaalai / 23
 topics:
@@ -13,13 +13,14 @@ rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
   - "Paamaalai heads it: \"O worship the Lord in the beauty of holiness / Dymchurch\" (the original hymn, then its tune), metre 12, 10, 12, 10."
+  - Paamaalai 23 prints "தொழுவோம்பரனை", a misprint; we have "தொழுவோம் பரனை".
 sources:
   - Paamaalai e-book, hymn 23 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---
 
 ### v1
-தொழுவோம்பரனை தூயச் சிறப்புடன்,
-~ Thozhuvoambaranai Thooyach Sirappudan,
+தொழுவோம் பரனை தூயச் சிறப்புடன்,
+~ Thozhuvoam Paranai Thooyach Sirappudan,
 விழுவோம் அவர் முன் மாட்சி போற்றி
 ~ Vizhuvoam Avar Mun Maatsi Poattri
 பொன்னாம் வணக்கமும் தூபமாம் தாழ்மையும்

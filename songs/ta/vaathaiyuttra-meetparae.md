@@ -13,6 +13,7 @@ rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
   - "Paamaalai heads it: \"Hohes Heilges Marterbild / SP S 11\" (the original hymn, then its tune), metre 7, 7, 7, 7, 7, 7."
+  - Paamaalai 114 prints "எழைக்கீயும்", a misprint; we have "ஏழைக்கீயும்".
 sources:
   - Paamaalai e-book, hymn 114 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---
@@ -56,8 +57,8 @@ sources:
 ~ Asuththan Naan, Kazhuvum
 மூடும் என் நிர்வாணத்தை;
 ~ Moodum En Nirvaanaththai;
-எழைக்கீயும் செல்வத்தை.
-~ Ezhaikkeeyum Selvaththai.
+ஏழைக்கீயும் செல்வத்தை.
+~ Aezhaikkeeyum Selvaththai.
 
 ### v4
 வாதையுற்ற மீட்பரே,

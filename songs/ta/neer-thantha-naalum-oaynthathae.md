@@ -13,6 +13,7 @@ rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
   - "Paamaalai heads it: \"The day Thou gavest Lord is ended / St. Clement\" (the original hymn, then its tune), metre L.M.."
+  - Paamaalai 38 prints "ஒய்வில்லாமலே", a misprint; we have "ஓய்வில்லாமலே".
 sources:
   - Paamaalai e-book, hymn 38 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---
@@ -30,8 +31,8 @@ sources:
 ### v2
 பகலோன் ஜோதி தோன்றவே
 ~ Pagaloan Joathi Thoandravae
-உம் சபை ஒய்வில்லாமலே
-~ Um Sabai Oyvillaamalae
+உம் சபை ஓய்வில்லாமலே
+~ Um Sabai Oayvillaamalae
 பூவெங்கும் பகல் ராவிலும்
 ~ Poovenggum Pagal Raavilum
 தூங்காமல் உம்மைப்போற்றிடும்.

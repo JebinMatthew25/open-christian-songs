@@ -13,6 +13,7 @@ rights: unknown
 notes:
   - Rights not known. The Paamaalai says its translations are mostly by 19th-century missionaries (Bishop Robert Caldwell, died 1891; Rev. Thomas Walker, died 1912) and from the Lutheran Gnaanappaattu hymns.
   - "Paamaalai heads it: \"Lord Thy word abideth / Ravenshaw\" (the original hymn, then its tune), metre 6, 6, 6, 6."
+  - Paamaalai 177 prints "கற்றுணர்,ந்து", a misprint; we have "கற்றுணர்ந்து".
 sources:
   - Paamaalai e-book, hymn 177 (https://archive.org/details/tamil-christian-ebook-01-pamalai)
 ---
@@ -70,8 +71,8 @@ sources:
 ### v6
 நாதா, உந்தன் வாக்கை
 ~ Naathaa, Unthan Vaakkai
-கற்றுணர்,ந்து உம்மை
-~ Kattrunar,nthu Ummai
+கற்றுணர்ந்து உம்மை
+~ Kattrunarnthu Ummai
 நேசித்தடியாரும்
 ~ Naesiththadiyaarum
 என்றும் பற்றச் செய்யும்.
