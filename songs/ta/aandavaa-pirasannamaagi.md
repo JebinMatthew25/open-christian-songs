@@ -10,10 +10,10 @@ topics:
   - prayer
 youtube:
   - https://www.youtube.com/watch?v=W1ByHDwuSWo
-rights: copyrighted
+rights: unknown
 notes:
-  - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
   - "Paamaalai heads it: \"God is here and that to bless us\" (original hymn or tune), metre 8, 7, 8, 7 with refrain."
+  - "Rights not known: a Paamaalai hymn (367). FMPB, who sing it in Seyalveerar Geethanggal, hold the copyright of their recording, not of these words."
 sources:
   - mcruncher:1857
 artists:

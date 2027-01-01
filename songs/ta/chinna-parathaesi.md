@@ -8,10 +8,10 @@ books:
   - Paamaalai / 241
 topics:
   - children
-rights: copyrighted
+rights: unknown
 notes:
-  - "Copyrighted: FMPB. Friends Missionary Prayer Band (founded 1967); recordings carry \"Copyright FMPB\". Source: https://www.youtube.com/watch?v=GJhj9CUl2Fc"
   - "Paamaalai heads it: \"Eudoxia\" (original hymn or tune), metre 6, 5, 6, 5."
+  - "Rights not known: a Paamaalai hymn (241). FMPB, who sing it in Seyalveerar Geethanggal, hold the copyright of their recording, not of these words."
 sources:
   - mcruncher:2180
 artists:
