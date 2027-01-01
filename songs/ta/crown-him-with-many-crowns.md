@@ -3,10 +3,14 @@ spec: 1
 id: OCS-02224
 title: தெய்வாட்டுக் குட்டிக்கு
 translation_of: OCS-02564
+books:
+  - Paamaalai / 134
 topics:
   - hymns
+tune: Diamemata (D.S.M.)
 notes:
   - Tamil translation of "Crown Him with Many Crowns" (OCS-02564); the translator and the rights of this translation are unknown.
+  - "Paamaalai heads it: \"Crown Him with many crowns / Diamemata\" (the original hymn, then its tune), metre D.S.M.."
 sources:
   - mcruncher:2224
 ---
