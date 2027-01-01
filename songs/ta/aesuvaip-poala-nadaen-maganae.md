@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02728
 title: ஏசுவைப் போல நட-என் மகனே!
 title_rom: Aesuvaip Poala Nadaen Maganae
+aka:
+  - ஏசுவைப்போல நட
 authors:
   - S. Paramaanandham
 books:
@@ -47,8 +49,8 @@ sources:
 ~ Suththamaay Thanthaik Kuthaviyaay Valarnthu,
 எந்த நாளுங் கோணி எதிர்த்துப் பேசாது
 ~ Entha Naalung Koani Ethirththup Paesaathu
-இருந்து மகிழ்ந்தவர் சொற்படி நடந்த
-~ Irunthu Magizhnthavar Sorpadi Nadantha
+இருந்து மகிழ்ந்தவர் சொற்படி நடந்த - ஏசுவைப்
+~ Irunthu Magizhnthavar Sorpadi Nadantha - Aesuvaip
 
 ### v3
 எனையிளைஞரோ டீனவழிசெல்லா,

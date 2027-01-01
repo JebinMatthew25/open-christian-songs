@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02781
 title: அல்லேலுயா ஜெயமே அமலன் எழுந்தார் அதிசயமே
 title_rom: Allaeluyaa Jeyamae Amalan Ezhunthaar Athisayamae
+aka:
+  - அல்லேலூயா ஜெயமே
 authors:
   - N. Samuel Iyer
 books:
@@ -25,8 +27,8 @@ sources:
 ### p1
 பொல்லாப் பேய் நடுங்கிவிழப்
 ~ Pollaap Paey Nadunggivizhap
-பொற்பரனின் சேயர் மகிழ.
-~ Porparanin Saeyar Magizha.
+பொற்பரனின் சேயர் மகிழ. - அல்
+~ Porparanin Saeyar Magizha. - Al
 
 ### v1
 பாவம் பேயோடு மரணம்,
@@ -35,8 +37,8 @@ sources:
 ~ Paazhan Paeyinathu Aranam,
 சீவபரனால் திரணம்,
 ~ Seevabaranaal Thiranam,
-திடமாயடைவோம் அவர் சரணம்.
-~ Thidamaayadaivoam Avar Saranam.
+திடமாயடைவோம் அவர் சரணம். - அல்
+~ Thidamaayadaivoam Avar Saranam. - Al
 
 ### v2
 வலுசிங்கம் சிறையாச்சு,
@@ -45,8 +47,8 @@ sources:
 ~ Maattraanin Vallamai Poacchu,
 அலகையுளதோ பேச்சு
 ~ Alagaiyulathoa Paecchu
-அதுவிடலாமோ இனி முச்சு.
-~ Athuvidalaamoa Ini Mucchu.
+அதுவிடலாமோ இனி முச்சு. - அல்
+~ Athuvidalaamoa Ini Mucchu. - Al
 
 ### v3
 திருநாதர் பேயிருபேர்

@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02741
 title: எப்போ காண்பேனோ? எப்போ சேர்வேனோ?
 title_rom: Eppoa Kaanbaenoa Eppoa Saervaenoa
+aka:
+  - எப்போது காண்பேனோ?
 authors:
   - P. Dhaaveedhu
 books:
@@ -27,25 +29,25 @@ sources:
 ~ Ethu En Seeyoanoa? Athinnam Eththanai Tholaiyoa?
 
 ### v1
-என் யேசுநாதர், என் ஆத்தும மீட்பர்,
+என் யேசுநாதர்,-என் ஆத்தும மீட்பர்,
 ~ En Yaesunaathar, En Aaththuma Meetpar,
-என் ரட்சகராகிய யேசுகிறிஸ்து இருக்கிற இடத்தை,
-~ En Ratsagaraagiya Yaesugiristhu Irukkira Idaththai,
+என் ரட்சகராகிய யேசுகிறிஸ்து இருக்கிற இடத்தை, - எப்
+~ En Ratsagaraagiya Yaesugiristhu Irukkira Idaththai, - Ep
 
 ### v2
 தூதர்கள் கூடிச்-சோபனம் பாடி,
 ~ Thootharkal Koodich-soabanam Paadi,
-நாதன் கிறிஸ்துவைப் போற்றும் பரமநல் வாழ்வை.
-~ Naathan Kiristhuvaip Poattrum Paramanal Vaazhvai.
+நாதன் கிறிஸ்துவைப் போற்றும் பரமநல் வாழ்வை. - எப்
+~ Naathan Kiristhuvaip Poattrum Paramanal Vaazhvai. - Ep
 
 ### v3
-ஜீவ கிரீடம், திவ்விய வாழ்வு,
+ஜீவ கிரீடம்,-திவ்விய வாழ்வு,
 ~ Jeeva Kireedam, Thivviya Vaazhvu,
-பாவி எனக்குப் பரிசுத்தவான்களின் பங்குமுண்டாமே.
-~ Paavi Enakkup Parisuththavaankalin Panggumundaamae.
+பாவி எனக்குப் பரிசுத்தவான்களின் பங்குண்டாமே. - எப்
+~ Paavi Enakkup Parisuththavaankalin Panggundaamae. - Ep
 
 ### v4
-துன்பங்கள் மாறும், சுகம் வந்து சேரும்;
+துன்பங்கள் மாறும்,-சுகம் வந்து சேரும்;
 ~ Thunbanggal Maarum, Sugam Vanthu Saerum;
 இன்பக் கிறிஸ்துவினிடத்தில் சேர்ந்தால் என் மனம் ஆறும். - எப்
 ~ Inbak Kiristhuvinidaththil Saernthaal En Manam Aarum. - Ep

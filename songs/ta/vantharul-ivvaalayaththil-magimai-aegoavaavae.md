@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02752
 title: வந்தருள், இவ்வாலயத்தில்; மகிமை ஏகோவாவே
 title_rom: Vantharul Ivvaalayaththil Magimai Aegoavaavae
+aka:
+  - வந்தருள் இவ்வாலயத்தில்
 authors:
   - Gaabiriyael Upadhesiyaar
 books:
@@ -21,7 +23,7 @@ sources:
 ---
 
 ### v1
-வந்தருள், இவ்வாலயத்தில்; மகிமை ஏகோவாவே, உனை
+வந்தருள், இவ்வாலயத்தில்; மகிமை ஏகோவாவே,-உனை
 ~ Vantharul, Ivvaalayaththil; Magimai Aegoavaavae, Unai
 வாழ்த்தும் அடியார்க்கு நிதம் வாய்த்த பெரு வாழ்வே!
 ~ Vaazhththum Adiyaarkku Nitham Vaayththa Peru Vaazhvae!
@@ -31,7 +33,7 @@ sources:
 ~ Aatharavaay Aandu Kolvaay, Aathi Paraabaran Kumaaraa!
 
 ### v2
-திருக் கருணை மொழியால் மனத் திருக்கறுக்கும் பொருட்டெழுந்து,
+திருக் கருணை மொழியால் மனத் திருக்கறுக்கும், பொருட்டெழுந்து,
 ~ Thiruk Karunai Mozhiyaal Manath Thirukkarukkum Poruttezhunthu,
 தீய வினை மதித் தழிப்பாய், தேவர் பெருமானே!
 ~ Theeya Vinai Mathith Thazhippaay, Thaevar Perumaanae!

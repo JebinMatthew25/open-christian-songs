@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02730
 title: புத்தியாய் நடந்து வாருங்கள்; திரு வசனப்
 title_rom: Puththiyaay Nadanthu Vaarunggal Thiru Vasanap
+aka:
+  - புத்தியாய் நடந்து வாருங்கள்
 authors:
   - Mariyaan Upadhesiyaar
 books:
@@ -11,6 +13,9 @@ topics:
   - keerthanaigal
   - christian-living
 tune: துஜாவந்தி, ஆதி தாளம்
+glossary:
+  - தித்தரிப்பு = உபாயம்
+  - டுன்னிப் = நினைத்து
 rights: public_domain
 notes:
   - "Public domain: Mariyaan Upadhesiyaar died 1908 (per the church app's list; please verify)."
@@ -21,7 +26,7 @@ sources:
 ---
 
 ### c1
-புத்தியாய் நடந்து வாருங்கள்; திரு வசனப்
+புத்தியாய் நடந்து வாருங்கள்;-திரு வசனப்
 ~ Puththiyaay Nadanthu Vaarunggal; Thiru Vasanap
 பூட்டைத் திறந்து பாருங்கள்.
 ~ Poottaith Thiranthu Paarunggal.
@@ -37,7 +42,7 @@ sources:
 ~ Neethi Seythu, Paadikkondu - Puththi
 
 ### v1
-ஆருடைய பிள்ளைகள் நீங்கள்? திரு உரையில்
+ஆருடைய பிள்ளைகள் நீங்கள்?-திரு உரையில்
 ~ Aarudaiya Pillaigal Neenggal? Thiru Uraiyil
 அறிந்து உணர்ந்து பாருங்கள்;
 ~ Arinthu Unarnthu Paarunggal;
@@ -51,11 +56,11 @@ sources:
 ~ Naerudan Aaraaynthu Paarththu Niththiya Oliyil Thaanae - Puththi
 
 ### v2
-ஆவியை அடக்காதிருங்கள்; மறை சொல்லுவதை
+ஆவியை அடக்காதிருங்கள்;-மறை சொல்லுவதை
 ~ Aaviyai Adakkaathirunggal; Marai Solluvathai
 அசட்டை செய்யாமல் பாருங்கள்;
 ~ Asattai Seyyaamal Paarunggal;
-ஜீவனை அடையத் தேடுங்கள்; யேசுக் கிறிஸ்தின்
+ஜீவனை அடையத் தேடுங்கள்;-யேசுக் கிறிஸ்தின்
 ~ Jeevanai Adaiyath Thaedunggal; Yaesuk Kiristhin
 சிந்தையைத் தரித்துக் கொள்ளுங்கள்;
 ~ Sinthaiyaith Thariththuk Kollunggal;
@@ -79,11 +84,11 @@ sources:
 ~ Aasaiyoadu Thaedi, Neenggal Adaiyumbadi Muttrilum - Puththi
 
 ### v4
-பரிசுத்த கூட்டம் அல்லவோ? நீங்கள் எல்லாரும்
+பரிசுத்த கூட்டம் அல்லவோ?-நீங்கள் எல்லாரும்
 ~ Parisuththa Koottam Allavoa? Neenggal Ellaarum
 பரன் மகன் தேட்டம் அல்லவோ?
 ~ Paran Magan Thaettam Allavoa?
-தரிசிக்க நாட்டம் அல்லவோ? கிறிஸ்தின் உள்ளம்
+தரிசிக்க நாட்டம் அல்லவோ?-கிறிஸ்தின் உள்ளம்
 ~ Tharisikka Naattam Allavoa? Kiristhin Ullam
 தன்னிலே கொண்டாட்டம் அல்லவோ?
 ~ Thannilae Kondaattam Allavoa?

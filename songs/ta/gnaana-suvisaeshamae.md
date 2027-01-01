@@ -11,6 +11,9 @@ topics:
   - keerthanaigal
   - prayer
 tune: பிலஹரி., ஆதி தாளம்
+glossary:
+  - துங்கமே = தூய்மை
+  - பொங்கமே = பொலிவு-ஆனந்தம்
 rights: public_domain
 notes:
   - "Public domain: Y. Palmer died 1883 (per the church app's list; please verify)."
@@ -27,14 +30,14 @@ sources:
 ~ Nanmai Tharum Naesamae
 
 ### p1
-ஞான உபதேசமே, வளரும் விசுவாசமே,
-~ Gnaana Ubathaesamae, Valarum Visuvaasamae,
+ஞான உபதேசமே, வளரும் விசுவாசமே, - ஞான
+~ Gnaana Ubathaesamae, Valarum Visuvaasamae, - Gnaana
 
 ### v1
-சத்திய வாக்கியமே, சந்தோஷ பாக்கியமே,
-~ Saththiya Vaakkiyamae, Santhoasha Paakkiyamae,
-புத்தியா ரோக்கியமே, புண்ணிய சிலாக்கியமே.
-~ Puththiyaa Roakkiyamae, Punniya Silaakkiyamae.
+சத்திய வாக்கியமே, சந்தோச பாக்கியமே,
+~ Saththiya Vaakkiyamae, Santhoasa Paakkiyamae,
+புத்தியா ரோக்கியமே, புண்ணிய சிலாக்கியமே. - ஞான
+~ Puththiyaa Roakkiyamae, Punniya Silaakkiyamae. - Gnaana
 
 ### v2
 நீதிப் பிரசங்கமே, நிமலன் அருள் தங்கமே,

@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02474
 title: இம்மட்டும் ஜீவன் தந்த கர்த்தாவை
 title_rom: Immattum Jeevan Thantha Karthaavai
+aka:
+  - இம்மட்டும் ஜீவன் தந்த கர்த்தா
 authors:
   - Vedhanayagam Sasthiriyar
 books:
@@ -12,6 +14,13 @@ topics:
   - keerthanaigal
   - anniversary
 tune: ஆனந்தபைரவி, ஆதி தாளம்
+glossary:
+  - அத்தியந்த = முடிவற்ற
+  - விண்டு = பகிர்ந்து
+  - நலியும் = துன்புறுத்தும்
+  - கலி = துன்பம்
+  - விண்டோம் = நீங்கினோம்
+  - கன = மிகுந்த
 youtube:
   - https://www.youtube.com/watch?v=jyeeJKJroBg
 rights: public_domain
@@ -99,8 +108,8 @@ sources:
 ### c1
 
 ### v3
-சன சேதம் வருவிக்கும்
-~ Sana Saetham Varuvikkum
+கன சேதம் வருவிக்கும்
+~ Kana Saetham Varuvikkum
 கேடுகட்கோர் முடிவு
 ~ Kaedugatkoar Mudivu
 

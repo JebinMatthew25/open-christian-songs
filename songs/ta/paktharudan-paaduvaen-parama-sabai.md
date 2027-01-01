@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02476
 title: பக்தருடன் பாடுவேன் பரம சபை
 title_rom: Paktharudan Paaduvaen Parama Sabai
+aka:
+  - பக்தருடன் பாடுவேன்
 authors:
   - Yesudasan Savarirayan
 books:
@@ -11,6 +13,8 @@ books:
 topics:
   - keerthanaigal
   - all-saints
+glossary:
+  - தமியன் = தனித்தவன்
 youtube:
   - https://www.youtube.com/watch?v=voEl06AubkU
 sources:

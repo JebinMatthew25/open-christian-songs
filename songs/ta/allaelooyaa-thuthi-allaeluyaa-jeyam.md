@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02790
 title: அல்லேலூயா துதி, அல்லேலுயா ஜெயம்
 title_rom: Allaelooyaa Thuthi Allaeluyaa Jeyam
+aka:
+  - அல்லேலூயா துதி
 authors:
   - N. Samuel Iyer
 books:
@@ -27,8 +29,8 @@ sources:
 ### p1
 சொல்லரும் சுத்த சுவிசேடந்தந்தவர்
 ~ Sollarum Suththa Suvisaedanthanthavar
-தூயன் சகாயனுபாயானாம் நேயற்கு.
-~ Thooyan Sagaayanubaayaanaam Naeyarku.
+தூயன் சகாயனுபாயானாம் நேயற்கு. - அல்லே
+~ Thooyan Sagaayanubaayaanaam Naeyarku. - Allae
 
 ### v1
 வானம் புவியும்படைத்த பிதாவுக்கும்
@@ -37,8 +39,8 @@ sources:
 ~ Maintharai Meetta Suthanendra Thaevarkum
 ஞானவிசேடம் வெளியிட்ட ஆவிக்கும்
 ~ Gnaanavisaedam Veliyitta Aavikkum
-நம்மாலிந்நாளு மெந்நாளும் நற்றோத்திரம்
-~ Nammaalinnaalu Mennaalum Nattroaththiram
+நம்மாலிந்நாளு மெந்நாளும் நற்றோத்திரம் - அல்லே
+~ Nammaalinnaalu Mennaalum Nattroaththiram - Allae
 
 ### v2
 வேதோபதேச அப்போஸ்தலன்மார்களை
@@ -47,8 +49,8 @@ sources:
 ~ Maethiniyenggum Anuppiththirumarai
 தீதறப்போதகஞ் செய்யவழி செய்த
 ~ Theetharappoathagagn Seyyavazhi Seytha
-சிங்காரக்கர்த்தர்க்கு மங்காமகத்வர்க்கு.
-~ Singgaarakkarththarkku Manggaamagathvarkku.
+சிங்காரக்கர்த்தர்க்கு மங்காமகத்வர்க்கு. - அல்லே
+~ Singgaarakkarththarkku Manggaamagathvarkku. - Allae
 
 ### v3
 வாதைகள் மெத்த வதைத்துந் திருச்சபை
@@ -57,8 +59,8 @@ sources:
 ~ Vaadaathu Mikka Sezhippaay Valarnthida,
 ஏதுங்குறைவறவே செய்த தேவனை
 ~ Aethungguraivaravae Seytha Thaevanai
-ஏற்றித்துதிசெய்வம், போற்றிப் புகழ்செய்வம்
-~ Aettriththuthiseyvam, Poattrip Pugazhseyvam
+ஏற்றித்துதிசெய்வம், போற்றிப் புகழ்செய்வம் - அல்லே
+~ Aettriththuthiseyvam, Poattrip Pugazhseyvam - Allae
 
 ### v4
 ஆகாதபேயின் அகோரத்தினாற் சபை

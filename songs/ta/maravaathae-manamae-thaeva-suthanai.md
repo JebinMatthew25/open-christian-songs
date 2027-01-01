@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02762
 title: மறவாதே, மனமே, தேவ சுதனை
 title_rom: Maravaathae Manamae Thaeva Suthanai
+aka:
+  - தேவ சுதனை மறவாதே
 authors:
   - Vedhanayagam Sasthiriyar
 books:
@@ -21,9 +23,9 @@ sources:
 ---
 
 ### c1
-மறவாதே, மனமே, தேவ சுதனை
+மறவாதே, மனமே,-தேவ சுதனை
 ~ Maravaathae, Manamae, Thaeva Suthanai
-மறவாதே, மனமே, ஒருபொழுதும்
+மறவாதே, மனமே,-ஒருபொழுதும்
 ~ Maravaathae, Manamae, Orubozhuthum
 
 ### v1

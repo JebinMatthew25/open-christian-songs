@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02740
 title: வான நகரத்தின் மேன்மையென சொலுவோம்
 title_rom: Vaana Nagaraththin Maenmaiyena Soluvoam
+aka:
+  - வான நகரத்தின் மேன்மையென சொல்லுவோம்
 authors:
   - N. Samuel Iyer
 books:
@@ -11,6 +13,8 @@ topics:
   - keerthanaigal
   - heaven
 tune: காம்போதி, ஆதி தாளம்
+glossary:
+  - அர்ச்சய = தூய
 rights: public_domain
 notes:
   - "Public domain: N. Samuel Iyer died 1927 (per the church app's list; please verify)."

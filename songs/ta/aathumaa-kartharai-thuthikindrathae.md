@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02466
 title: ஆத்துமா கர்த்தரைத் துதிக்கின்றதே
 title_rom: Aathumaa Kartharai Thuthikindrathae
+aka:
+  - கன்னிமரியாளின் கீதம்
 authors:
   - Gnanamani Iyer
 books:
@@ -11,6 +13,8 @@ books:
 topics:
   - keerthanaigal
   - church
+glossary:
+  - பார்த்திப னுட = அரசனுடைய
 youtube:
   - https://www.youtube.com/watch?v=T3Oz6FnGM6c
 rights: public_domain

@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02784
 title: பூமியின் குடிகளே, நீர் தாமதமிலாதியேசு
 title_rom: Poomiyin Kudigalae Neer Thaamathamilaathiyaesu
+aka:
+  - பூமியின் குடிகளே
 authors:
   - N. Samuel Iyer
 books:
@@ -10,10 +12,15 @@ books:
 topics:
   - keerthanaigal
   - gospel
+glossary:
+  - ஓமனாதி = ஆதி ஒலி (திருவார்த்தை)
+  - உத்தபரன் = எக்காளம்
+  - காளம் = எக்காளம்
 rights: public_domain
 notes:
   - "Public domain: N. Samuel Iyer died 1927 (per the church app's list; please verify)."
   - "Words from the church app's list (https://github.com/rajkumar171284/csi-devakottai-church-app, songs.json sha256 c76f09ccbf70). Its words were typed from digital copies and may have mistakes: please check against the printed book."
+  - Kristhava Keerthanaigal 373 prints "சிந்தைல் நினைந்து முழு நன்றியாகவே,", a misprint; we have "சிந்தையில் நினைந்து முழு நன்றியாகவே,".
 sources:
   - csi-devakottai-church-app:K373
 ---
@@ -33,8 +40,8 @@ sources:
 ~ Perukkamaay - Meettaranaan
 துருக்கமாய் - இதுவரைக்கும்
 ~ Thurukkamaay - Ithuvaraikkum
-நெருக்கமாய் - ஊக்கமாய்நின்றார்
-~ Nerukkamaay - Ookkamaaynindraar
+நெருக்கமாய் - ஊக்கமாய்நின்றார் - பூமி
+~ Nerukkamaay - Ookkamaaynindraar - Poomi
 
 ### v1
 தந்தையார் தமதுநேச மைந்தனைப் பாதகர்க்காகத்
@@ -53,8 +60,8 @@ sources:
 ~ Naesarae, - Erusalaem
 வாசரே, - கர்த்தருக்குள்ளாம்
 ~ Vaasarae, - Karththarukkullaam
-ராசரே, - ஆசாரிமாரே!
-~ Raasarae, - Aasaarimaarae!
+ராசரே, - ஆசாரிமாரே! - பூமி
+~ Raasarae, - Aasaarimaarae! - Poomi
 
 ### v2
 கர்த்தனார் ஒருவரே நம் நித்திய பரமனென்ற
@@ -73,8 +80,8 @@ sources:
 ~ Poakkinaar, - Sagalathunbam
 நீக்கினார், - தமதுமந்தை
 ~ Neekkinaar, - Thamathumanthai
-ஆக்கினார், - தூக்கினாரென்று
-~ Aakkinaar, - Thookkinaarendru
+ஆக்கினார், - தூக்கினாரென்று - பூமி
+~ Aakkinaar, - Thookkinaarendru - Poomi
 
 ### v3
 ஜீவபரன் வாசல்களில் மேவி எய்துவோம் துதியோ
@@ -93,8 +100,8 @@ sources:
 ~ Kooduvoam, - Avarpathaththai
 நாடுவோம், - அவர்மகிமை
 ~ Naaduvoam, - Avarmagimai
-தேடுவோம், - பாடுவோம் துதி
-~ Thaeduvoam, - Paaduvoam Thuthi
+தேடுவோம், - பாடுவோம் துதி - பூமி
+~ Thaeduvoam, - Paaduvoam Thuthi - Poomi
 
 ### v4
 வல்ல பரனானவர் மா நல்லவர் அவர் கிருபை

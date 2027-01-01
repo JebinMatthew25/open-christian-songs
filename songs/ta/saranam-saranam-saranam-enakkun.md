@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02748
 title: சரணம், சரணம், சரணம் எனக்குன்
 title_rom: Saranam Saranam Saranam Enakkun
+aka:
+  - எனக்குன் தயை புரியும்
 authors:
   - Y. Palmer
 books:
@@ -29,8 +31,8 @@ sources:
 ### p1
 மரணத்தின் பெலன் அழித்துயிர்த்த என்
 ~ Maranaththin Pelan Azhiththuyirththa En
-மன்னா, ஓ சன்னா!
-~ Mannaa, Oa Sannaa!
+மன்னா, ஓ சன்னா! - சரணம்
+~ Mannaa, Oa Sannaa! - Saranam
 
 ### v1
 தரணிதனில் வந் தவதரித்த தற்
@@ -39,8 +41,8 @@ sources:
 ~ Paranae, Enakkaaga-valu
 மரணம் அடைந்தும், உயிர்த்தெழுந்த தென்
 ~ Maranam Adainthum, Uyirththezhuntha Then
-மகிமை, நித்திய பெருமை.
-~ Magimai, Niththiya Perumai.
+மகிமை, நித்திய பெருமை. - சரணம்
+~ Magimai, Niththiya Perumai. - Saranam
 
 ### v2
 சுரர்கள் போற்றும் பரனே, உனக்குத்
@@ -49,13 +51,13 @@ sources:
 ~ Thuroagiyaana Enakku-neeyae
 இரவு பகல் என் குறைவு நீக்க, உண்
 ~ Iravu Pagal En Kuraivu Neekka, Un
-டேது நலம் என்மீது
-~ Daethu Nalam Enmeethu
+டேது நலம் என்மீது - சரணம்
+~ Daethu Nalam Enmeethu - Saranam
 
 ### v3
 தப்பின ஆடதற் கொத்த அடியேனைத்
 ~ Thappina Aadathar Koththa Adiyaenaith
-தானே வந்து தேட; உனக்
+தானே வந்து தேட;-உனக்
 ~ Thaanae Vanthu Thaeda; Unak
 கெப்படிச் சித்தம் உண்டானதிவ் வற்பனுக்
 ~ Keppadich Siththam Undaanathiv Varpanuk

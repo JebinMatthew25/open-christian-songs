@@ -21,7 +21,7 @@ sources:
 ---
 
 ### c1
-அருமை ரட்சகா, கூடிவந்தோம்; உம
+அருமை ரட்சகா, கூடிவந்தோம்;-உம
 ~ Arumai Ratsagaa, Koodivanthoam; Uma
 தன்பின் விருந்தருந்த வந்தோம்.
 ~ Thanbin Viruntharuntha Vanthoam.
@@ -33,34 +33,34 @@ sources:
 ~ Anbai Ninaikka - Arumai
 
 ### v1
-ஆராயும் எமதுள்ளங்களை, பல
+ஆராயும் எமதுள்ளங்களை,-பல
 ~ Aaraayum Emathullanggalai, Pala
 வாறான நோக்கம் எண்ணங்களைச்
 ~ Vaaraana Noakkam Ennanggalaich
 சீராய்ச் சுத்தமனதாய் உட்கொள்ள நீர்
 ~ Seeraaych Suththamanathaay Utkolla Neer
-திருவருள் கூரும்.
-~ Thiruvarul Koorum.
+திருவருள் கூரும். - அருமை
+~ Thiruvarul Koorum. - Arumai
 
 ### v2
-ஜீவ அப்பமும் பானமும் நீர், எங்கள்
+ஜீவ அப்பமும் பானமும் நீர்,-எங்கள்
 ~ Jeeva Appamum Paanamum Neer, Enggal
 தேவையாவும் திருப்தி செய்வீர்;
 ~ Thaevaiyaavum Thirupthi Seyveer;
 கோவே! மா பயபக்தியாய் விருந்து
 ~ Koavae! Maa Payabakthiyaay Virunthu
-கொண்டாட இப்போ.
-~ Kondaada Ippoa.
+கொண்டாட இப்போ. - அருமை
+~ Kondaada Ippoa. - Arumai
 
 ### v3
-உமதன்பின் பிரசன்னம் பெற்றோம்; உம-து
+உமதன்பின் பிரசன்னம் பெற்றோம்;-உம-து
 ~ Umathanbin Pirasannam Pettroam; Uma-thu
 ஒளி முகதரிசன முற்றோம்;
 ~ Oli Mugatharisana Muttroam;
 சமாதானம், அன்பு சந்தோஷமும் எமில்
 ~ Samaathaanam, Anbu Santhoashamum Emil
-தங்கச் செய்திடும்.
-~ Thanggach Seythidum.
+தங்கச் செய்திடும். - அருமை
+~ Thanggach Seythidum. - Arumai
 
 ### v4
 கிருபை விருந்தின் இந்த ஐக்யம்-பூவில்
@@ -69,21 +69,21 @@ sources:
 ~ Kidaith Tharkariya Perum Paakkiyam;
 அரும் பிரியத்தோ டெங்களை நேசிக்கும்
 ~ Arum Piriyaththoa Denggalai Naesikkum
-குருவே, வந்தனம்!
-~ Kuruvae, Vanthanam!
+குருவே, வந்தனம்! - அருமை
+~ Kuruvae, Vanthanam! - Arumai
 
 ### v5
-எங்கட்காய் உமை ஒப்புவித்தீர்; கொடும்
+எங்கட்காய் உமை ஒப்புவித்தீர்;-கொடும்
 ~ Enggatkaay Umai Oppuviththeer; Kodum
 ஈனச் சிலுவையில் மரித்தீர்;
 ~ Eenach Siluvaiyil Mariththeer;
 பொங்கும் பேரன்பை எங்கும் தெரிவிப்போம்,
 ~ Ponggum Paeranbai Enggum Therivippoam,
-புண்ணிய நாதரே!
-~ Punniya Naatharae!
+புண்ணிய நாதரே! - அருமை
+~ Punniya Naatharae! - Arumai
 
 ### v6
-பந்திக் கெசமான் நீர் யேசுவே! எமைச்
+பந்திக் கெசமான் நீர் யேசுவே!-எமைச்
 ~ Panthik Kesamaan Neer Yaesuvae! Emaich
 சொந்தமாய் வரவழைத்தீரே;
 ~ Sonthamaay Varavazhaiththeerae;

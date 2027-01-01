@@ -3,12 +3,20 @@ spec: 1
 id: OCS-02768
 title: வினை சூழா திந்த இரவினில் காத்தாள்
 title_rom: Vinai Soozhaa Thintha Iravinil Kaaththaal
+aka:
+  - இந்த இரவினில் எனைக் காத்தாள்
 books:
   - Kristhava Keerthanaigal / 339
 topics:
   - keerthanaigal
   - evening
 tune: தன்யாசி, ஆதி தாளம்
+glossary:
+  - விமலா = தூயவர்
+  - கனகாபி = பொன்
+  - பொன்றா = சாகாமல்
+  - பாதாரவிந்தம் = திருவடி
+  - முத்தி = நித்தியம்
 rights: unknown
 notes:
   - From a Palayamkottai song (per the church app's list).
@@ -27,8 +35,8 @@ sources:
 ### p1
 கனகாபி ஷேகனே, அவனியர்க் கொளிர், பிர
 ~ Kanagaabi Shaeganae, Avaniyark Kolir, Pira
-காசனே, பவ நாசனே, ஸ்வாமி!
-~ Kaasanae, Pava Naasanae, Svaami!
+காசனே, பவ நாசனே, ஸ்வாமி! - வினை
+~ Kaasanae, Pava Naasanae, Svaami! - Vinai
 
 ### v1
 சென்ற பகல் முழுதும் என்னைக் கண் பார்த்தாய்;
@@ -57,8 +65,8 @@ sources:
 ~ Jegath Thinbanggal Vizhainthu Saerthal Nirppantham;
 பாவியேன் தொழுதேன் நின் பாதாரவிந்தம்;
 ~ Paaviyaen Thozhuthaen Nin Paathaaravintham;
-பட்சம் வைத்தாள்வையேல், அதுவே ஆனந்தம்.
-~ Patsam Vaiththaalvaiyael, Athuvae Aanantham.
+பட்சம் வைத்தாள்வையேல், அதுவே ஆனந்தம். - வினை
+~ Patsam Vaiththaalvaiyael, Athuvae Aanantham. - Vinai
 
 ### v4
 இன்றைப் பொழுதில் நான் செய் பாவங்கள் தீராய்;
@@ -67,5 +75,5 @@ sources:
 ~ Idarkal Thunbanggal Neengga Ennaik Kai Saeraay;
 உன்றன் அடிமைக் கென்றும் உவந்தருள் கூராய்;
 ~ Undran Adimaik Kendrum Uvantharul Kooraay;
-உயிரை எடுப்பையேல், உன் முத்தி தாராய்.
-~ Uyirai Eduppaiyael, Un Muththi Thaaraay.
+உயிரை எடுப்பையேல், உன் முத்தி தாராய். - வினை
+~ Uyirai Eduppaiyael, Un Muththi Thaaraay. - Vinai

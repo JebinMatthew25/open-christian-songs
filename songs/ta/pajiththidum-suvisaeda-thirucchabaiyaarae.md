@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02789
 title: பஜித்திடும் சுவிசேட திருச்சபையாரே
 title_rom: Pajiththidum Suvisaeda Thirucchabaiyaarae
+aka:
+  - பஜித்திடும் திருச்சபையோரே
 authors:
   - N. Samuel Iyer
 books:
@@ -11,6 +13,8 @@ topics:
   - keerthanaigal
   - missions
 tune: பியாகு, ஆதி தாளம்
+glossary:
+  - துஜம் = கொடி
 rights: public_domain
 notes:
   - "Public domain: N. Samuel Iyer died 1927 (per the church app's list; please verify)."
@@ -33,8 +37,8 @@ sources:
 ~ Paranarulaal Jeyamadaintheerae,
 துஜம் பிடித்தே ஜெயமெனப் புகல்வீரே,
 ~ Thujam Pidiththae Jeyamenap Pugalveerae,
-தோத்ரசங்கீர்த்தனம் துத்யம் செய்வீரே.
-~ Thoathrasanggeerththanam Thuthyam Seyveerae.
+தோத்ரசங்கீர்த்தனம் துத்யம் செய்வீரே. - பஜி
+~ Thoathrasanggeerththanam Thuthyam Seyveerae. - Paji
 
 ### v2
 நித்ய சுவிசேடமே நேர்வழியாமே,
@@ -43,8 +47,8 @@ sources:
 ~ Nimalanarul Vazhiboavaemae.
 சத்ய மறைபிடிக்கில் வழிதவறோமே,
 ~ Sathya Maraibidikkil Vazhithavaroamae,
-தத்வ குணாகரன் தனைத்துதிப்போமே.
-~ Thathva Kunaagaran Thanaiththuthippoamae.
+தத்வ குணாகரன் தனைத்துதிப்போமே. - பஜி
+~ Thathva Kunaagaran Thanaiththuthippoamae. - Paji
 
 ### v3
 திருக்குருசில் மரித்தோரது நேசம்,

@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02780
 title: நேசபரனைத் துதிப்பாய், ஓ நெஞ்சமே!
 title_rom: Naesabaranaith Thuthippaay Oa Nenjamae
+aka:
+  - நேச பரனைத் துதிப்பாய்
 authors:
   - N. Samuel Iyer
 books:
@@ -25,8 +27,8 @@ sources:
 ### p1
 தாசன் புவியோரில் மா நீசனென்னைப்பிடித்த
 ~ Thaasan Puviyoaril Maa Neesanennaippidiththa
-மோசம் நிவிர்த்தி செய்த யேசுக்ருபாசமுத்ர
-~ Moasam Nivirththi Seytha Yaesukrubaasamuthra
+மோசம் நிவிர்த்தி செய்த யேசுக்ருபாசமுத்ர - நேச
+~ Moasam Nivirththi Seytha Yaesukrubaasamuthra - Naesa
 
 ### v1
 மரணம் பிடித்துமென்னை வல்லவன் விடுத்தார்;
@@ -35,8 +37,8 @@ sources:
 ~ Valiya Paathaalam Nindrae Magimaiyaa Yeduththaar,
 சரணமென்றே புது உயிர்தனைக் கொடுத்தார்;
 ~ Saranamendrae Puthu Uyirthanaik Koduththaar;
-சத்ரு எனக்குச் சேதம் புரியாது தடுத்தார்.
-~ Sathru Enakkuch Saetham Puriyaathu Thaduththaar.
+சத்ரு எனக்குச் சேதம் புரியாது தடுத்தார். - நேச
+~ Sathru Enakkuch Saetham Puriyaathu Thaduththaar. - Naesa
 
 ### v2
 பாதக னெனக்குண்டோ கொஞ்சமும் பாத்திரம்?
@@ -45,8 +47,8 @@ sources:
 ~ Paranarul Nanmaik Kippaavi Emmaaththiram?
 தீதன் ருசித்த நலம் அன்பு மா காத்திரம்,
 ~ Theethan Rusiththa Nalam Anbu Maa Kaaththiram,
-செப்புவேன் இங்குமங்கும் எனியனின் தோத்திரம்.
-~ Seppuvaen Inggumanggum Eniyanin Thoaththiram.
+செப்புவேன் இங்குமங்கும் எனியனின் தோத்திரம். - நேச
+~ Seppuvaen Inggumanggum Eniyanin Thoaththiram. - Naesa
 
 ### v3
 அடியனுக்கவர் செய்த அன்புரைத்தாமோ?

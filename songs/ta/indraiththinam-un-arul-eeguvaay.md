@@ -9,6 +9,10 @@ topics:
   - keerthanaigal
   - morning
 tune: சுருட்டி, சாபு தாளம்
+glossary:
+  - புரந்தாய் = காப்பாற்றினாய்
+  - தாளே = பாதம்
+  - பாலனா = பரிபாலனன்
 rights: unknown
 notes:
   - From a Palayamkottai song (per the church app's list).
@@ -25,13 +29,13 @@ sources:
 ~ Indraiththinam Un Arul Eeguvaay
 
 ### p1
-அன்றுன் உதிரம் நரர்க் கென்று சிந்தி மட்டெனை
-~ Andrun Uthiram Narark Kendru Sinthi Mattenai
+அன்றுன் உதிரம் நரர்க் கென்று சிந்தி மீட்டெனை
+~ Andrun Uthiram Narark Kendru Sinthi Meettenai
 வென்றியுடன் ரட்சித்த நன்றி போலே எனக்கு. - இன்
 ~ Vendriyudan Ratsiththa Nandri Poalae Enakku. - In
 
 ### v1
-போன ராவில் என்னைக் கண் பார்த்தாய், பலவிதமாம்
+போன ராவில் என்னைக் கண் பார்த்தாய்,-பலவிதமாம்
 ~ Poana Raavil Ennaik Kan Paarththaay, Palavithamaam
 பொல்லா மோசங்களில் தற்காத்தாய்;
 ~ Pollaa Moasanggalil Tharkaaththaay;
@@ -51,7 +55,7 @@ sources:
 ~ Meyyaal Nin Magimaiyae Vilanggumbadi Ozhuga. - In
 
 ### v3
-எத்தனையோ விபத்தோர் நாளே; தஞ்சம் நீ என
+எத்தனையோ விபத்தோர் நாளே;-தஞ்சம் நீ என
 ~ Eththanaiyoa Vibaththoar Naalae; Thanjam Nee Ena
 எளியேன் அடைந்தேன் உன்றன் தாளே;
 ~ Eliyaen Adainthaen Undran Thaalae;

@@ -22,7 +22,7 @@ sources:
 ---
 
 ### c1
-ஓய்வுநாள் இது, மனமே, தேவனின்
+ஓய்வுநாள் இது, மனமே,-தேவனின்
 ~ Oayvunaal Ithu, Manamae, Thaevanin
 உரையைத் தியா னஞ் செய் கவனமே.
 ~ Uraiyaith Thiyaa Nagn Sey Kavanamae.
@@ -30,8 +30,8 @@ sources:
 ### p1
 நேய தந்தையர் சேயர்க் குதவிய
 ~ Naeya Thanthaiyar Saeyark Kuthaviya
-நெறி இச் சுவிசேஷ வசனமே.
-~ Neri Ich Suvisaesha Vasanamae.
+நெறி இச் சுவிசேஷ வசனமே. -ஓய்வு
+~ Neri Ich Suvisaesha Vasanamae. -Oayvu
 
 ### v1
 ஜீவ சுக புத்ர செல்வம் தந்தவர்
@@ -40,8 +40,8 @@ sources:
 ~ Saevadi Unak Kabayamae;
 மேவி அவர் கிருபாசனத்தின் முன்
 ~ Maevi Avar Kirubaasanaththin Mun
-வேண்டிக்கொள், இது சமயமே.
-~ Vaendikkol, Ithu Samayamae.
+வேண்டிக்கொள், இது சமயமே. -ஓய்வு
+~ Vaendikkol, Ithu Samayamae. -Oayvu
 
 ### v2
 ஆறு நாளுனக் களித்தவர், இளைப்
@@ -50,8 +50,8 @@ sources:
 ~ Paari Ezhinil Kaliththavar;
 கூறும் பூரண ஆசீர்வாதத்தைக்
 ~ Koorum Poorana Aaseervaathaththaik
-குறித்துணை இதற் கழைக்கிறார்.
-~ Kuriththunai Ithar Kazhaikkiraar.
+குறித்துணை இதற் கழைக்கிறார். -ஓய்வு
+~ Kuriththunai Ithar Kazhaikkiraar. -Oayvu
 
 ### v3
 கர்த்தர் ஆசனம் குறுகிக் கேள் இன்று
@@ -60,5 +60,5 @@ sources:
 ~ Kaalai Nan Pagal Maalaiyum;
 சுத்தம் நாடுவோர் யாவரும் வந்து
 ~ Suththam Naaduvoar Yaavarum Vanthu
-துதி செய்யும் இத் தேவாலயம்.
-~ Thuthi Seyyum Ith Thaevaalayam.
+துதி செய்யும் இத் தேவாலயம். -ஓய்வு
+~ Thuthi Seyyum Ith Thaevaalayam. -Oayvu

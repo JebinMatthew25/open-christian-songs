@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02772
 title: யேசுநாயகா, வந்தாளும்; எந்நாளும்
 title_rom: Yaesunaayagaa Vanthaalum Ennaalum
+aka:
+  - யேசு நாயகா வந்தாளும்
 authors:
   - Vedhanayagam Sasthiriyar
 books:
@@ -21,14 +23,14 @@ sources:
 ---
 
 ### c1
-யேசுநாயகா, வந்தாளும்; எந்நாளும், திவ்ய
+யேசுநாயகா, வந்தாளும்;-எந்நாளும், திவ்ய
 ~ Yaesunaayagaa, Vanthaalum; Ennaalum, Thivya
 யேசுநாயகா, வந்தாளும்.
 ~ Yaesunaayagaa, Vanthaalum.
 
 ### p1
-ஆசீர்வாதமாக இந்த நேச மணமே நன்றாக.
-~ Aaseervaathamaaga Intha Naesa Manamae Nandraaga.
+ஆசீர்வாதமாக இந்த நேச மணமே நன்றாக. - யேசு
+~ Aaseervaathamaaga Intha Naesa Manamae Nandraaga. - Yaesu
 
 ### v1
 சுந்தரம் மிகும்படி முன் அந்த மணவீட்டில்

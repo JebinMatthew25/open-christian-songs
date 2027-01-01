@@ -11,8 +11,12 @@ books:
 topics:
   - keerthanaigal
   - holy-communion
+glossary:
+  - அகோரம் = பயங்கரம்
 notes:
   - Kristhava Keerthanaigal 311 was number 309 in older editions.
+  - Kristhava Keerthanaigal 311 prints "அன்பரின் நேசம் ஆர் சொல்லாகும்?-அதிசய", a misprint; we have "அன்பரின் நேசம் ஆர் சொல்லலாகும்? - அதிசய".
+  - Kristhava Keerthanaigal 311 prints "அன்பரின் நேசம் ஆர் சொல்லாகும்?", a misprint; we have "அன்பரின் நேசம் ஆர் சொல்லலாகும்?".
 tune: தேவகாந்தாரி, ஆதி தாளம்
 sources:
   - mcruncher:2504

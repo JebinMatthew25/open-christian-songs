@@ -33,8 +33,8 @@ sources:
 ### v2
 யேசுநாயகா, - எம் - நேசநாயகா!
 ~ Yaesunaayagaa, - Em - Naesanaayagaa!
-மாசில்லாத சுதனுமக்கு மங்களம் சதா.
-~ Maasillaatha Suthanumakku Manggalam Sathaa.
+மாசில்லாத சுதனுமக்கு மங்களம் சதா. - மங்களம்
+~ Maasillaatha Suthanumakku Manggalam Sathaa. - Manggalam
 
 ### v3
 ஞானவாரியே, - திரு - வானமாரியே!

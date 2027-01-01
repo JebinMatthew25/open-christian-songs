@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02753
 title: ஆ யேசுவே நீர் எங்களை
 title_rom: Aa Yaesuvae Neer Enggalai
+aka:
+  - ஆ யேசுவே காரும்
 authors:
   - N. Samuel Iyer
 books:

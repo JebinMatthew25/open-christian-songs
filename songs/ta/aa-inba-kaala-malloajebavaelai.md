@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02723
 title: ஆ! இன்ப கால மல்லோ-ஜெபவேளை
 title_rom: Aa Inba Kaala Malloajebavaelai
+aka:
+  - இன்ப காலமல்லோ ஜெபவேளை?
 authors:
   - M. Vedhamaanikkam
 books:
@@ -11,6 +13,9 @@ topics:
   - keerthanaigal
   - prayer
 tune: பைரவி, சாபு தாளம்
+glossary:
+  - அம்பர = வானோர்
+  - சடலத்தை = உடல்
 rights: public_domain
 notes:
   - "Public domain: M. Vedhamaanikkam died 1917 (per the church app's list; please verify)."
@@ -33,7 +38,7 @@ sources:
 ~ Ponnula Kaathiban Munnae Kondaegidum. - Aa!
 
 ### v1
-துன்பம் துயர் நீக்கி, -பொல்லாங்கன்-சோதனைகள் போக்கி,
+துன்பம் துயர் நீக்கி,-பொல்லாங்கன்-சோதனைகள் போக்கி,
 ~ Thunbam Thuyar Neekki, -Bollaanggan-soathanaigal Poakki,
 அம்பர வாசிகளோ-டிதயத்தை-இன்ப உறவாக்கி,
 ~ Ambara Vaasigaloa-dithayaththai-inba Uravaakki,
@@ -43,11 +48,11 @@ sources:
 ~ Kitti Magizhvudanuttru Varach Seyyum. - Aa!
 
 ### v2
-ஜீவ ஆறுதல் பெற்று, பிஸ்காவின்-சிகரமதனில் உற்று,
+ஜீவ ஆறுதல் பெற்று,-பிஸ்காவின்-சிகரமதனில் உற்று,
 ~ Jeeva Aaruthal Pettru, Piskaavin-sigaramathanil Uttru,
 தேவ நகர் கண்ணுற்றுச்-சடலத்தை-ஜெகத்தில் எறிந்துவிட்டு,
 ~ Thaeva Nagar Kannuttruch-sadalaththai-jegaththil Erinthuvittu,
 ஆவி களிப்புடன் ஆகாயஞ் செல்லவே,
 ~ Aavi Kalippudan Aagaayagn Sellavae,
-அன்போடு பார்த்து நல் வந்தனஞ் சொல்லுவேன். ஆ!
+அன்போடு பார்த்து நல் வந்தனஞ் சொல்லுவேன்.- ஆ!
 ~ Anboadu Paarththu Nal Vanthanagn Solluvaen. Aa!

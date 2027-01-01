@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02736
 title: ஆண்டவர் பங்காகவே, தசம பாகம்
 title_rom: Aandavar Panggaagavae Thasama Paagam
+aka:
+  - தசம பாகம் தாரும்
 authors:
   - G. S. Vedhanayagam
 books:
@@ -11,6 +13,11 @@ topics:
   - keerthanaigal
   - offering
 tune: பியாகு, ரூபக தாளம்
+glossary:
+  - மேதகத்தை = மேன்மை
+  - வேதனம் = சம்பளம்
+  - காலி = கால்நடைகள்
+  - ஏதுகரமற்ற = வழியற்றவர்கள்
 rights: public_domain
 notes:
   - "Public domain: G. S. Vedhanayagam died 1932 (per the church app's list; please verify)."
@@ -23,7 +30,7 @@ sources:
 ### c1
 ஆண்டவர் பங்காகவே, தசம பாகம்,
 ~ Aandavar Panggaagavae, Thasama Paagam,
-அன்பர்களே, தாரும்; அதால் வரும்
+அன்பர்களே, தாரும்;-அதால் வரும்
 ~ Anbarkalae, Thaarum; Athaal Varum
 இன்பந்தனைப் பாரும்.
 ~ Inbanthanaip Paarum.
@@ -41,7 +48,7 @@ sources:
 ### v1
 வேதாளராஜன் அருஞ்சிறை மீட்டாளும்
 ~ Vaethaalaraajan Arunjirai Meettaalum
-விண்ணவர் கோமானே- அந்த
+விண்ணவர் கோமானே-அந்த
 ~ Vinnavar Koamaanae- Antha
 மேதகத்தை நன்றி ஞாபகஞ் செய்திட
 ~ Maethagaththai Nandri Gnaabagagn Seythida
@@ -59,7 +66,7 @@ sources:
 ### v2
 ஆலயங் கட்ட, அருச்சனை செய்ய,
 ~ Aalayang Katta, Arucchanai Seyya,
-அதற்குளதைப் பேண, தேவ
+அதற்குளதைப் பேண,-தேவ
 ~ Atharkulathaip Paena, Thaeva
 ஊழியரைத் தாங்கி உன்னத போதனை
 ~ Oozhiyaraith Thaanggi Unnatha Poathanai
@@ -77,7 +84,7 @@ sources:
 ### v3
 நம்மைப் படைத்துச் சுகம் பெலன் செல்வங்கள்
 ~ Nammaip Padaiththuch Sugam Pelan Selvanggal
-யாவும் நமக்கீந்து, நல்ல
+யாவும் நமக்கீந்து,-நல்ல
 ~ Yaavum Namakkeenthu, Nalla
 இம்மானுவே லென்றொரு மகனைத் தந்து
 ~ Immaanuvae Lendroru Maganaith Thanthu

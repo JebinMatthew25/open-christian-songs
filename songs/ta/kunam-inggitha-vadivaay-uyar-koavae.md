@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02773
 title: குணம் இங்கித வடிவாய் உயர் கோவே
 title_rom: Kunam Inggitha Vadivaay Uyar Koavae
+aka:
+  - மணம் இங்கதிவளமாய் உற வருவீர்
 authors:
   - Y. Palmer
 books:
@@ -11,6 +13,10 @@ topics:
   - keerthanaigal
   - marriage
 tune: சூரியகாந்தம், ரூபக தாளம்
+glossary:
+  - மன்றல் = விவாகம்
+  - னேரும் = நியமிக்கும்
+  - லேசமும் = மிகச் சிறிது
 rights: public_domain
 notes:
   - "Public domain: Y. Palmer died 1883 (per the church app's list; please verify)."
@@ -33,8 +39,8 @@ sources:
 ~ Vaalanoa Dava Naerum
 தன் துணையான மங்கையும் இங்கே
 ~ Than Thunaiyaana Manggaiyum Inggae
-தழைக்க அருள் தாரும்.
-~ Thazhaikka Arul Thaarum.
+தழைக்க அருள் தாரும். - குணம்
+~ Thazhaikka Arul Thaarum. - Kunam
 
 ### v2
 ஆதி மானிடற் கான ஓர் துணை
@@ -43,8 +49,8 @@ sources:
 ~ Andramaiththa Nar Poathanai,
 தீதற இணையாம் இவர்க் கருள்
 ~ Theethara Inaiyaam Ivark Karul
-செய்குவீர், எங்கள் நாதனே.
-~ Seykuveer, Enggal Naathanae.
+செய்குவீர், எங்கள் நாதனே. - குணம்
+~ Seykuveer, Enggal Naathanae. - Kunam
 
 ### v3
 தொன்று கானாவின் மன்றல் ஓங்கிடத்
@@ -53,8 +59,8 @@ sources:
 ~ Thoandriya Thayaabaranae,
 இன்று மன்றல் சிறந்திட அருள்
 ~ Indru Mandral Siranthida Arul
-ஈந்திடும், க்ருபா கரனே.
-~ Eenthidum, Krubaa Karanae.
+ஈந்திடும், க்ருபா கரனே. - குணம்
+~ Eenthidum, Krubaa Karanae. - Kunam
 
 ### v4
 பண்பதில் அவ லேசமும் குறை
@@ -63,8 +69,8 @@ sources:
 ~ Paadillaatha Theyveeganae,
 நண்பதில் இரு பேரும் வாழ்ந்திட
 ~ Nanbathil Iru Paerum Vaazhnthida
-நண்ணும், மா திரி யேகனே.
-~ Nannum, Maa Thiri Yaeganae.
+நண்ணும், மா திரி யேகனே. - குணம்
+~ Nannum, Maa Thiri Yaeganae. - Kunam
 
 ### v5
 உற்ற நல் உற வோடும் எங்கள்

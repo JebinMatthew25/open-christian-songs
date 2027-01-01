@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02731
 title: சகோதரர்க ளொருமித்துச்
 title_rom: Sagoathararka Lorumiththuch
+aka:
+  - சகோதரர்கள் ஒருமித்துச் சஞ்சரிப்பது
 authors:
   - Arumainaayagam Sattampillai
 books:

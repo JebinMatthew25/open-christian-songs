@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02766
 title: அதிகாலையிலுமைத் தேடுவேன் முழு மனதாலே
 title_rom: Athigaalaiyilumaith Thaeduvaen Muzhu Manathaalae
+aka:
+  - அதிகாலையில் உமைத் தேடுவேன்
 authors:
   - S. Paramaanandham
 books:
@@ -10,6 +12,8 @@ books:
 topics:
   - keerthanaigal
   - morning
+glossary:
+  - விக்கினம் = இடையூறு
 rights: public_domain
 notes:
   - "Public domain: S. Paramaanandham died 1960 (per the church app's list; please verify)."
@@ -19,7 +23,7 @@ sources:
 ---
 
 ### c1
-அதிகாலையிலுமைத் தேடுவேன் முழு மனதாலே; தே
+அதிகாலையிலுமைத் தேடுவேன் முழு மனதாலே;-தே
 ~ Athigaalaiyilumaith Thaeduvaen Muzhu Manathaalae; Thae
 வாசீர் வாதம் பெற நாடுவேன் ஜெப தபத்தாலே.
 ~ Vaaseer Vaatham Pera Naaduvaen Jeba Thabaththaalae.
@@ -31,12 +35,12 @@ sources:
 ~ Inimaelum Kaaththarul Seyveerae,
 பதிவாக உம்மிலே நான் நிலைக்கவே,
 ~ Pathivaaga Ummilae Naan Nilaikkavae,
-பத்திரமாய் எனை உத்தமனாக்கிடும், தேவே!
-~ Paththiramaay Enai Uththamanaakkidum, Thaevae!
+பத்திரமாய் எனை உத்தமனாக்கிடும், தேவே! - அதி
+~ Paththiramaay Enai Uththamanaakkidum, Thaevae! - Athi
 
 ### v1
-போனராமுழுவதும் பாதுகாத்தருளின போதா! -
-~ Poanaraamuzhuvathum Paathugaaththarulina Poathaa! -
+போனராமுழுவதும் பாதுகாத்தருளின போதா! - எப்
+~ Poanaraamuzhuvathum Paathugaaththarulina Poathaa! - Ep
 போதும் எங்களுடனிருப்பதாய் உரைத்த நல் நாதா!
 ~ Poathum Enggaludaniruppathaay Uraiththa Nal Naathaa!
 ஈனப்பாவிக் கேதுதுணை லோகிலுண்டு பொற்பாதா?
@@ -47,7 +51,7 @@ sources:
 ~ Intha Naalilum Oru Panthamillaamal Kaarum Neethaa! - Athi
 
 ### v2
-பலசோதனைகளால் சூழ்ந்துநான் கலங்கிடும்போது, தப்
+பலசோதனைகளால் சூழ்ந்துநான் கலங்கிடும்போது,-தப்
 ~ Palasoathanaigalaal Soozhnthunaan Kalanggidumboathu, Thap
 பாது நின்கிருபை தாங்கிட வேணும் அப்போது,
 ~ Paathu Ninkirubai Thaanggida Vaenum Appoathu,
@@ -67,5 +71,5 @@ sources:
 ~ Paraloaga Aaviyai Nal Maariboalenilae Peyyae!
 புகழான நாதனே! வேத போதனே!
 ~ Pugazhaana Naathanae! Vaetha Poathanae!
-பூரணமாய் உனைப் போற்றுவேன், தினந் தினம் மெய்யே! - அதி
+பூரணமாய் உனைப் போற்றுவேன், தினந் தினம் மெய்யே! -அதி
 ~ Pooranamaay Unaip Poattruvaen, Thinan Thinam Meyyae! - Athi

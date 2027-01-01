@@ -8,10 +8,13 @@ authors:
 books:
   - TAC Song Book / 232
   - Geethangalum Keerthanaigalum / 213
-  - Kristhava Keerthanaigal / 286
 topics:
   - keerthanaigal
   - worship
+glossary:
+  - விள்ளற்கரியதோர் = உரைக்கமுடியாத
+  - ஒய்யாரத்துச் = அலங்கார
+  - அத்தன் = இறைவன்
 youtube:
   - https://www.youtube.com/watch?v=CEazUmdrltE
 sources:

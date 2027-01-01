@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02783
 title: கெம்பீரமாகவே, சங்கீதம் பாடுவோம்
 title_rom: Kembeeramaagavae Sanggeetham Paaduvoam
+aka:
+  - சங்கீதம் பாடுவோம்
 authors:
   - N. Samuel Iyer
 books:
@@ -23,14 +25,14 @@ sources:
 ~ Kembeeramaagavae, Sanggeetham Paaduvoam.
 
 ### p1
-நம்பாரமே எந்நாளும் நீக்குவோனை நாடுவோம்,
-~ Nambaaramae Ennaalum Neekkuvoanai Naaduvoam,
+நம்பாரமே எந்நாளும் நீக்குவோனை நாடுவோம், - கெம்
+~ Nambaaramae Ennaalum Neekkuvoanai Naaduvoam, - Kem
 
 ### v1
 மங்காத தீபமாய் விளங்கும் மா வசனமே,
 ~ Manggaatha Theebamaay Vilanggum Maa Vasanamae,
-சிங்காரமா யித்தீபம் நாடிச் சேர்ந்ததினமே.
-~ Singgaaramaa Yiththeebam Naadich Saernthathinamae.
+சிங்காரமா யித்தீபம் நாடிச் சேர்ந்ததினமே. - கெம்
+~ Singgaaramaa Yiththeebam Naadich Saernthathinamae. - Kem
 
 ### v2
 படாமுடிக் கொடூரனைப் பதைக்கவே கொல,

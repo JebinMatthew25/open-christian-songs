@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02743
 title: திருமா மறையே-அருள்பதியே! நின்
 title_rom: Thirumaa Maraiyaearulpathiyae Nin
+aka:
+  - திருச்சபை வளரத் தயைபுரியே
 authors:
   - N. Samuel Iyer
 books:
@@ -10,6 +12,8 @@ books:
 topics:
   - keerthanaigal
   - worship
+glossary:
+  - கனகார் = பொன் நிறைந்த
 rights: public_domain
 notes:
   - "Public domain: N. Samuel Iyer died 1927 (per the church app's list; please verify)."

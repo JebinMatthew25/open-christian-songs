@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02763
 title: தந்தையே இவர்க்கு மன்னி, தாம் செய்வ தின்னதென்று
 title_rom: Thanthaiyae Ivarkku Manni Thaam Seyva Thinnathendru
+aka:
+  - அருள் தாராய் உரிமை நாதா
 authors:
   - G. S. Vedhanayagam
 books:
@@ -10,6 +12,11 @@ books:
 topics:
   - keerthanaigal
   - good-friday
+glossary:
+  - குவலயத் = பூலோகம்
+  - இடர்கொடு = துன்பம்கொண்டு
+  - ததியிலென் = சமயத்தில்
+  - தற்பரா = கடவுளே
 rights: public_domain
 notes:
   - "Public domain: G. S. Vedhanayagam died 1932 (per the church app's list; please verify)."
@@ -63,8 +70,8 @@ sources:
 ~ Uthira Moottrundaeboaga, Ushnamae Sada Lanthaava,
 நதிகடல் முதிரஞ்செய்தோய் நாவறண்டகமே சோர்ந்து,
 ~ Nathigadal Muthiranjeythoay Naavarandagamae Soarnthu,
-முதுமறைப்படியே தாக முற்றனானென்றாய் அப்பா!
-~ Muthumaraippadiyae Thaaga Muttranaanendraay Appaa!
+முதுமறைப்படியே தாக முற்றானானென்றாய் அப்பா!
+~ Muthumaraippadiyae Thaaga Muttraanaanendraay Appaa!
 ததியிலென் தாகந்தீர்ப்பாய், தற்பரா, உரிமை நாதா!
 ~ Thathiyilen Thaagantheerppaay, Tharparaa, Urimai Naathaa!
 

@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02745
 title: ஆலயம்போய்த் தொழவா ருமென்ற தொனி
 title_rom: Aalayamboayth Thozhavaa Rumendra Thoni
+aka:
+  - ஆலயம் போய்த் தொழ வாரும்
 authors:
   - G. S. Vedhanayagam
 books:
@@ -10,6 +12,11 @@ books:
 topics:
   - keerthanaigal
   - worship
+glossary:
+  - சாலவும் = மிகவும்
+  - ஆன்றோருரை = ஞானிகள் உரைத்த வழி
+  - துதிவிண்டு = சொல்லி
+  - போந்தாலயந் = போந்த=வந்து
 rights: public_domain
 notes:
   - "Public domain: G. S. Vedhanayagam died 1932 (per the church app's list; please verify)."

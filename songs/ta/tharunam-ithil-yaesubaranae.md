@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02760
 title: தருணம் இதில் யேசுபரனே!
 title_rom: Tharunam Ithil Yaesubaranae
+aka:
+  - உமது ஆவி தரவேணுமே
 authors:
   - V. Santhiyagu
 books:
@@ -21,7 +23,7 @@ sources:
 ---
 
 ### c1
-தருணம் இதில் யேசுபரனே! உமதாவி
+தருணம் இதில் யேசுபரனே!-உமதாவி
 ~ Tharunam Ithil Yaesubaranae! Umathaavi
 தரவேணும் சுவாமீ!
 ~ Tharavaenum Suvaamee!
@@ -39,8 +41,8 @@ sources:
 ~ Mikka Uyarnthu Thaernthu Vinnoli Ivar Veesach,
 சத்யம் சகலத் துள்ளும் தாசர்களை நடத்தும்
 ~ Sathyam Sagalath Thullum Thaasarkalai Nadaththum
-சத்ய ஆவி இவர்மேல் சம்பூரணமாய்ப் பெய்ய.
-~ Sathya Aavi Ivarmael Sambooranamaayp Peyya.
+சத்ய ஆவி இவர்மேல் சம்பூரணமாய்ப் பெய்ய. - தருணம்
+~ Sathya Aavi Ivarmael Sambooranamaayp Peyya. - Tharunam
 
 ### v2
 பாவத்தை வேரறுக்கும் ஆவியின் வாள்பிடித்துப்
@@ -59,7 +61,7 @@ sources:
 ~ Anuthinamum Ivar Anigala Maayaninthu,
 மேவும் திருமந்தையை மேய்த்து வளர்க்க நல்ல
 ~ Maevum Thirumanthaiyai Maeyththu Valarkka Nalla
-மேய்ப்பரே, அன்பின் ஆவி வாய்ப்பாய் இவரில் தங்க. தருணம்
+மேய்ப்பரே, அன்பின் ஆவி வாய்ப்பாய் இவரில் தங்க.-தருணம்
 ~ Maeypparae, Anbin Aavi Vaayppaay Ivaril Thangga. Tharunam
 
 ### v4

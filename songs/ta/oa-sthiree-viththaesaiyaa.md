@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02744
 title: ஓ! ஸ்திரீ வித்தேசையா
 title_rom: Oa Sthiree Viththaesaiyaa
+aka:
+  - எம்மைக் கண் பாராயோ?
 authors:
   - Vedhanayagam Sasthiriyar
 books:
@@ -11,6 +13,8 @@ topics:
   - keerthanaigal
   - worship
 tune: சயிந்தலி., சாபு தாளம்
+glossary:
+  - கோனாரே = மேய்ப்பரே
 rights: public_domain
 notes:
   - "Public domain: Vedhanayagam Sasthiriyar died 1864 (per the church app's list; please verify)."

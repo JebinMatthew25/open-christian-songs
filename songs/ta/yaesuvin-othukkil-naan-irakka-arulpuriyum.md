@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02738
 title: யேசுவின் ஒதுக்கில் நான் இறக்க அருள்புரியும்
 title_rom: Yaesuvin Othukkil Naan Irakka Arulpuriyum
+aka:
+  - யேசுவின் ஒதுக்கில் நான்
 authors:
   - N. Samuel Iyer
 books:
@@ -11,6 +13,8 @@ topics:
   - keerthanaigal
   - heaven
 tune: சஹானா, ஆதி தாளம்
+glossary:
+  - ஒதுக்கில் = மறைவில்
 rights: public_domain
 notes:
   - "Public domain: N. Samuel Iyer died 1927 (per the church app's list; please verify)."
@@ -25,8 +29,8 @@ sources:
 ~ Yaesuvin Othukkil Naan Irakka Arulpuriyum.
 
 ### p1
-நேசபரனே இந்த நீசன் கெஞ்சிக் கேட்கிறேன்.
-~ Naesabaranae Intha Neesan Kenjik Kaetkiraen.
+நேசபரனே இந்த நீசன் கெஞ்சிக் கேட்கிறேன். - யேசு
+~ Naesabaranae Intha Neesan Kenjik Kaetkiraen. - Yaesu
 
 ### v1
 நாள் ஓடும், சாவி சேரும், நாதா, எந்த நேரமோ?

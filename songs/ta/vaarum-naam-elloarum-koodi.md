@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02490
 title: வாரும் நாம் எல்லோரும் கூடி
 title_rom: Vaarum Naam Elloarum Koodi
+aka:
+  - நாம் கூடி மகிழ் கொண்டாடுவோம்
 authors:
   - Y. Palmer
 books:
@@ -12,6 +14,13 @@ topics:
   - keerthanaigal
   - worship
 tune: சங்கராபரணம், ஏக தாளம்
+glossary:
+  - தாரகம் = ஆதரவு
+  - தாரணி யிலே = பூமியிலே
+  - ஞாலமதில் = உலகத்தில்
+  - அவர்க்கிணை = ஒப்பு
+  - விண்டலஞ் = விண்தலம்
+  - தொழும்பரை = அடியாரை
 youtube:
   - https://www.youtube.com/watch?v=9MAg28cIdCk
 rights: public_domain
@@ -35,7 +44,7 @@ sources:
 ~ Vaazhththip Paaduvoam. Aa!
 
 ### v1
-தாரகம்அற்ற ஏழைகள்
+தாரகம் அற்ற ஏழைகள்
 ~ Thaaragamarra Aezhaigal
 தழைக்க நாயனா,-இந்தத்
 ~ Thazhaikka Naayanaa,-Inthath
@@ -43,7 +52,7 @@ sources:
 ### o1
 தாரணி யிலே மனுடவ
 ~ Thaarani Yilae Manudava
-தாரம் ஆயினார்
+தாரம் ஆயினார்.
 ~ Thaaram Aayinaar.
 
 ### c1
@@ -59,7 +68,7 @@ sources:
 ### o2
 மாட்சி உற வேண்டியே
 ~ Maatchi Ura Vaendiyae
-அவர் தாழ்ச்சி ஆயினார்
+அவர் தாழ்ச்சி ஆயினார்.
 ~ Avar Thaazhssi Aayinaar.
 
 ### c1
@@ -75,7 +84,7 @@ sources:
 ### o3
 நம் உயிரை மீட்கவே
 ~ Nam Uyirai Meetkavae
-அவர் தம் உயிர் விட்டார்
+அவர் தம் உயிர் விட்டார்.
 ~ Avar Tham Uyir Vittaar.
 
 ### c1
@@ -91,7 +100,7 @@ sources:
 ### o4
 மண்டலத்தி னின்றுயிர்த் தவர்
 ~ Mandalaththi Ninruyirth Thavar
-விண்டலஞ் சென்றார்
+விண்டலஞ் சென்றார்.
 ~ Vindalanj Senraar.
 
 ### c1
@@ -107,7 +116,7 @@ sources:
 ### o5
 பட்சம் வைத் துறும்
 ~ Patsam Vaith Thurum
-தொழும்பரை ரட்சை செய்கிறார்
+தொழும்பரை ரட்சை செய்கிறார்.
 ~ Thozhumparai Ratsai Seykiraar.
 
 ### c1

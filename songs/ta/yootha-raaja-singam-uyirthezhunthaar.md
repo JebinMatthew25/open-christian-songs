@@ -3,12 +3,17 @@ spec: 1
 id: OCS-02470
 title: யூத ராஜ சிங்கம் உயிர்த்தெழுந்தார்
 title_rom: Yootha Raaja Singam Uyirthezhunthaar
+aka:
+  - யூத ராஜ சிங்கம்
 books:
   - Geethangalum Keerthanaigalum / 180
   - Kristhava Keerthanaigal / 388
 topics:
   - keerthanaigal
   - easter
+glossary:
+  - கணங்கள் = நரகக் கூட்டங்கள்
+  - தெறிபட்டன, = உடைந்தன
 notes:
   - Kristhava Keerthanaigal 388 was number 385 in older editions.
 tune: கேதாரம், ஆதி தாளம்

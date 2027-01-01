@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02737
 title: வெகு பேர்களுக் கின்பமான
 title_rom: Vegu Paerkaluk Kinbamaana
+aka:
+  - தேட்டமாகினேன் இயேசுவே
 authors:
   - N. Samuel Iyer
 books:

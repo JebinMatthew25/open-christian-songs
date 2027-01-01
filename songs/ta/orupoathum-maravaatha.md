@@ -3,10 +3,11 @@ spec: 1
 id: OCS-02439
 title: ஒருபோதும் மறவாத உண்மை
 title_rom: Orupoathum Maravaatha
+aka:
+  - உனக்கென்ன குறை மகனே?
 authors:
   - Sarah Navaroji
 books:
-  - Kristhava Keerthanaigal / 341
 topics:
   - lords-day
 sources:

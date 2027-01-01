@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02734
 title: உதவி செய்தருளே! ஒருவர்க்கொருவர் யாம்
 title_rom: Uthavi Seytharulae Oruvarkkoruvar Yaam
+aka:
+  - உதவி செய்தருளே
 authors:
   - V. Maasilaamani
 books:
@@ -19,7 +21,7 @@ sources:
 ---
 
 ### c1
-உதவி செய்தருளே! ஒருவர்க்கொருவர் யாம்
+உதவி செய்தருளே!-ஒருவர்க்கொருவர் யாம்
 ~ Uthavi Seytharulae! Oruvarkkoruvar Yaam
 உதவி செய்திடவே.
 ~ Uthavi Seythidavae.
@@ -31,8 +33,8 @@ sources:
 ~ Usithak Koanae! Nee Poovil
 பதவி தந்திட வந்த போதினில்
 ~ Pathavi Thanthida Vantha Poathinil
-பலருக்குதவின பான்மை போலவே.
-~ Palarukkuthavina Paanmai Poalavae.
+பலருக்குதவின பான்மை போலவே. - உதவி
+~ Palarukkuthavina Paanmai Poalavae. - Uthavi
 
 ### v1
 ஒருவரொருவர்க்காய்-சிலுவை தூக்க
@@ -43,8 +45,8 @@ sources:
 ~ Tharuna Naesa Sagaayam Sagalarkkum Puriya
 சகோதரன் படும் கஷ்டங் கவலையில்
 ~ Sagoatharan Padum Kashtang Kavalaiyil
-சன்மனத்தொடு பங்கு பெற்றிட.
-~ Sanmanaththodu Panggu Pettrida.
+சன்மனத்தொடு பங்கு பெற்றிட. - உதவி
+~ Sanmanaththodu Panggu Pettrida. - Uthavi
 
 ### v2
 உன்னன்பு தொடவே-எம்முள்ளங்கள்

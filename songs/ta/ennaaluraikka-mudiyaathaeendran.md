@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02792
 title: என்னாலுரைக்க முடியாதே-என்றன்
 title_rom: Ennaaluraikka Mudiyaathaeendran
+aka:
+  - என்னால் உரைக்க முடியாதே
 authors:
   - M. Vedhamaanikkam
 books:
@@ -11,6 +13,8 @@ topics:
   - keerthanaigal
   - glory-of-christ
 tune: காபி, ஆதி தாளம்
+glossary:
+  - வாச = நல்மணமுள்ள
 rights: public_domain
 notes:
   - "Public domain: M. Vedhamaanikkam died 1917 (per the church app's list; please verify)."
@@ -33,25 +37,25 @@ sources:
 ~ Mannavanaar Thaedikkandu Maattrinaar Pavaththinai, Thaettrinaar Agaththinai - En
 
 ### v1
-காட்டினில் அலைந்த ஆடு நானே, எனைக்
+காட்டினில் அலைந்த ஆடு நானே,-எனைக்
 ~ Kaattinil Alaintha Aadu Naanae, Enaik
 கண்டு பிடித்தவர் யேசு கோனே;
 ~ Kandu Pidiththavar Yaesu Koanae;
-வீட்டினுள் மகிமையைக் கண்டேனே, இனி
+வீட்டினுள் மகிமையைக் கண்டேனே,-இனி
 ~ Veettinul Magimaiyaik Kandaenae, Ini
 வியந்து விரைந்து பாடுவேனே.
 ~ Viyanthu Virainthu Paaduvaenae.
-நாட்டினில் எனைத்தொடர் ஒநாய் புலி யாவும் வெருண்டு
-~ Naattinil Enaiththodar Onaay Puli Yaavum Verundu
+நாட்டினில் எனைத்தொடர் ஓநாய் புலி யாவும் வெருண்டு
+~ Naattinil Enaiththodar Oanaay Puli Yaavum Verundu
 ஓட்டம்பிடித் தப்பாலே நின்றுற்றிதோ பார்த்தென வெற்றி அடைந்தேனே - என்
 ~ Oattambidith Thappaalae Nindruttrithoa Paarththena Vettri Adainthaenae - En
 
 ### v2
-பாவங்கள் அனைத்தும் மன்னித்தாரே, பாவப்
+பாவங்கள் அனைத்தும் மன்னித்தாரே,-பாவப்
 ~ Paavanggal Anaiththum Manniththaarae, Paavap
 பயங்கள் சந்தேகந் தொலைத்தாரே,
 ~ Payanggal Santhaegan Tholaiththaarae,
-ஆவல் ஆசையும் அகற்றினாரே, தேவ
+ஆவல் ஆசையும் அகற்றினாரே,-தேவ
 ~ Aaval Aasaiyum Agattrinaarae, Thaeva
 அன்பினை அகத்துள் ஊற்றினாரே;
 ~ Anbinai Agaththul Oottrinaarae;
@@ -77,11 +81,11 @@ sources:
 ~ Anjidaen Ini. - En
 
 ### v4
-ஆசைமிகும் யேசு பெருமானே! பதி
+ஆசைமிகும் யேசு பெருமானே!-பதி
 ~ Aasaimigum Yaesu Perumaanae! Pathi
 னாயிரம் பேரில் சிறந்த கோனே!
 ~ Naayiram Paeril Sirantha Koanae!
-வாச லீலிப்பூவே சீவதேனே! வான
+வாச லீலிப்பூவே சீவதேனே!-வான
 ~ Vaasa Leelippoovae Seevathaenae! Vaana
 மன்னாவே இலங்கு கதிரோனே!
 ~ Mannaavae Ilanggu Kathiroanae!

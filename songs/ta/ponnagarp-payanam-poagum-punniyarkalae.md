@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02779
 title: பொன்னகர்ப் பயணம் போகும் புண்ணியர்களே
 title_rom: Ponnagarp Payanam Poagum Punniyarkalae
+aka:
+  - பொன்னகர் போகும் புண்ணியர்களே
 authors:
   - G. S. Vedhanayagam
 books:
@@ -21,19 +23,19 @@ sources:
 ---
 
 ### c1
-பொன்னகர்ப் பயணம் போகும் புண்ணியர்களே, மகிமை
+பொன்னகர்ப் பயணம் போகும் புண்ணியர்களே,-மகிமை
 ~ Ponnagarp Payanam Poagum Punniyarkalae, Magimai
 என்னவென் றுரைக்க வல்லோர் யாருமில்லையே.
 ~ Ennaven Ruraikka Valloar Yaarumillaiyae.
 
 ### v1
-உன்னத சுதனுக் கேதும் ஒப்புமை யுண்டோ? அவர்
+உன்னத சுதனுக் கேதும் ஒப்புமை யுண்டோ?-அவர்
 ~ Unnatha Suthanuk Kaethum Oppumai Yundoa? Avar
 தன்னுதிரந் தந்து கொண்ட தன்மை யருமை. - பொன்
 ~ Thannuthiran Thanthu Konda Thanmai Yarumai. - Pon
 
 ### v2
-லாசருக் கழுத கண்ணீர் நம்முடையதே; அவர்
+லாசருக் கழுத கண்ணீர் நம்முடையதே;-அவர்
 ~ Laasaruk Kazhutha Kanneer Nammudaiyathae; Avar
 நேசமார்பில் சாய்ந்து கொள்ளும் நித்திரையிதே. - பொன்
 ~ Naesamaarpil Saaynthu Kollum Niththiraiyithae. - Pon
@@ -45,7 +47,7 @@ sources:
 ~ Vanthazhaiththup Poagumaenmai Maantharuk Kundoa? - Pon
 
 ### v4
-மண்ணினா லுண்டான வுடல் மண்ணேயாயினும், யேசு
+மண்ணினா லுண்டான வுடல் மண்ணேயாயினும்,-யேசு
 ~ Manninaa Lundaana Vudal Mannaeyaayinum, Yaesu
 தன்னுரு வோடே எழும்பும் சத்தியம் இதே. - பொன்
 ~ Thannuru Voadae Ezhumbum Saththiyam Ithae. - Pon

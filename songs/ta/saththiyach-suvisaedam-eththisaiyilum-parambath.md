@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02791
 title: சத்தியச் சுவிசேடம் எத்திசையிலும் பரம்பத்
 title_rom: Saththiyach Suvisaedam Eththisaiyilum Parambath
+aka:
+  - சத்தியச் சுவிசேடம்
 authors:
   - N. Samuel Iyer
 books:

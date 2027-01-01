@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02726
 title: வேதமே, என்ன சொல்லுவேன்? நின் மாட்சியை
 title_rom: Vaethamae Enna Solluvaen Nin Maatsiyai
+aka:
+  - வேதமே என்ன சொல்லுவேன்?
 authors:
   - N. Samuel Iyer
 books:
@@ -10,6 +12,10 @@ books:
 topics:
   - keerthanaigal
   - prayer
+glossary:
+  - மானைகள் = யானைகள்
+  - அபரஞ்சியிலும் = புடமிட்ட பொன்னிலும்
+  - வாரே = பொழிவாய்
 rights: public_domain
 notes:
   - "Public domain: N. Samuel Iyer died 1927 (per the church app's list; please verify)."
@@ -19,14 +25,14 @@ sources:
 ---
 
 ### c1
-வேதமே, என்ன சொல்லுவேன்? நின் மாட்சியை.
+வேதமே, என்ன சொல்லுவேன்?-நின் மாட்சியை.
 ~ Vaethamae, Enna Solluvaen? Nin Maatsiyai.
 
 ### p1
 சேத மிலாது நன்னாதர் தம் அருள் திருப்
 ~ Saetha Milaathu Nannaathar Tham Arul Thirup
-பாதமுறும் நெறி யோது மொரே சத்ய.
-~ Paathamurum Neri Yoathu Morae Sathya.
+பாதமுறும் நெறி யோது மொரே சத்ய. - வேத
+~ Paathamurum Neri Yoathu Morae Sathya. - Vaetha
 
 ### v1
 கண்முன் நீ எழுந்தானால் கரையிலா ஞானம்;
@@ -35,8 +41,8 @@ sources:
 ~ Kaanthi Narpani Mazhai Kasinthidum Vaanam;
 புண் மனமுடை யோர்க்குப் புகழருந் தானம்;
 ~ Pun Manamudai Yoarkkup Pugazharun Thaanam;
-புசித்திடக் கசித்திட ருசித்திடும் பானம்.
-~ Pusiththidak Kasiththida Rusiththidum Paanam.
+புசித்திடக் கசித்திட ருசித்திடும் பானம். - வேத
+~ Pusiththidak Kasiththida Rusiththidum Paanam. - Vaetha
 
 ### v2
 சிறியவர் பெரியவர் செல்வர்கள் வலியார்
@@ -45,8 +51,8 @@ sources:
 ~ Theerarkal Veerarkal Seeriyar Eliyaar
 அறிஞர்கள் அல்லவர் ஆடவர் மெலியார்
 ~ Arignarkal Allavar Aadavar Meliyaar
-அனைவரும் அருந்திட அருந்திடச் சலியார்.
-~ Anaivarum Arunthida Arunthidach Saliyaar.
+அனைவரும் அருந்திட அருந்திடச் சலியார். - வேத
+~ Anaivarum Arunthida Arunthidach Saliyaar. - Vaetha
 
 ### v3
 கனபல மருளுவாய், தினந்தினங் காலை
@@ -55,8 +61,8 @@ sources:
 ~ Kalaippinaip Poakkuvaay, Kalaippuru Maalai
 தினமென திதயமே திருத்தலுன் வேலை,
 ~ Thinamena Thithayamae Thiruththalun Vaelai,
-செப்பருங் கனிதருங் கற்பகச் சோலை.
-~ Sepparung Kanitharung Karpagach Soalai.
+செப்பருங் கனிதருங் கற்பகச் சோலை. - வேத
+~ Sepparung Kanitharung Karpagach Soalai. - Vaetha
 
 ### v4
 அகமுறு மானைகள் விழுந்து தள்ளாடும்;
@@ -65,14 +71,14 @@ sources:
 ~ Arulnathi Aadugal Nadanthuni Loadum;
 தகவுனின் கரைகளில் குருவிகள் கூடும்;
 ~ Thagavunin Karaigalil Kuruvigal Koodum;
-தருக்கள் செழித்திருக்கும் தாசர்கள் நாடும்.
-~ Tharukkal Sezhiththirukkum Thaasarkal Naadum.
+தருக்கள் செழித்திருக்கும் தாசர்கள் நாடும். - வேத
+~ Tharukkal Sezhiththirukkum Thaasarkal Naadum. - Vaetha
 
 ### v5
 பொன் அபரஞ்சியிலும் உன் விலை பெரிதே!
 ~ Pon Abaranjiyilum Un Vilai Perithae!
-பூவுலகினிலுனக் குவமைக எரிதே;
-~ Poovulaginilunak Kuvamaiga Erithae;
+பூவுலகினிலுனக் குவமைக ளரிதே;
+~ Poovulaginilunak Kuvamaiga Larithae;
 நின்னை யசட்டை செய்வோர் நிலைமிக வறிதே!
 ~ Ninnai Yasattai Seyvoar Nilaimiga Varithae!
 நின்படிப் பறியாதோர் கல்விமா சிறிதே! - வேத

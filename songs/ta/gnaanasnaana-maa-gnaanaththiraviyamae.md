@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02755
 title: ஞானஸ்நான மா ஞானத்திரவியமே
 title_rom: Gnaanasnaana Maa Gnaanaththiraviyamae
+aka:
+  - ஞானஸ்நான மா ஞானதிரவியமே
 authors:
   - N. Samuel Iyer
 books:
@@ -11,6 +13,10 @@ topics:
   - keerthanaigal
   - baptism
 tune: காம்போதி, ஆதி தாளம்
+glossary:
+  - சீரியர்கள் = சிறந்தவர்கள்
+  - பூரியர்கள் = கீழ் மக்கள்
+  - இம்முழுக்கில் = ஸ்நானத்தில்
 rights: public_domain
 notes:
   - "Public domain: N. Samuel Iyer died 1927 (per the church app's list; please verify)."

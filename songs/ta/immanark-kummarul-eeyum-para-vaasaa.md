@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02776
 title: இம்மணர்க் கும்மருள் ஈயும், பர வாசா!
 title_rom: Immanark Kummarul Eeyum Para Vaasaa
+aka:
+  - இம்மணர்க்கு உம்மருள் ஈயும்
 authors:
   - P. Dhaaveedhu
 books:
@@ -29,32 +31,32 @@ sources:
 ### v1
 செம்மையும் நன்மையும் செல்வமும் தாரும்,
 ~ Semmaiyum Nanmaiyum Selvamum Thaarum,
-தேவரீர் இவ்விரு பேரையும் காரும்.
-~ Thaevareer Ivviru Paeraiyum Kaarum.
+தேவரீர் இவ்விரு பேரையும் காரும். - இம்
+~ Thaevareer Ivviru Paeraiyum Kaarum. - Im
 
 ### v2
 ஆதாமோ டேவையை அன்றமைத்தீரே,
 ~ Aathaamoa Daevaiyai Andramaiththeerae,
-அவ்விதமாக நீர் இன்றும் செய்வீரே.
-~ Avvithamaaga Neer Indrum Seyveerae.
+அவ்விதமாக நீர் இன்றும் செய்வீரே. - இம்
+~ Avvithamaaga Neer Indrum Seyveerae. - Im
 
 ### v3
 அன்பன் ஈசாக்கு ரெபேக்காட் கிரங்கி,
 ~ Anban Eesaakku Rebaekkaat Kiranggi,
-ஆபிரகாமுடன் சாராளைக் காத்தீர்.
-~ Aabiragaamudan Saaraalaik Kaaththeer.
+ஆபிரகாமுடன் சாராளைக் காத்தீர். - இம்
+~ Aabiragaamudan Saaraalaik Kaaththeer. - Im
 
 ### v4
 உந் தயை பெற்றிவர் ஓங்கிப் பெருகவும்,
 ~ Un Thayai Pettrivar Oanggip Perugavum,
-ஒருவர்க் கொருவர் நல்லன்பில் நிலைக்கவும்.
-~ Oruvark Koruvar Nallanbil Nilaikkavum.
+ஒருவர்க் கொருவர் நல்லன்பில் நிலைக்கவும். - இம்
+~ Oruvark Koruvar Nallanbil Nilaikkavum. - Im
 
 ### v5
 தாழ்மை பொறுமைகள், சற்குண மேன்மைகள்
 ~ Thaazhmai Porumaigal, Sarkuna Maenmaigal
-தந்தும தாவியைக் கொண்டு காத்தாளுமேன்.
-~ Thanthuma Thaaviyaik Kondu Kaaththaalumaen.
+தந்தும தாவியைக் கொண்டு காத்தாளுமேன். - இம்
+~ Thanthuma Thaaviyaik Kondu Kaaththaalumaen. - Im
 
 ### v6
 இயேசுகிறிஸ்துவை நேசித்து வாழவும்,

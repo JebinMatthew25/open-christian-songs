@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02757
 title: போசனந்தா னுமுண்டோ-திருராப்
 title_rom: Poasananthaa Numundoathiruraap
+aka:
+  - போசனம் உண்டோ திருராப்போசனம்போல
 authors:
   - N. Samuel Iyer
 books:
@@ -11,6 +13,11 @@ topics:
   - keerthanaigal
   - holy-communion
 tune: உசேனி, ரூபக தாளம்
+glossary:
+  - அம்பரன் = கடவுள்
+  - சாசன = கட்டளை
+  - கன்மிகட் = பாவி
+  - நிஷ்கார = காரணமில்லாத
 rights: public_domain
 notes:
   - "Public domain: N. Samuel Iyer died 1927 (per the church app's list; please verify)."
@@ -29,8 +36,8 @@ sources:
 ### p1
 ராசரும் வையக நீசரும் அம்பரன்
 ~ Raasarum Vaiyaga Neesarum Ambaran
-நேசரும் யேசுவின் தாசரும் உண்டிடப்
-~ Naesarum Yaesuvin Thaasarum Undidap
+நேசரும் யேசுவின் தாசரும் உண்டிடப் - போசனம்
+~ Naesarum Yaesuvin Thaasarum Undidap - Poasanam
 கர்த்தன் மரணத்தின் சாசன போசனம்;
 ~ Karththan Maranaththin Saasana Poasanam;
 கன்மிகட் கானமெய் நேசத்தின் போசனம்;

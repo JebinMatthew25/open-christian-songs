@@ -10,6 +10,9 @@ books:
 topics:
   - keerthanaigal
   - christian-living
+glossary:
+  - முயல் = முயற்சி செய்
+  - அத்தன் = இறைவன்
 rights: public_domain
 notes:
   - "Public domain: V. Santhiyagu died 1929 (per the church app's list; please verify)."
@@ -27,14 +30,14 @@ sources:
 ### v1
 அத்தன் யேசுவினில் பத்தியாய் அமர்ந்து
 ~ Aththan Yaesuvinil Paththiyaay Amarnthu
-சத்திய வேதத்தால் நித்தம் உன்னைப் போஷி!
-~ Saththiya Vaethaththaal Niththam Unnaip Poashi!
+சத்திய வேதத்தால் நித்தம் உன்னைப் போஷி! - நித்தம்
+~ Saththiya Vaethaththaal Niththam Unnaip Poashi! - Niththam
 
 ### v2
 அல்பகல் யேசுவோ டதிக நேரத்தை
 ~ Alpagal Yaesuvoa Dathiga Naeraththai
-ஆசையாய்க் கழி நீ, அவரைப்போலாவாய்.
-~ Aasaiyaayk Kazhi Nee, Avaraippoalaavaay.
+ஆசையாய்க் கழி நீ, அவரைப்போலாவாய். - நித்தம்
+~ Aasaiyaayk Kazhi Nee, Avaraippoalaavaay. - Niththam
 
 ### v3
 தேவன்றன் பிள்ளைகள் யாவரையும் நேசி,

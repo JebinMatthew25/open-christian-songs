@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02724
 title: தேன் இனிமை யதிலும் சத்திய வேதம்
 title_rom: Thaen Inimai Yathilum Saththiya Vaetham
+aka:
+  - சத்திய வேதம் திவ்யமான மதுரம்
 authors:
   - Y. Palmer
 books:
@@ -11,6 +13,10 @@ topics:
   - keerthanaigal
   - prayer
 tune: சங்கராபரணம், ஆதி தாளம்
+glossary:
+  - ஆரணம் = வேதம்
+  - சுகிர்த = இன்ப
+  - படைக்கல = பேராயுதம்
 rights: public_domain
 notes:
   - "Public domain: Y. Palmer died 1883 (per the church app's list; please verify)."
@@ -49,8 +55,8 @@ sources:
 ~ Pattridil Migu Laabam;
 வாதை செய்திடும் பல சோதனைகளும் எதிர்
 ~ Vaathai Seythidum Pala Soathanaigalum Ethir
-வரில் அனைத்தும் வெல்லத்தகும் படைக்கல மதே.
-~ Varil Anaiththum Vellaththagum Padaikkala Mathae.
+வரில் அனைத்தும் வெல்லத்தகும் படைக்கல மதே. - தேன்
+~ Varil Anaiththum Vellaththagum Padaikkala Mathae. - Thaen
 
 ### v3
 விண்ண தழிந்தாலும், அதோ டிந்த
@@ -59,8 +65,8 @@ sources:
 ~ Maethini Ozhinthaalum,
 திண்ண மதாய் என்றும் சிறந்திலகும் ஜீவ
 ~ Thinna Mathaay Endrum Siranthilagum Jeeva
-திருமறை எனில் தங்கிப் பலன் தர அனுக்ரதி
-~ Thirumarai Enil Thanggip Palan Thara Anukrathi
+திருமறை எனில் தங்கிப் பலன் தர அனுக்ரதி - தேன்
+~ Thirumarai Enil Thanggip Palan Thara Anukrathi - Thaen
 எத்திசையிலுமுள்ள நரர் யாவரும்
 ~ Eththisaiyilumulla Narar Yaavarum
 ஏகன் நின் அறிவு கொள்ள,

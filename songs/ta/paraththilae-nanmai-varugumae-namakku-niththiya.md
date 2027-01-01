@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02739
 title: பரத்திலே நன்மை வருகுமே, நமக்கு நித்திய
 title_rom: Paraththilae Nanmai Varugumae Namakku Niththiya
+aka:
+  - பரத்திலே நன்மை வருகுமே
 authors:
   - Mariyaan Upadhesiyaar
 books:
@@ -21,7 +23,7 @@ sources:
 ---
 
 ### c1
-பரத்திலே நன்மை வருகுமே, நமக்கு நித்திய
+பரத்திலே நன்மை வருகுமே,-நமக்கு நித்திய
 ~ Paraththilae Nanmai Varugumae, Namakku Niththiya
 பாக்கியம் மிகப் பெருகுமே.
 ~ Paakkiyam Migap Perugumae.
@@ -31,15 +33,15 @@ sources:
 ~ Paraththilae Sirantha Jeeva Pathi Valar Kireedam Athaich
 சிரத்திலே அணிய, யேசு
 ~ Siraththilae Aniya, Yaesu
-தேவனைப் பணிந்து போற்றுவோம்.
-~ Thaevanaip Paninthu Poattruvoam.
+தேவனைப் பணிந்து போற்றுவோம். - பரத்
+~ Thaevanaip Paninthu Poattruvoam. - Parath
 
 ### v1
-வருத்தம், பசி, தாகம், சாவில்லை; அலறுதலும்
+வருத்தம், பசி, தாகம், சாவில்லை;-அலறுதலும்
 ~ Varuththam, Pasi, Thaagam, Saavillai; Alaruthalum
 மனத்துயர், இரவு சாபம் இல்லை;
 ~ Manaththuyar, Iravu Saabam Illai;
-அருணன், மதி வேண்டியதில்லை; துன்மார்க்கர் எனும்
+அருணன், மதி வேண்டியதில்லை;-துன்மார்க்கர் எனும்
 ~ Arunan, Mathi Vaendiyathillai; Thunmaarkkar Enum
 அசுத்தர் வந்து சேர்வதும் இல்லை;
 ~ Asuththar Vanthu Saervathum Illai;
@@ -53,11 +55,11 @@ sources:
 ~ Thelivura Pragaasam Aakkumae - Parath
 
 ### v2
-ஆட்டுக் குட்டியின் ரத்தத்தில் தோய்த்து, வஸ்திரங்கள் தமை
+ஆட்டுக் குட்டியின் ரத்தத்தில் தோய்த்து,-வஸ்திரங்கள் தமை
 ~ Aattuk Kuttiyin Raththaththil Thoayththu, Vasthiranggal Thamai
 அழுக்கறப் பிரகாசமாய் வெளுத்து,
 ~ Azhukkarap Piragaasamaay Veluththu,
-வாட்டங்கள் அனைத்தையும் தீர்த்து, கண்ணீர் அறவே
+வாட்டங்கள் அனைத்தையும் தீர்த்து,-கண்ணீர் அறவே
 ~ Vaattanggal Anaiththaiyum Theerththu, Kanneer Aravae
 மகிமையின் கரத்தினால் துடைத்து,
 ~ Magimaiyin Karaththinaal Thudaiththu,
@@ -71,11 +73,11 @@ sources:
 ~ Sugaththil Vaazhnthirukkach Seykuvaar. - Parath
 
 ### v3
-பங்கம் இன்றி மகிழ்ந்து வாழலாம்; பேர் ஒளி துலங்கும்
+பங்கம் இன்றி மகிழ்ந்து வாழலாம்;-பேர் ஒளி துலங்கும்
 ~ Panggam Indri Magizhnthu Vaazhalaam; Paer Oli Thulanggum
 பரம கிருபாசனத்தைச் சூழலாம்;
 ~ Parama Kirubaasanaththaich Soozhalaam;
-சங்கை யோ டரசிருந்தே ஆளலாம்; பராபரன் தன்
+சங்கை யோ டரசிருந்தே ஆளலாம்;-பராபரன் தன்
 ~ Sanggai Yoa Darasirunthae Aalalaam; Paraabaran Than
 சமூக ப்ரபைதனிலே வாழலாம்;
 ~ Samooga Prabaithanilae Vaazhalaam;

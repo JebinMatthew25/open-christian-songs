@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02787
 title: மங்களம்! ஜெயமங்களம்! மகத்துவற்கு
 title_rom: Manggalam Jeyamanggalam Magaththuvarku
+aka:
+  - மங்கள ஜெய மங்களம்
 authors:
   - Y. Palmer
 books:
@@ -11,6 +13,8 @@ topics:
   - keerthanaigal
   - blessing
 tune: செளராஷ்டிரம், சாபு தாளம்
+glossary:
+  - நரர் = மனிதர்
 rights: public_domain
 notes:
   - "Public domain: Y. Palmer died 1883 (per the church app's list; please verify)."

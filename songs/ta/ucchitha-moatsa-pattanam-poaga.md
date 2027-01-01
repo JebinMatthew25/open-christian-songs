@@ -11,6 +11,8 @@ topics:
   - keerthanaigal
   - heaven
 tune: சங்கராபரணம், ஆதி தாளம்
+glossary:
+  - கிளர் = இலங்கும்-பிரகாசிக்கும்
 rights: public_domain
 notes:
   - "Public domain: S. E. Christmas died 1904 (per the church app's list; please verify)."
@@ -23,7 +25,7 @@ sources:
 ### c1
 உச்சித மோட்ச பட்டணம் போக
 ~ Ucchitha Moatsa Pattanam Poaga
-ஓடி நடப்போமே; அங்கே
+ஓடி நடப்போமே;-அங்கே
 ~ Oadi Nadappoamae; Anggae
 உன்னத யேசு மன்னவருண்டு, ஓயா இன்பமுண்டு.
 ~ Unnatha Yaesu Mannavarundu, Oayaa Inbamundu.
@@ -31,12 +33,12 @@ sources:
 ### v1
 சித்திரச் சீயோன் பெற்றிடச் செல்லும்
 ~ Siththirach Seeyoan Pettridach Sellum
-சேனையின் கூட்டமதாய், எங்கள்
+சேனையின் கூட்டமதாய்,-எங்கள்
 ~ Saenaiyin Koottamathaay, Enggal
 ஜீவனினதிபர் யேசு நம்மகிபர்
 ~ Jeevaninathibar Yaesu Nammagibar
-சீயோன் பதி மனுவேல்.
-~ Seeyoan Pathi Manuvael.
+சீயோன் பதி மனுவேல். - உச்சித
+~ Seeyoan Pathi Manuvael. - Ucchitha
 
 ### v2
 அன்பினால் அழைப்பார், ஆறுதல் சொல்வார்
@@ -45,13 +47,13 @@ sources:
 ~ Athibathi Yaesaiyar-anggae
 இன்பங்களுண்டு; யேசுவின் சமுகம்
 ~ Inbanggalundu; Yaesuvin Samugam
-என்றென்றும் ஆறுதலே.
-~ Endrendrum Aaruthalae.
+என்றென்றும் ஆறுதலே. - உச்சித
+~ Endrendrum Aaruthalae. - Ucchitha
 
 ### v3
 கீதங்களோடு யேசுவைப் போற்றிக்
 ~ Keethanggaloadu Yaesuvaip Poattrik
-கெம்பீரமாய் நடப்போம்; அங்கே
+கெம்பீரமாய் நடப்போம்;-அங்கே
 ~ Kembeeramaay Nadappoam; Anggae
 கிளர் ஒளியுள்ள பட்டண ராசன்
 ~ Kilar Oliyulla Pattana Raasan

@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02735
 title: உன்றன் திருப்பணியை உறுதியுடன் புரிய
 title_rom: Undran Thiruppaniyai Uruthiyudan Puriya
+aka:
+  - உன்றன் திருப்பணி
 authors:
   - G. S. Vedhanayagam
 books:
@@ -10,6 +12,9 @@ books:
 topics:
   - keerthanaigal
   - missions
+glossary:
+  - வேதனத்தின் = சம்பளத்தின்
+  - கானகம் = காடு
 rights: public_domain
 notes:
   - "Public domain: G. S. Vedhanayagam died 1932 (per the church app's list; please verify)."
@@ -33,7 +38,7 @@ sources:
 ### v1
 வேதனத்தின் பொருட்டோ, மேலவர் நிமித்தமே
 ~ Vaethanaththin Poruttoa, Maelavar Nimiththamae
-வெளியிட் டறிக்கை செய்யவோ? உல
+வெளியிட் டறிக்கை செய்யவோ?-உல
 ~ Veliyit Darikkai Seyyavoa? Ula
 காதாயம் சுயநயம் அகிலத்துரிய புகழ்
 ~ Kaathaayam Suyanayam Agilaththuriya Pugazh
@@ -47,7 +52,7 @@ sources:
 ### v2
 வேனல் குளிரைக் கண்டு மேனி மிகவெருண்டு
 ~ Vaenal Kuliraik Kandu Maeni Migaverundu
-வெளியேறா தகம் துஞ்சினேன், வேளைப்
+வெளியேறா தகம் துஞ்சினேன்,-வேளைப்
 ~ Veliyaeraa Thagam Thunjinaen, Vaelaip
 பான முணவுபிந்த பலபிணி வருமென்ற
 ~ Paana Munavubintha Palabini Varumendra
@@ -61,7 +66,7 @@ sources:
 ### v3
 காடோ, மலை நதியோ, கடலோ, கடந்தலுத்துக்
 ~ Kaadoa, Malai Nathiyoa, Kadaloa, Kadanthaluththuk
-கஸ்தி மிகவே அடைந்து, உடல்
+கஸ்தி மிகவே அடைந்து,-உடல்
 ~ Kasthi Migavae Adainthu, Udal
 பாடுங் கவலை நோயும் பசியும் நிருவாணமும்,
 ~ Paadung Kavalai Noayum Pasiyum Niruvaanamum,
@@ -75,7 +80,7 @@ sources:
 ### v4
 வண்டி வகைகளோடு வாழ்ந்தும் எனது கூடு
 ~ Vandi Vagaigaloadu Vaazhnthum Enathu Koodu
-மயங்கி அயர்ந்து வாடுதே, இனி
+மயங்கி அயர்ந்து வாடுதே,-இனி
 ~ Mayanggi Ayarnthu Vaaduthae, Ini
 என்று மிருப்பிடத்திலிருந்து பணி புரிய
 ~ Endru Miruppidaththilirunthu Pani Puriya

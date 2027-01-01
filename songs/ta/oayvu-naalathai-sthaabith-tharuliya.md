@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02770
 title: ஓய்வு நாளதை ஸ்தாபித் தருளிய
 title_rom: Oayvu Naalathai Sthaabith Tharuliya
+aka:
+  - ஓய்வுநாளை ஸ்தாபித்த உன்னதா
 authors:
   - Y. Palmer
 books:
@@ -11,6 +13,10 @@ topics:
   - keerthanaigal
   - lords-day
 tune: ஆனந்தபைரவி, ஆதி தாளம்
+glossary:
+  - விண்டு = மலர்ந்து
+  - கிகல் = பகை
+  - இறைஞ்ச = வணங்க
 rights: public_domain
 notes:
   - "Public domain: Y. Palmer died 1883 (per the church app's list; please verify)."
@@ -29,8 +35,8 @@ sources:
 ### p1
 மாய்விலா மறையை யாம் மனதில் உட்கொண்டு
 ~ Maayvilaa Maraiyai Yaam Manathil Utkondu
-வாழ்த்தி, உம்மைப் புகழ்ந்து போற்ற வாய் விண்டு
-~ Vaazhththi, Ummaip Pugazhnthu Poattra Vaay Vindu
+வாழ்த்தி, உம்மைப் புகழ்ந்து போற்ற வாய் விண்டு - ஓய்வு
+~ Vaazhththi, Ummaip Pugazhnthu Poattra Vaay Vindu - Oayvu
 
 ### v1
 தேகக் கவலை, தொழில், யாவையும் ஒழிக்கத்,
@@ -49,8 +55,8 @@ sources:
 ~ Vaethaa, Ummaip Pugazhnthu Manggalam Paada,
 மண் உலகில் போராட்டச் சாலையில் ஓட,
 ~ Man Ulagil Poaraattach Saalaiyil Oada,
-வரம் அளித்திட உம்மைக் கெஞ்சி மன்றாட,
-~ Varam Aliththida Ummaik Kenji Mandraada,
+வரம் அளித்திட உம்மைக் கெஞ்சி மன்றாட, - ஓய்வு
+~ Varam Aliththida Ummaik Kenji Mandraada, - Oayvu
 
 ### v3
 முத்தி வழி விலக்கும் துர்க் குணம் மாற்றி,

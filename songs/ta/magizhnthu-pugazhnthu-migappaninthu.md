@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02729
 title: மகிழ்ந்து, புகழ்ந்து, மிகப்பணிந்து
 title_rom: Magizhnthu Pugazhnthu Migappaninthu
+aka:
+  - இயேசுவை வாழ்த்திப் போற்றும்
 authors:
   - Mariyaan Upadhesiyaar
 books:
@@ -11,6 +13,9 @@ topics:
   - keerthanaigal
   - christian-living
 tune: தோடி, சாபு தாளம்
+glossary:
+  - நண்ணியே = விரும்பியே
+  - உன்னியே = நினைத்து
 rights: public_domain
 notes:
   - "Public domain: Mariyaan Upadhesiyaar died 1908 (per the church app's list; please verify)."
@@ -33,7 +38,7 @@ sources:
 ~ Thamathu Kirubaich Samuganthanil Saerththathaal - Magizhnthu
 
 ### v1
-சிந்தை மகிழ்ந்து சத்திய மார்க்கத்தில் ஓடு:
+சிந்தை மகிழ்ந்து சத்திய மார்க்கத்தில் ஓடு;
 ~ Sinthai Magizhnthu Saththiya Maarkkaththil Oadu:
 தினந் தினம் ஜெபத்தில் தேவாவியைக் கூடு;
 ~ Thinan Thinam Jebaththil Thaevaaviyaik Koodu;
@@ -61,7 +66,7 @@ sources:
 ~ Parisuththa Neri Vittup Piriva Thaagaathu;
 பந்தயப் பொருளைச் சிந்தையில் எண்ணியே,
 ~ Panthayap Porulaich Sinthaiyil Enniyae,
-நண்ணியே, உன்னியே, மகா
+நண்ணியே, உன்னியே,-மகா
 ~ Nanniyae, Unniyae, Magaa
 விந்தைக் கிறிஸ்தரசன் உன்தன் சிரத்தின் மூடி,
 ~ Vinthaik Kiristharasan Unthan Siraththin Moodi,

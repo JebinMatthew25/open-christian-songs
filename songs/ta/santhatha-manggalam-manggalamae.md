@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02774
 title: சந்தத மங்களம், மங்களமே!
 title_rom: Santhatha Manggalam Manggalamae
+aka:
+  - உன் ஆசிடை சாற்றும்
 authors:
   - Vedhanayagam Sasthiriyar
 books:
@@ -41,7 +43,7 @@ sources:
 ~ Saattrum, Thayaabaraa. - Santhatha
 
 ### v2
-வையமுற்ற மணவறைப் பந்தலில், ஐயனே, உன் அருட்கொடி வந்திருந்து
+வையமுற்ற மணவறைப் பந்தலில், ஐயனே, உன் அருட்கொடி வந்திருந்-து
 ~ Vaiyamuttra Manavaraip Panthalil, Aiyanae, Un Arutkodi Vanthirunthu
 உய்ய ஐங் குறியாலும் உவந்தருள் செய்யும், ஏக திரித்துவ தேவா - சந்தத
 ~ Uyya Aing Kuriyaalum Uvantharul Seyyum, Aega Thiriththuva Thaevaa - Santhatha

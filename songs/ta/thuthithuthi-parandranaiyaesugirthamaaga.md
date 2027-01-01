@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02786
 title: துதிதுதி பரன்றனையே-சுகிர்தமாக
 title_rom: Thuthithuthi Parandranaiyaesugirthamaaga
+aka:
+  - துதிதுதி பன்றனையே
 authors:
   - N. Samuel Iyer
 books:

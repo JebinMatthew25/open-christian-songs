@@ -24,53 +24,53 @@ artists:
 ---
 
 ### c1
-காலமே தேவனைத் தேடு ஜீவ
+காலமே தேவனைத் தேடு;-ஜீவ
 ~ Kaalamae thaevanai thaedu jeeva
-காருண்யர் பாதம் பணிந்து மன்றாடு
+காருண்யர் பாதம் பணிந்து மன்றாடு.
 ~ Kaarunyar paatham paninthu mandraadu
 
 ### c2
-சீலமுடன் பதம் பாடிக்கொண்டாடு
+சீலமுடன் பதம் பாடிக்கொண்டாடு;
 ~ Seelamudan patham paadikkondaadu
 சீரான நித்திய ஜீவனை நாடு
 ~ Seeraana nithiya jeevanai naadu
 
 ### v1
-மன்னுயிர்க்காய் மரித்தாரே மனு
+மன்னுயிர்க்காய் மரித்தாரே,-மனு
 ~ Mannuyirkkaai marithoarae manu
-மைந்த னெனநாமம் வைத்திருந்தாரே
+மைந்தனென நாமம் வைத்திருந்தாரே;
 ~ Mainthan ena naamam vaithirunthaarae
 
 ### o1
-உன் சிருட்டிகரை நீ உதயத்திலெண்ணு
+உன் சிருட்டிகரை நீ உதயத்திலெண்ணு!
 ~ Un sirushtigarai nee uthayathil ennu
-உள்ளங்கனிந்து தனி ஜெபம் பண்ணு
-~ Ullangganinthu thani jebam pannu
+உள்ளங்கனிந்து தனிஜெபம் பண்ணு. - காலமே
+~ Ullangganinthu Thanijebam Pannu. - Kaalamae
 
 ### c1
 
 ### v2
-பாவச் சோதனைகளை வெல்லு கெட்ட
+பாவச் சோதனைகளை வெல்லு;-கெட்ட
 ~ Paava soathanaigalai vellu ketta
-பாருடல் பேயுடன் போருக்கு நில்லு
+பாருடல் பேயுடன் போருக்கு நில்லு,
 ~ Paarudal paeyudan poarukku nillu
 
 ### o2
 ஜீவ கிரீடஞ் சிரத்திலணியச்
 ~ Jeeva kireedam sirathil aniya
-சிந்தனை செய் மனு வேலனைப் பணிய
-~ Sinthanai sei manu vaelanai paniya
+சிந்தனை செய்; மனுவேலனைப் பணிய. - காலமே
+~ Sinthanai Sey; Manuvaelanaip Paniya. - Kaalamae
 
 ### c1
 
 ### v3
-சிறுவர்கள் என்னிடஞ் சேரத் தடை
+சிறுவர்கள் என்னிடஞ் சேரத்-தடை
 ~ Siruvargal ennidam saera thadai
-செய்யா திருங்களென்றார் மனதார
+செய்யா திருங்களென்றார் மனதார;
 ~ Seyya thirungal endraar manathaara
 
 ### o3
-பரலோக செல்வ மவர்க்குப் பலிக்கும்
+பரலோக செல்வ மவர்க்குப் பலிக்கும்;
 ~ Paraloaga selvam avarkku palikkum
 பாக்கியமெல்லாம் பரந்து ஜொலிக்கும்
 ~ Paakiyamellaam paranthu jolikkum
@@ -78,13 +78,13 @@ artists:
 ### c1
 
 ### v4
-வேலையுனக்குக் கைகூட சத்ய
+வேலையுனக்குக் கைகூட,-சத்ய
 ~ Vaelaiyunakku kaikooda sathya
-வேதன் கிருபை வரத்தை மன்றாட
+வேதன் கிருபை வரத்தை மன்றாட,
 ~ Vaethan kirubai varathai mandraada
 
 ### o4
-காலை தேடுவோர் எனைக் கண்டடைவாரே
+காலை தேடுவோர் எனைக் கண்டடைவாரே,
 ~ Kaalai thaeduvoar enaik kandadaivaarae
 கண்விழித்து ஜெபஞ் செய்யுமென்றாரே
 ~ Kanvizhithu jebam seyyumendraarae

@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02722
 title: ஜெபம் மறவாதே நேசனே- எக்காலமும் நீ!
 title_rom: Jebam Maravaathae Naesanae Ekkaalamum Nee
+aka:
+  - ஜெபம் மறவாதே நேசனே
 authors:
   - N. Samuel Iyer
 books:
@@ -19,7 +21,7 @@ sources:
 ---
 
 ### c1
-ஜெபம் மறவாதே நேசனே- எக்காலமும் நீ!
+ஜெபம் மறவாதே நேசனே-எக்காலமும் நீ!
 ~ Jebam Maravaathae Naesanae- Ekkaalamum Nee!
 
 ### v1
@@ -29,8 +31,8 @@ sources:
 ~ Thaevai Yellaam Aththaa Laacchu;
 தப விசுவாசி மூச்சு;
 ~ Thaba Visuvaasi Moocchu;
-தகாதெலாம் அத்தால் போச்சு.
-~ Thagaathelaam Aththaal Poacchu.
+தகாதெலாம் அத்தால் போச்சு. - ஜெப
+~ Thagaathelaam Aththaal Poacchu. - Jeba
 
 ### v2
 அம்பரன் கற்பனை நோக்கு;
@@ -39,8 +41,8 @@ sources:
 ~ Avaratharumai Vaakku;
 நம்பிச் சந்தேகம் போக்கு;
 ~ Nambich Santhaegam Poakku;
-நலம் வரத் தீமை நீக்கு.
-~ Nalam Varath Theemai Neekku.
+நலம் வரத் தீமை நீக்கு. - ஜெப
+~ Nalam Varath Theemai Neekku. - Jeba
 
 ### v3
 பேயை ஜெபத்தோடு வென்ற,
@@ -49,8 +51,8 @@ sources:
 ~ Piriya Naamamung Konda,
 நேய சுதன்தனைத் தந்த,
 ~ Naeya Suthanthanaith Thantha,
-நின் மலனுக்கே யுகந்த.
-~ Nin Malanukkae Yugantha.
+நின் மலனுக்கே யுகந்த. - ஜெப
+~ Nin Malanukkae Yugantha. - Jeba
 
 ### v4
 விசுவாச நேசத்தோடு
@@ -59,8 +61,8 @@ sources:
 ~ Migum Pakthiyoadu Naadu;
 நிச்சயமாய் பரனைத் தேடு;
 ~ Nicchayamaay Paranaith Thaedu;
-நேர்மையுடனே ஓடு.
-~ Naermaiyudanae Oadu.
+நேர்மையுடனே ஓடு. - ஜெப
+~ Naermaiyudanae Oadu. - Jeba
 
 ### v5
 பகலுடன் இரவிலும்,
@@ -69,8 +71,8 @@ sources:
 ~ Panivudan Kuraivilum,
 திகிலிலும் மகிழ்விலும்,
 ~ Thigililum Magizhvilum,
-செல்வம் வறுமையிலும்.
-~ Selvam Varumaiyilum.
+செல்வம் வறுமையிலும். - ஜெப
+~ Selvam Varumaiyilum. - Jeba
 
 ### v6
 தேவ அரசாட்சிக்காக

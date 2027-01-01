@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02758
 title: தாரகமே, பசிதாகத்துடன் உம்மிடம்
 title_rom: Thaaragamae Pasithaagaththudan Ummidam
+aka:
+  - பசி, தாகத்துடன் வாறேன்
 authors:
   - V. Maasilaamani
 books:
@@ -11,6 +13,9 @@ topics:
   - keerthanaigal
   - holy-communion
 tune: தேவகாந்தாரி, ஆதி தாளம்
+glossary:
+  - தாரகமே = தாரகமே
+  - தசையுதிர = மாமிசம் இரத்தம்
 rights: public_domain
 notes:
   - "Public domain: V. Maasilaamani died 1932 (per the church app's list; please verify)."
@@ -21,7 +26,7 @@ sources:
 ---
 
 ### c1
-தாரகமே, பசிதாகத்துடன் உம்மிடம்
+தாரகமே,-பசிதாகத்துடன் உம்மிடம்
 ~ Thaaragamae, Pasithaagaththudan Ummidam
 வேகத்துடனே வாரேன்.
 ~ Vaegaththudanae Vaaraen.
@@ -35,7 +40,7 @@ sources:
 ### v1
 பாவமகலத் தேவ கோபமது ஒழியப்
 ~ Paavamagalath Thaeva Koabamathu Ozhiyap
-பாடுபட்டுயிர் விடுத்தீர்; பின்னும்
+பாடுபட்டுயிர் விடுத்தீர்;-பின்னும்
 ~ Paadubattuyir Viduththeer; Pinnum
 ஜீவ போசன மெனக்கீய உமையே அந்தச்
 ~ Jeeva Poasana Menakkeeya Umaiyae Anthach
@@ -49,7 +54,7 @@ sources:
 ### v2
 காணாதொழிந்த ஆடு வீணாய்ப் போகாமல் அதை
 ~ Kaanaathozhintha Aadu Veenaayp Poagaamal Athai
-கண்டுபிடித்தி ரட்சித்தீர்:- அது
+கண்டுபிடித்தி ரட்சித்தீர்;-அது
 ~ Kandubidiththi Ratsiththeer:- Athu
 பேணுதலுடன் பரி பூரண மடைந்திடப்
 ~ Paenuthaludan Pari Poorana Madainthidap
@@ -63,7 +68,7 @@ sources:
 ### v3
 தந்த திருவசனம் உந்தம் இராப்போசனம்
 ~ Thantha Thiruvasanam Untham Iraappoasanam
-தகமை எத்தனமாமே; யான்
+தகமை எத்தனமாமே;-யான்
 ~ Thagamai Eththanamaamae; Yaan
 சிந்தை பணிந்தவற்றை என்றன் மனதுட்கொள்ளத்
 ~ Sinthai Paninthavattrai Endran Manathutkollath

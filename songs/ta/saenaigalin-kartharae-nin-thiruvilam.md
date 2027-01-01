@@ -3,6 +3,8 @@ spec: 1
 id: OCS-02496
 title: சேனைகளின் கர்த்தரே நின் திருவிலம்
 title_rom: Saenaigalin Kartharae Nin Thiruvilam
+aka:
+  - நின் திருவிலம் அளவற இனிதே
 authors:
   - N. Samuel Iyer
 books:
@@ -11,6 +13,13 @@ books:
 topics:
   - keerthanaigal
   - worship
+glossary:
+  - திருவிலம் = திருவில்லம் (ஆலயம்)
+  - அளவற = அளவில்லா
+  - கணுறும் = கண்ணுறும்
+  - தெருளம்பகமே = கண்
+  - பதிவான் = கடவுளின் வானலோகம்
+  - புகநிதியே = ஏற்பாடே
 youtube:
   - https://www.youtube.com/watch?v=4BEpK6RTPaw
 rights: public_domain
@@ -21,9 +30,9 @@ sources:
 ---
 
 ### c1
-ேனைகளின் கர்த்தரே! நின்
+சேனைகளின் கர்த்தரே! நின்
 ~ Saenaigalin Karththarae! Nin
-திருவிலம்அளவற[இனிதினிதே!
+திருவிலம் அளவற இனிதினிதே!
 ~ Thiruvilamalavara[Inithinithae!
 
 ### c2
@@ -35,7 +44,7 @@ sources:
 ### v1
 திருவருளிலமே, கணுறும் உணரும்
 ~ Thiruvarulilamae, Kanurum Unarum
-தெருளம்பகமே,இனிதுறும் நிசமிது - சேனை
+தெருளம்பகமே, இனிதுறும் நிசமிது - சேனை
 ~ Therulampagamae,Inithurum Nisamithu - Saenai
 
 ### c1
