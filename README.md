@@ -7,7 +7,12 @@ With thanks to **[mcruncher](https://github.com/mcruncher/worshipsongs-db-dev)**
 the [Worship Songs](https://github.com/mcruncher/worshipsongs-android) app team, whose
 diligent work over many years is the source of the starting data, and to the
 **[CSI Devakottai church app](https://github.com/rajkumar171284/csi-devakottai-church-app)**,
-whose song list brought in the public-domain Paamaalai and Keerthanai songs.
+whose song list brought in the public-domain Paamaalai and Keerthanai songs, and to
+S. K. Rajan (Dohnavur), whose e-books of the
+[Paamaalai](https://archive.org/details/tamil-christian-ebook-01-pamalai) and the
+[Kristhava Keerthanaigal](https://archive.org/details/tamil-christian-ebook-07_202302)
+are the source of the Paamaalai hymns and the songbooks' details. The Paamaalai is
+published by the Christian Literature Society (CLS), Chennai.
 
 ## Features
 

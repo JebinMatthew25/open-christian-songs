@@ -35,9 +35,13 @@ official source, or removed, see [TAKEDOWN.md](TAKEDOWN.md). We act promptly.
   in https://github.com/rajkumar171284/csi-devakottai-church-app (`songs.json`). It was
   converted by `tools/importers/csi_songbook.py`. Only songs that list gives as public domain
   (writer died by 1965, or printed unsigned more than 60 years ago) carry their words.
-- **Paamaalai e-book** (https://archive.org/details/tamil-christian-ebook-01-pamalai) — the
-  original hymn, tune and metre printed at the head of each Paamaalai hymn.
-- **Kristhava Keerthanaigal e-book** (https://archive.org/details/tamil-christian-ebook-07_202302)
+- **Paamaalai e-book** by S. K. Rajan, Dohnavur (https://archive.org/details/tamil-christian-ebook-01-pamalai)
+  — the words of the Paamaalai hymns, read from its page images, and the original hymn,
+  tune and metre printed at the head of each. The Paamaalai is published by the Christian
+  Literature Society (CLS), Chennai; its afterword credits most of its translations to
+  19th-century missionaries (Bishop Robert Caldwell, Rev. Thomas Walker) and the Lutheran
+  Gnaanappaattu hymns.
+- **Kristhava Keerthanaigal e-book** by S. K. Rajan (https://archive.org/details/tamil-christian-ebook-07_202302)
   — each Keerthanai's raga, tala, older number and writer, and the book's topics.
 - **ஞானப்பாட்டு மாலை** (Tranquebar, 1898; Tamil Digital Library's copy at
   https://archive.org/details/tdl.45194-nuul-nyaannnppaattttu-maalai-itilee-nyaannnppaattttuklloottu-iraakngkll-ceer)
